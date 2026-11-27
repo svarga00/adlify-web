@@ -403,6 +403,6 @@
 .nx .row h3 { font-size: clamp(22px, 2.3vw, 30px); letter-spacing: -0.03em; }
 .nx .two .faq { margin-top: 0; max-width: none; }
 .nx .two .svc span { max-width: 46ch; }
-.nx .st .lnk { background: none; padding: 0; font: inherit; cursor: pointer; }
+.nx .st .lnk { background-color: transparent; border: 0; min-height: 0; padding: 0 0 4px; color: var(--ink); cursor: pointer; }
 .nx .hero .crumb { opacity: .7; }
 @media (max-width: 860px) { .nx .row { grid-template-columns: 28px minmax(0, 1fr); } }
