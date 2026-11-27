@@ -215,3 +215,45 @@
 .nx .v-sum span { margin: 0; }
 .nx .v-sum b { font-size: 26px; }
 @media (max-width: 900px) { .nx .vis { max-width: 460px; } }
+
+/* ===== Zjemnenie (27. 11., „menej AI“): menej zaoblenia a farby, tenšie nadpisy, vlasové linky namiesto tieňov ===== */
+.nx h1 { font-weight: 600; letter-spacing: -0.04em; }
+.nx h2 { font-weight: 600; letter-spacing: -0.035em; font-size: clamp(30px, 3.8vw, 52px); line-height: 1.04; }
+.nx h3 { font-weight: 600; }
+.nx section { padding: clamp(72px, 10vw, 148px) 0; }
+.nx .lbl { color: var(--sub); font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+.nx .lbl::before { content: ''; width: 28px; height: 1px; background: currentColor; opacity: .6; }
+.nx .time .lbl { color: rgba(255,255,255,.55); }
+.nx .why, .nx .price { background: #F7F6F3; }
+.nx .more a, .nx .pt, .nx .ord, .nx .dia { border-radius: 14px; }
+.nx .ord { box-shadow: none; border: 1px solid var(--line); }
+.nx .more a { background: #fff; border: 1px solid var(--line); transition: border-color .2s ease; }
+.nx .more a:hover { background: #fff; border-color: var(--ink); }
+.nx .tags span { background: #F7F6F3; border-radius: 6px; font-size: 13.5px; }
+.nx .row h3 { font-weight: 600; }
+.nx .plat .pn strong { font-weight: 600; }
+
+/* zoznam služieb: ikony bez podkladu */
+.nx .svc a { grid-template-columns: 28px minmax(0, 1fr) auto; gap: 20px; padding: 24px 0; }
+.nx .svc a > i, .nx section:not(.why) .svc a > i { width: 28px; height: 28px; border-radius: 0; background: none; color: var(--ink); }
+.nx .svc a > i svg { width: 26px; height: 26px; stroke-width: 1.4; }
+.nx .svc a:not(.soon):hover > i { background: none; color: var(--brand); }
+.nx .svc b { font-weight: 600; font-size: clamp(19px, 1.8vw, 24px); }
+.nx .svc em { font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; color: #9A968F; }
+.nx .svc a.soon b { color: #6B6862; }
+
+/* grafika pri pilieroch: skutočná obrazovka portálu a presnejšie ukážky */
+.nx .vis { -webkit-mask-image: none; mask-image: none; padding-bottom: 0; margin-top: 44px; }
+.nx .shotf { margin: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; width: 150%; max-width: none; -webkit-mask-image: linear-gradient(90deg, #000 58%, transparent 96%), linear-gradient(180deg, #000 70%, transparent 100%); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, #000 58%, transparent 96%), linear-gradient(180deg, #000 70%, transparent 100%); mask-composite: intersect; }
+.nx .shotf-bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid var(--line); background: #FBFAF8; font-size: 12px; color: var(--sub); }
+.nx .shotf-bar i { width: 8px; height: 8px; border-radius: 50%; background: #DAD6CE; }
+.nx .shotf-bar span { margin-left: 8px; }
+.nx .shotf img { display: block; width: 100%; height: auto; filter: none; }
+.nx .cap2 { font-size: 14.5px; margin-top: 16px; max-width: 46ch; }
+.nx .two .st { overflow: hidden; }
+.nx .v-card, .nx section:not(.why) .v-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: none; }
+.nx .v-mk .v-card { border-radius: 10px; }
+.nx .v-mk i { border-radius: 8px; font-size: 13px; letter-spacing: .04em; }
+.nx .v-mk .new { outline: none; border-color: var(--brand); }
+.nx .v-opts i { border-radius: 8px; }
+.nx .v-card b { font-weight: 600; }
