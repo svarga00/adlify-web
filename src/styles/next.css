@@ -72,10 +72,14 @@
 
 /* platformy */
 .nx .plat { margin-top: clamp(32px, 5vw, 56px); }
-.nx .plat > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 24px; align-items: baseline; padding: clamp(18px, 2.4vw, 28px) 0; border-top: 1px solid var(--line); }
+.nx .plat > div { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr); gap: clamp(20px, 4vw, 64px); align-items: start; padding: clamp(28px, 3.4vw, 44px) 0; border-top: 1px solid var(--line); }
 .nx .plat > div:last-child { border-bottom: 1px solid var(--line); }
-.nx .plat strong { font-size: clamp(28px, 4vw, 52px); letter-spacing: -0.04em; line-height: 1; }
-.nx .plat span { color: var(--sub); font-size: 18px; }
+.nx .plat .pn strong { font-size: clamp(28px, 3.6vw, 46px); letter-spacing: -0.04em; line-height: 1; }
+.nx .plat .pn img { height: 44px; width: auto; max-width: 220px; object-fit: contain; }
+.nx .plat p { font-size: 18px; color: var(--ink); max-width: 60ch; }
+.nx .plat dl { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 8px 20px; margin-top: 18px; font-size: 16px; }
+.nx .plat dt { color: var(--sub); }
+.nx .plat dd { color: var(--ink); }
 
 /* cena */
 .nx .price { background: var(--soft); }
@@ -120,7 +124,9 @@
   .nx .tl { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-left: 30px; }
   .nx .tl::before { left: 7px; right: auto; top: 0; bottom: 0; width: 2px; height: auto; }
   .nx .tl > div::before { position: absolute; left: -30px; top: 4px; margin: 0; }
-  .nx .plat > div { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .nx .plat > div { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .nx .plat dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .nx .plat dd { margin-bottom: 10px; }
   .nx .more { grid-template-columns: minmax(0, 1fr); }
   .nx .hero .shot { border-radius: 14px 14px 0 0; }
 }

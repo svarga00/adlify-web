@@ -7,6 +7,7 @@
  */
 import Layout from '../../layouts/Layout.astro';
 import '../../styles/next.css';
+import { existsSync } from 'node:fs';
 
 const benefits = [
   { t: 'Viac dokončených objednávok', d: 'Košík a pokladňa bez zbytočných krokov, jasná doprava a platba ešte pred objednaním.', why: 'Stojí na', w: 'úprave košíka a meraní, kde ľudia odchádzajú' },
@@ -33,11 +34,23 @@ const steps = [
 ];
 
 const platforms = [
-  ['Shoptet', 'najrozšírenejší v Česku a na Slovensku'],
-  ['Upgates', 'silný pri väčšom sortimente a veľkoobchode'],
-  ['Shopify', 'keď predávate aj mimo strednej Európy'],
-  ['WooCommerce', 'keď potrebujete úplnú voľnosť úprav'],
-];
+  { slug: 'shoptet', name: 'Shoptet',
+    about: 'Prenajímaná platforma z Česka, na ktorej beží najviac e-shopov u nás. Hosting, aktualizácie aj bezpečnosť rieši za vás, e-shop sa dá spustiť rýchlo a rozširuje sa cez hotové doplnky.',
+    fit: 'začínate alebo máte bežný sortiment a chcete predávať, nie riešiť techniku',
+    mind: 'vlastné úpravy majú hranice, ktoré určuje platforma' },
+  { slug: 'upgates', name: 'Upgates',
+    about: 'Prenajímaná platforma stavaná na väčší sortiment. Dobre zvláda varianty, cenníky pre veľkoobchod, viac jazykov a mien a prepojenie so skladom cez rozhranie.',
+    fit: 'máte tisíce položiek, predávate firmám aj koncovým zákazníkom alebo do viacerých krajín',
+    mind: 'nastavenie je podrobnejšie, oplatí sa ho spraviť poriadne na začiatku' },
+  { slug: 'shopify', name: 'Shopify',
+    about: 'Celosvetovo rozšírená prenajímaná platforma s veľkým výberom šablón a aplikácií. Silná v predaji do zahraničia a v prepojení so sociálnymi sieťami.',
+    fit: 'predávate aj mimo strednej Európy alebo staviate značku',
+    mind: 'miestni dopravcovia, platby a účtovníctvo sa riešia cez aplikácie, pokladňa sa mení len obmedzene' },
+  { slug: 'woocommerce', name: 'WooCommerce',
+    about: 'Otvorený e-shop postavený na WordPresse. Beží na vašom hostingu, takže sa dá upraviť takmer čokoľvek a obsah aj e-shop máte na jednom mieste.',
+    fit: 'potrebujete úplnú voľnosť úprav alebo už máte web na WordPresse',
+    mind: 'o hosting, aktualizácie a zálohy sa treba starať; vieme to prevziať v rámci správy' },
+].map((x) => ({ ...x, logo: ['svg', 'png', 'webp'].map((e) => `/img/platformy/${x.slug}.${e}`).find((f) => existsSync(`public${f}`)) || null }));
 
 const prices = [
   ['Nový e-shop', 'Nastavenie platformy, vzhľad, doprava a platby, import produktov, meranie', 'od 1 490 €'],
@@ -164,9 +177,18 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
     <section>
       <div class="w">
         <span class="lbl">Na akých platformách</span>
-        <h2>Vyberáme podľa vás, nie podľa seba</h2>
+        <h2>Vyberáme podľa vás. <span class="gr">Nie podľa seba.</span></h2>
+        <p style="margin-top: 20px;">Pracujeme so štyrmi platformami. Každá je dobrá na niečo iné, preto vám pri obhliadke odporučíme jednu a povieme prečo.</p>
         <div class="plat">
-          {platforms.map(([n, d]) => <div><strong>{n}</strong><span>{d}</span></div>)}
+          {platforms.map((x) => (
+            <div>
+              <div class="pn">{x.logo ? <img src={x.logo} alt={x.name} height="44" loading="lazy" /> : <strong>{x.name}</strong>}</div>
+              <div>
+                <p>{x.about}</p>
+                <dl><dt>Hodí sa, keď</dt><dd>{x.fit}</dd><dt>Počítajte s tým, že</dt><dd>{x.mind}</dd></dl>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>
