@@ -10,10 +10,6 @@ import { ikona } from '../../data/ikony';
 
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
-const vstupy = [
-  { t: 'Som remeselník alebo lokálna firma', d: 'Potrebujem, aby ma ľudia v okolí našli a ozvali sa. Web, Google profil a reklama, ktorá nosí dopyty.', kam: '#weby-a-e-shopy', b: ['Web pre remeselníka', 'Reklama v okolí', 'Meranie dopytov'] },
-  { t: 'Mám e-shop', d: 'Chcem viac objednávok, menej ručnej práce alebo predávať aj v ďalšej krajine.', kam: '#expanzia', b: ['Reklama pre e-shop', 'Expanzia na nový trh', 'Úpravy a vývoj na mieru'] },
-];
 ---
 <Layout
   title="Služby — reklama, weby, e-shopy a automatizácie | Adlify"
@@ -23,31 +19,52 @@ const vstupy = [
 >
   <div class="nx">
 
-    <section class="hero">
-      <div class="w">
-        <div class="crumb"><b>Služby</b></div>
-        <h1 style="max-width: 16ch;">Reklama, weby, e-shopy a automatizácie. <span>Od jedného dodávateľa.</span></h1>
-        <p style="max-width: 56ch;">Nemusíte zháňať agentúru na reklamu, programátora na web a niekoho tretieho, kto to prepojí. Spravíme to celé a ručíme za to, že to spolu funguje.</p>
-        <div class="acts">
-          <button type="button" class="btn2 a" data-open-contact data-plan-name="bezplatnú obhliadku">Chcem obhliadku zadarmo <Fragment set:html={arrow} /></button>
-          <a class="btn2 b" href="/cennik">Cenník</a>
+    <section class="hero hero-glow">
+      <div class="w hg">
+        <div>
+          <h1>Reklama, weby, e-shopy a automatizácie. <span>Od jedného dodávateľa.</span></h1>
+          <p>Nemusíte zháňať agentúru na reklamu, programátora na web a niekoho tretieho, kto to prepojí. Spravíme to celé a ručíme za to, že to spolu funguje.</p>
+          <div class="acts">
+            <button type="button" class="btn2 a" data-open-contact data-plan-name="bezplatnú obhliadku">Chcem obhliadku zadarmo <Fragment set:html={arrow} /></button>
+            <a class="btn2 b" href="/cennik">Cenník</a>
+          </div>
+        </div>
+        <div class="stack" aria-hidden="true">
+          <img class="stack-mon" src="/img/ukazky/kovoinox-monitor-b-uvod.webp" alt="" width="1800" height="1299" loading="eager" />
+          <figure class="stack-portal">
+            <div class="shotf-bar"><i></i><i></i><i></i><span>Klientsky portál</span></div>
+            <img src="/img/ukazky/portal-prehlad.webp" alt="" width="1518" height="695" loading="eager" />
+          </figure>
+          <div class="stack-chip"><Fragment set:html={ikona('kocka')} /><div><b>Konfigurátor</b><span>Zábradlie 3,4 m · sklo</span></div><em>1 284 €</em></div>
         </div>
       </div>
     </section>
 
     <section>
       <div class="w">
-        <span class="lbl">Kde začať</span>
         <h2>Vyberte si, čo je vám bližšie</h2>
-        <div class="more" style="margin-top: clamp(28px, 4vw, 48px);">
-          {vstupy.map((v) => (
-            <a href={v.kam}>
-              <h3 style="font-size: clamp(24px, 2.6vw, 34px);">{v.t}</h3>
-              <p>{v.d}</p>
-              <div class="tags">{v.b.map((x) => <span>{x}</span>)}</div>
+        <div class="doors">
+          <a class="door door-l" href="#weby-a-e-shopy">
+            <div class="door-t">
+              <h3>Som remeselník alebo lokálna firma</h3>
+              <p>Potrebujem, aby ma ľudia v okolí našli a ozvali sa. Web, Google profil a reklama, ktorá nosí dopyty.</p>
+              <div class="tags"><span>Web pre remeselníka</span><span>Reklama v okolí</span><span>Meranie dopytov</span></div>
               <span class="go">Ukázať služby <Fragment set:html={arrow} /></span>
-            </a>
-          ))}
+            </div>
+            <div class="door-v">
+              <div class="v-card v-ad"><small>Sponzorované · ukážka</small><b>Kúrenár Nitra · Príchod do 24 hodín</b><span>Montáž a servis kotlov. Cenová ponuka zadarmo, zavolajte ešte dnes.</span><em>Zavolať</em></div>
+              <div class="v-card v-note"><i set:html={ikona('sprava')} /><div><b>Nový dopyt z webu</b><span>Výmena kotla, rodinný dom · pred 2 min</span></div></div>
+            </div>
+          </a>
+          <a class="door door-d" href="#expanzia">
+            <div class="door-t">
+              <h3>Mám e-shop</h3>
+              <p>Chcem viac objednávok, menej ručnej práce alebo predávať aj v ďalšej krajine.</p>
+              <div class="tags"><span>Reklama pre e-shop</span><span>Expanzia na nový trh</span><span>Úpravy a vývoj na mieru</span></div>
+              <span class="go">Ukázať služby <Fragment set:html={arrow} /></span>
+            </div>
+            <div class="door-v"><img src="/img/ukazky/kovoinox-monitor-b-kategoria.webp" alt="" width="1800" height="1299" loading="lazy" /></div>
+          </a>
         </div>
       </div>
     </section>
@@ -56,7 +73,6 @@ const vstupy = [
       <section id={p.slug} class={i % 2 === 0 ? 'why' : ''} style="scroll-margin-top: 70px;">
         <div class="w two">
           <div class="st">
-            <span class="lbl">{p.sluzby.length} služieb</span>
             <h2>{p.nazov}</h2>
             <p style="margin-top: 20px; font-size: 20px; color: var(--ink);">{p.veta}</p>
             <p style="margin-top: 14px;">{p.preKoho}</p>
