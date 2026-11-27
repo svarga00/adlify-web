@@ -440,3 +440,11 @@
 
 /* žiara záveru nesmie presvitať do pätičky */
 .nx .end { overflow: hidden; }
+
+/* úvodná stránka: tri ukážky práce vedľa seba */
+.nx .works { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: clamp(8px, 2vw, 24px); }
+.nx .works > figure { margin: 0; }
+.nx .works figcaption { margin-top: 16px; }
+.nx .works figcaption b { display: block; font-size: 19px; font-weight: 600; letter-spacing: -0.015em; }
+.nx .works figcaption span { display: block; font-size: 15.5px; color: var(--sub); margin-top: 2px; }
+@media (max-width: 860px) { .nx .works { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,202 @@
+---
+/**
+ * Úvodná stránka v novom vzhľade (27. 11. 2026). Zatiaľ len slovensky; ostatné jazyky používajú Home.astro.
+ * Kostra: jedna veta, čo robíme → dva vstupy → štyri oblasti → prečo jeden dodávateľ → ukážky → ako začíname → ďalší krok.
+ * Bez neoverených čísel a bez vymyslených referencií.
+ */
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/next.css';
+import { PILIERE } from '../../data/sluzbyNove';
+import { ikona } from '../../data/ikony';
+
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+
+const refs = [
+  { img: '/img/ukazky/kovoinox-monitor-b-uvod.webp', n: 'kovoinox.cz', p: 'E-shop · platforma Upgates', d: 'E-shop s tisíckami položiek pre zámočníkov a výrobcov zábradlí.' },
+  { img: '/img/ukazky/punds-monitor-b-uvod.webp', n: 'punds.eu', p: 'Firemný web · slovensky a nemecky', d: 'Web pre firmu, ktorá spája remeselníkov so stavbami v Nemecku.' },
+  { img: '/img/ukazky/kovoinox-monitor-b-produkt.webp', n: 'kovoinox.cz', p: 'E-shop · detail produktu', d: 'Dostupnosť, cena a doprava hneď pri tlačidle Kúpiť.' },
+];
+const flow = [
+  ['Klikol na reklamu', 'Hľadal „výmena kotla Nitra“', '18:02'],
+  ['Prišiel na web', 'Stránka presne o tom, čo hľadal', '18:02'],
+  ['Poslal dopyt', 'Formulár s fotkami, vyplnený za dve minúty', '18:05'],
+  ['Dostal potvrdenie', 'Vám prišlo upozornenie na telefón', '18:05'],
+  ['Dopyt je v prehľade', 'Vidíte, z ktorej reklamy prišiel a čo stál', '18:05'],
+];
+const kroky = [
+  { t: 'Konzultácia', d: 'Povieme si, čo robíte a čo vás brzdí. Nič neplatíte.', cas: 'zadarmo' },
+  { t: 'Návrh s cenou', d: 'Dostanete napísané, čo spravíme, v akom poradí a za koľko.', cas: 'do pár dní' },
+  { t: 'Práca', d: 'Staviame, nastavujeme a priebežne vám ukazujeme, kde sme.', cas: 'podľa rozsahu' },
+  { t: 'Spustenie', d: 'Vyskúšame to spolu a pustíme naostro.', cas: 'po vašom súhlase' },
+  { t: 'Výsledky', d: 'Čísla vidíte v klientskom portáli, nie raz za štvrťrok v tabuľke.', cas: 'priebežne' },
+];
+const ukazky = [
+  { img: '/img/ukazky/kovoinox-okno-kategoria.webp', w: 1700, h: 886, bar: 'kovoinox.cz', t: 'E-shop', d: 'kovoinox.cz na platforme Upgates.' },
+  { img: '/img/ukazky/punds-okno-uvod.webp', w: 1334, h: 695, bar: 'punds.eu', t: 'Firemný web', d: 'punds.eu v slovenčine a nemčine.' },
+  { img: '/img/ukazky/portal-prehlad.webp', w: 1518, h: 695, bar: 'Klientsky portál Adlify', t: 'Klientsky portál', d: 'Výsledky, schvaľovanie a faktúry na jednom mieste.' },
+];
+---
+<Layout
+  title="Adlify — reklama, weby, e-shopy a automatizácie"
+  description="Pre remeselníkov, miestne firmy a e-shopy: reklama, weby, e-shopy, expanzia na ďalší trh a automatizácie od jedného dodávateľa."
+  lang="sk"
+  pathname="/"
+>
+  <div class="nx">
+
+    <section class="hero hero-glow">
+      <div class="w hg">
+        <div>
+          <h1 class="h1-s">Viac zákazníkov. <span>Menej ručnej práce.</span></h1>
+          <p>Reklama, weby, e&#8209;shopy a automatizácie pre remeselníkov, miestne firmy a e&#8209;shopy. Od jedného dodávateľa, ktorý ručí za to, že to spolu funguje.</p>
+          <div class="acts">
+            <button type="button" class="btn2 a" data-open-contact data-plan-name="bezplatnú konzultáciu">Chcem konzultáciu zadarmo <Fragment set:html={arrow} /></button>
+            <a class="lnk" href="/sluzby">Pozrieť služby <Fragment set:html={arrow} /></a>
+          </div>
+        </div>
+        <figure class="mon" data-mon>
+          <div class="mon-scr">
+            {refs.map((r, i) => <img src={r.img} alt={`${r.n}, ukážka`} class={i === 0 ? 'on' : ''} width="1800" height="1299" loading={i === 0 ? 'eager' : 'lazy'} />)}
+          </div>
+          <figcaption>
+            <div class="mon-meta"><b>Ukážky práce</b><span>Weby a e-shopy, ktoré bežia</span></div>
+            <div class="mon-txt">
+              {refs.map((r, i) => <p class={i === 0 ? 'on' : ''}><strong>{r.n}.</strong> {r.d}</p>)}
+            </div>
+            <div class="mon-nav">
+              {refs.map((r, i) => <button type="button" class={i === 0 ? 'on' : ''} aria-label={`Ukážka ${i + 1}: ${r.n}`} data-i={i}></button>)}
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <h2>Vyberte si, <span class="gr">čo je vám bližšie</span></h2>
+        <div class="doors">
+          <a class="door door-l" href="/sluzby/web-pre-remeselnika">
+            <div class="door-t">
+              <h3>Som remeselník alebo miestna firma</h3>
+              <p>Potrebujem, aby ma ľudia v okolí našli a ozvali sa. Web, Google profil a reklama, ktorá nosí dopyty.</p>
+              <p class="incl">Web pre remeselníka · Reklama v okolí · Dopytový formulár</p>
+              <span class="go">Ukázať, ako na to <Fragment set:html={arrow} /></span>
+            </div>
+            <div class="door-v">
+              <div class="v-card v-ad"><small>Sponzorované · ukážka</small><b>Kúrenár Nitra · Príchod do 24 hodín</b><span>Montáž a servis kotlov. Cenová ponuka zadarmo, zavolajte ešte dnes.</span><em>Zavolať</em></div>
+              <div class="v-card v-note"><i set:html={ikona('sprava')} /><div><b>Nový dopyt z webu</b><span>Výmena kotla, rodinný dom · pred 2 min</span></div></div>
+            </div>
+          </a>
+          <a class="door door-l door-img" href="/sluzby/e-shopy">
+            <div class="door-t">
+              <h3>Mám e-shop</h3>
+              <p>Chcem viac objednávok, menej ručnej práce alebo predávať aj v ďalšej krajine.</p>
+              <p class="incl">E-shop · Expanzia na nový trh · Úpravy a vývoj na mieru</p>
+              <span class="go">Ukázať, ako na to <Fragment set:html={arrow} /></span>
+            </div>
+            <div class="door-v">
+              <figure class="shotf">
+                <div class="shotf-bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>
+                <img src="/img/ukazky/kovoinox-okno-kategoria.webp" alt="" width="1700" height="886" loading="lazy" />
+              </figure>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2>Štyri oblasti. <span class="gr">Jeden dodávateľ.</span></h2>
+          <p style="margin-top: 20px; font-size: 20px; color: var(--ink);">Začať sa dá jednou vecou. Ostatné pridáte, keď na ne príde čas.</p>
+          <p style="margin-top: 14px;"><a class="lnk" href="/sluzby">Všetky služby <Fragment set:html={arrow} /></a></p>
+        </div>
+        <div class="svc">
+          {PILIERE.map((p) => (
+            <a href={`/sluzby#${p.slug}`}><i set:html={ikona(p.ikona)} /><div><b>{p.nazov}</b><span>{p.veta}</span></div><Fragment set:html={arrow} /></a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="w g">
+        <div>
+          <h2>Prečo všetko <span class="gr">od jedného</span></h2>
+          <p class="big">Reklama privedie človeka na web. Web z neho spraví dopyt. Keď to robia traja dodávatelia, <mark>za výsledok neručí nikto</mark>.</p>
+          <p style="margin-top: 22px;">U nás je to jedna zákazka a jedno číslo: koľko vás stojí nový zákazník. Všetko ostatné je len cesta k nemu.</p>
+        </div>
+        <div class="ord" aria-label="Ukážka: cesta zákazníka od reklamy po dopyt">
+          <div class="ord-head">
+            <div><span class="ord-tag">Ukážka</span><b>Nový zákazník z reklamy</b><small>Od kliknutia po dopyt za tri minúty</small></div>
+            <span class="ord-ok">Dopyt</span>
+          </div>
+          <ol>
+            {flow.map(([t, p, c]) => (<li><Fragment set:html={check} /><div><b>{t}</b><span>{p}</span></div><time>{c}</time></li>))}
+          </ol>
+          <div class="ord-foot"><span>Dodávateľov, ktorých ste museli zháňať</span><b>jeden</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w">
+        <h2>Ukážky <span class="gr">našej práce</span></h2>
+        <div class="works">
+          {ukazky.map((u) => (
+            <figure>
+              <div class="vis" aria-hidden="true">
+                <figure class="shotf">
+                  <div class="shotf-bar"><i></i><i></i><i></i><span>{u.bar}</span></div>
+                  <img src={u.img} alt="" width={u.w} height={u.h} loading="lazy" />
+                </figure>
+              </div>
+              <figcaption><b>{u.t}</b><span>{u.d}</span></figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="time pil">
+      <div class="w">
+        <h2>Ako s nami <span class="gr">začnete</span></h2>
+        <div class="tl">
+          {kroky.map((s) => (<div><small>{s.cas}</small><h3>{s.t}</h3><p>{s.d}</p></div>))}
+        </div>
+      </div>
+    </section>
+
+    <section class="end">
+      <div class="w">
+        <h2>Neviete, <span class="gr">čím začať?</span></h2>
+        <p>Pozrieme sa na váš web alebo e-shop a povieme vám, čo by sme spravili ako prvé a koľko by to stálo. Nezáväzne.</p>
+        <div class="acts">
+          <button type="button" class="btn2 c" data-open-contact data-plan-name="bezplatnú konzultáciu">Chcem konzultáciu zadarmo <Fragment set:html={arrow} /></button>
+          <a class="btn2 b" href="/cennik">Cenník</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script is:inline>
+    (function () {
+      document.querySelectorAll('[data-mon]').forEach(function (m) {
+        var imgs = m.querySelectorAll('.mon-scr img'), txt = m.querySelectorAll('.mon-txt p'), dots = m.querySelectorAll('.mon-nav button');
+        var cur = 0, timer = null, calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        function show(n) {
+          cur = (n + imgs.length) % imgs.length;
+          [imgs, txt, dots].forEach(function (set) { set.forEach(function (el, i) { el.classList.toggle('on', i === cur); }); });
+        }
+        function play() { if (calm || imgs.length < 2) return; stop(); timer = setInterval(function () { show(cur + 1); }, 5000); }
+        function stop() { if (timer) { clearInterval(timer); timer = null; } }
+        dots.forEach(function (d) { d.addEventListener('click', function () { show(+d.dataset.i); play(); }); });
+        m.addEventListener('mouseenter', stop); m.addEventListener('mouseleave', play);
+        play();
+      });
+    })();
+  </script>
+</Layout>
