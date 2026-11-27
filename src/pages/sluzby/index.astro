@@ -6,6 +6,7 @@
 import Layout from '../../layouts/Layout.astro';
 import '../../styles/next.css';
 import { PILIERE } from '../../data/sluzbyNove';
+import { ikona } from '../../data/ikony';
 
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
@@ -59,11 +60,36 @@ const vstupy = [
             <h2>{p.nazov}</h2>
             <p style="margin-top: 20px; font-size: 20px; color: var(--ink);">{p.veta}</p>
             <p style="margin-top: 14px;">{p.preKoho}</p>
+            <div class={`vis vis-${p.slug}`} aria-hidden="true">
+              {p.slug === 'reklama' && (
+                <>
+                  <div class="v-card v-ad"><small>Sponzorované</small><b>Kúrenár Nitra · Príchod do 24 hodín</b><span>Montáž a servis kotlov. Cenová ponuka zadarmo, zavolajte ešte dnes.</span><em>Zavolať</em></div>
+                  <div class="v-card v-stat"><small>Dopyty tento mesiac</small><b>38</b><span>cena za dopyt 6,40 €</span></div>
+                </>
+              )}
+              {p.slug === 'weby-a-e-shopy' && <img src="/img/ukazky/kovoinox-monitor-b-uvod.webp" alt="" width="1800" height="1299" loading="lazy" />}
+              {p.slug === 'expanzia' && (
+                <div class="v-mk">
+                  {[['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]].map(([k, n, c, ok]) => (
+                    <div class={`v-card ${ok ? '' : 'new'}`}><i>{k}</i><div><b>{n}</b><span>{ok ? 'Predávate' : 'Nový trh'}</span></div><em>{c}</em></div>
+                  ))}
+                </div>
+              )}
+              {p.slug === 'automatizacie' && (
+                <div class="v-card v-cfg">
+                  <small>Konfigurátor · ukážka</small><b>Zábradlie na mieru</b>
+                  <div class="v-row"><span>Dĺžka</span><div class="v-bar"><u style="width: 62%"></u></div><em>3,4 m</em></div>
+                  <div class="v-row"><span>Výplň</span><div class="v-opts"><i class="on">Sklo</i><i>Lanká</i><i>Tyče</i></div></div>
+                  <div class="v-row"><span>Kotvenie</span><div class="v-opts"><i>Zhora</i><i class="on">Z boku</i></div></div>
+                  <div class="v-sum"><span>Cena s montážou</span><b>1 284 €</b></div>
+                </div>
+              )}
+            </div>
           </div>
           <div class="svc">
             {p.sluzby.map((x) => (
               <a href={x.href === `/sluzby#${p.slug}` ? undefined : x.href} class={x.href === `/sluzby#${p.slug}` ? 'soon' : ''}>
-                <div><b>{x.nazov}</b><span>{x.veta}</span></div>
+                <i set:html={ikona(x.ikona)} /><div><b>{x.nazov}</b><span>{x.veta}</span></div>
                 {x.href === `/sluzby#${p.slug}` ? <em>Stránku pripravujeme</em> : <Fragment set:html={arrow} />}
               </a>
             ))}

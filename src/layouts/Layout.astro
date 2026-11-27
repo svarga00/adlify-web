@@ -19,6 +19,7 @@ import '../styles/global.css';
 import { LANGS, EXTRA_LANGS, buildUrl, type Lang } from '../lib/i18n';
 import { t } from '../lib/translations';
 import { PILIERE } from '../data/sluzbyNove';
+import { ikona } from '../data/ikony';
 
 interface Props {
   title: string;
@@ -344,11 +345,11 @@ const siteSettings = await fetchSettings(lang);
                       <div class="mega-cols">
                         {PILIERE.map((p) => (
                           <div class="mega-col">
-                            <a class="mega-h" href={`/sluzby#${p.slug}`}>{p.nazov}</a>
+                            <a class="mega-h" href={`/sluzby#${p.slug}`}><i set:html={ikona(p.ikona)} />{p.nazov}</a>
                             <p>{p.veta}</p>
                             <ul>
                               {p.sluzby.map((x) => (
-                                <li><a href={x.href}><b>{x.nazov}</b><span>{x.veta}</span></a></li>
+                                <li><a href={x.href}><i set:html={ikona(x.ikona)} /><div><b>{x.nazov}</b><span>{x.veta}</span></div></a></li>
                               ))}
                             </ul>
                           </div>

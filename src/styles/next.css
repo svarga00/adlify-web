@@ -172,3 +172,46 @@
 .nx .svc a:not(.soon):hover b { color: var(--brand); }
 .nx .svc em { font-style: normal; font-size: 13.5px; color: var(--sub); white-space: nowrap; }
 .nx .svc a.soon { cursor: default; }
+
+/* ikony v zozname služieb */
+.nx .svc a { grid-template-columns: 52px minmax(0, 1fr) auto; }
+.nx .svc a > i { width: 52px; height: 52px; border-radius: 14px; background: #fff; color: var(--ink); display: grid; place-items: center; transition: background .2s ease, color .2s ease; }
+.nx section:not(.why) .svc a > i { background: var(--soft); }
+.nx .svc a > i svg { width: 24px; height: 24px; color: inherit; transform: none !important; }
+.nx .svc a:not(.soon):hover > i { background: linear-gradient(120deg, #F16434, #E85D9C); color: #fff; }
+
+/* grafika pri pilieroch: stráca sa do pozadia */
+.nx .vis { margin-top: 36px; position: relative; -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%); mask-image: linear-gradient(180deg, #000 55%, transparent 100%); padding-bottom: 30px; }
+.nx .vis-weby-a-e-shopy { -webkit-mask-image: none; mask-image: none; padding-bottom: 0; }
+.nx .vis img { width: 100%; height: auto; display: block; filter: drop-shadow(0 30px 40px rgba(11,11,12,.18)); }
+.nx .v-card { background: #fff; border-radius: 20px; padding: 20px 22px; box-shadow: 0 24px 50px -30px rgba(11,11,12,.35); }
+.nx section:not(.why) .v-card { background: var(--soft); box-shadow: none; }
+.nx .v-card small { display: block; font-size: 12.5px; color: var(--sub); margin-bottom: 6px; }
+.nx .v-card b { display: block; font-size: 18px; letter-spacing: -0.02em; line-height: 1.25; }
+.nx .v-card span { display: block; font-size: 14.5px; color: var(--sub); margin-top: 4px; }
+.nx .v-ad { max-width: 400px; }
+.nx .v-ad b { color: #1A56C4; }
+.nx .v-ad em { display: inline-block; font-style: normal; font-weight: 600; font-size: 14px; margin-top: 14px; padding: 8px 16px; border-radius: 999px; background: var(--ink); color: #fff; }
+.nx .v-stat { width: 220px; margin: -34px 0 0 auto; position: relative; }
+.nx .v-stat b { font-size: 46px; letter-spacing: -0.04em; line-height: 1; background: linear-gradient(100deg, #F16434, #E85D9C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.nx .v-mk { display: grid; gap: 10px; }
+.nx .v-mk .v-card { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 14px 18px; }
+.nx .v-mk i { width: 44px; height: 44px; border-radius: 12px; background: var(--ink); color: #fff; font-style: normal; font-weight: 700; font-size: 14px; display: grid; place-items: center; }
+.nx .v-mk em { font-style: normal; font-weight: 700; font-size: 17px; font-variant-numeric: tabular-nums; }
+.nx .v-mk .new { outline: 2px dashed #F16434; outline-offset: -2px; }
+.nx .v-mk .new i { background: linear-gradient(120deg, #F16434, #E85D9C); }
+.nx .v-mk .new span { color: #F16434; font-weight: 600; }
+.nx .v-cfg { max-width: 420px; }
+.nx .v-row { display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; gap: 12px; align-items: center; margin-top: 16px; }
+.nx .v-row > span { margin: 0; font-size: 14.5px; }
+.nx .v-row em { font-style: normal; font-weight: 600; font-size: 14.5px; }
+.nx .v-bar { height: 6px; border-radius: 6px; background: rgba(11,11,12,.1); }
+.nx .v-bar u { display: block; height: 100%; border-radius: 6px; background: linear-gradient(100deg, #F16434, #E85D9C); position: relative; }
+.nx .v-bar u::after { content: ''; position: absolute; right: -8px; top: -5px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+.nx .v-opts { display: flex; gap: 6px; grid-column: 2 / -1; }
+.nx .v-opts i { font-style: normal; font-size: 14px; padding: 7px 14px; border-radius: 999px; background: rgba(11,11,12,.06); }
+.nx .v-opts i.on { background: var(--ink); color: #fff; }
+.nx .v-sum { display: flex; justify-content: space-between; align-items: baseline; margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+.nx .v-sum span { margin: 0; }
+.nx .v-sum b { font-size: 26px; }
+@media (max-width: 900px) { .nx .vis { max-width: 460px; } }
