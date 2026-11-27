@@ -1,0 +1,134 @@
+/* Úvodná stránka (27. 11. 2026). Všetko pod .nx.hm, aby sa nebilo s next.css.
+   Zámer: veľké písmo, skutočné obrazovky a fotky vo veľkom, menej rovnakých riadkov pod sebou. */
+.nx.hm .w { max-width: 1400px; }
+.nx.hm h2 { font-size: clamp(32px, 4.2vw, 68px); max-width: 20ch; letter-spacing: -0.04em; line-height: 1; }
+
+/* úvod: nadpis cez celú šírku, pod ním monitor, ktorý stojí už na svetlej ploche */
+.nx.hm .hm-hero { --mw: min(1040px, 76vw); padding: clamp(48px, 6vw, 96px) 0 0; overflow: visible; z-index: 2; }
+.nx.hm .hm-hero::before { display: none; }
+.nx.hm .hm-bg { position: absolute; inset: 0; overflow: hidden; z-index: -2; pointer-events: none; }
+.nx.hm .hm-bg::before { content: ''; position: absolute; left: 50%; top: 38%; width: 90%; height: 110%; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(241,100,52,.30), rgba(232,93,156,.12) 46%, rgba(11,11,12,0) 72%); }
+.nx.hm .hm-hero h1 { font-size: clamp(46px, 8.1vw, 148px); line-height: .94; letter-spacing: -0.05em; font-weight: 600; max-width: none; }
+.nx.hm .hm-hero h1 span { display: block; padding-bottom: .1em; }
+.nx.hm .hm-sub { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px 64px; flex-wrap: wrap; margin-top: clamp(20px, 2.4vw, 40px); }
+.nx.hm .hm-sub p { margin: 0; max-width: 48ch; font-size: clamp(18px, 1.45vw, 23px); color: rgba(255,255,255,.76); }
+.nx.hm .hm-sub .acts { margin: 0; }
+.nx.hm .hm-stage { position: relative; margin: clamp(40px, 5vw, 80px) auto calc(var(--mw) * -0.2); width: 100%; display: grid; justify-items: center; z-index: 3; }
+.nx.hm .hm-stage .mon-scr { width: var(--mw); aspect-ratio: 1800 / 1299; position: relative; }
+.nx.hm .hm-stage .mon-scr img { filter: drop-shadow(0 34px 44px rgba(0,0,0,.38)); }
+.nx.hm .hm-float { position: absolute; background: #fff; color: var(--ink); border-radius: 14px; box-shadow: 0 40px 80px -28px rgba(0,0,0,.7), 0 0 0 1px rgba(11,11,12,.06); }
+.nx.hm .hm-portal { left: 0; bottom: 34%; width: 27%; overflow: hidden; margin: 0; }
+.nx.hm .hm-portal img { display: block; width: 100%; height: auto; }
+.nx.hm .hm-note { right: 0; top: 12%; width: min(320px, 24%); padding: 18px 20px; }
+.nx.hm .hm-note small { display: block; font-size: 12.5px; color: var(--sub); margin-bottom: 6px; }
+.nx.hm .hm-note b { display: block; font-size: 17px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
+.nx.hm .hm-note span { display: block; font-size: 14px; color: var(--sub); margin-top: 4px; }
+.nx.hm .hm-chip { right: 3%; bottom: 40%; padding: 14px 18px; display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 12px; align-items: center; min-width: 290px; }
+.nx.hm .hm-chip svg { width: 24px; height: 24px; }
+.nx.hm .hm-chip b { display: block; font-size: 15px; font-weight: 600; }
+.nx.hm .hm-chip span { display: block; font-size: 13px; color: var(--sub); }
+.nx.hm .hm-chip em { font-style: normal; font-weight: 700; font-size: 17px; }
+
+/* jedna veľká veta namiesto zoznamu */
+.nx.hm .hm-say { padding-top: calc(min(1040px, 76vw) * 0.2 + clamp(56px, 7vw, 120px)); padding-bottom: clamp(56px, 7vw, 112px); position: relative; z-index: 1; }
+.nx.hm .hm-say .lead { font-size: clamp(26px, 3.3vw, 56px); line-height: 1.12; letter-spacing: -0.035em; font-weight: 500; color: var(--ink); max-width: 24ch; text-wrap: balance; }
+.nx.hm .hm-say .lead a { background-image: linear-gradient(100deg, #F16434, #E85D9C); background-size: 100% 3px; background-repeat: no-repeat; background-position: 0 96%; transition: background-size .2s ease; }
+.nx.hm .hm-say .lead a:hover { background-size: 100% 100%; color: #fff; }
+.nx.hm .hm-with { margin-top: clamp(36px, 4vw, 64px); display: flex; flex-wrap: wrap; gap: 10px 36px; align-items: baseline; font-size: clamp(17px, 1.4vw, 22px); font-weight: 600; letter-spacing: -0.02em; color: #8E8A83; }
+.nx.hm .hm-with span:first-child { font-weight: 400; color: var(--sub); font-size: 16px; letter-spacing: 0; }
+
+/* dva vstupy: fotka cez celú kartu */
+.nx.hm .hm-two { padding-top: 0; }
+.nx.hm .hm-doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.nx.hm .hm-door { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: clamp(480px, 46vw, 720px); border-radius: 22px; overflow: hidden; color: #fff; isolation: isolate; }
+.nx.hm .hm-door > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.nx.hm .hm-door:hover > img { transform: scale(1.04); }
+.nx.hm .hm-door::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(11,11,12,.05) 0%, rgba(11,11,12,.35) 42%, rgba(11,11,12,.9) 100%); }
+.nx.hm .hm-door-t { padding: clamp(24px, 3vw, 48px); }
+.nx.hm .hm-door h3 { font-size: clamp(28px, 3.3vw, 54px); line-height: 1; letter-spacing: -0.04em; font-weight: 600; color: #fff; max-width: 13ch; }
+.nx.hm .hm-door p { color: rgba(255,255,255,.84); font-size: clamp(17px, 1.3vw, 20px); margin-top: 16px; max-width: 40ch; }
+.nx.hm .hm-door ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.nx.hm .hm-door li { font-size: 14.5px; font-weight: 500; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,.14); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.nx.hm .hm-door .go { display: inline-flex; align-items: center; gap: 10px; margin-top: 28px; font-weight: 600; font-size: 17px; }
+.nx.hm .hm-door .go svg { width: 20px; height: 20px; transition: transform .2s ease; }
+.nx.hm .hm-door:hover .go svg { transform: translateX(5px); }
+
+/* štyri oblasti: dlaždice rôznej šírky, každá s vlastnou ukážkou */
+.nx.hm .hm-areas { background: var(--soft); }
+.nx.hm .hm-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: clamp(32px, 4vw, 64px); }
+.nx.hm .hm-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
+.nx.hm .hm-tile { position: relative; background: #fff; border-radius: 22px; overflow: hidden; display: grid; min-height: clamp(420px, 34vw, 520px); transition: box-shadow .25s ease; }
+.nx.hm .hm-tile:hover { box-shadow: 0 30px 60px -40px rgba(11,11,12,.35); }
+.nx.hm .hm-tile.wide { grid-column: span 7; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.nx.hm .hm-tile.slim { grid-column: span 5; grid-template-rows: auto 1fr; }
+.nx.hm .hm-tile-t { padding: clamp(24px, 2.6vw, 40px); }
+.nx.hm .hm-tile h3 { font-size: clamp(26px, 2.5vw, 40px); letter-spacing: -0.035em; line-height: 1.02; font-weight: 600; }
+.nx.hm .hm-tile h3 a::after { content: ''; position: absolute; inset: 0; }
+.nx.hm .hm-tile p { font-size: 17px; margin-top: 14px; max-width: 34ch; }
+.nx.hm .hm-tile ul { list-style: none; margin-top: 22px; display: grid; gap: 2px; position: relative; z-index: 1; }
+.nx.hm .hm-tile li a { display: inline-block; padding: 5px 0; font-size: 16px; font-weight: 500; color: var(--ink); background-image: linear-gradient(currentColor, currentColor); background-size: 0 1px; background-repeat: no-repeat; background-position: 0 92%; transition: background-size .2s ease; }
+.nx.hm .hm-tile li a:hover { background-size: 100% 1px; }
+.nx.hm .hm-tile-v { position: relative; display: grid; align-content: center; padding: clamp(20px, 2.4vw, 36px); background: var(--soft); margin: 12px; border-radius: 14px; overflow: hidden; }
+.nx.hm .hm-tile.slim .hm-tile-v { margin-top: 0; align-content: start; }
+.nx.hm .hm-tile-v .v-card { border: 0; box-shadow: 0 20px 44px -30px rgba(11,11,12,.4); }
+.nx.hm .hm-tile-v .v-ad { max-width: none; }
+.nx.hm .hm-tile-v .v-note { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 12px; align-items: center; width: 86%; margin: -14px 0 0 auto; position: relative; padding: 14px 16px; }
+.nx.hm .hm-tile-v .v-note i { color: var(--brand); display: grid; }
+.nx.hm .hm-tile-v .v-note svg { width: 24px; height: 24px; }
+.nx.hm .hm-tile-v .v-note b { font-size: 15px; }
+.nx.hm .hm-tile-v .v-note span { font-size: 13.5px; margin: 0; }
+.nx.hm .hm-tile-v .v-cfg { max-width: none; }
+.nx.hm .hm-tile-v.shot { padding: 28px 0 0 28px; align-content: start; }
+.nx.hm .hm-tile-v.shot .shotf { width: 130%; margin: 0; -webkit-mask-image: none; mask-image: none; border: 0; border-radius: 10px; box-shadow: 0 24px 50px -30px rgba(11,11,12,.4); }
+.nx.hm .hm-tile-v .v-mk .new { box-shadow: inset 0 0 0 1.5px var(--brand), 0 20px 44px -30px rgba(11,11,12,.4); }
+
+/* cesta zákazníka: sled krokov vedľa seba */
+.nx.hm .hm-path .tl { margin-top: clamp(40px, 5vw, 72px); }
+.nx.hm .hm-path .tl small { font-size: 15px; font-variant-numeric: tabular-nums; }
+.nx.hm .hm-path .tl h3 { font-size: clamp(19px, 1.6vw, 24px); }
+.nx.hm .hm-sum { margin-top: clamp(36px, 4vw, 64px); padding-top: 28px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: baseline; gap: 20px; flex-wrap: wrap; font-size: 18px; color: var(--sub); }
+.nx.hm .hm-sum b { font-size: clamp(26px, 3vw, 44px); letter-spacing: -0.035em; color: var(--ink); font-weight: 600; }
+
+/* ukážky práce: jedno veľké okno, prepínanie */
+.nx.hm .hm-work { background: var(--soft); }
+.nx.hm .hm-tabs { display: flex; gap: 6px; background: rgba(11,11,12,.06); padding: 5px; border-radius: 999px; }
+.nx.hm .hm-tabs button { font: inherit; font-size: 15.5px; font-weight: 600; padding: 10px 20px; border-radius: 999px; color: var(--sub); cursor: pointer; background: none; border: 0; transition: background .2s ease, color .2s ease; }
+.nx.hm .hm-tabs button.on { background: #fff; color: var(--ink); box-shadow: 0 2px 8px rgba(11,11,12,.08); }
+.nx.hm .hm-tabs button:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.nx.hm .hm-win { margin: 0; background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 50px 100px -60px rgba(11,11,12,.5), 0 0 0 1px var(--line); }
+.nx.hm .hm-win .shotf-bar { padding: 13px 18px; font-size: 13.5px; }
+.nx.hm .hm-win .shotf-bar i { width: 10px; height: 10px; }
+.nx.hm .hm-win-s { position: relative; aspect-ratio: 1700 / 886; background: #fff; }
+.nx.hm .hm-win-s img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left top; opacity: 0; transition: opacity .45s ease; }
+.nx.hm .hm-win-s img.on { opacity: 1; }
+.nx.hm .hm-cap { margin-top: 24px; position: relative; min-height: 3.4em; }
+.nx.hm .hm-cap p { position: absolute; inset: 0 auto auto 0; margin: 0; max-width: 70ch; font-size: 18px; opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+.nx.hm .hm-cap p.on { opacity: 1; pointer-events: auto; }
+.nx.hm .hm-cap strong { color: var(--ink); font-weight: 600; }
+
+/* ako začnete: číslované, lebo je to poradie */
+.nx.hm .hm-steps { list-style: none; counter-reset: s; }
+.nx.hm .hm-steps li { counter-increment: s; display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 20px; align-items: baseline; padding: 26px 0; border-top: 1px solid var(--line); }
+.nx.hm .hm-steps li:last-child { border-bottom: 1px solid var(--line); }
+.nx.hm .hm-steps li::before { content: counter(s); font-size: clamp(26px, 2.4vw, 38px); font-weight: 600; letter-spacing: -0.04em; background: linear-gradient(100deg, #F16434, #E85D9C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.nx.hm .hm-steps b { display: block; font-size: clamp(20px, 1.8vw, 26px); font-weight: 600; letter-spacing: -0.025em; }
+.nx.hm .hm-steps span { display: block; color: var(--sub); font-size: 17px; margin-top: 4px; max-width: 46ch; }
+.nx.hm .hm-steps em { font-style: normal; font-size: 14.5px; color: var(--sub); white-space: nowrap; }
+
+.nx.hm .end h2 { font-size: clamp(40px, 7vw, 120px); max-width: 12ch; }
+
+@media (max-width: 1100px) {
+  .nx.hm .hm-portal, .nx.hm .hm-note, .nx.hm .hm-chip { display: none; }
+  .nx.hm .hm-hero { --mw: 92vw; }
+  .nx.hm .hm-say { padding-top: calc(92vw * 0.2 + 48px); }
+  .nx.hm .hm-tile.wide, .nx.hm .hm-tile.slim { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+  .nx.hm .hm-doors { grid-template-columns: minmax(0, 1fr); }
+  .nx.hm .hm-tile.wide { grid-template-columns: minmax(0, 1fr); }
+  .nx.hm .hm-steps li { grid-template-columns: 40px minmax(0, 1fr); }
+  .nx.hm .hm-steps em { grid-column: 2; }
+  .nx.hm .hm-tabs { width: 100%; overflow-x: auto; }
+  .nx.hm .hm-win-s img { object-fit: cover; }
+}
+@media (prefers-reduced-motion: reduce) { .nx.hm .hm-door > img, .nx.hm .hm-win-s img { transition: none; } }
