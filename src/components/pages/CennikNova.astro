@@ -1,0 +1,90 @@
+---
+/** Cenník (27. 11. 2026), len slovensky. Ceny sú PRACOVNÝ NÁVRH z dokumentu „Adlify — cenník služieb“, Štefan ich ešte nepotvrdil. */
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/next.css';
+import '../../styles/home.css';
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const casti = [
+  { id: 'reklama', nazov: 'Reklama', veta: 'Správa kampaní platíte mesačne, rozpočet na reklamu ide priamo Googlu a Mete.', href: '/sluzby#reklama',
+    r: [
+      ['Starter', 'Správa kampaní pre menší rozpočet a jeden kanál', '149 € / mes.'],
+      ['Pro', 'Viac kanálov a pravidelné vyhodnocovanie', '249 € / mes.'],
+      ['Enterprise', 'Rozsiahlejšie kampane a produktové reklamy', '399 € / mes.'],
+      ['Premium', 'Rozsah a cena podľa dohody', 'od 799 € / mes.'],
+      ['Meranie a produktový feed', 'Jednorazové nastavenie pre web alebo e-shop, ktorý už beží', '190 €'],
+    ] },
+  { id: 'weby', nazov: 'Weby a e-shopy', veta: 'Jednorazová cena za stavbu, potom voliteľná mesačná správa.', href: '/sluzby#weby-a-e-shopy',
+    r: [
+      ['Jednostránkový web', 'Ponuka, ukážky práce, kontakt a dopytový formulár', 'od 390 €'],
+      ['Web s podstránkami', 'Úvod, stránky služieb, ukážky práce, Google profil a meranie', 'od 890 €'],
+      ['E-shop', 'Nastavenie platformy, vzhľad, doprava a platby, import produktov, meranie', 'od 1 490 €'],
+      ['Správa webu alebo e-shopu', 'Aktualizácie, drobné úpravy, dohľad', 'od 39 € / mes.'],
+      ['Drobná úprava', 'Jedna jasne ohraničená zmena', '90 €'],
+      ['Balík úprav', '10 hodín práce, čerpáte podľa potreby', '400 €'],
+      ['Práca nad rámec', 'Podľa skutočne odpracovaného času', '45 € / hod.'],
+    ] },
+  { id: 'expanzia', nazov: 'Expanzia na nový trh', veta: 'Začína sa auditom. Až podľa neho sa rozhodnete, či ísť ďalej.', href: '/sluzby/expanzia-eshopu',
+    r: [
+      ['Základný audit', 'Rýchly pohľad na váš e-shop a možnosti na novom trhu', 'zadarmo'],
+      ['Audit trhu', 'Dopyt, konkurencia, ceny, doprava, odhad nákladov a odporúčanie', '190 €'],
+      ['Štart na novom trhu', 'Produktový feed, kampane a meranie pre jednu krajinu', '790 €'],
+      ['Lokalizácia e-shopu', 'Preklad, mena, doprava a platby', 'od 490 €'],
+      ['Správa kampaní na novom trhu', 'Pri rozpočte na reklamu nad 3 000 € mesačne 12 % z rozpočtu', '390 € / mes.'],
+    ] },
+  { id: 'automatizacie', nazov: 'Automatizácie a aplikácie', veta: 'Cena závisí od rozsahu. Dostanete ju napísanú pred začatím práce.', href: '/sluzby#automatizacie',
+    r: [
+      ['Automatizácia procesu', 'Dopyty, ponuky, upomienky alebo reporty bez ručnej práce', 'od 290 €'],
+      ['Dopytový formulár na mieru', 'Kroky, vetvenie, prílohy, potvrdenie e-mailom', 'od 290 €'],
+      ['Prepojenie systémov', 'E-shop so skladom, účtovníctvom alebo dopravcom', 'od 490 €'],
+      ['Doplnok na mieru', 'Nová funkcia pre vašu platformu', 'od 990 €'],
+      ['Konfigurátor alebo aplikácia na mieru', 'Konfigurátor produktu, kalkulačka, portál, interný nástroj', 'od 1 490 €'],
+      ['Údržba', 'Dohľad, aktualizácie a drobné opravy toho, čo sme postavili', 'od 79 € / mes.'],
+    ] },
+];
+---
+<Layout title="Cenník — Adlify" description="Ceny za reklamu, weby, e-shopy, expanziu na nový trh a automatizácie. Presnú cenu dostanete v ponuke pred začatím práce." lang="sk" pathname="/cennik">
+  <div class="nx hm">
+    <section class="hero hero-glow pg-hero">
+      <div class="w">
+        <h1>Cenník. <span>Bez hviezdičiek pod čiarou.</span></h1>
+        <p>Ceny, od ktorých sa odrážame. Presnú sumu dostanete v ponuke ešte pred začatím práce a čo v nej nie je, neúčtujeme bez vášho súhlasu.</p>
+        <nav class="pg-jump" aria-label="Časti cenníka">
+          {casti.map((c) => <a href={`#${c.id}`}>{c.nazov}</a>)}
+        </nav>
+      </div>
+    </section>
+    {casti.map((c, i) => (
+      <section id={c.id} class={`pg-price ${i % 2 ? 'soft' : ''}`} style="scroll-margin-top: 70px;">
+        <div class="w two">
+          <div class="st">
+            <h2>{c.nazov}</h2>
+            <p style="margin-top: 20px; font-size: 20px;">{c.veta}</p>
+            <p style="margin-top: 14px;"><a class="lnk" href={c.href}>Čo je v cene <Fragment set:html={arrow} /></a></p>
+          </div>
+          <div class="pt">
+            {c.r.map(([t, d, p]) => (<div><strong>{t}</strong><em>{p}</em><span>{d}</span></div>))}
+          </div>
+        </div>
+      </section>
+    ))}
+    <section class="pil">
+      <div class="w">
+        <div class="hm-three" style="margin-top: 0;">
+          <div><b>Ceny sú bez DPH</b><span>Poplatky platformám, doménu, hosting a rozpočet na reklamu platíte priamo poskytovateľom.</span></div>
+          <div><b>„Od“ znamená najmenší rozsah</b><span>Čo presne potrebujete, zistíme pri konzultácii. Tá je zadarmo.</span></div>
+          <div><b>Žiadna viazanosť naslepo</b><span>Podmienky spolupráce máte v ponuke skôr, než čokoľvek podpíšete.</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="end">
+      <div class="w">
+        <h2>Chcete <span class="gr">presnú cenu?</span></h2>
+        <p>Povedzte nám, čo potrebujete. Pošleme vám ponuku s rozsahom a sumou. Nezáväzne.</p>
+        <div class="acts">
+          <button type="button" class="btn2 c" data-open-contact data-plan-name="cenovú ponuku">Chcem cenovú ponuku <Fragment set:html={arrow} /></button>
+          <a class="btn2 b" href="/sluzby">Služby</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>

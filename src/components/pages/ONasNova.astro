@@ -1,0 +1,84 @@
+---
+/** O nás (27. 11. 2026), len slovensky. Bez fotiek, bez mien, bez počtu ľudí a klientov. */
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/next.css';
+import '../../styles/home.css';
+import { ikona } from '../../data/ikony';
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const preKoho = [
+  { i: 'kluc', t: 'Remeselníci', d: 'Kúrenári, elektrikári, stolári, zámočníci. Potrebujete dopyty z okolia, nie stránku do šuplíka.', w: 'web, Google profil, reklama v okolí' },
+  { i: 'budova', t: 'Miestne firmy', d: 'Služby a prevádzky, ktoré žijú zo zákazníkov vo svojom meste a okolí.', w: 'firemný web, reklama, meranie dopytov' },
+  { i: 'kosik', t: 'E-shopy', d: 'Chcete viac objednávok, menej ručnej práce alebo predávať aj za hranicou.', w: 'e-shop, reklama, expanzia, úpravy na mieru' },
+];
+const zasady = [
+  ['Ponuka je napísaná vopred', 'Rozsah, termín a cena. Čo v ponuke nie je, neúčtujeme bez vášho súhlasu.'],
+  ['Najprv skúšobná verzia', 'Zmeny uvidíte a odsúhlasíte skôr, než pôjdu na ostrý web alebo e-shop.'],
+  ['Hovoríme po ľudsky', 'Nemusíte poznať skratky. Vysvetlíme, čo robíme a prečo.'],
+  ['Výsledky vidíte sami', 'V klientskom portáli máte čísla, reklamy na schválenie aj faktúry.'],
+  ['Povieme, keď sa to neoplatí', 'Radšej vás od zbytočného výdavku odhovoríme, než by sme ho fakturovali.'],
+  ['Čo postavíme, je vaše', 'Prístupy, účty aj obsah ostávajú vám, aj keby sme sa rozišli.'],
+];
+const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+---
+<Layout title="O nás — Adlify" description="Agentúra pre remeselníkov, miestne firmy a e-shopy. Weby, e-shopy, reklama a automatizácie od jedného dodávateľa." lang="sk" pathname="/o-nas">
+  <div class="nx hm">
+    <section class="hero hero-glow pg-hero">
+      <div class="w">
+        <h1>Nehráme sa na najlepších. <span>Rozumieme tomu, čo robíme.</span></h1>
+        <p>Adlify robí weby, e&#8209;shopy, reklamu a automatizácie pre remeselníkov, miestne firmy a e&#8209;shopy. Všetko pod jednou strechou, aby ste nemuseli zháňať troch dodávateľov a dúfať, že sa dohodnú.</p>
+      </div>
+    </section>
+
+    <section class="hm-say" style="padding-top: clamp(64px, 8vw, 128px);">
+      <div class="w">
+        <p class="lead">Nesľubujeme prvé miesta ani zázraky do týždňa. Najprv chceme pochopiť, ako vaša firma zarába, a až potom niečo navrhneme.</p>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w">
+        <h2>Pre koho <span class="gr">pracujeme</span></h2>
+        <div class="rows">
+          {preKoho.map((b) => (
+            <div class="row"><i class="ri" set:html={ikona(b.i)} /><h3>{b.t}</h3><div><p>{b.d}</p><span class="on">{b.w}</span></div></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="w two">
+        <div class="st">
+          <h2>Ako <span class="gr">pracujeme</span></h2>
+          <p style="margin-top: 20px; font-size: 20px;">Šesť vecí, ktoré platia pri každej zákazke, malej aj veľkej.</p>
+        </div>
+        <ul class="chk">
+          {zasady.map(([t, d]) => <li><Fragment set:html={check} /><div><b>{t}</b><span>{d}</span></div></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w">
+        <h2>S čím <span class="gr">pracujeme</span></h2>
+        <div class="hm-three">
+          <div><b>Reklama</b><span>Google Ads, Meta (Facebook a Instagram), Google Analytics, produktové feedy a porovnávače cien.</span></div>
+          <div><b>Weby a e-shopy</b><span>Shoptet, Upgates, Shopify, WooCommerce a weby na mieru.</span></div>
+          <div><b>Automatizácie</b><span>Prepojenia e-shopu so skladom a účtovníctvom, konfigurátory, formuláre a aplikácie na mieru.</span></div>
+        </div>
+        <p style="margin-top: clamp(32px, 4vw, 56px);"><a class="lnk" href="/portfolio">Pozrieť portfólio <Fragment set:html={arrow} /></a></p>
+      </div>
+    </section>
+
+    <section class="end">
+      <div class="w">
+        <h2>Začnime <span class="gr">konzultáciou.</span></h2>
+        <p>Povedzte nám, čo robíte a čo vás brzdí. Povieme, čo by sme spravili ako prvé a koľko by to stálo. Nezáväzne.</p>
+        <div class="acts">
+          <button type="button" class="btn2 c" data-open-contact data-plan-name="bezplatnú konzultáciu">Chcem konzultáciu zadarmo <Fragment set:html={arrow} /></button>
+          <a class="btn2 b" href="/sluzby">Služby</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>

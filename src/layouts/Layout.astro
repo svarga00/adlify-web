@@ -61,7 +61,7 @@ const canonicalPath = buildUrl(lang, pathname);
 const canonicalUrl = SITE + canonicalPath;
 
 // Navigation — preložené per lang cez t()
-const NAV_ITEMS: Array<{ href: string; key: string }> = [
+const NAV_ALL: Array<{ href: string; key: string; label?: string }> = [
   { href: '/',                 key: 'nav.home' },
   { href: '/sluzby',           key: 'nav.services' },
   { href: '/ako-to-funguje',   key: 'nav.howItWorks' },
@@ -70,6 +70,15 @@ const NAV_ITEMS: Array<{ href: string; key: string }> = [
   { href: '/o-nas',            key: 'nav.about' },
   { href: '/kontakt',          key: 'nav.contact' },
 ];
+// Slovenské menu v novej štruktúre (27. 11. 2026): Služby · Portfólio · Cenník · O nás · Kontakt
+const NAV_SK: Array<{ href: string; key: string; label?: string }> = [
+  { href: '/sluzby',    key: 'nav.services' },
+  { href: '/portfolio', key: 'nav.cases', label: 'Portfólio' },
+  { href: '/cennik',    key: 'nav.pricing' },
+  { href: '/o-nas',     key: 'nav.about' },
+  { href: '/kontakt',   key: 'nav.contact' },
+];
+const NAV_ITEMS = lang === 'sk' ? NAV_SK : NAV_ALL;
 
 const currentLangObj = LANGS.find((l) => l.code === lang) ?? LANGS[0];
 
@@ -337,7 +346,7 @@ const siteSettings = await fetchSettings(lang);
               return (
                 <div class="mega" data-mega>
                   <a href={href} class={isActive || canonicalPath.startsWith('/sluzby') ? 'active' : ''} aria-haspopup="true" aria-expanded="false" data-mega-btn>
-                    {t(item.key, lang)}
+                    {item.label || t(item.key, lang)}
                     <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
                   </a>
                   <div class="mega-panel" role="group" aria-label="Služby">
@@ -367,7 +376,7 @@ const siteSettings = await fetchSettings(lang);
             }
             return (
               <a href={href} class={isActive ? 'active' : ''}>
-                {t(item.key, lang)}
+                {item.label || t(item.key, lang)}
               </a>
             );
           })}
@@ -447,7 +456,7 @@ const siteSettings = await fetchSettings(lang);
           const isActive = canonicalPath === href;
           return (
             <a href={href} class={isActive ? 'active' : ''}>
-              <span>{t(item.key, lang)}</span>
+              <span>{item.label || t(item.key, lang)}</span>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="m9 18 6-6-6-6"></path>
               </svg>

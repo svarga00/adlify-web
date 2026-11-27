@@ -1,0 +1,37 @@
+---
+/** Kontakt (27. 11. 2026), len slovensky. Formulár je spoločný panel zboku (data-open-contact), nie samostatný formulár na stránke. */
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/next.css';
+import '../../styles/home.css';
+import { fetchSettings } from '../../lib/content';
+const settings = await fetchSettings('sk');
+const email = settings.contact_email || 'info@adlify.eu';
+const phone = settings.contact_phone || '+421944184045';
+const phoneShow = phone.replace(/^\+421(\d{3})(\d{3})(\d{3})$/, '+421 $1 $2 $3');
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+---
+<Layout title="Kontakt — Adlify" description="Napíšte alebo zavolajte. Prvá konzultácia je zadarmo a k ničomu vás nezaväzuje." lang="sk" pathname="/kontakt">
+  <div class="nx hm">
+    <section class="hero hero-glow pg-hero pg-contact">
+      <div class="w">
+        <h1>Napíšte nám. <span>Prvá konzultácia je zadarmo.</span></h1>
+        <p>Stačí pár viet o tom, čo robíte a čo potrebujete. Ozveme sa vám a dohodneme si krátky rozhovor.</p>
+        <div class="acts"><button type="button" class="btn2 a" data-open-contact data-plan-name="bezplatnú konzultáciu">Napísať správu <Fragment set:html={arrow} /></button></div>
+        <div class="pg-ways">
+          <a href={`mailto:${email}`}><small>E-mail</small><b>{email}</b></a>
+          <a href={`tel:${phone.replace(/\s/g, '')}`}><small>Telefón</small><b>{phoneShow}</b></a>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="w">
+        <h2>Čo sa stane, <span class="gr">keď sa ozvete</span></h2>
+        <ol class="hm-steps" style="margin-top: clamp(32px, 4vw, 56px); max-width: 900px;">
+          <li><div><b>Ozveme sa späť</b><span>E-mailom alebo telefonicky, podľa toho, čo ste uviedli.</span></div><em>čo najskôr</em></li>
+          <li><div><b>Krátky rozhovor</b><span>Povieme si, čo robíte, čo vás brzdí a čo by ste chceli dosiahnuť.</span></div><em>zadarmo</em></li>
+          <li><div><b>Návrh s cenou</b><span>Dostanete napísané, čo by sme spravili, v akom poradí a za koľko.</span></div><em>nezáväzne</em></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</Layout>

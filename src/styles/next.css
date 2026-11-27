@@ -448,3 +448,6 @@
 .nx .works figcaption b { display: block; font-size: 19px; font-weight: 600; letter-spacing: -0.015em; }
 .nx .works figcaption span { display: block; font-size: 15.5px; color: var(--sub); margin-top: 2px; }
 @media (max-width: 860px) { .nx .works { grid-template-columns: minmax(0, 1fr); } }
+
+/* širší stĺpec na veľkých obrazovkách, rovnako ako na úvode */
+.nx .w { max-width: 1400px; }

@@ -1,0 +1,56 @@
+---
+/** Portfólio (27. 11. 2026), len slovensky. Len práca, ktorú si návštevník vie sám otvoriť. Nové položky pridávať do poľa `praca`. */
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/next.css';
+import '../../styles/home.css';
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const praca = [
+  { nazov: 'KOVOINOX', bar: 'kovoinox.cz', url: 'https://www.kovoinox.cz', typ: 'E-shop', img: '/img/ukazky/kovoinox-okno-uvod.webp',
+    d: 'E-shop na platforme Upgates s tisíckami položiek pre zámočníkov a výrobcov zábradlí.', co: ['E-shop', 'Platforma Upgates', 'Česko'] },
+  { nazov: 'KOVOINOX, kategória', bar: 'kovoinox.cz', url: 'https://www.kovoinox.cz', typ: 'E-shop', img: '/img/ukazky/kovoinox-okno-kategoria.webp',
+    d: 'Kategórie rozdelené tak, aby sa zákazník dostal k správnemu dielu na pár kliknutí.', co: ['Štruktúra kategórií', 'Filtrovanie'] },
+  { nazov: 'Partner und Service', bar: 'punds.eu', url: 'https://punds.eu', typ: 'Firemný web', img: '/img/ukazky/punds-okno-uvod.webp',
+    d: 'Web pre firmu, ktorá spája remeselníkov so stavbami v Nemecku.', co: ['Firemný web', 'Slovensky a nemecky', 'Dopytový formulár'] },
+  { nazov: 'Klientsky portál Adlify', bar: 'Klientsky portál', url: '', typ: 'Aplikácia na mieru', img: '/img/ukazky/portal-prehlad.webp',
+    d: 'Vlastná aplikácia, v ktorej klienti vidia výsledky, schvaľujú reklamy a majú faktúry.', co: ['Aplikácia na mieru', 'Reporty', 'Schvaľovanie'] },
+];
+---
+<Layout title="Portfólio — Adlify" description="Weby, e-shopy a aplikácie, ktoré sme postavili a ktoré bežia naostro." lang="sk" pathname="/portfolio">
+  <div class="nx hm">
+    <section class="hero hero-glow pg-hero">
+      <div class="w">
+        <h1>Portfólio. <span>Práca, ktorá beží naostro.</span></h1>
+        <p>Ukazujeme len to, čo si viete sami otvoriť a preklikať. Žiadne vymyslené čísla ani logá firiem, pre ktoré sme nič nerobili.</p>
+      </div>
+    </section>
+    <section class="hm-work">
+      <div class="w">
+        <div class="hm-port">
+          {praca.map((x, i) => (
+            <article class={`hm-case ${i === 0 ? 'big' : ''}`}>
+              <figure class="hm-case-v">
+                <div class="shotf-bar"><i></i><i></i><i></i><span>{x.bar}</span></div>
+                <img src={x.img} alt={`${x.nazov}, ukážka`} loading={i === 0 ? 'eager' : 'lazy'} />
+              </figure>
+              <div class="hm-case-t">
+                <div><span class="typ">{x.typ}</span><h3>{x.nazov}</h3><p>{x.d}</p></div>
+                <ul>{x.co.map((c) => <li>{c}</li>)}</ul>
+                {x.url && <a class="lnk" href={x.url} target="_blank" rel="noopener">Otvoriť {x.bar} <Fragment set:html={arrow} /></a>}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+    <section class="end">
+      <div class="w">
+        <h2>Chcete tu <span class="gr">byť ďalší?</span></h2>
+        <p>Povedzte nám, čo potrebujete. Povieme, čo by sme spravili, ako dlho to potrvá a koľko to bude stáť. Nezáväzne.</p>
+        <div class="acts">
+          <button type="button" class="btn2 c" data-open-contact data-plan-name="bezplatnú konzultáciu">Chcem konzultáciu zadarmo <Fragment set:html={arrow} /></button>
+          <a class="btn2 b" href="/sluzby">Služby</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>
