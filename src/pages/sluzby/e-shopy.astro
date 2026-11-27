@@ -8,12 +8,13 @@
 import Layout from '../../layouts/Layout.astro';
 import '../../styles/next.css';
 import { existsSync } from 'node:fs';
+import { ikona } from '../../data/ikony';
 
 const benefits = [
-  { t: 'Viac dokončených objednávok', d: 'Košík a pokladňa bez zbytočných krokov, jasná doprava a platba ešte pred objednaním.', why: 'Stojí na', w: 'úprave košíka a meraní, kde ľudia odchádzajú' },
-  { t: 'Menej ručnej práce', d: 'Objednávky, sklad a faktúry sa prepíšu samy. Vy riešite len výnimky.', why: 'Stojí na', w: 'prepojení e-shopu so skladom a účtovníctvom' },
-  { t: 'Reklama, ktorá vie, čo predáva', d: 'Produkty sa do Google a porovnávačov dostanú správne a s aktuálnou cenou.', why: 'Stojí na', w: 'čistom produktovom feede a správnom meraní' },
-  { t: 'E-shop pripravený na ďalší trh', d: 'Mena, jazyk, doprava a platby sa dajú rozšíriť bez prerábania.', why: 'Stojí na', w: 'platforme a nastavení zvolenom s výhľadom dopredu' },
+  { i: 'kosik', t: 'Viac dokončených objednávok', d: 'Košík a pokladňa bez zbytočných krokov, jasná doprava a platba ešte pred objednaním.', why: 'Stojí na', w: 'úprave košíka a meraní, kde ľudia odchádzajú' },
+  { i: 'obnova', t: 'Menej ručnej práce', d: 'Objednávky, sklad a faktúry sa prepíšu samy. Vy riešite len výnimky.', why: 'Stojí na', w: 'prepojení e-shopu so skladom a účtovníctvom' },
+  { i: 'megafon', t: 'Reklama, ktorá vie, čo predáva', d: 'Produkty sa do Google a porovnávačov dostanú správne a s aktuálnou cenou.', why: 'Stojí na', w: 'čistom produktovom feede a správnom meraní' },
+  { i: 'svet', t: 'E-shop pripravený na ďalší trh', d: 'Mena, jazyk, doprava a platby sa dajú rozšíriť bez prerábania.', why: 'Stojí na', w: 'platforme a nastavení zvolenom s výhľadom dopredu' },
 ];
 
 const delivers = [
@@ -55,6 +56,9 @@ const platforms = [
   mark: existsSync(`public/img/platformy/${x.slug}-znak.svg`) ? `/img/platformy/${x.slug}-znak.svg` : null,
 }));
 
+// logá ukážeme až keď ich máme pre všetky platformy, inak je zoznam nejednotný
+const allLogos = platforms.every((x) => x.logo);
+
 const prices = [
   ['Nový e-shop', 'Nastavenie platformy, vzhľad, doprava a platby, import produktov, meranie', 'od 1 490 €'],
   ['Meranie a produktový feed', 'Pre e-shop, ktorý už beží', '190 €'],
@@ -63,10 +67,10 @@ const prices = [
 ];
 
 const addons = [
-  { t: 'Reklama pre e-shop', d: 'Nový e-shop bez návštevnosti nepredáva. Google a Meta kampane spustíme na hotovom meraní.', href: '/sluzby/google-ads' },
-  { t: 'Expanzia na ďalší trh', d: 'Predávate doma a darí sa? Česko, Slovensko a Maďarsko sú najbližší krok.', href: '/sluzby' },
-  { t: 'Úpravy a vývoj na mieru', d: 'Konfigurátor, veľkoobchodné cenníky, vernostný program, vlastné prepojenia.', href: '/sluzby' },
-  { t: 'Automatizácie', d: 'Upomienky, hodnotenia, opustený košík a reporty bez ručnej práce.', href: '/sluzby' },
+  { i: 'megafon', t: 'Reklama pre e-shop', d: 'Nový e-shop bez návštevnosti nepredáva. Google a Meta kampane spustíme na hotovom meraní.', href: '/sluzby/google-ads' },
+  { i: 'svet', t: 'Expanzia na ďalší trh', d: 'Predávate doma a darí sa? Česko, Slovensko a Maďarsko sú najbližší krok.', href: '/sluzby' },
+  { i: 'kod', t: 'Úpravy a vývoj na mieru', d: 'Konfigurátor, veľkoobchodné cenníky, vernostný program, vlastné prepojenia.', href: '/sluzby' },
+  { i: 'blesk', t: 'Automatizácie', d: 'Upomienky, hodnotenia, opustený košík a reporty bez ručnej práce.', href: '/sluzby' },
 ];
 
 const faq = [
@@ -98,11 +102,11 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
 >
   <div class="nx">
 
-    <section class="hero">
+    <section class="hero hero-glow">
       <div class="w hg">
         <div>
           <div class="crumb">Služby / Weby a e-shopy / <b>E-shop</b></div>
-          <h1>E-shop, ktorý predáva. <span>A nepridáva vám prácu.</span></h1>
+          <h1 class="h1-s">E&#8209;shop, ktorý predáva. <span>A nepridáva vám prácu.</span></h1>
           <p>Postavíme vám e-shop na platforme, ktorá sedí vášmu sortimentu, a prepojíme ho so skladom, účtovníctvom a reklamou.</p>
           <div class="acts">
             <button type="button" class="btn2 a" data-open-contact data-plan-name="E-shop">Chcem obhliadku zadarmo <Fragment set:html={arrow} /></button>
@@ -133,7 +137,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
         <div class="rows">
           {benefits.map((b, i) => (
             <div class="row">
-              <div class="n">0{i + 1}</div>
+              <i class="ri" set:html={ikona(b.i)} />
               <h3>{b.t}</h3>
               <div><p>{b.d}</p><span class="on">{b.w}</span></div>
             </div>
@@ -165,12 +169,18 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
       </div>
     </section>
 
-    <section>
+    <section class="pil">
       <div class="w two">
         <div class="st">
           <span class="lbl">Čo presne spravíme</span>
           <h2>Hotový e-shop. <span class="gr">Nie polotovar.</span></h2>
           <p style="margin-top: 20px;">Rozsah píšeme vopred do ponuky. Čo v nej nie je, neúčtujeme bez vášho súhlasu.</p>
+          <div class="vis" aria-hidden="true">
+            <figure class="shotf">
+              <div class="shotf-bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>
+              <img src="/img/ukazky/kovoinox-okno-produkt.webp" alt="" width="1700" height="886" loading="lazy" />
+            </figure>
+          </div>
         </div>
         <ul class="chk">
           {delivers.map(([t, d]) => <li><Fragment set:html={check} /><div><b>{t}</b><span>{d}</span></div></li>)}
@@ -178,7 +188,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
       </div>
     </section>
 
-    <section class="time">
+    <section class="time pil">
       <div class="w">
         <span class="lbl">Ako to prebieha</span>
         <h2>Od obhliadky po prvú objednávku</h2>
@@ -190,7 +200,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
       </div>
     </section>
 
-    <section>
+    <section class="pil">
       <div class="w">
         <span class="lbl">Na akých platformách</span>
         <h2>Vyberáme podľa vás. <span class="gr">Nie podľa seba.</span></h2>
@@ -198,7 +208,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
         <div class="plat">
           {platforms.map((x) => (
             <div>
-              <div class="pn">{x.logo ? <img src={x.logo} alt={x.name} height="44" loading="lazy" /> : <>{x.mark && <img class="mk" src={x.mark} alt="" width="40" height="40" loading="lazy" />}<strong>{x.name}</strong></>}</div>
+              <div class="pn">{allLogos ? <img src={x.logo} alt={x.name} height="44" loading="lazy" /> : <strong>{x.name}</strong>}</div>
               <div>
                 <p>{x.about}</p>
                 <dl><dt>Hodí sa, keď</dt><dd>{x.fit}</dd><dt>Počítajte s tým, že</dt><dd>{x.mind}</dd></dl>
@@ -218,26 +228,30 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
           {prices.map(([t, d, p]) => (<div><strong>{t}</strong><em>{p}</em><span>{d}</span></div>))}
         </div>
         <p class="fine">Ceny sú bez DPH. Poplatok platforme, doménu a platobnú bránu platíte priamo poskytovateľom.</p>
-        <div class="acts"><button type="button" class="btn2 c" data-open-contact data-plan-name="E-shop">Chcem presnú cenu pre náš e-shop <Fragment set:html={arrow} /></button></div>
+        <div class="acts"><button type="button" class="btn2 a" data-open-contact data-plan-name="E-shop">Chcem presnú cenu pre náš e-shop <Fragment set:html={arrow} /></button></div>
       </div>
     </section>
 
-    <section>
-      <div class="w">
-        <span class="lbl">Čo sa dá pridať</span>
-        <h2>Keď e-shop beží, toto dáva zmysel ďalej</h2>
-        <div class="more">
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2>Keď e-shop beží, toto dáva zmysel ďalej</h2>
+          <p style="margin-top: 20px;">Nič z toho nie je povinné. Pridáva sa to vtedy, keď na to čísla ukážu.</p>
+        </div>
+        <div class="svc">
           {addons.map((a) => (
-            <a href={a.href}><h3>{a.t}</h3><p>{a.d}</p><span class="go">Pozrieť <Fragment set:html={arrow} /></span></a>
+            <a href={a.href}><i set:html={ikona(a.i)} /><div><b>{a.t}</b><span>{a.d}</span></div><Fragment set:html={arrow} /></a>
           ))}
         </div>
       </div>
     </section>
 
-    <section style="padding-top: 0;">
-      <div class="w">
-        <span class="lbl">Otázky</span>
-        <h2>Na čo sa pýtate najčastejšie</h2>
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2>Na čo sa pýtate najčastejšie</h2>
+          <p style="margin-top: 20px;">Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact data-plan-name="E-shop">Napíšte nám <Fragment set:html={arrow} /></button></p>
+        </div>
         <div class="faq">
           {faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
         </div>
