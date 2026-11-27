@@ -17,19 +17,22 @@
 .nx .acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
 
 /* úvod */
-.nx .hero { background: var(--ink); color: #fff; padding: clamp(56px, 8vw, 112px) 0 0; overflow: hidden; }
+.nx .hero { background: var(--ink); color: #fff; padding: clamp(56px, 7vw, 104px) 0; overflow: hidden; }
+.nx .hero .hg { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
 .nx .hero .crumb { font-size: 15px; color: rgba(255,255,255,.55); margin-bottom: 28px; }
 .nx .hero .crumb b { color: #fff; font-weight: 500; }
-.nx .hero h1 { max-width: 13ch; }
+.nx .hero h1 { font-size: clamp(40px, 5.2vw, 76px); max-width: 12ch; }
 .nx .gr, .nx .hero h1 span, .nx .why .big mark { background: linear-gradient(100deg, #F16434 0%, #F47F3F 50%, #E85D9C 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .nx .hero h1 span { display: inline-block; padding-bottom: .08em; }
-.nx .hero .top { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); align-items: end; }
-.nx .hero .top p { color: rgba(255,255,255,.72); font-size: clamp(18px, 1.5vw, 21px); }
-.nx .hero figure { margin: clamp(48px, 7vw, 88px) 0 0; }
-.nx .hero .shot { border-radius: 20px 20px 0 0; overflow: hidden; background: #fff; }
-.nx .hero .shot img { width: 100%; display: block; }
-.nx .cap { display: flex; flex-wrap: wrap; gap: 8px 28px; padding: 22px 0 0; font-size: 15px; color: var(--sub); }
-.nx .cap b { color: var(--ink); font-weight: 600; }
+.nx .hero p { color: rgba(255,255,255,.72); font-size: clamp(18px, 1.5vw, 21px); margin-top: 26px; max-width: 44ch; }
+.nx .hero figure { margin: 0; }
+.nx .win { border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 30px 80px -30px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.08); }
+.nx .win .bar { display: flex; align-items: center; gap: 7px; padding: 11px 14px; background: #1B1B1D; }
+.nx .win .bar i { width: 10px; height: 10px; border-radius: 50%; background: #3A3A3D; display: block; }
+.nx .win .bar span { margin: 0 auto; padding: 4px 16px; border-radius: 999px; background: #2A2A2D; color: rgba(255,255,255,.7); font-size: 12.5px; transform: translateX(-22px); }
+.nx .win img { width: 100%; height: auto; display: block; }
+.nx .hero figcaption { margin-top: 16px; font-size: 14.5px; color: rgba(255,255,255,.55); }
+.nx .hero figcaption b { color: #fff; font-weight: 600; }
 
 /* prínosy: veľké riadky */
 .nx .rows { margin-top: clamp(36px, 5vw, 64px); }
@@ -74,6 +77,8 @@
 .nx .plat { margin-top: clamp(32px, 5vw, 56px); }
 .nx .plat > div { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr); gap: clamp(20px, 4vw, 64px); align-items: start; padding: clamp(28px, 3.4vw, 44px) 0; border-top: 1px solid var(--line); }
 .nx .plat > div:last-child { border-bottom: 1px solid var(--line); }
+.nx .plat .pn { display: flex; align-items: center; gap: 16px; }
+.nx .plat .pn .mk { width: 40px; height: 40px; flex: 0 0 40px; }
 .nx .plat .pn strong { font-size: clamp(28px, 3.6vw, 46px); letter-spacing: -0.04em; line-height: 1; }
 .nx .plat .pn img { height: 44px; width: auto; max-width: 220px; object-fit: contain; }
 .nx .plat p { font-size: 18px; color: var(--ink); max-width: 60ch; }
@@ -117,7 +122,7 @@
 .nx .end .btn2.b { background: rgba(255,255,255,.18); }
 
 @media (max-width: 900px) {
-  .nx .hero .top, .nx .why .g, .nx .two { grid-template-columns: minmax(0, 1fr); }
+  .nx .hero .hg, .nx .why .g, .nx .two { grid-template-columns: minmax(0, 1fr); }
   .nx .two .st { position: static; }
   .nx .row { grid-template-columns: 40px minmax(0, 1fr); }
   .nx .row > div:last-child { grid-column: 2; }
@@ -128,7 +133,6 @@
   .nx .plat dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .nx .plat dd { margin-bottom: 10px; }
   .nx .more { grid-template-columns: minmax(0, 1fr); }
-  .nx .hero .shot { border-radius: 14px 14px 0 0; }
 }
 @media (max-width: 560px) {
   .nx .btn2 { width: 100%; justify-content: center; }

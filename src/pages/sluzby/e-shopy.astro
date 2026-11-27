@@ -50,7 +50,10 @@ const platforms = [
     about: 'Otvorený e-shop postavený na WordPresse. Beží na vašom hostingu, takže sa dá upraviť takmer čokoľvek a obsah aj e-shop máte na jednom mieste.',
     fit: 'potrebujete úplnú voľnosť úprav alebo už máte web na WordPresse',
     mind: 'o hosting, aktualizácie a zálohy sa treba starať; vieme to prevziať v rámci správy' },
-].map((x) => ({ ...x, logo: ['svg', 'png', 'webp'].map((e) => `/img/platformy/${x.slug}.${e}`).find((f) => existsSync(`public${f}`)) || null }));
+].map((x) => ({ ...x,
+  logo: ['svg', 'png', 'webp'].map((e) => `/img/platformy/${x.slug}.${e}`).find((f) => existsSync(`public${f}`)) || null,
+  mark: existsSync(`public/img/platformy/${x.slug}-znak.svg`) ? `/img/platformy/${x.slug}-znak.svg` : null,
+}));
 
 const prices = [
   ['Nový e-shop', 'Nastavenie platformy, vzhľad, doprava a platby, import produktov, meranie', 'od 1 490 €'],
@@ -84,24 +87,25 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
   <div class="nx">
 
     <section class="hero">
-      <div class="w">
-        <div class="crumb">Služby / Weby a e-shopy / <b>E-shop</b></div>
-        <div class="top">
+      <div class="w hg">
+        <div>
+          <div class="crumb">Služby / Weby a e-shopy / <b>E-shop</b></div>
           <h1>E-shop, ktorý predáva. <span>A nepridáva vám prácu.</span></h1>
-          <div>
-            <p>Postavíme vám e-shop na platforme, ktorá sedí vášmu sortimentu, a prepojíme ho so skladom, účtovníctvom a reklamou.</p>
-            <div class="acts">
-              <button type="button" class="btn2 a" data-open-contact data-plan-name="E-shop">Chcem obhliadku zadarmo <Fragment set:html={arrow} /></button>
-              <a class="btn2 b" href="#cena">Koľko to stojí</a>
-            </div>
+          <p>Postavíme vám e-shop na platforme, ktorá sedí vášmu sortimentu, a prepojíme ho so skladom, účtovníctvom a reklamou.</p>
+          <div class="acts">
+            <button type="button" class="btn2 a" data-open-contact data-plan-name="E-shop">Chcem obhliadku zadarmo <Fragment set:html={arrow} /></button>
+            <a class="btn2 b" href="#cena">Koľko to stojí</a>
           </div>
         </div>
         <figure>
-          <div class="shot"><img src="/img/ukazky/kovoinox-uvod.jpg" alt="Úvodná stránka e-shopu kovoinox.cz" width="1536" height="639" loading="eager" /></div>
+          <div class="win">
+            <div class="bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>
+            <img src="/img/ukazky/kovoinox-uvod.jpg" alt="Úvodná stránka e-shopu kovoinox.cz" width="1518" height="639" loading="eager" />
+          </div>
+          <figcaption><b>kovoinox.cz</b> · platforma Upgates · vyše 6 000 položiek</figcaption>
         </figure>
       </div>
     </section>
-    <div class="w"><div class="cap"><span><b>kovoinox.cz</b></span><span>Platforma Upgates</span><span>Vyše 6 000 položiek</span><span>Česko</span></div></div>
 
     <section>
       <div class="w">
@@ -182,7 +186,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
         <div class="plat">
           {platforms.map((x) => (
             <div>
-              <div class="pn">{x.logo ? <img src={x.logo} alt={x.name} height="44" loading="lazy" /> : <strong>{x.name}</strong>}</div>
+              <div class="pn">{x.logo ? <img src={x.logo} alt={x.name} height="44" loading="lazy" /> : <>{x.mark && <img class="mk" src={x.mark} alt="" width="40" height="40" loading="lazy" />}<strong>{x.name}</strong></>}</div>
               <div>
                 <p>{x.about}</p>
                 <dl><dt>Hodí sa, keď</dt><dd>{x.fit}</dd><dt>Počítajte s tým, že</dt><dd>{x.mind}</dd></dl>
