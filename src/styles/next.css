@@ -312,3 +312,5 @@
   .nx .stack-portal { left: 0; }
   .nx .stack-chip { right: 0; min-width: 0; }
 }
+.nx .hero .hg > div:first-child h1.h1-s { font-size: clamp(36px, 4.2vw, 62px); max-width: none; line-height: 1.02; }
+.nx .hero-glow .hg { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
