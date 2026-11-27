@@ -171,3 +171,13 @@
 .nx.hm .hm-case li { font-size: 14.5px; font-weight: 500; padding: 7px 13px; border-radius: 999px; background: var(--soft); color: var(--ink); }
 .nx.hm .hm-case .lnk { align-self: flex-start; min-height: 0; padding: 0 0 4px; }
 @media (max-width: 900px) { .nx.hm .hm-port { grid-template-columns: minmax(0, 1fr); } .nx.hm .hm-case.big { grid-template-columns: minmax(0, 1fr); } .nx.hm .hm-case.big .hm-case-v { margin: 12px 12px 0; } }
+
+/* úprimne o sebe */
+.nx.hm .hm-honest { border-top: 1px solid var(--line); }
+.nx.hm .hm-honest h2 { max-width: 22ch; }
+.nx.hm .hm-honest .big { margin-top: clamp(20px, 2.4vw, 36px); font-size: clamp(20px, 1.9vw, 30px); line-height: 1.3; letter-spacing: -0.02em; color: var(--ink); max-width: 44ch; }
+.nx.hm .hm-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: clamp(40px, 5vw, 80px); }
+.nx.hm .hm-three > div { border-top: 2px solid var(--ink); padding-top: 22px; }
+.nx.hm .hm-three b { display: block; font-size: clamp(20px, 1.7vw, 26px); font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; }
+.nx.hm .hm-three span { display: block; margin-top: 10px; font-size: 17px; color: var(--sub); max-width: 38ch; }
+@media (max-width: 860px) { .nx.hm .hm-three { grid-template-columns: minmax(0, 1fr); } }
