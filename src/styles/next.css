@@ -347,7 +347,7 @@
 .nx .tl::before { background: var(--line); }
 .nx .tl small { color: var(--sub); }
 .nx .tl p { color: var(--sub); }
-.nx h2 .gr { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: inherit; }
+
 .nx .why .big mark { background: none; color: var(--ink); text-decoration: underline; text-decoration-color: var(--brand); text-decoration-thickness: 2px; text-underline-offset: 5px; -webkit-background-clip: border-box; background-clip: border-box; }
 
 /* piliere: jedna súvislá biela plocha, oddelená linkou */
@@ -406,3 +406,6 @@
 .nx .st .lnk { background-color: transparent; border: 0; min-height: 0; padding: 0 0 4px; color: var(--ink); cursor: pointer; }
 .nx .hero .crumb { opacity: .7; }
 @media (max-width: 860px) { .nx .row { grid-template-columns: 28px minmax(0, 1fr); } }
+
+/* prechod farieb v nadpisoch sekcií ostáva */
+.nx h2 .gr { padding-bottom: .12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }

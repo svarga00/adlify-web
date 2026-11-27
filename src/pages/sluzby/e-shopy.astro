@@ -27,7 +27,7 @@ const delivers = [
 ];
 
 const steps = [
-  { t: 'Obhliadka', d: 'Prejdeme sortiment, sklad, dopravu a to, čo vám dnes berie čas.', time: '1 týždeň' },
+  { t: 'Konzultácia', d: 'Prejdeme sortiment, sklad, dopravu a to, čo vám dnes berie čas.', time: '1 týždeň' },
   { t: 'Návrh', d: 'Dostanete štruktúru, vzhľad hlavných stránok a presný rozsah s cenou.', time: '1–2 týždne' },
   { t: 'Stavba', d: 'Nastavíme platformu, vzhľad, dopravu, platby a nahráme produkty.', time: '2–4 týždne' },
   { t: 'Spustenie', d: 'Skúšobné objednávky, presmerovania zo starého webu, meranie.', time: '1 týždeň' },
@@ -74,7 +74,7 @@ const addons = [
 ];
 
 const faq = [
-  ['Ktorú platformu si mám vybrať?', 'Závisí od sortimentu, objemu objednávok a toho, čo potrebujete prepojiť. Pri obhliadke vám odporučíme jednu a povieme prečo.'],
+  ['Ktorú platformu si mám vybrať?', 'Závisí od sortimentu, objemu objednávok a toho, čo potrebujete prepojiť. Pri konzultácii vám odporučíme jednu a povieme prečo.'],
   ['Máme starý e-shop. Dá sa preniesť?', 'Áno. Prenesieme produkty, kategórie a zákazníkov a nastavíme presmerovania, aby ste neprišli o pozície vo vyhľadávaní.'],
   ['Čo platíme okrem našej práce?', 'Mesačný poplatok platforme, doménu a poplatky platobnej brány. Všetky sumy vám napíšeme vopred.'],
   ['Budeme si vedieť e-shop spravovať sami?', 'Áno. Bežné veci zvládnete po zaškolení sami, zvyšok vieme prevziať v rámci správy.'],
@@ -109,7 +109,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
           <h1 class="h1-s">E&#8209;shop, ktorý predáva. <span>A nepridáva vám prácu.</span></h1>
           <p>Postavíme vám e-shop na platforme, ktorá sedí vášmu sortimentu, a prepojíme ho so skladom, účtovníctvom a reklamou.</p>
           <div class="acts">
-            <button type="button" class="btn2 a" data-open-contact data-plan-name="E-shop">Chcem obhliadku zadarmo <Fragment set:html={arrow} /></button>
+            <button type="button" class="btn2 a" data-open-contact data-plan-name="E-shop">Chcem konzultáciu zadarmo <Fragment set:html={arrow} /></button>
             <a class="lnk" href="#cena">Koľko to stojí <Fragment set:html={arrow} /></a>
           </div>
         </div>
@@ -150,7 +150,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
       <div class="w g">
         <div>
           <span class="lbl">Prečo to riešiť teraz</span>
-          <h2>Čo stojí e-shop, ktorý „nejako funguje“</h2>
+          <h2>Čo stojí e-shop, <span class="gr">ktorý „nejako funguje“</span></h2>
           <p class="big">Zákazník, ktorý nenájde cenu dopravy, <mark>odíde</mark>. Objednávka prepísaná ručne sa raz <mark>pomýli</mark>.</p>
           <p style="margin-top: 22px;">Reklama s chybným feedom ponúka tovar, ktorý nemáte. Jednotlivo sú to drobnosti. Spolu rozhodujú, či sa vám reklama a čas vložený do e-shopu vrátia.</p>
         </div>
@@ -191,7 +191,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
     <section class="time pil">
       <div class="w">
         <span class="lbl">Ako to prebieha</span>
-        <h2>Od obhliadky po prvú objednávku</h2>
+        <h2>Od konzultácie <span class="gr">po prvú objednávku</span></h2>
         <div class="tl">
           {steps.map((s) => (
             <div><small>{s.time}</small><h3>{s.t}</h3><p>{s.d}</p></div>
@@ -204,7 +204,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
       <div class="w">
         <span class="lbl">Na akých platformách</span>
         <h2>Vyberáme podľa vás. <span class="gr">Nie podľa seba.</span></h2>
-        <p style="margin-top: 20px;">Pracujeme so štyrmi platformami. Každá je dobrá na niečo iné, preto vám pri obhliadke odporučíme jednu a povieme prečo.</p>
+        <p style="margin-top: 20px;">Pracujeme so štyrmi platformami. Každá je dobrá na niečo iné, preto vám pri konzultácii odporučíme jednu a povieme prečo.</p>
         <div class="plat">
           {platforms.map((x) => (
             <div>
@@ -235,7 +235,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
     <section class="pil">
       <div class="w two">
         <div class="st">
-          <h2>Keď e-shop beží, toto dáva zmysel ďalej</h2>
+          <h2>Keď e-shop beží, <span class="gr">toto dáva zmysel ďalej</span></h2>
           <p style="margin-top: 20px;">Nič z toho nie je povinné. Pridáva sa to vtedy, keď na to čísla ukážu.</p>
         </div>
         <div class="svc">
@@ -249,7 +249,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
     <section class="pil">
       <div class="w two">
         <div class="st">
-          <h2>Na čo sa pýtate najčastejšie</h2>
+          <h2>Na čo sa pýtate <span class="gr">najčastejšie</span></h2>
           <p style="margin-top: 20px;">Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact data-plan-name="E-shop">Napíšte nám <Fragment set:html={arrow} /></button></p>
         </div>
         <div class="faq">
@@ -260,10 +260,10 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
 
     <section class="end">
       <div class="w">
-        <h2>Začnime obhliadkou.</h2>
+        <h2>Začnime <span class="gr">konzultáciou.</span></h2>
         <p>Pozrieme sa na váš sortiment a súčasný stav a povieme vám, čo by sme spravili a koľko by to stálo. Nezáväzne.</p>
         <div class="acts">
-          <button type="button" class="btn2 c" data-open-contact data-plan-name="E-shop">Dohodnúť obhliadku <Fragment set:html={arrow} /></button>
+          <button type="button" class="btn2 c" data-open-contact data-plan-name="E-shop">Dohodnúť konzultáciu <Fragment set:html={arrow} /></button>
           <a class="btn2 b" href="/cennik">Celý cenník</a>
         </div>
       </div>
