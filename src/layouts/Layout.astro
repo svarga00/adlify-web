@@ -592,6 +592,16 @@ const siteSettings = await fetchSettings(lang);
         });
       }
 
+      // === Jemné odhalenie obsahu pri rolovaní (len nové stránky) ===
+      (function () {
+        const root = document.querySelector('.nx');
+        if (!root || window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+        const items = root.querySelectorAll('section:not(.hero) .w > *, section:not(.hero) .w.two > * > *, .doors > *, .rows > *, .svc > *, .more > *, .tl > *, .plat > *');
+        const vh = window.innerHeight;
+        const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('r-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+        items.forEach((el) => { if (el.getBoundingClientRect().top > vh * 0.9) { el.classList.add('r'); io.observe(el); } });
+      })();
+
       // === Mega menu Služby ===
       document.querySelectorAll('[data-mega]').forEach((m) => {
         const btn = m.querySelector('[data-mega-btn]');

@@ -105,7 +105,10 @@ nav.main a {
   transition: background 0.15s, color 0.15s;
 }
 nav.main a:hover { background: var(--bg-soft); }
-nav.main a.active { background: var(--ink); color: var(--bg); }
+nav.main a.active { background: none; color: var(--ink); }
+nav.main > a, nav.main .mega > a { position: relative; border-radius: 8px; font-weight: 500; }
+nav.main > a.active::after, nav.main .mega > a.active::after { content: ''; position: absolute; left: 14px; right: 14px; bottom: 2px; height: 1.5px; background: var(--ink); }
+nav.main .mega > a.active::after { right: 30px; }
 
 /* Mega menu Služby */
 .mega { position: static; display: flex; }
