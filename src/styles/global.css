@@ -1266,3 +1266,13 @@ textarea.field { resize: vertical; font-family: inherit; }
   color: var(--muted);
   background: var(--bg-soft);
 }
+
+/* Pätička v novom vzhľade (27. 11. 2026): piliere služieb ako stĺpce, bez strojového písma */
+.footer { background: #F7F6F3; border-top: 0; }
+.footer-grid.footer-sk { grid-template-columns: 1.3fr repeat(4, 1fr); gap: 40px; }
+.footer-grid h5 { font-family: inherit; font-size: 15px; text-transform: none; letter-spacing: -0.01em; color: var(--ink); font-weight: 600; margin-bottom: 18px; }
+.footer-grid h5 a { font-size: inherit; }
+.footer-grid ul a { color: #5E5B56; font-size: 14.5px; }
+.footer-grid ul a:hover { color: var(--ink); }
+.footer-bottom { border-top-color: rgba(11,11,12,.1); }
+@media (max-width: 1000px) { .footer-grid.footer-sk { grid-template-columns: repeat(2, 1fr); } .footer-grid.footer-sk > div:first-child { grid-column: 1 / -1; } }

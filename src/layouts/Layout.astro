@@ -486,13 +486,13 @@ const siteSettings = await fetchSettings(lang);
     <footer class="footer">
       <div class="container">
         <!-- 4-col footer nav -->
-        <div class="footer-grid">
+        <div class={`footer-grid ${lang === 'sk' ? 'footer-sk' : ''}`}>
           <div>
             <a href={lang === 'sk' ? '/' : `/${lang}/`} aria-label="Adlify domov">
               <img src="/img/logo.webp" alt="Adlify" style="height: 32px; width: auto; margin-bottom: 20px;" />
             </a>
             <p class="body" style="font-size: 14px; max-width: 28ch; margin-bottom: 24px;">
-              {siteSettings.footer_tagline || t('footer.tagline', lang)}
+              {lang === 'sk' ? 'Reklama, weby, e-shopy a automatizácie od jedného dodávateľa.' : (siteSettings.footer_tagline || t('footer.tagline', lang))}
             </p>
             <div style="display: flex; gap: 12px;">
               {siteSettings.social_linkedin && (
@@ -513,6 +513,14 @@ const siteSettings = await fetchSettings(lang);
             </div>
           </div>
 
+          {lang === 'sk' ? PILIERE.map((p) => (
+            <div>
+              <h5><a href={`/sluzby#${p.slug}`}>{p.nazov}</a></h5>
+              <ul>
+                {p.sluzby.map((x) => <li><a href={x.href}>{x.nazov}</a></li>)}
+              </ul>
+            </div>
+          )) : (<>
           <div>
             <h5>{t('footer.colNav', lang)}</h5>
             <ul>
@@ -542,12 +550,18 @@ const siteSettings = await fetchSettings(lang);
               <li><a href={buildUrl(lang, '/faq')}>{t('nav.faq', lang)}</a></li>
             </ul>
           </div>
+          </>)}
         </div>
 
         <!-- Bottom strip -->
         <div class="footer-bottom">
           <div>{siteSettings.footer_copyright || `© ${new Date().getFullYear()} ${siteSettings.company_name || 'Adlify s.r.o.'} — ${t('footer.copyright', lang)}`}</div>
           <div class="footer-bottom-links">
+            {lang === 'sk' && (<>
+              <a href="/cennik">Cenník</a>
+              <a href="/o-nas">O nás</a>
+              <a href="/kontakt">Kontakt</a>
+            </>)}
             <a href={buildUrl(lang, '/ochrana-udajov')}>{t('footer.privacy', lang)}</a>
             <a href={buildUrl(lang, '/obchodne-podmienky')}>{t('footer.terms', lang)}</a>
             <a href={buildUrl(lang, '/cookies')}>{t('footer.cookies', lang)}</a>
