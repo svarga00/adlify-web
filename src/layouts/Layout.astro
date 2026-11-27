@@ -781,5 +781,17 @@ const siteSettings = await fetchSettings(lang);
       })();
     </script>
 
+    <button type="button" class="to-top" data-to-top aria-label={lang === 'sk' ? 'Späť hore' : 'Back to top'} hidden>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+    </button>
+    <script is:inline>
+      (function () {
+        var b = document.querySelector('[data-to-top]'); if (!b) return;
+        var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches, on = false;
+        function check() { var show = window.scrollY > 700; if (show !== on) { on = show; b.hidden = false; b.classList.toggle('on', show); } }
+        window.addEventListener('scroll', check, { passive: true }); check();
+        b.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); });
+      })();
+    </script>
   </body>
 </html>
