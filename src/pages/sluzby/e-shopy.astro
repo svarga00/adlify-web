@@ -1,0 +1,229 @@
+---
+/**
+ * Vzorová stránka služby v novom vzhľade (27. 11. 2026). Zatiaľ len slovensky.
+ * Kostra: čo to je → čo vám to prinesie → prečo teraz → čo spravíme → ako to prebieha
+ *         → ukážka → platformy → cena → čo sa dá pridať → otázky → ďalší krok.
+ * Ceny sú pracovný návrh z dokumentu „Adlify — cenník služieb“, nepotvrdené.
+ */
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/next.css';
+
+const benefits = [
+  { t: 'Viac dokončených objednávok', d: 'Košík a pokladňa bez zbytočných krokov, jasná doprava a platba ešte pred objednaním.', why: 'Stojí na', w: 'úprave košíka a meraní, kde ľudia odchádzajú' },
+  { t: 'Menej ručnej práce', d: 'Objednávky, sklad a faktúry sa prepíšu samy. Vy riešite len výnimky.', why: 'Stojí na', w: 'prepojení e-shopu so skladom a účtovníctvom' },
+  { t: 'Reklama, ktorá vie, čo predáva', d: 'Produkty sa do Google a porovnávačov dostanú správne a s aktuálnou cenou.', why: 'Stojí na', w: 'čistom produktovom feede a správnom meraní' },
+  { t: 'E-shop pripravený na ďalší trh', d: 'Mena, jazyk, doprava a platby sa dajú rozšíriť bez prerábania.', why: 'Stojí na', w: 'platforme a nastavení zvolenom s výhľadom dopredu' },
+];
+
+const delivers = [
+  ['Návrh štruktúry a kategórií', 'podľa toho, ako ľudia vaše produkty hľadajú'],
+  ['Vzhľad na mieru vašej značke', 'úvod, kategória, detail produktu, košík'],
+  ['Doprava a platby', 'dopravcovia, výdajné miesta, platba kartou a prevodom'],
+  ['Import produktov', 'z tabuľky, od dodávateľa alebo zo starého e-shopu'],
+  ['Meranie a produktový feed', 'Google Analytics, konverzie, feed pre Google a porovnávače'],
+  ['Zaškolenie', 'ako pridať produkt, vybaviť objednávku a pozrieť si čísla'],
+];
+
+const steps = [
+  { t: 'Obhliadka', d: 'Prejdeme sortiment, sklad, dopravu a to, čo vám dnes berie čas.', time: '1 týždeň' },
+  { t: 'Návrh', d: 'Dostanete štruktúru, vzhľad hlavných stránok a presný rozsah s cenou.', time: '1–2 týždne' },
+  { t: 'Stavba', d: 'Nastavíme platformu, vzhľad, dopravu, platby a nahráme produkty.', time: '2–4 týždne' },
+  { t: 'Spustenie', d: 'Skúšobné objednávky, presmerovania zo starého webu, meranie.', time: '1 týždeň' },
+  { t: 'Starostlivosť', d: 'Úpravy, novinky a reklama podľa toho, čo ukážu čísla.', time: 'priebežne' },
+];
+
+const platforms = [
+  ['Shoptet', 'najrozšírenejší v Česku a na Slovensku'],
+  ['Upgates', 'silný pri väčšom sortimente a veľkoobchode'],
+  ['Shopify', 'keď predávate aj mimo strednej Európy'],
+  ['WooCommerce', 'keď potrebujete úplnú voľnosť úprav'],
+];
+
+const prices = [
+  ['Nový e-shop', 'Nastavenie platformy, vzhľad, doprava a platby, import produktov, meranie', 'od 1 490 €'],
+  ['Meranie a produktový feed', 'Pre e-shop, ktorý už beží', '190 €'],
+  ['Balík úprav', '10 hodín práce na vašom e-shope, čerpáte podľa potreby', '400 €'],
+  ['Správa e-shopu', 'Aktualizácie, drobné úpravy, dohľad', 'od 39 € / mes.'],
+];
+
+const addons = [
+  { t: 'Reklama pre e-shop', d: 'Nový e-shop bez návštevnosti nepredáva. Google a Meta kampane spustíme na hotovom meraní.', href: '/sluzby/google-ads' },
+  { t: 'Expanzia na ďalší trh', d: 'Predávate doma a darí sa? Česko, Slovensko a Maďarsko sú najbližší krok.', href: '/sluzby' },
+  { t: 'Úpravy a vývoj na mieru', d: 'Konfigurátor, veľkoobchodné cenníky, vernostný program, vlastné prepojenia.', href: '/sluzby' },
+  { t: 'Automatizácie', d: 'Upomienky, hodnotenia, opustený košík a reporty bez ručnej práce.', href: '/sluzby' },
+];
+
+const faq = [
+  ['Ktorú platformu si mám vybrať?', 'Závisí od sortimentu, objemu objednávok a toho, čo potrebujete prepojiť. Pri obhliadke vám odporučíme jednu a povieme prečo.'],
+  ['Máme starý e-shop. Dá sa preniesť?', 'Áno. Prenesieme produkty, kategórie a zákazníkov a nastavíme presmerovania, aby ste neprišli o pozície vo vyhľadávaní.'],
+  ['Čo platíme okrem našej práce?', 'Mesačný poplatok platforme, doménu a poplatky platobnej brány. Všetky sumy vám napíšeme vopred.'],
+  ['Budeme si vedieť e-shop spravovať sami?', 'Áno. Bežné veci zvládnete po zaškolení sami, zvyšok vieme prevziať v rámci správy.'],
+];
+---
+<Layout
+  title="E-shop na mieru vášmu sortimentu — Adlify"
+  description="Postavíme a spravujeme e-shopy na Shoptete, Upgates, Shopify a WooCommerce. Doprava, platby, meranie, produktový feed a prepojenia so skladom a účtovníctvom."
+  lang="sk"
+  pathname="/sluzby/e-shopy"
+>
+  <div class="nx">
+
+    <section>
+      <div class="nx-wrap nx-hero">
+        <div>
+          <div class="nx-kicker">Weby a e-shopy · E-shop</div>
+          <h1>E-shop, ktorý predáva a nepridáva vám prácu</h1>
+          <p class="nx-lead">Postavíme vám e-shop na platforme, ktorá sedí vášmu sortimentu, a prepojíme ho so skladom, účtovníctvom a reklamou.</p>
+          <div class="nx-actions">
+            <a class="nx-btn nx-btn-main" href="/kontakt">Chcem nezáväznú obhliadku</a>
+            <a class="nx-btn nx-btn-ghost" href="#cena">Koľko to stojí</a>
+          </div>
+        </div>
+        <figure>
+          <div class="nx-shot">
+            <div class="nx-shot-bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>
+            <img src="/img/ukazky/kovoinox-uvod.jpg" alt="Úvodná stránka e-shopu kovoinox.cz" width="1536" height="639" loading="eager" />
+          </div>
+          <figcaption>kovoinox.cz, e-shop na platforme Upgates s vyše 6 000 položkami.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <div class="nx-wrap">
+        <div class="nx-kicker">Čo vám to prinesie</div>
+        <h2>Štyri veci, ktoré sa zmenia</h2>
+        <div class="nx-grid nx-grid-4">
+          {benefits.map((b, i) => (
+            <div class="nx-cell">
+              <span class="nx-num">0{i + 1}</span>
+              <h3>{b.t}</h3>
+              <p>{b.d}</p>
+              <span class="nx-because"><b>{b.why}:</b> {b.w}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="nx-soft">
+      <div class="nx-wrap nx-two">
+        <div>
+          <div class="nx-kicker">Prečo to riešiť teraz</div>
+          <h2>Čo stojí e-shop, ktorý „nejako funguje“</h2>
+          <p>Zákazník, ktorý nenájde cenu dopravy, odíde. Objednávka prepísaná ručne do skladu sa raz pomýli. Reklama s chybným feedom ponúka tovar, ktorý nemáte.</p>
+          <p style="margin-top: 14px;">Jednotlivo sú to drobnosti. Spolu rozhodujú, či sa vám reklama a čas vložený do e-shopu vrátia.</p>
+        </div>
+        <div class="nx-diagram" aria-label="Schéma: e-shop prepojený so skladom, účtovníctvom, dopravcom a reklamou">
+          <svg viewBox="0 0 520 300" fill="none" stroke="#0A0A0A" stroke-width="1.5" font-family="Figtree, sans-serif" font-size="14">
+            <rect x="190" y="110" width="140" height="80" rx="10" fill="#0A0A0A" />
+            <text x="260" y="156" text-anchor="middle" fill="#fff" stroke="none" font-weight="700">Váš e-shop</text>
+            <g>
+              <rect x="20" y="24" width="130" height="56" rx="10" fill="#fff" /><text x="85" y="57" text-anchor="middle" fill="#0A0A0A" stroke="none">Sklad</text>
+              <rect x="370" y="24" width="130" height="56" rx="10" fill="#fff" /><text x="435" y="57" text-anchor="middle" fill="#0A0A0A" stroke="none">Účtovníctvo</text>
+              <rect x="20" y="220" width="130" height="56" rx="10" fill="#fff" /><text x="85" y="253" text-anchor="middle" fill="#0A0A0A" stroke="none">Dopravca</text>
+              <rect x="370" y="220" width="130" height="56" rx="10" fill="#fff" /><text x="435" y="253" text-anchor="middle" fill="#0A0A0A" stroke="none">Reklama</text>
+            </g>
+            <g stroke="#F16434">
+              <path d="M150 62 L205 110" /><path d="M370 62 L315 110" /><path d="M150 238 L205 190" /><path d="M370 238 L315 190" />
+            </g>
+            <g fill="#55524D" stroke="none" font-size="12">
+              <text x="160" y="96">stav zásob</text><text x="298" y="96">faktúry</text>
+              <text x="158" y="214">štítky</text><text x="318" y="214">produkty a ceny</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="nx-wrap nx-two">
+        <div>
+          <div class="nx-kicker">Čo presne spravíme</div>
+          <h2>Dostanete hotový e-shop, nie polotovar</h2>
+          <p>Rozsah píšeme vopred do ponuky. Čo v nej nie je, neúčtujeme bez vášho súhlasu.</p>
+        </div>
+        <ul class="nx-list">
+          {delivers.map(([t, d]) => <li>{t}<small>{d}</small></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="nx-soft">
+      <div class="nx-wrap">
+        <div class="nx-kicker">Ako to prebieha</div>
+        <h2>Od obhliadky po prvú objednávku</h2>
+        <div class="nx-grid" style="grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));">
+          {steps.map((s, i) => (
+            <div class="nx-cell">
+              <span class="nx-num">Krok {i + 1} · {s.time}</span>
+              <h3>{s.t}</h3>
+              <p>{s.d}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="nx-wrap">
+        <div class="nx-kicker">Na akých platformách</div>
+        <h2>Vyberáme podľa vás, nie podľa seba</h2>
+        <p>Pracujeme so štyrmi platformami. Každá sa hodí na niečo iné.</p>
+        <div class="nx-chips">
+          {platforms.map(([n, d]) => <span class="nx-chip"><b>{n}</b> · {d}</span>)}
+        </div>
+      </div>
+    </section>
+
+    <section id="cena" class="nx-soft">
+      <div class="nx-wrap">
+        <div class="nx-kicker">Cena</div>
+        <h2>Koľko to stojí</h2>
+        <div class="nx-price">
+          {prices.map(([t, d, p]) => (
+            <div class="nx-price-row"><strong>{t}</strong><span>{d}</span><em>{p}</em></div>
+          ))}
+        </div>
+        <p class="nx-note">Ceny sú bez DPH. Poplatok platforme, doménu a platobnú bránu platíte priamo poskytovateľom.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="nx-wrap">
+        <div class="nx-kicker">Čo sa dá pridať</div>
+        <h2>Keď e-shop beží, toto dáva zmysel ďalej</h2>
+        <div class="nx-grid nx-grid-4">
+          {addons.map((a) => (
+            <a class="nx-cell" href={a.href}>
+              <h3>{a.t}</h3>
+              <p>{a.d}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="nx-soft">
+      <div class="nx-wrap">
+        <div class="nx-kicker">Otázky</div>
+        <h2>Na čo sa pýtate najčastejšie</h2>
+        {faq.map(([q, a]) => (
+          <details><summary>{q}</summary><p>{a}</p></details>
+        ))}
+      </div>
+    </section>
+
+    <section class="nx-end">
+      <div class="nx-wrap">
+        <h2>Začnime obhliadkou</h2>
+        <p>Pozrieme sa na váš sortiment a súčasný stav a povieme vám, čo by sme spravili a koľko by to stálo. Nezáväzne.</p>
+        <div class="nx-actions">
+          <a class="nx-btn nx-btn-main" href="/kontakt">Dohodnúť obhliadku</a>
+          <a class="nx-btn nx-btn-ghost" href="/cennik">Celý cenník</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</Layout>

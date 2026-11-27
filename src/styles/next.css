@@ -1,0 +1,70 @@
+/* Nový vzhľad webu (27. 11. 2026): biela, čierna, jedna oranžová. Bez prechodov, tieňov a ozdobného pohybu. */
+.nx { --nx-ink: #0A0A0A; --nx-sub: #55524D; --nx-line: #E6E3DC; --nx-soft: #F6F5F2; --nx-brand: #F16434; color: var(--nx-ink); }
+.nx section { padding: clamp(48px, 7vw, 96px) 0; border-top: 1px solid var(--nx-line); }
+.nx section:first-of-type { border-top: 0; }
+.nx .nx-wrap { max-width: 1120px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); }
+.nx .nx-kicker { font-family: var(--mono); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--nx-sub); margin-bottom: 16px; }
+.nx h1 { font-size: clamp(36px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.03em; font-weight: 700; max-width: 16ch; }
+.nx h2 { font-size: clamp(26px, 3.2vw, 38px); line-height: 1.12; letter-spacing: -0.025em; font-weight: 700; max-width: 22ch; margin-bottom: 14px; }
+.nx h3 { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 6px; }
+.nx p { color: var(--nx-sub); font-size: 17px; line-height: 1.55; max-width: 62ch; }
+.nx .nx-lead { font-size: clamp(18px, 1.6vw, 21px); color: var(--nx-ink); margin-top: 20px; max-width: 46ch; }
+.nx .nx-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.nx .nx-shot { border: 1px solid var(--nx-line); border-radius: 14px; overflow: hidden; background: #fff; }
+.nx .nx-shot-bar { display: flex; gap: 6px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--nx-line); background: var(--nx-soft); font-family: var(--mono); font-size: 12px; color: var(--nx-sub); }
+.nx .nx-shot-bar i { width: 9px; height: 9px; border-radius: 50%; background: #D8D4CC; display: block; }
+.nx .nx-shot-bar span { margin-left: 8px; }
+.nx .nx-shot img { width: 100%; height: auto; display: block; }
+.nx figcaption { font-size: 14px; color: var(--nx-sub); margin-top: 10px; }
+.nx .nx-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.nx .nx-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 16px; border: 1px solid var(--nx-ink); }
+.nx .nx-btn-main { background: var(--nx-ink); color: #fff; }
+.nx .nx-btn-ghost { background: transparent; color: var(--nx-ink); }
+.nx .nx-grid { display: grid; gap: 0; border: 1px solid var(--nx-line); border-radius: 14px; overflow: hidden; margin-top: 32px; }
+.nx .nx-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.nx .nx-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.nx .nx-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.nx .nx-cell { padding: 26px 24px; border-right: 1px solid var(--nx-line); border-bottom: 1px solid var(--nx-line); margin: 0 -1px -1px 0; background: #fff; }
+.nx .nx-cell p { font-size: 15.5px; }
+.nx .nx-num { font-family: var(--mono); font-size: 12px; color: var(--nx-brand); margin-bottom: 14px; display: block; }
+.nx .nx-because { display: block; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--nx-line); font-size: 14px; color: var(--nx-sub); }
+.nx .nx-because b { color: var(--nx-ink); font-weight: 600; }
+.nx .nx-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.nx ul.nx-list { list-style: none; margin-top: 22px; border-top: 1px solid var(--nx-line); }
+.nx ul.nx-list li { padding: 14px 0 14px 26px; border-bottom: 1px solid var(--nx-line); position: relative; font-size: 16px; }
+.nx ul.nx-list li::before { content: ''; position: absolute; left: 2px; top: 22px; width: 10px; height: 2px; background: var(--nx-brand); }
+.nx ul.nx-list li small { display: block; color: var(--nx-sub); font-size: 14px; margin-top: 2px; }
+.nx .nx-soft { background: var(--nx-soft); }
+.nx .nx-diagram { border: 1px solid var(--nx-line); border-radius: 14px; background: #fff; padding: 18px; }
+.nx .nx-diagram svg { width: 100%; height: auto; }
+.nx .nx-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.nx .nx-chip { border: 1px solid var(--nx-line); border-radius: 999px; padding: 8px 14px; font-size: 14.5px; background: #fff; }
+.nx .nx-chip b { font-weight: 600; }
+.nx .nx-price { border: 1px solid var(--nx-ink); border-radius: 14px; overflow: hidden; margin-top: 32px; }
+.nx .nx-price-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 2fr) auto; gap: 20px; padding: 20px 24px; border-bottom: 1px solid var(--nx-line); align-items: baseline; }
+.nx .nx-price-row:last-child { border-bottom: 0; }
+.nx .nx-price-row strong { font-size: 17px; }
+.nx .nx-price-row span { color: var(--nx-sub); font-size: 15px; }
+.nx .nx-price-row em { font-style: normal; font-weight: 700; font-size: 18px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.nx .nx-note { font-size: 14px; margin-top: 14px; }
+.nx details { border-bottom: 1px solid var(--nx-line); padding: 18px 0; }
+.nx details:first-of-type { border-top: 1px solid var(--nx-line); margin-top: 24px; }
+.nx summary { cursor: pointer; font-weight: 600; font-size: 17px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.nx summary::after { content: '+'; color: var(--nx-brand); font-weight: 400; }
+.nx details[open] summary::after { content: '–'; }
+.nx details p { margin-top: 10px; font-size: 16px; }
+.nx .nx-end { background: var(--nx-ink); color: #fff; border-top: 0; }
+.nx .nx-end h2, .nx .nx-end p { color: #fff; }
+.nx .nx-end p { opacity: .78; }
+.nx .nx-end .nx-btn-main { background: #fff; color: var(--nx-ink); border-color: #fff; }
+.nx .nx-end .nx-btn-ghost { color: #fff; border-color: rgba(255,255,255,.4); }
+@media (max-width: 860px) {
+  .nx .nx-hero, .nx .nx-two { grid-template-columns: minmax(0, 1fr); }
+  .nx .nx-grid-4, .nx .nx-grid-3 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .nx .nx-price-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .nx .nx-price-row span { grid-column: 1 / -1; order: 3; }
+}
+@media (max-width: 560px) {
+  .nx .nx-grid-4, .nx .nx-grid-3, .nx .nx-grid-2 { grid-template-columns: minmax(0, 1fr); }
+  .nx .nx-btn { width: 100%; justify-content: center; }
+}
