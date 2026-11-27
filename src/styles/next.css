@@ -437,3 +437,6 @@
 .nx .hv-ch { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .nx .hv-ch i { font-style: normal; font-size: 14.5px; padding: 9px 14px; border-radius: 8px; background: rgba(11,11,12,.06); }
 .nx .hv-ch i.on { background: var(--ink); color: #fff; }
+
+/* žiara záveru nesmie presvitať do pätičky */
+.nx .end { overflow: hidden; }
