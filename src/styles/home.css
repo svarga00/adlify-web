@@ -132,3 +132,13 @@
   .nx.hm .hm-win-s img { object-fit: cover; }
 }
 @media (prefers-reduced-motion: reduce) { .nx.hm .hm-door > img, .nx.hm .hm-win-s img { transition: none; } }
+
+/* doladenie po prvom pohľade */
+.nx.hm .hm-portal { left: 0; bottom: 26%; width: 23%; }
+.nx.hm .hm-note { right: 0; top: 7%; width: min(300px, 22%); }
+.nx.hm .hm-say .lead { max-width: 30ch; }
+.nx.hm .hm-tile { min-height: clamp(360px, 26vw, 430px); }
+.nx.hm .hm-tile.wide { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
+.nx.hm .hm-tile-v .v-ad b { font-size: 20px; }
+.nx.hm .hm-tile-v .v-cfg, .nx.hm .hm-tile-v .v-ad { padding: 24px 26px; }
+.nx.hm .hm-tile p { max-width: 38ch; }

@@ -69,7 +69,6 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
             <img src="/img/ukazky/portal-prehlad.webp" alt="" width="1518" height="695" loading="eager" />
           </figure>
           <div class="hm-float hm-note"><small>Ukážka · pred 2 minútami</small><b>Nový dopyt z webu</b><span>Výmena kotla, rodinný dom, Nitra. Priložené 2 fotky.</span></div>
-          <div class="hm-float hm-chip"><Fragment set:html={ikona('kocka')} /><div><b>Konfigurátor</b><span>Zábradlie 3,4 m · sklo</span></div><em>1 284 €</em></div>
         </div>
       </div>
     </section>
@@ -127,6 +126,7 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
           <article class="hm-tile slim">
             <div class="hm-tile-t">
               <h3><a href="/sluzby#weby-a-e-shopy">Weby a e&#8209;shopy</a></h3>
+              <p>{P['weby-a-e-shopy'].veta}</p>
               <ul>{vyber('weby-a-e-shopy', ['web-pre-remeselnika', 'e-shopy', 'vyvoj-na-mieru']).map((x) => <li><a href={x.href}>{x.nazov}</a></li>)}</ul>
             </div>
             <div class="hm-tile-v shot" aria-hidden="true">
@@ -139,6 +139,7 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
           <article class="hm-tile slim">
             <div class="hm-tile-t">
               <h3><a href="/sluzby#expanzia">Expanzia na nový trh</a></h3>
+              <p>{P.expanzia.veta}</p>
               <ul>{P.expanzia.sluzby.map((x) => <li><a href={x.href}>{x.nazov}</a></li>)}</ul>
             </div>
             <div class="hm-tile-v" aria-hidden="true">
