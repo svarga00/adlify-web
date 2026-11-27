@@ -230,7 +230,7 @@
     return m ? m[1] : 'sk';
   })();
   const drawerI18n = {
-    eyebrow:    { sk: '[ KONTAKT ]',   cs: '[ KONTAKT ]',   hu: '[ KAPCSOLAT ]', en: '[ CONTACT ]', de: '[ KONTAKT ]' },
+    eyebrow:    { sk: 'Kontakt',   cs: '[ KONTAKT ]',   hu: '[ KAPCSOLAT ]', en: '[ CONTACT ]', de: '[ KONTAKT ]' },
     heading:    { sk: 'Audit zadarmo do 24 hodín', cs: 'Audit zdarma do 24 hodin', hu: 'Ingyenes audit 24 órán belül', en: 'Free audit within 24 hours', de: 'Kostenloser Audit innerhalb 24 Stunden' },
     lead:       { sk: 'Napíšte nám pár viet o tom, čo riešite. Pozrieme sa na vaše účty, meranie, a dáme konkrétne odporúčania. Bez záväzku.', cs: 'Napište nám pár vět o tom, co řešíte. Podíváme se na vaše účty, měření a dáme konkrétní doporučení. Bez závazku.', hu: 'Írjon nekünk pár mondatot arról, amit megold. Megnézzük fiókjait, méréseit, és konkrét ajánlásokat adunk. Kötelezettség nélkül.', en: 'Write us a few sentences about your situation. We will review your accounts, tracking, and provide concrete recommendations. No obligation.', de: 'Schreiben Sie uns ein paar Sätze über Ihre Situation. Wir prüfen Ihre Konten, Messung und geben konkrete Empfehlungen. Ohne Bindung.' },
     lblName:    { sk: 'MENO *',        cs: 'JMÉNO *',       hu: 'NÉV *',         en: 'NAME *',       de: 'NAME *' },
@@ -243,9 +243,9 @@
     error:      { sk: 'Nepodarilo sa odoslať. Napíšte priamo na info@adlify.eu.', cs: 'Nepodařilo se odeslat. Napište přímo na info@adlify.eu.', hu: 'A küldés nem sikerült. Írjon közvetlenül az info@adlify.eu címre.', en: 'Failed to send. Please write directly to info@adlify.eu.', de: 'Senden fehlgeschlagen. Schreiben Sie direkt an info@adlify.eu.' },
     footer:     { sk: 'Odpovieme do 24 hodín. Bez predajného tlaku.', cs: 'Odpovíme do 24 hodin. Bez prodejního tlaku.', hu: 'Válaszolunk 24 órán belül. Értékesítési nyomás nélkül.', en: 'We respond within 24 hours. No sales pressure.', de: 'Wir antworten innerhalb von 24 Stunden. Ohne Verkaufsdruck.' },
     close:      { sk: 'Zavrieť',       cs: 'Zavřít',         hu: 'Bezárás',        en: 'Close',        de: 'Schließen' },
-    planPrefix: { sk: 'Záujem o plán',  cs: 'Zájem o plán',   hu: 'Érdeklődés a csomagról:', en: 'Interest in plan', de: 'Interesse an Paket' },
-    planChip:   { sk: 'Plán:',          cs: 'Plán:',          hu: 'Csomag:',        en: 'Plan:',        de: 'Paket:' },
-    planMsg:    { sk: 'Mám záujem o plán', cs: 'Mám zájem o plán', hu: 'Érdeklődöm a csomag iránt:', en: 'I am interested in plan', de: 'Ich interessiere mich für das Paket' },
+    planPrefix: { sk: 'Záujem o',  cs: 'Zájem o plán',   hu: 'Érdeklődés a csomagról:', en: 'Interest in plan', de: 'Interesse an Paket' },
+    planChip:   { sk: 'Záujem o:',          cs: 'Plán:',          hu: 'Csomag:',        en: 'Plan:',        de: 'Paket:' },
+    planMsg:    { sk: 'Mám záujem o', cs: 'Mám zájem o plán', hu: 'Érdeklődöm a csomag iránt:', en: 'I am interested in plan', de: 'Ich interessiere mich für das Paket' },
   };
   const dt = (key) => (drawerI18n[key] || {})[drawerLang] || (drawerI18n[key] || {}).sk || '';
 
@@ -279,7 +279,7 @@
         <div>
           <div style="font-family: var(--mono); font-size: 11px; opacity: 0.55; letter-spacing: 0.05em;">${dt('eyebrow')}</div>
           <div data-drawer-heading style="font-size: 18px; font-weight: 600; letter-spacing: -0.015em; margin-top: 2px;">${dt('heading')}</div>
-          <div data-drawer-chip style="display: none; margin-top: 8px; padding: 4px 10px; background: linear-gradient(100deg, var(--grad-start), var(--grad-end)); color: white; font-size: 11px; font-weight: 600; border-radius: 999px; align-items: center;">
+          <div data-drawer-chip style="display: none; margin-top: 8px; padding: 4px 10px; background: #F16434; color: white; font-size: 11px; font-weight: 600; border-radius: 999px; align-items: center;">
           </div>
         </div>
         <button data-drawer-close aria-label="${dt('close')}" style="width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.15); background: transparent; color: var(--bg); display: flex; align-items: center; justify-content: center; cursor: pointer;">

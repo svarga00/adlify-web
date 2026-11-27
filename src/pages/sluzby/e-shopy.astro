@@ -59,6 +59,8 @@ const faq = [
   ['Čo platíme okrem našej práce?', 'Mesačný poplatok platforme, doménu a poplatky platobnej brány. Všetky sumy vám napíšeme vopred.'],
   ['Budeme si vedieť e-shop spravovať sami?', 'Áno. Bežné veci zvládnete po zaškolení sami, zvyšok vieme prevziať v rámci správy.'],
 ];
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
 ---
 <Layout
   title="E-shop na mieru vášmu sortimentu — Adlify"
@@ -68,68 +70,66 @@ const faq = [
 >
   <div class="nx">
 
-    <section>
-      <div class="nx-wrap nx-hero">
-        <div>
-          <div class="nx-kicker">Weby a e-shopy · E-shop</div>
-          <h1>E-shop, ktorý predáva a nepridáva vám prácu</h1>
-          <p class="nx-lead">Postavíme vám e-shop na platforme, ktorá sedí vášmu sortimentu, a prepojíme ho so skladom, účtovníctvom a reklamou.</p>
-          <div class="nx-actions">
-            <a class="nx-btn nx-btn-main" href="/kontakt">Chcem nezáväznú obhliadku</a>
-            <a class="nx-btn nx-btn-ghost" href="#cena">Koľko to stojí</a>
+    <section class="hero">
+      <div class="w">
+        <div class="crumb">Služby / Weby a e-shopy / <b>E-shop</b></div>
+        <div class="top">
+          <h1>E-shop, ktorý predáva. <span>A nepridáva vám prácu.</span></h1>
+          <div>
+            <p>Postavíme vám e-shop na platforme, ktorá sedí vášmu sortimentu, a prepojíme ho so skladom, účtovníctvom a reklamou.</p>
+            <div class="acts">
+              <button type="button" class="btn2 a" data-open-contact data-plan-name="E-shop">Chcem obhliadku zadarmo <Fragment set:html={arrow} /></button>
+              <a class="btn2 b" href="#cena">Koľko to stojí</a>
+            </div>
           </div>
         </div>
         <figure>
-          <div class="nx-shot">
-            <div class="nx-shot-bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>
-            <img src="/img/ukazky/kovoinox-uvod.jpg" alt="Úvodná stránka e-shopu kovoinox.cz" width="1536" height="639" loading="eager" />
-          </div>
-          <figcaption>kovoinox.cz, e-shop na platforme Upgates s vyše 6 000 položkami.</figcaption>
+          <div class="shot"><img src="/img/ukazky/kovoinox-uvod.jpg" alt="Úvodná stránka e-shopu kovoinox.cz" width="1536" height="639" loading="eager" /></div>
         </figure>
       </div>
     </section>
+    <div class="w"><div class="cap"><span><b>kovoinox.cz</b></span><span>Platforma Upgates</span><span>Vyše 6 000 položiek</span><span>Česko</span></div></div>
 
     <section>
-      <div class="nx-wrap">
-        <div class="nx-kicker">Čo vám to prinesie</div>
+      <div class="w">
+        <span class="lbl">Čo vám to prinesie</span>
         <h2>Štyri veci, ktoré sa zmenia</h2>
-        <div class="nx-grid nx-grid-4">
+        <div class="rows">
           {benefits.map((b, i) => (
-            <div class="nx-cell">
-              <span class="nx-num">0{i + 1}</span>
+            <div class="row">
+              <div class="n">0{i + 1}</div>
               <h3>{b.t}</h3>
-              <p>{b.d}</p>
-              <span class="nx-because"><b>{b.why}:</b> {b.w}</span>
+              <div><p>{b.d}</p><span class="on">{b.w}</span></div>
             </div>
           ))}
         </div>
       </div>
     </section>
 
-    <section class="nx-soft">
-      <div class="nx-wrap nx-two">
+    <section class="why">
+      <div class="w g">
         <div>
-          <div class="nx-kicker">Prečo to riešiť teraz</div>
+          <span class="lbl">Prečo to riešiť teraz</span>
           <h2>Čo stojí e-shop, ktorý „nejako funguje“</h2>
-          <p>Zákazník, ktorý nenájde cenu dopravy, odíde. Objednávka prepísaná ručne do skladu sa raz pomýli. Reklama s chybným feedom ponúka tovar, ktorý nemáte.</p>
-          <p style="margin-top: 14px;">Jednotlivo sú to drobnosti. Spolu rozhodujú, či sa vám reklama a čas vložený do e-shopu vrátia.</p>
+          <p class="big">Zákazník, ktorý nenájde cenu dopravy, <mark>odíde</mark>. Objednávka prepísaná ručne sa raz <mark>pomýli</mark>.</p>
+          <p style="margin-top: 22px;">Reklama s chybným feedom ponúka tovar, ktorý nemáte. Jednotlivo sú to drobnosti. Spolu rozhodujú, či sa vám reklama a čas vložený do e-shopu vrátia.</p>
         </div>
-        <div class="nx-diagram" aria-label="Schéma: e-shop prepojený so skladom, účtovníctvom, dopravcom a reklamou">
-          <svg viewBox="0 0 520 300" fill="none" stroke="#0A0A0A" stroke-width="1.5" font-family="Figtree, sans-serif" font-size="14">
-            <rect x="190" y="110" width="140" height="80" rx="10" fill="#0A0A0A" />
-            <text x="260" y="156" text-anchor="middle" fill="#fff" stroke="none" font-weight="700">Váš e-shop</text>
-            <g>
-              <rect x="20" y="24" width="130" height="56" rx="10" fill="#fff" /><text x="85" y="57" text-anchor="middle" fill="#0A0A0A" stroke="none">Sklad</text>
-              <rect x="370" y="24" width="130" height="56" rx="10" fill="#fff" /><text x="435" y="57" text-anchor="middle" fill="#0A0A0A" stroke="none">Účtovníctvo</text>
-              <rect x="20" y="220" width="130" height="56" rx="10" fill="#fff" /><text x="85" y="253" text-anchor="middle" fill="#0A0A0A" stroke="none">Dopravca</text>
-              <rect x="370" y="220" width="130" height="56" rx="10" fill="#fff" /><text x="435" y="253" text-anchor="middle" fill="#0A0A0A" stroke="none">Reklama</text>
+        <div class="dia" aria-label="Schéma: e-shop prepojený so skladom, účtovníctvom, dopravcom a reklamou">
+          <svg viewBox="0 0 520 320" fill="none" font-family="Figtree, sans-serif" font-size="15">
+            <g stroke="#F16434" stroke-width="2" stroke-linecap="round">
+              <path d="M140 66 L206 124" /><path d="M380 66 L314 124" /><path d="M140 254 L206 196" /><path d="M380 254 L314 196" />
             </g>
-            <g stroke="#F16434">
-              <path d="M150 62 L205 110" /><path d="M370 62 L315 110" /><path d="M150 238 L205 190" /><path d="M370 238 L315 190" />
+            <rect x="180" y="112" width="160" height="96" rx="20" fill="#0B0B0C" />
+            <text x="260" y="166" text-anchor="middle" fill="#fff" font-weight="700" font-size="17">Váš e-shop</text>
+            <g fill="#F4F2EE">
+              <rect x="10" y="20" width="140" height="64" rx="16" /><rect x="370" y="20" width="140" height="64" rx="16" />
+              <rect x="10" y="236" width="140" height="64" rx="16" /><rect x="370" y="236" width="140" height="64" rx="16" />
             </g>
-            <g fill="#55524D" stroke="none" font-size="12">
-              <text x="160" y="96">stav zásob</text><text x="298" y="96">faktúry</text>
-              <text x="158" y="214">štítky</text><text x="318" y="214">produkty a ceny</text>
+            <g fill="#0B0B0C" font-weight="600" text-anchor="middle">
+              <text x="80" y="57">Sklad</text><text x="440" y="57">Účtovníctvo</text><text x="80" y="273">Dopravca</text><text x="440" y="273">Reklama</text>
+            </g>
+            <g fill="#5E5B56" font-size="13">
+              <text x="150" y="110">stav zásob</text><text x="312" y="110">faktúry</text><text x="158" y="222">štítky</text><text x="300" y="222">produkty a ceny</text>
             </g>
           </svg>
         </div>
@@ -137,90 +137,81 @@ const faq = [
     </section>
 
     <section>
-      <div class="nx-wrap nx-two">
-        <div>
-          <div class="nx-kicker">Čo presne spravíme</div>
-          <h2>Dostanete hotový e-shop, nie polotovar</h2>
-          <p>Rozsah píšeme vopred do ponuky. Čo v nej nie je, neúčtujeme bez vášho súhlasu.</p>
+      <div class="w two">
+        <div class="st">
+          <span class="lbl">Čo presne spravíme</span>
+          <h2>Hotový e-shop, nie polotovar</h2>
+          <p style="margin-top: 20px;">Rozsah píšeme vopred do ponuky. Čo v nej nie je, neúčtujeme bez vášho súhlasu.</p>
         </div>
-        <ul class="nx-list">
-          {delivers.map(([t, d]) => <li>{t}<small>{d}</small></li>)}
+        <ul class="chk">
+          {delivers.map(([t, d]) => <li><Fragment set:html={check} /><div><b>{t}</b><span>{d}</span></div></li>)}
         </ul>
       </div>
     </section>
 
-    <section class="nx-soft">
-      <div class="nx-wrap">
-        <div class="nx-kicker">Ako to prebieha</div>
+    <section class="time">
+      <div class="w">
+        <span class="lbl">Ako to prebieha</span>
         <h2>Od obhliadky po prvú objednávku</h2>
-        <div class="nx-grid" style="grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));">
-          {steps.map((s, i) => (
-            <div class="nx-cell">
-              <span class="nx-num">Krok {i + 1} · {s.time}</span>
-              <h3>{s.t}</h3>
-              <p>{s.d}</p>
-            </div>
+        <div class="tl">
+          {steps.map((s) => (
+            <div><small>{s.time}</small><h3>{s.t}</h3><p>{s.d}</p></div>
           ))}
         </div>
       </div>
     </section>
 
     <section>
-      <div class="nx-wrap">
-        <div class="nx-kicker">Na akých platformách</div>
+      <div class="w">
+        <span class="lbl">Na akých platformách</span>
         <h2>Vyberáme podľa vás, nie podľa seba</h2>
-        <p>Pracujeme so štyrmi platformami. Každá sa hodí na niečo iné.</p>
-        <div class="nx-chips">
-          {platforms.map(([n, d]) => <span class="nx-chip"><b>{n}</b> · {d}</span>)}
+        <div class="plat">
+          {platforms.map(([n, d]) => <div><strong>{n}</strong><span>{d}</span></div>)}
         </div>
       </div>
     </section>
 
-    <section id="cena" class="nx-soft">
-      <div class="nx-wrap">
-        <div class="nx-kicker">Cena</div>
+    <section id="cena" class="price">
+      <div class="w">
+        <span class="lbl">Cena</span>
         <h2>Koľko to stojí</h2>
-        <div class="nx-price">
-          {prices.map(([t, d, p]) => (
-            <div class="nx-price-row"><strong>{t}</strong><span>{d}</span><em>{p}</em></div>
-          ))}
+        <div class="pt">
+          {prices.map(([t, d, p]) => (<div><strong>{t}</strong><em>{p}</em><span>{d}</span></div>))}
         </div>
-        <p class="nx-note">Ceny sú bez DPH. Poplatok platforme, doménu a platobnú bránu platíte priamo poskytovateľom.</p>
+        <p class="fine">Ceny sú bez DPH. Poplatok platforme, doménu a platobnú bránu platíte priamo poskytovateľom.</p>
+        <div class="acts"><button type="button" class="btn2 c" data-open-contact data-plan-name="E-shop">Chcem presnú cenu pre náš e-shop <Fragment set:html={arrow} /></button></div>
       </div>
     </section>
 
     <section>
-      <div class="nx-wrap">
-        <div class="nx-kicker">Čo sa dá pridať</div>
+      <div class="w">
+        <span class="lbl">Čo sa dá pridať</span>
         <h2>Keď e-shop beží, toto dáva zmysel ďalej</h2>
-        <div class="nx-grid nx-grid-4">
+        <div class="more">
           {addons.map((a) => (
-            <a class="nx-cell" href={a.href}>
-              <h3>{a.t}</h3>
-              <p>{a.d}</p>
-            </a>
+            <a href={a.href}><h3>{a.t}</h3><p>{a.d}</p><span class="go">Pozrieť <Fragment set:html={arrow} /></span></a>
           ))}
         </div>
       </div>
     </section>
 
-    <section class="nx-soft">
-      <div class="nx-wrap">
-        <div class="nx-kicker">Otázky</div>
+    <section style="padding-top: 0;">
+      <div class="w">
+        <span class="lbl">Otázky</span>
         <h2>Na čo sa pýtate najčastejšie</h2>
-        {faq.map(([q, a]) => (
-          <details><summary>{q}</summary><p>{a}</p></details>
-        ))}
+        <div class="faq">
+          {faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
+        </div>
       </div>
     </section>
 
-    <section class="nx-end">
-      <div class="nx-wrap">
-        <h2>Začnime obhliadkou</h2>
+    <section class="end">
+      <div class="w">
+        <h2>Začnime obhliadkou.</h2>
         <p>Pozrieme sa na váš sortiment a súčasný stav a povieme vám, čo by sme spravili a koľko by to stálo. Nezáväzne.</p>
-        <div class="nx-actions">
-          <a class="nx-btn nx-btn-main" href="/kontakt">Dohodnúť obhliadku</a>
-          <a class="nx-btn nx-btn-ghost" href="/cennik">Celý cenník</a>
+        <div class="acts">
+          <button type="button" class="btn2 c" data-open-contact data-plan-name="E-shop">Dohodnúť obhliadku <Fragment set:html={arrow} /></button>
+          <a class="btn2 b" href="/cennik">Celý cenník</a>
         </div>
       </div>
     </section>
