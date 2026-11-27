@@ -1,6 +1,5 @@
 /* Nový vzhľad webu (27. 11. 2026, verzia 2): veľká typografia, plné plochy, jedna oranžová. Bez prechodov, rámčekov a ozdobného pohybu. */
 [data-cursor-blob], #scroll-progress { display: none !important; }
-.btn-grad { background: #F16434 !important; }
 .nx { --ink: #0B0B0C; --sub: #5E5B56; --line: rgba(11,11,12,.1); --soft: #F4F2EE; --brand: #F16434; color: var(--ink); }
 .nx .w { max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); }
 .nx section { padding: clamp(64px, 9vw, 132px) 0; }
@@ -11,7 +10,7 @@
 .nx p { color: var(--sub); font-size: 18px; line-height: 1.55; max-width: 58ch; }
 .nx .btn2 { display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 600; font-size: 17px; cursor: pointer; transition: transform .15s ease; }
 .nx .btn2:active { transform: scale(.98); }
-.nx .btn2.a { background: var(--brand); color: #fff; }
+.nx .btn2.a { background: linear-gradient(100deg, #F16434 0%, #F47F3F 50%, #E85D9C 100%); color: #fff; }
 .nx .btn2.b { background: rgba(255,255,255,.1); color: #fff; }
 .nx .btn2.c { background: var(--ink); color: #fff; }
 .nx .btn2 svg { width: 18px; height: 18px; }
@@ -22,7 +21,8 @@
 .nx .hero .crumb { font-size: 15px; color: rgba(255,255,255,.55); margin-bottom: 28px; }
 .nx .hero .crumb b { color: #fff; font-weight: 500; }
 .nx .hero h1 { max-width: 13ch; }
-.nx .hero h1 span { color: var(--brand); }
+.nx .gr, .nx .hero h1 span, .nx .why .big mark { background: linear-gradient(100deg, #F16434 0%, #F47F3F 50%, #E85D9C 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.nx .hero h1 span { display: inline-block; padding-bottom: .08em; }
 .nx .hero .top { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); align-items: end; }
 .nx .hero .top p { color: rgba(255,255,255,.72); font-size: clamp(18px, 1.5vw, 21px); }
 .nx .hero figure { margin: clamp(48px, 7vw, 88px) 0 0; }
@@ -45,7 +45,6 @@
 .nx .why { background: var(--soft); }
 .nx .why .g { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
 .nx .why .big { font-size: clamp(24px, 2.6vw, 34px); line-height: 1.22; letter-spacing: -0.03em; font-weight: 600; color: var(--ink); max-width: 22ch; margin-top: 22px; }
-.nx .why .big mark { background: none; color: var(--brand); }
 .nx .why p + p { margin-top: 16px; }
 .nx .dia { background: #fff; border-radius: 24px; padding: clamp(18px, 3vw, 36px); }
 .nx .dia svg { width: 100%; height: auto; display: block; }
@@ -107,7 +106,7 @@
 .nx details p { margin-top: 12px; }
 
 /* záver */
-.nx .end { background: var(--brand); color: #fff; }
+.nx .end { background: linear-gradient(100deg, #F16434 0%, #F47F3F 50%, #E85D9C 100%); color: #fff; }
 .nx .end h2 { color: #fff; max-width: 14ch; font-size: clamp(36px, 6vw, 84px); }
 .nx .end p { color: rgba(255,255,255,.9); margin-top: 20px; font-size: 20px; }
 .nx .end .btn2.c { background: #fff; color: var(--ink); }

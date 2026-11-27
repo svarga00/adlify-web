@@ -279,7 +279,7 @@
         <div>
           <div style="font-family: var(--mono); font-size: 11px; opacity: 0.55; letter-spacing: 0.05em;">${dt('eyebrow')}</div>
           <div data-drawer-heading style="font-size: 18px; font-weight: 600; letter-spacing: -0.015em; margin-top: 2px;">${dt('heading')}</div>
-          <div data-drawer-chip style="display: none; margin-top: 8px; padding: 4px 10px; background: #F16434; color: white; font-size: 11px; font-weight: 600; border-radius: 999px; align-items: center;">
+          <div data-drawer-chip style="display: none; margin-top: 8px; padding: 4px 10px; background: linear-gradient(100deg, var(--grad-start), var(--grad-end)); color: white; font-size: 11px; font-weight: 600; border-radius: 999px; align-items: center;">
           </div>
         </div>
         <button data-drawer-close aria-label="${dt('close')}" style="width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.15); background: transparent; color: var(--bg); display: flex; align-items: center; justify-content: center; cursor: pointer;">

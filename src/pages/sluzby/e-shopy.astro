@@ -93,7 +93,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
     <section>
       <div class="w">
         <span class="lbl">Čo vám to prinesie</span>
-        <h2>Štyri veci, ktoré sa zmenia</h2>
+        <h2>Štyri veci, <span class="gr">ktoré sa zmenia.</span></h2>
         <div class="rows">
           {benefits.map((b, i) => (
             <div class="row">
@@ -140,7 +140,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
       <div class="w two">
         <div class="st">
           <span class="lbl">Čo presne spravíme</span>
-          <h2>Hotový e-shop, nie polotovar</h2>
+          <h2>Hotový e-shop. <span class="gr">Nie polotovar.</span></h2>
           <p style="margin-top: 20px;">Rozsah píšeme vopred do ponuky. Čo v nej nie je, neúčtujeme bez vášho súhlasu.</p>
         </div>
         <ul class="chk">
@@ -174,7 +174,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
     <section id="cena" class="price">
       <div class="w">
         <span class="lbl">Cena</span>
-        <h2>Koľko to stojí</h2>
+        <h2>Koľko to stojí. <span class="gr">Vopred.</span></h2>
         <div class="pt">
           {prices.map(([t, d, p]) => (<div><strong>{t}</strong><em>{p}</em><span>{d}</span></div>))}
         </div>
