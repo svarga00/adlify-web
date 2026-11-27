@@ -1,0 +1,101 @@
+---
+/** Stránka služby Konfigurátor produktov (27. 11. 2026). Ceny a časy sú pracovný návrh, nepotvrdené. */
+import SluzbaNova from '../../components/SluzbaNova.astro';
+
+const d = {
+  pathname: '/sluzby/konfigurator-produktov', pilier: 'Automatizácie a aplikácie', nazov: 'Konfigurátor produktov',
+  title: 'Konfigurátor produktov na mieru, aj v 3D — Adlify',
+  description: 'Zákazník si výrobok poskladá sám, hneď vidí cenu a vy dostanete hotové zadanie. Konfigurátory pre e-shopy a výrobcov, aj s 3D náhľadom.',
+  h1: ['Zákazník si výrobok poskladá sám.', 'Vy dostanete hotové zadanie.'],
+  lead: 'Konfigurátor pre výrobky na mieru: rozmery, materiál, doplnky. Zákazník hneď vidí, ako to bude vyzerať a koľko to stojí, a objednávka príde so všetkým, čo potrebujete na výrobu.',
+  prinosyH: ['Štyri veci,', 'ktoré sa zmenia.'],
+  prinosy: [
+    { i: 'sprava', t: 'Menej otázok pred objednávkou', d: 'Zákazník nemusí písať ani volať, aby zistil, či sa to dá a koľko to stojí. Vidí to hneď.', w: 'cene, ktorá sa počíta pri každej zmene' },
+    { i: 'audit', t: 'Zadanie bez chýb', d: 'Rozmery, materiál a doplnky prídu v jednom prehľade. Konfigurátor nepustí kombináciu, ktorá sa nedá vyrobiť.', w: 'pravidlách podľa vašej výroby' },
+    { i: 'kosik', t: 'Aj výrobok na mieru sa dá kúpiť hneď', d: 'Hotová zostava ide rovno do košíka alebo ako záväzný dopyt, nie do e-mailu, na ktorý treba odpovedať.', w: 'napojení na váš e-shop' },
+    { i: 'kocka', t: 'Zákazník vidí, čo kupuje', d: 'Nákres alebo 3D náhľad sa mení podľa toho, čo si vyberie. Menej nedorozumení a reklamácií.', w: 'náhľade výrobku, plošnom alebo v 3D' },
+  ],
+  preco: {
+    h: ['Prečo to riešiť', 'teraz'],
+    big: 'Každá cenová ponuka písaná ručne je čas, ktorý <mark>nevyrába</mark>. A zákazník medzitým <mark>čaká</mark>.',
+    text: 'Pri výrobkoch na mieru rozhoduje, kto odpovie prvý. Konfigurátor odpovie hneď, o desiatej večer aj cez víkend, a vám ostanú len objednávky, ktoré sú naozaj vážne.',
+    karta: { nazov: 'Zadanie z konfigurátora', pod: 'Zábradlie na mieru · prišlo o 21:47', stav: 'Nové',
+      riadky: [
+        ['Rozmery', 'Dĺžka 3,4 m, výška 1,0 m'],
+        ['Výplň', 'Sklo, číre'],
+        ['Kotvenie', 'Z boku, do betónu'],
+        ['Zoznam dielov', 'Stĺpiky, madlo, držiaky skla, kotvy'],
+        ['Cena', 'Vypočítaná podľa vášho cenníka'],
+      ],
+      spodok: ['Vaša práca', 'potvrdiť termín'] },
+  },
+  spravimeH: ['Konfigurátor', 'presne na váš výrobok.'],
+  spravime: [
+    ['Rozbor výrobku', 'čo sa dá meniť, čo sa navzájom vylučuje a ako sa počíta cena'],
+    ['Kroky konfigurácie', 'tak, aby ich zvládol zákazník bez technických znalostí'],
+    ['Výpočet ceny', 'podľa vášho cenníka, s možnosťou meniť ceny bez programátora'],
+    ['Náhľad výrobku', 'nákres, pôdorys alebo 3D model, ktorý sa mení s výberom'],
+    ['Napojenie na e-shop alebo dopyt', 'zostava ide do košíka, alebo príde ako dopyt so zoznamom dielov'],
+    ['Podklad pre výrobu', 'prehľad rozmerov a dielov, ktorý viete rovno použiť'],
+  ],
+  krokyH: ['Od výrobku', 'po hotový konfigurátor'],
+  kroky: [
+    { t: 'Konzultácia', d: 'Ukážete nám výrobok a ako dnes robíte cenové ponuky.', cas: 'zadarmo' },
+    { t: 'Zadanie', d: 'Spíšeme možnosti, pravidlá a výpočet ceny a dáme vám ich odsúhlasiť.', cas: '1 týždeň' },
+    { t: 'Prvá verzia', d: 'Dostanete konfigurátor na vyskúšanie s jedným výrobkom.', cas: 'podľa rozsahu' },
+    { t: 'Doladenie', d: 'Zapracujeme pripomienky, pridáme ďalšie varianty.', cas: '1–2 týždne' },
+    { t: 'Nasadenie', d: 'Napojíme ho na e-shop alebo web a dohliadneme na prvé objednávky.', cas: 'pár dní' },
+  ],
+  porovnanie: {
+    h: ['Tri úrovne.', 'Podľa toho, čo výrobok potrebuje.'],
+    text: 'Nie každý výrobok potrebuje 3D. Odporučíme vám najjednoduchšiu úroveň, ktorá zákazníkovi stačí na rozhodnutie.',
+    dt: ['Hodí sa na', 'Počítajte s tým, že'],
+    riadky: [
+      { nazov: 'Výber s cenou', o: 'Zákazník vyberá z možností krok za krokom a cena sa priebežne prepočítava. Bez náhľadu alebo s fotkami variantov.', a: 'výrobky, kde stačí vybrať rozmer, materiál a doplnky', b: 'zákazník výsledok nevidí, len opis a cenu' },
+      { nazov: 'S nákresom', o: 'K výberu pribudne nákres alebo pôdorys, ktorý sa mení podľa zadaných rozmerov.', a: 'zábradlia, ploty, brány, nábytok, všetko, kde záleží na rozmeroch a tvare', b: 'treba pripraviť pravidlá, ako sa výrobok kreslí' },
+      { nazov: 'V 3D', o: 'Zákazník si výrobok otáča a pozerá zo všetkých strán, materiály a farby vidí priamo na modeli.', a: 'výrobky, pri ktorých rozhoduje vzhľad, a drahšie zákazky', b: 'treba 3D modely dielov; ak ich nemáte, pripravíme ich' },
+    ],
+  },
+  ceny: [
+    ['Konfigurátor s výpočtom ceny', 'Kroky, pravidlá, výpočet ceny a odoslanie dopytu', 'od 1 490 €'],
+    ['Napojenie na košík e-shopu', 'Zostava sa vloží do košíka ako objednávka', 'od 490 €'],
+    ['Nákres alebo 3D náhľad', 'Podľa zložitosti výrobku a počtu dielov', 'na mieru'],
+    ['Údržba', 'Dohľad, úpravy cien a drobné zmeny', 'od 79 € / mes.'],
+  ],
+  cenyPozn: 'Ceny sú bez DPH. Presnú cenu určíme po rozbore výrobku, ešte pred začatím práce.',
+  dalejH: ['Keď konfigurátor beží,', 'toto dáva zmysel ďalej'],
+  dalej: [
+    { i: 'megafon', t: 'Reklama na konfigurátor', d: 'Kampane, ktoré ľudí privedú rovno ku skladaniu výrobku.', href: '/sluzby/google-ads' },
+    { i: 'prepojenie', t: 'Prepojenie so skladom a výrobou', d: 'Zoznam dielov sa prepíše do skladu a objednávky bez ručnej práce.', href: '/sluzby/upravy-a-vyvoj' },
+    { i: 'formular', t: 'Dopytový formulár na mieru', d: 'Pre služby a zákazky, kde sa cena nedá spočítať hneď.', href: '/sluzby/dopytovy-formular' },
+    { i: 'kosik', t: 'E-shop', d: 'Ak e-shop ešte nemáte alebo ten súčasný konfigurátor neunesie.', href: '/sluzby/e-shopy' },
+  ],
+  faq: [
+    ['Máme veľa variantov a výnimiek. Dá sa to vôbec?', 'Väčšinou áno. Práve pri mnohých variantoch konfigurátor ušetrí najviac času. Výnimky, ktoré sa nedajú spočítať, pošle ako dopyt na ručné nacenenie.'],
+    ['Na akom e-shope to bude fungovať?', 'Konfigurátor beží ako samostatná aplikácia a napojíme ho na Upgates, Shoptet, Shopify aj WooCommerce. Čo presne platforma dovolí, overíme na začiatku.'],
+    ['Budeme si vedieť meniť ceny sami?', 'Áno. Ceny a dostupnosť dielov sa menia v prehľadnej tabuľke alebo sa berú priamo z e-shopu.'],
+    ['Nemáme 3D modely. Vadí to?', 'Nie. Začať sa dá výberom s cenou alebo nákresom, 3D sa dá doplniť neskôr.'],
+  ],
+  zaver: 'Ukážte nám výrobok a spôsob, akým ho dnes naceňujete. Povieme, aký konfigurátor by dával zmysel a koľko by stál. Nezáväzne.',
+};
+---
+<SluzbaNova d={d}>
+  <div slot="hero" class="v-card v-cfg hv-cfg">
+    <small>Ukážka konfigurátora</small><b>Zábradlie na mieru</b>
+    <svg class="hv-draw" viewBox="0 0 400 130" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20 112h360" opacity=".25" />
+      <path d="M36 112V30M148 112V30M260 112V30M372 112V30" />
+      <path d="M28 30h352" stroke-width="5" />
+      <path d="M46 46h92v54H46zM158 46h92v54h-92zM270 46h92v54h-92z" opacity=".35" />
+      <path d="M36 122h336" stroke-width="1" stroke-dasharray="3 5" opacity=".5" />
+    </svg>
+    <div class="v-row"><span>Dĺžka</span><div class="v-bar"><u style="width: 62%"></u></div><em>3,4 m</em></div>
+    <div class="v-row"><span>Výplň</span><div class="v-opts"><i class="on">Sklo</i><i>Lanká</i><i>Tyče</i></div></div>
+    <div class="v-sum"><span>Cena s montážou</span><b>1 284 €</b></div>
+  </div>
+  <div slot="vis" class="v-mk">
+    {[['1', 'Rozmery', '3,4 × 1,0 m'], ['2', 'Výplň', 'Sklo'], ['3', 'Kotvenie', 'Z boku']].map(([k, n, c]) => (
+      <div class="v-card"><i>{k}</i><div><b>{n}</b><span>Hotovo</span></div><em>{c}</em></div>
+    ))}
+  </div>
+</SluzbaNova>

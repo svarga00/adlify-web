@@ -48,8 +48,8 @@ export const PILIERE: Pilier[] = [
     sluzby: [
       { slug: 'automatizacia-procesov', ikona: 'blesk', nazov: 'Automatizácia procesov', veta: 'Dopyty, ponuky, upomienky, reporty', href: '/sluzby#automatizacie' },
       { slug: 'prepojenie-systemov', ikona: 'prepojenie', nazov: 'Prepojenie systémov', veta: 'E-shop, sklad, účtovníctvo, CRM', href: '/sluzby#automatizacie' },
-      { slug: 'konfigurator-produktov', ikona: 'kocka', nazov: 'Konfigurátor produktov', veta: 'Zákazník si výrobok poskladá sám, aj v 3D', href: '/sluzby#automatizacie' },
-      { slug: 'dopytovy-formular', ikona: 'formular', nazov: 'Dopytový formulár na mieru', veta: 'Podrobný dopyt krok za krokom, s cenou hneď', href: '/sluzby#automatizacie' },
+      { slug: 'konfigurator-produktov', ikona: 'kocka', nazov: 'Konfigurátor produktov', veta: 'Zákazník si výrobok poskladá sám, aj v 3D', href: '/sluzby/konfigurator-produktov' },
+      { slug: 'dopytovy-formular', ikona: 'formular', nazov: 'Dopytový formulár na mieru', veta: 'Podrobný dopyt krok za krokom, s cenou hneď', href: '/sluzby/dopytovy-formular' },
       { slug: 'aplikacia-na-mieru', ikona: 'aplikacia', nazov: 'Aplikácia na mieru', veta: 'Portál, kalkulačka, interný nástroj', href: '/sluzby#automatizacie' },
     ],
   },

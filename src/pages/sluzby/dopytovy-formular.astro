@@ -1,0 +1,85 @@
+---
+/** Stránka služby Dopytový formulár na mieru (27. 11. 2026). Ceny a časy sú pracovný návrh, nepotvrdené. */
+import SluzbaNova from '../../components/SluzbaNova.astro';
+
+const d = {
+  pathname: '/sluzby/dopytovy-formular', pilier: 'Automatizácie a aplikácie', nazov: 'Dopytový formulár na mieru',
+  title: 'Podrobný dopytový formulár na mieru — Adlify',
+  description: 'Formulár, ktorý zákazníka prevedie krok za krokom a vám pošle dopyt so všetkým, čo potrebujete na cenovú ponuku. Aj s orientačnou cenou hneď.',
+  h1: ['Dopyt, z ktorého viete spraviť ponuku.', 'Bez troch telefonátov navyše.'],
+  lead: 'Namiesto políčka „Vaša správa“ formulár, ktorý sa zákazníka opýta presne na to, čo potrebujete vedieť. Krok za krokom, s fotkami a pokojne aj s orientačnou cenou hneď.',
+  prinosyH: ['Štyri veci,', 'ktoré sa zmenia.'],
+  prinosy: [
+    { i: 'audit', t: 'Dopyty, s ktorými sa dá pracovať', d: 'Rozmery, miesto, termín a fotky prídu naraz. Nemusíte sa dopytovať na to, čo zákazník zabudol napísať.', w: 'otázkach zostavených podľa vašej práce' },
+    { i: 'sprava', t: 'Viac ľudí formulár dokončí', d: 'Jedna otázka na obrazovku, výber ťuknutím, na mobile rovnako pohodlne ako na počítači.', w: 'krokoch, ktoré zaberú pár sekúnd' },
+    { i: 'graf', t: 'Viete, ktorý dopyt je vážny', d: 'Kto vyplní rozmery, termín a priloží fotky, to myslí vážne. Ostatné viete vybaviť krátkou odpoveďou.', w: 'podrobnosti dopytu a orientačnej cene vopred' },
+    { i: 'blesk', t: 'Dopyt sa spracuje sám', d: 'Zákazník dostane potvrdenie, vy upozornenie a dopyt sa zapíše tam, kde s ním pracujete.', w: 'napojení na e-mail, tabuľku alebo váš systém' },
+  ],
+  preco: {
+    h: ['Prečo to riešiť', 'teraz'],
+    big: 'Správa „Dobrý deň, koľko by stála strecha?“ vás stojí <mark>telefonát</mark>, kým zistíte, o čom je reč.',
+    text: 'Čím menej zákazník napíše, tým viac času strávite zisťovaním. A časť ľudí sa medzitým ozve niekomu, kto im odpovedal rýchlejšie.',
+    karta: { nazov: 'Dopyt č. 318', pod: 'Rekonštrukcia kúpeľne · prišiel o 19:22', stav: 'Nový',
+      riadky: [
+        ['Čo treba spraviť', 'Obklady, dlažba, sprchový kút'],
+        ['Rozmery', '6 m², výška stropu 2,6 m'],
+        ['Kde a kedy', 'Nitra, do dvoch mesiacov'],
+        ['Fotky', '4 priložené'],
+        ['Orientačná cena', 'Zákazník ju videl pred odoslaním'],
+      ],
+      spodok: ['Vaša práca', 'poslať ponuku'] },
+  },
+  spravimeH: ['Formulár', 'postavený na vašich otázkach.'],
+  spravime: [
+    ['Otázky a ich poradie', 'spolu s vami spíšeme, čo potrebujete vedieť na cenovú ponuku'],
+    ['Kroky s vetvením', 'ďalšia otázka závisí od predošlej odpovede, nikto nevypĺňa zbytočnosti'],
+    ['Fotky a prílohy', 'zákazník ich priloží priamo z mobilu'],
+    ['Orientačná cena', 'ak sa dá spočítať, zákazník ju uvidí pred odoslaním'],
+    ['Potvrdenie a upozornenie', 'e-mail zákazníkovi aj vám, dopyt zapísaný v prehľade'],
+    ['Meranie', 'koľko ľudí formulár začalo, dokončilo a kde odchádzajú'],
+  ],
+  krokyH: ['Od otázok', 'po prvý dopyt'],
+  kroky: [
+    { t: 'Konzultácia', d: 'Povieme si, aké dopyty chodia dnes a čo v nich chýba.', cas: 'zadarmo' },
+    { t: 'Návrh otázok', d: 'Spíšeme kroky a vetvenie a dáme vám ich odsúhlasiť.', cas: 'pár dní' },
+    { t: 'Stavba', d: 'Formulár v štýle vášho webu, skúšobné odoslania.', cas: '1–2 týždne' },
+    { t: 'Nasadenie', d: 'Vložíme ho na web, nastavíme upozornenia a meranie.', cas: 'pár dní' },
+    { t: 'Ladenie', d: 'Podľa čísel upravíme otázky, pri ktorých ľudia odchádzajú.', cas: 'priebežne' },
+  ],
+  ceny: [
+    ['Dopytový formulár', 'Kroky, vetvenie, prílohy, potvrdenie a upozornenie e-mailom', 'od 290 €'],
+    ['S orientačnou cenou', 'Výpočet ceny podľa vášho cenníka pred odoslaním', 'od 490 €'],
+    ['Napojenie na váš systém', 'Zápis dopytu do CRM, tabuľky alebo fakturácie', 'od 490 €'],
+    ['Údržba', 'Dohľad, úpravy otázok a cien', 'od 39 € / mes.'],
+  ],
+  cenyPozn: 'Ceny sú bez DPH. Formulár vieme vložiť na váš súčasný web, nový web k nemu nepotrebujete.',
+  dalejH: ['Keď formulár beží,', 'toto dáva zmysel ďalej'],
+  dalej: [
+    { i: 'hladat', t: 'Reklama v okolí', d: 'Kampane, ktoré ľudí privedú rovno na formulár.', href: '/sluzby/google-ads' },
+    { i: 'blesk', t: 'Automatizácie', d: 'Pripomienka nevybaveného dopytu, žiadosť o hodnotenie po zákazke.', href: '/sluzby#automatizacie' },
+    { i: 'kocka', t: 'Konfigurátor produktov', d: 'Keď sa výrobok dá poskladať a naceniť presne.', href: '/sluzby/konfigurator-produktov' },
+    { i: 'kluc', t: 'Web pre remeselníka', d: 'Ak web ešte nemáte alebo ten súčasný dopyty nenosí.', href: '/sluzby/web-pre-remeselnika' },
+  ],
+  faq: [
+    ['Neodradí dlhší formulár zákazníkov?', 'Odrádza dlhá stránka plná políčok. Krátke kroky s výberom ťuknutím ľudia dokončia ľahšie a meraním uvidíme, kde prípadne odchádzajú.'],
+    ['Bojím sa ukazovať cenu vopred.', 'Nemusíte. Orientačná cena je voliteľná a dá sa ukázať ako rozpätie s poznámkou, že presnú ponuku dostane po obhliadke.'],
+    ['Dá sa formulár vložiť na náš súčasný web?', 'Áno, na väčšinu webov a e-shopov. Overíme to na začiatku.'],
+    ['Kam dopyty prídu?', 'Na váš e-mail a do prehľadu dopytov. Vieme ich posielať aj do systému, ktorý už používate.'],
+  ],
+  zaver: 'Ukážte nám, aké dopyty vám dnes chodia. Navrhneme otázky, ktoré by v nich nemali chýbať, a povieme cenu. Nezáväzne.',
+};
+---
+<SluzbaNova d={d}>
+  <div slot="hero" class="v-card v-cfg hv-cfg hv-form">
+    <small>Ukážka formulára · krok 2 zo 4</small>
+    <div class="hv-prog"><u></u><u></u><i></i><i></i></div>
+    <b>Čo potrebujete spraviť?</b>
+    <div class="hv-ch"><i class="on">Obklady a dlažba</i><i class="on">Sprchový kút</i><i>Vaňa</i><i>Elektrina</i><i>Voda a odpad</i></div>
+    <div class="v-sum"><span>Orientačná cena</span><b>2 400 – 3 100 €</b></div>
+  </div>
+  <div slot="vis" class="v-mk">
+    {[['1', 'Čo treba spraviť', '2 vybrané'], ['2', 'Rozmery', '6 m²'], ['3', 'Fotky', '4 priložené']].map(([k, n, c]) => (
+      <div class="v-card"><i>{k}</i><div><b>{n}</b><span>Vyplnené</span></div><em>{c}</em></div>
+    ))}
+  </div>
+</SluzbaNova>

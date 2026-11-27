@@ -427,3 +427,13 @@
 .nx .hero .hv-ad .v-note b { font-size: 15px; }
 .nx .hero .hv-ad .v-note span { font-size: 13.5px; margin: 0; }
 @media (max-width: 860px) { .nx .hero .hv-mk .v-card { transform: none !important; } .nx .hero .hv-ad .v-note { margin-right: 0; } }
+
+/* ukážky konfigurátora a formulára v úvode */
+.nx .hv-draw { display: block; width: 100%; height: auto; margin: 18px 0 4px; color: var(--ink); }
+.nx .hv-prog { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 4px 0 20px; }
+.nx .hv-prog u, .nx .hv-prog i { height: 4px; border-radius: 4px; background: rgba(11,11,12,.1); }
+.nx .hv-prog u { background: linear-gradient(100deg, #F16434, #E85D9C); }
+.nx .hv-form > b { font-size: 21px; }
+.nx .hv-ch { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.nx .hv-ch i { font-style: normal; font-size: 14.5px; padding: 9px 14px; border-radius: 8px; background: rgba(11,11,12,.06); }
+.nx .hv-ch i.on { background: var(--ink); color: #fff; }
