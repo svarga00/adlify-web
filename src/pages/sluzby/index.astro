@@ -56,7 +56,7 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
               <div class="v-card v-note"><i set:html={ikona('sprava')} /><div><b>Nový dopyt z webu</b><span>Výmena kotla, rodinný dom · pred 2 min</span></div></div>
             </div>
           </a>
-          <a class="door door-d" href="#expanzia">
+          <a class="door door-l door-img" href="#expanzia">
             <div class="door-t">
               <h3>Mám e-shop</h3>
               <p>Chcem viac objednávok, menej ručnej práce alebo predávať aj v ďalšej krajine.</p>
@@ -70,7 +70,7 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
     </section>
 
     {PILIERE.map((p, i) => (
-      <section id={p.slug} class={i % 2 === 0 ? 'why' : ''} style="scroll-margin-top: 70px;">
+      <section id={p.slug} class="pil" style="scroll-margin-top: 70px;">
         <div class="w two">
           <div class="st">
             <h2>{p.nazov}</h2>

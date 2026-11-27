@@ -335,3 +335,54 @@
 .nx .svc > .r:nth-child(3), .nx .rows > .r:nth-child(3), .nx .more > .r:nth-child(3), .nx .tl > .r:nth-child(3) { transition-delay: .14s; }
 .nx .svc > .r:nth-child(n+4), .nx .rows > .r:nth-child(n+4), .nx .more > .r:nth-child(n+4), .nx .tl > .r:nth-child(n+4) { transition-delay: .21s; }
 .nx .door.r.r-in:hover { transform: translateY(-4px); }
+
+/* ===== JEDNOTNÝ SYSTÉM (27. 11.) =====
+   Plochy: len biela, jemná (#F7F6F3) a tmavá. Tmavý je iba úvod a záver.
+   Jedna karta (zaoblenie 16, bez tieňa), jedno pódium na ukážky (4:3), jedno hlavné tlačidlo, druhá voľba je odkaz.
+   Prechod farieb len v nadpise úvodu a záveru a na hlavnom tlačidle. */
+.nx { --soft: #F7F6F3; --r: 16px; }
+.nx .why, .nx .price, .nx .time { background: var(--soft); color: var(--ink); }
+.nx .time::after { display: none; }
+.nx .time h2, .nx .tl h3 { color: var(--ink); }
+.nx .tl::before { background: var(--line); }
+.nx .tl small { color: var(--sub); }
+.nx .tl p { color: var(--sub); }
+.nx h2 .gr { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: inherit; }
+.nx .why .big mark { background: none; color: var(--ink); text-decoration: underline; text-decoration-color: var(--brand); text-decoration-thickness: 2px; text-underline-offset: 5px; -webkit-background-clip: border-box; background-clip: border-box; }
+
+/* piliere: jedna súvislá biela plocha, oddelená linkou */
+.nx section.pil { background: #fff; border-top: 1px solid var(--line); padding: clamp(64px, 8vw, 112px) 0; }
+.nx section.pil .svc a > i { background: none; }
+
+/* pódium na ukážky: vždy rovnaký rám a pomer strán */
+.nx .vis { margin-top: 40px; background: var(--soft); border-radius: var(--r); aspect-ratio: 4 / 3; display: grid; align-items: center; justify-items: center; padding: 9%; overflow: hidden; -webkit-mask-image: none; mask-image: none; max-width: none; }
+.nx .vis > * { width: 100%; max-width: none; }
+.nx .vis img { filter: none; }
+.nx .vis .shotf { width: 135%; justify-self: start; align-self: end; margin-bottom: -22%; -webkit-mask-image: none; mask-image: none; border-radius: 10px; box-shadow: 0 24px 50px -30px rgba(11,11,12,.35); }
+.nx .vis .v-card, .nx section:not(.why) .vis .v-card { background: #fff; border: 0; border-radius: 12px; box-shadow: 0 24px 50px -34px rgba(11,11,12,.35); }
+.nx .vis .v-mk .new { box-shadow: inset 0 0 0 1.5px var(--brand), 0 24px 50px -34px rgba(11,11,12,.35); }
+.nx .cap2 { margin-top: 14px; }
+
+/* dva vstupy: rovnaká karta, ukážka v rovnakom pódiu */
+.nx .doors { gap: 24px; }
+.nx .door, .nx .door-l { background: var(--soft); color: var(--ink); border-radius: var(--r); min-height: 0; }
+.nx .door:hover, .nx .door.r.r-in:hover { transform: none; }
+.nx .door h3 { transition: color .2s ease; }
+.nx .door-v, .nx .door-l .door-v { margin: 0 clamp(28px, 3.4vw, 44px) clamp(28px, 3.4vw, 44px); padding: 8%; background: #fff; border-radius: 12px; aspect-ratio: 16 / 10; display: grid; align-content: center; -webkit-mask-image: none; mask-image: none; overflow: hidden; }
+.nx .door-l .v-card { box-shadow: none; border: 1px solid var(--line); }
+.nx .door-l .v-ad { max-width: none; }
+.nx .door-img .door-v { padding: 6% 6% 0; align-content: end; }
+.nx .door-img .door-v img { width: 100%; height: auto; display: block; margin-bottom: -6%; }
+.nx .door-t { padding-bottom: clamp(20px, 2.4vw, 32px); }
+
+/* záver: tmavý ako úvod */
+.nx .end { background: var(--ink); }
+.nx .end::before { content: ''; position: absolute; z-index: -2; left: -10%; bottom: -60%; width: 70%; height: 160%; background: radial-gradient(closest-side, rgba(241,100,52,.22), rgba(232,93,156,.09) 48%, rgba(11,11,12,0) 74%); pointer-events: none; }
+.nx .end p { color: rgba(255,255,255,.72); opacity: 1; }
+.nx .end .btn2.c { background: linear-gradient(100deg, #F16434 0%, #F47F3F 50%, #E85D9C 100%); color: #fff; }
+.nx .end .btn2.b { background: none; padding: 0 6px; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+
+/* jednotné zaoblenie kariet */
+.nx .more a, .nx .pt, .nx .ord, .nx .dia { border-radius: var(--r); }
+.nx .more a { background: var(--soft); border: 0; }
+.nx .more a:hover { background: #EFEDE8; }
