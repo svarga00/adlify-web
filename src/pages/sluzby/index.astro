@@ -63,7 +63,12 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
               <p class="incl">Reklama pre e-shop · Expanzia na nový trh · Úpravy a vývoj na mieru</p>
               <span class="go">Ukázať služby <Fragment set:html={arrow} /></span>
             </div>
-            <div class="door-v"><img src="/img/ukazky/kovoinox-monitor-b-kategoria.webp" alt="" width="1800" height="1299" loading="lazy" /></div>
+            <div class="door-v">
+              <figure class="shotf">
+                <div class="shotf-bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>
+                <img src="/img/ukazky/kovoinox-okno-kategoria.webp" alt="" width="1700" height="886" loading="lazy" />
+              </figure>
+            </div>
           </a>
         </div>
       </div>
@@ -83,7 +88,12 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
                   <img src="/img/ukazky/portal-prehlad.webp" alt="" width="1518" height="695" loading="lazy" />
                 </figure>
               )}
-              {p.slug === 'weby-a-e-shopy' && <img src="/img/ukazky/kovoinox-monitor-b-uvod.webp" alt="" width="1800" height="1299" loading="lazy" />}
+              {p.slug === 'weby-a-e-shopy' && (
+                <figure class="shotf">
+                  <div class="shotf-bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>
+                  <img src="/img/ukazky/kovoinox-okno-uvod.webp" alt="" width="1700" height="886" loading="lazy" />
+                </figure>
+              )}
               {p.slug === 'expanzia' && (
                 <div class="v-mk">
                   {[['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]].map(([k, n, c, ok]) => (

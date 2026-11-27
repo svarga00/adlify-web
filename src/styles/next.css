@@ -386,3 +386,11 @@
 .nx .more a, .nx .pt, .nx .ord, .nx .dia { border-radius: var(--r); }
 .nx .more a { background: var(--soft); border: 0; }
 .nx .more a:hover { background: #EFEDE8; }
+
+/* monitor len v úvode stránky; inde je ukážka vždy okno prehliadača */
+.nx .door-img .door-v { padding: 7% 0 0 7%; align-content: start; }
+.nx .door-img .door-v .shotf { width: 125%; margin: 0; border-radius: 10px; overflow: hidden; background: #fff; box-shadow: 0 24px 50px -30px rgba(11,11,12,.35), 0 0 0 1px var(--line); }
+.nx .door-img .door-v .shotf img { width: 100%; height: auto; display: block; margin: 0; }
+.nx .vis .shotf { align-self: start; margin: 0; }
+.nx .vis:has(.shotf) { align-items: start; padding-bottom: 0; }
+.nx .door-img .door-v .shotf { -webkit-mask-image: none; mask-image: none; border: 0; }
