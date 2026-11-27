@@ -18,6 +18,7 @@
 import '../styles/global.css';
 import { LANGS, EXTRA_LANGS, buildUrl, type Lang } from '../lib/i18n';
 import { t } from '../lib/translations';
+import { PILIERE } from '../data/sluzbyNove';
 
 interface Props {
   title: string;
@@ -331,6 +332,38 @@ const siteSettings = await fetchSettings(lang);
           {NAV_ITEMS.map((item) => {
             const href = buildUrl(lang, item.href);
             const isActive = canonicalPath === href;
+            if (item.href === '/sluzby' && lang === 'sk') {
+              return (
+                <div class="mega" data-mega>
+                  <a href={href} class={isActive || canonicalPath.startsWith('/sluzby') ? 'active' : ''} aria-haspopup="true" aria-expanded="false" data-mega-btn>
+                    {t(item.key, lang)}
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </a>
+                  <div class="mega-panel" role="group" aria-label="Služby">
+                    <div class="mega-in">
+                      <div class="mega-cols">
+                        {PILIERE.map((p) => (
+                          <div class="mega-col">
+                            <a class="mega-h" href={`/sluzby#${p.slug}`}>{p.nazov}</a>
+                            <p>{p.veta}</p>
+                            <ul>
+                              {p.sluzby.map((x) => (
+                                <li><a href={x.href}><b>{x.nazov}</b><span>{x.veta}</span></a></li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </div>
+                      <div class="mega-foot">
+                        <div><b>Neviete, čo z toho potrebujete?</b><span>Pozrieme sa na váš web alebo e-shop a povieme vám, čím začať. Zadarmo.</span></div>
+                        <button type="button" class="mega-cta" data-open-contact data-plan-name="bezplatnú obhliadku">Chcem obhliadku zadarmo</button>
+                        <a class="mega-all" href="/sluzby">Všetky služby</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              );
+            }
             return (
               <a href={href} class={isActive ? 'active' : ''}>
                 {t(item.key, lang)}
@@ -557,6 +590,19 @@ const siteSettings = await fetchSettings(lang);
           }
         });
       }
+
+      // === Mega menu Služby ===
+      document.querySelectorAll('[data-mega]').forEach((m) => {
+        const btn = m.querySelector('[data-mega-btn]');
+        let timer;
+        const open = () => { clearTimeout(timer); m.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); };
+        const close = () => { timer = setTimeout(() => { m.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }, 140); };
+        m.addEventListener('mouseenter', open); m.addEventListener('mouseleave', close);
+        m.addEventListener('focusin', open); m.addEventListener('focusout', close);
+        btn.addEventListener('click', (e) => { if (window.matchMedia('(hover: none)').matches && !m.classList.contains('open')) { e.preventDefault(); open(); } });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { m.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); } });
+        m.querySelectorAll('.mega-panel a, .mega-panel button').forEach((el) => el.addEventListener('click', () => m.classList.remove('open')));
+      });
 
       // === Mobile drawer ===
       const ham    = document.getElementById('hamburger-btn');

@@ -106,6 +106,33 @@ nav.main a {
 }
 nav.main a:hover { background: var(--bg-soft); }
 nav.main a.active { background: var(--ink); color: var(--bg); }
+
+/* Mega menu Služby */
+.mega { position: static; display: flex; }
+.mega > a { display: inline-flex; align-items: center; gap: 6px; }
+.mega > a svg { transition: transform .2s ease; }
+.mega.open > a svg { transform: rotate(180deg); }
+.mega.open > a:not(.active) { background: var(--bg-soft); }
+.mega-panel { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--line); box-shadow: 0 40px 60px -40px rgba(10,10,10,.25); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .18s ease, transform .18s ease, visibility .18s; }
+.mega.open .mega-panel { opacity: 1; visibility: visible; transform: none; }
+.mega-in { max-width: 1280px; margin: 0 auto; padding: 36px clamp(20px, 3vw, 40px) 28px; }
+.mega-cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 36px; }
+.mega-col > p { font-size: 14px; line-height: 1.45; color: var(--muted); margin: 6px 0 14px; min-height: 3em; }
+nav.main .mega-h { display: block; padding: 0; border-radius: 0; font-size: 19px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); background: none; }
+nav.main .mega-h:hover { background: none; color: #F16434; }
+.mega-col ul { list-style: none; border-top: 1px solid var(--line); padding-top: 8px; }
+nav.main .mega-col li a { display: block; padding: 9px 12px; margin: 0 -12px; border-radius: 12px; font-size: 15px; font-weight: 400; }
+nav.main .mega-col li a:hover { background: var(--bg-soft); }
+.mega-col li b { display: block; font-weight: 600; letter-spacing: -0.01em; }
+.mega-col li span { display: block; font-size: 13.5px; color: var(--muted); margin-top: 1px; }
+.mega-foot { display: flex; align-items: center; gap: 16px; margin-top: 28px; padding: 18px 22px; background: var(--bg-soft); border-radius: 18px; }
+.mega-foot > div { flex: 1; }
+.mega-foot b { display: block; font-size: 16px; letter-spacing: -0.01em; }
+.mega-foot span { font-size: 14px; color: var(--muted); }
+.mega-cta { background: linear-gradient(100deg, #F16434 0%, #F47F3F 50%, #E85D9C 100%); color: #fff; font-weight: 600; font-size: 15px; padding: 12px 22px; border-radius: 999px; white-space: nowrap; }
+nav.main .mega-all { font-size: 15px; font-weight: 600; padding: 12px 18px; border: 1px solid var(--line-2); border-radius: 999px; white-space: nowrap; }
+.topbar { position: sticky; }
+.topbar-row { position: static; }
 .topbar-actions { display: flex; align-items: center; gap: 10px; }
 
 /* ============ BUTTONS ============ */

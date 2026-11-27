@@ -1,4 +1,87 @@
 ---
-import Services from '../../components/pages/Services.astro';
+/**
+ * Prehľad služieb v novom vzhľade (27. 11. 2026). Zatiaľ len slovensky;
+ * ostatné jazyky používajú pôvodnú stránku cez src/pages/[lang]/sluzby.
+ */
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/next.css';
+import { PILIERE } from '../../data/sluzbyNove';
+
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+const vstupy = [
+  { t: 'Som remeselník alebo lokálna firma', d: 'Potrebujem, aby ma ľudia v okolí našli a ozvali sa. Web, Google profil a reklama, ktorá nosí dopyty.', kam: '#weby-a-e-shopy', b: ['Web pre remeselníka', 'Reklama v okolí', 'Meranie dopytov'] },
+  { t: 'Mám e-shop', d: 'Chcem viac objednávok, menej ručnej práce alebo predávať aj v ďalšej krajine.', kam: '#expanzia', b: ['Reklama pre e-shop', 'Expanzia na nový trh', 'Úpravy a vývoj na mieru'] },
+];
 ---
-<Services lang="sk" />
+<Layout
+  title="Služby — reklama, weby, e-shopy a automatizácie | Adlify"
+  description="Reklama na Googli a Facebooku, weby a e-shopy, expanzia do Česka a Maďarska, automatizácie a aplikácie na mieru. Všetko od jedného dodávateľa."
+  lang="sk"
+  pathname="/sluzby"
+>
+  <div class="nx">
+
+    <section class="hero">
+      <div class="w">
+        <div class="crumb"><b>Služby</b></div>
+        <h1 style="max-width: 16ch;">Reklama, weby, e-shopy a automatizácie. <span>Od jedného dodávateľa.</span></h1>
+        <p style="max-width: 56ch;">Nemusíte zháňať agentúru na reklamu, programátora na web a niekoho tretieho, kto to prepojí. Spravíme to celé a ručíme za to, že to spolu funguje.</p>
+        <div class="acts">
+          <button type="button" class="btn2 a" data-open-contact data-plan-name="bezplatnú obhliadku">Chcem obhliadku zadarmo <Fragment set:html={arrow} /></button>
+          <a class="btn2 b" href="/cennik">Cenník</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <span class="lbl">Kde začať</span>
+        <h2>Vyberte si, čo je vám bližšie</h2>
+        <div class="more" style="margin-top: clamp(28px, 4vw, 48px);">
+          {vstupy.map((v) => (
+            <a href={v.kam}>
+              <h3 style="font-size: clamp(24px, 2.6vw, 34px);">{v.t}</h3>
+              <p>{v.d}</p>
+              <div class="tags">{v.b.map((x) => <span>{x}</span>)}</div>
+              <span class="go">Ukázať služby <Fragment set:html={arrow} /></span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {PILIERE.map((p, i) => (
+      <section id={p.slug} class={i % 2 === 0 ? 'why' : ''} style="scroll-margin-top: 70px;">
+        <div class="w two">
+          <div class="st">
+            <span class="lbl">0{i + 1} / 0{PILIERE.length}</span>
+            <h2>{p.nazov}</h2>
+            <p style="margin-top: 20px; font-size: 20px; color: var(--ink);">{p.veta}</p>
+            <p style="margin-top: 14px;">{p.preKoho}</p>
+          </div>
+          <div class="svc">
+            {p.sluzby.map((x) => (
+              <a href={x.href === `/sluzby#${p.slug}` ? undefined : x.href} class={x.href === `/sluzby#${p.slug}` ? 'soon' : ''}>
+                <div><b>{x.nazov}</b><span>{x.veta}</span></div>
+                {x.href === `/sluzby#${p.slug}` ? <em>Stránku pripravujeme</em> : <Fragment set:html={arrow} />}
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    ))}
+
+    <section class="end">
+      <div class="w">
+        <h2>Neviete, čím začať?</h2>
+        <p>Pozrieme sa na váš web alebo e-shop a povieme vám, čo by sme spravili ako prvé a koľko by to stálo. Nezáväzne.</p>
+        <div class="acts">
+          <button type="button" class="btn2 c" data-open-contact data-plan-name="bezplatnú obhliadku">Chcem obhliadku zadarmo <Fragment set:html={arrow} /></button>
+          <a class="btn2 b" href="/cennik">Cenník</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</Layout>
