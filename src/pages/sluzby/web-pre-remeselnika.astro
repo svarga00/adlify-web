@@ -1,0 +1,82 @@
+---
+/** Stránka služby Web pre remeselníka (27. 11. 2026). Ceny a časy sú pracovný návrh, nepotvrdené. */
+import SluzbaNova from '../../components/SluzbaNova.astro';
+import { ikona } from '../../data/ikony';
+
+const d = {
+  pathname: '/sluzby/web-pre-remeselnika', pilier: 'Weby a e-shopy', nazov: 'Web pre remeselníka',
+  title: 'Web pre remeselníkov a miestne firmy — Adlify',
+  description: 'Jednoduchý web, ktorý nosí dopyty: čo robíte, kde, ukážky práce a formulár, cez ktorý sa zákazník ozve. Vrátane Google profilu a merania.',
+  h1: ['Web, ktorý vám nosí dopyty.', 'Nie len vizitka na internete.'],
+  lead: 'Pre remeselníkov a miestne firmy. Zákazník na ňom hneď vidí, čo robíte, kde a ako vyzerá vaša práca, a jedným ťuknutím zavolá alebo pošle dopyt.',
+  prinosyH: ['Štyri veci,', 'ktoré sa zmenia.'],
+  prinosy: [
+    { i: 'miesto', t: 'Nájdu vás ľudia z okolia', d: 'Keď niekto hľadá vaše remeslo vo vašom meste, ukážete sa mu vy, nie len konkurencia.', w: 'webe písanom pre vaše služby a okolie a na Google profile' },
+    { i: 'sprava', t: 'Zákazník sa ozve sám', d: 'Číslo, na ktoré sa dá ťuknúť, a krátky formulár. Dopyt vám príde aj s tým, čo a kde treba spraviť.', w: 'dopytovom formulári a jasnej výzve na každej stránke' },
+    { i: 'budova', t: 'Pôsobíte dôveryhodne', d: 'Fotky skutočnej práce, kontakty a údaje o firme. Zákazník vie, s kým má do činenia, skôr než zavolá.', w: 'ukážkach vašej práce a prehľadnom vzhľade' },
+    { i: 'graf', t: 'Viete, odkiaľ dopyty chodia', d: 'Vidíte, koľko ľudí zavolalo a napísalo a či prišli z Googlu, z reklamy alebo z odporúčania.', w: 'meraní hovorov a formulárov' },
+  ],
+  preco: {
+    h: ['Prečo to riešiť', 'teraz'],
+    big: 'Kto vás na internete nenájde, <mark>zavolá inému</mark>. Aj keď by ste to spravili lepšie.',
+    text: 'Odporúčania fungujú, ale nedajú sa pridať, keď práve nemáte prácu. Web s dopytovým formulárom pracuje aj vtedy, keď ste na stavbe a telefón nedvíhate.',
+    karta: { nazov: 'Nový dopyt z webu', pod: 'Prišiel e-mailom, kým ste boli na zákazke', stav: 'Nový',
+      riadky: [
+        ['Čo treba spraviť', 'Výmena kotla, rodinný dom'],
+        ['Kde', 'Nitra a okolie'],
+        ['Kedy', 'Čo najskôr'],
+        ['Fotky', '2 priložené'],
+        ['Kontakt', 'Telefón a e-mail zákazníka'],
+      ],
+      spodok: ['Vaša práca', 'zavolať späť'] },
+  },
+  spravimeH: ['Hotový web.', 'Bez starostí s technikou.'],
+  spravime: [
+    ['Úvod s jasnou ponukou', 'čo robíte, kde pôsobíte a ako vás kontaktovať'],
+    ['Stránky služieb', 'každá služba zvlášť, aby vás našli aj pri konkrétnom hľadaní'],
+    ['Ukážky práce', 'z fotiek, ktoré nám pošlete; poradíme, čo a ako odfotiť'],
+    ['Dopytový formulár a číslo na ťuknutie', 'dopyt príde na váš e-mail'],
+    ['Google Firemný profil', 'založenie alebo úprava, aby ste boli na mape'],
+    ['Meranie a zaškolenie', 'koľko ľudí sa ozvalo a ako si web upraviť'],
+  ],
+  krokyH: ['Od konzultácie', 'po prvý dopyt'],
+  kroky: [
+    { t: 'Konzultácia', d: 'Povieme si, čo robíte, kde a akých zákazníkov chcete.', cas: 'zadarmo' },
+    { t: 'Podklady', d: 'Pošlete fotky a pár viet o službách. Texty napíšeme my.', cas: 'pár dní' },
+    { t: 'Návrh a stavba', d: 'Dostanete web na pozretie a pripomienky zapracujeme.', cas: '1–2 týždne' },
+    { t: 'Spustenie', d: 'Doména, Google profil, meranie, skúšobný dopyt.', cas: 'pár dní' },
+    { t: 'Starostlivosť', d: 'Nové fotky, úpravy a aktualizácie riešime za vás.', cas: 'priebežne' },
+  ],
+  ceny: [
+    ['Jednostránkový web', 'Ponuka, ukážky práce, kontakt a dopytový formulár na jednej stránke', 'od 390 €'],
+    ['Web s podstránkami', 'Úvod, stránky služieb, ukážky práce, kontakt, Google profil a meranie', 'od 890 €'],
+    ['Správa webu', 'Aktualizácie, drobné úpravy, dohľad', 'od 39 € / mes.'],
+    ['Úpravy nad rámec správy', 'Podľa skutočne odpracovaného času', '45 € / hod.'],
+  ],
+  cenyPozn: 'Ceny sú bez DPH. Doménu a hosting platíte priamo poskytovateľovi, pomôžeme s výberom.',
+  dalejH: ['Keď web beží,', 'toto dáva zmysel ďalej'],
+  dalej: [
+    { i: 'hladat', t: 'Reklama v okolí', d: 'Google reklama len pre vaše mesto a okolie, keď potrebujete dopyty hneď.', href: '/sluzby/google-ads' },
+    { i: 'formular', t: 'Dopytový formulár na mieru', d: 'Zákazník krok za krokom zadá, čo potrebuje, a vy dostanete podklad na cenovú ponuku.', href: '/sluzby#automatizacie' },
+    { i: 'blesk', t: 'Automatizácie', d: 'Potvrdenie dopytu, pripomienky a žiadosť o hodnotenie bez ručnej práce.', href: '/sluzby#automatizacie' },
+    { i: 'graf', t: 'Meranie a reporty', d: 'Raz mesačne prehľad, koľko dopytov prišlo a odkiaľ.', href: '/sluzby/meranie' },
+  ],
+  faq: [
+    ['Nemám čas písať texty. Vadí to?', 'Nie. Stačí nám krátky rozhovor a fotky, texty napíšeme a dáme vám ich schváliť.'],
+    ['Mám len stránku na Facebooku. Potrebujem aj web?', 'Facebook nájdu tí, čo vás už poznajú. Kto hľadá remeselníka cez Google, nájde skôr web a Google profil.'],
+    ['Budem si vedieť web upraviť sám?', 'Áno, bežné veci ako fotky a texty po zaškolení zvládnete. Ak nechcete, spravíme to v rámci správy.'],
+    ['Čo platím okrem vašej práce?', 'Doménu a hosting, spolu obvykle niekoľko desiatok eur ročne. Presnú sumu vám napíšeme vopred.'],
+  ],
+  zaver: 'Povieme si, čo robíte a akých zákazníkov chcete, a navrhneme vám web aj s cenou. Nezáväzne.',
+};
+---
+<SluzbaNova d={d}>
+  <div slot="hero" class="hv-ad">
+    <div class="v-card v-ad"><small>Sponzorované · ukážka</small><b>Kúrenár Nitra · Príchod do 24 hodín</b><span>Montáž a servis kotlov. Cenová ponuka zadarmo, zavolajte ešte dnes.</span><em>Zavolať</em></div>
+    <div class="v-card v-note"><i set:html={ikona('sprava')} /><div><b>Nový dopyt z webu</b><span>Výmena kotla, rodinný dom · pred 2 min</span></div></div>
+  </div>
+  <figure slot="vis" class="shotf">
+    <div class="shotf-bar"><i></i><i></i><i></i><span>punds.eu</span></div>
+    <img src="/img/ukazky/punds-okno-uvod.webp" alt="" width="1334" height="695" loading="lazy" />
+  </figure>
+</SluzbaNova>

@@ -1,0 +1,94 @@
+---
+/** Stránka služby Expanzia e-shopu (27. 11. 2026). Ceny a časy sú pracovný návrh, nepotvrdené. */
+import SluzbaNova from '../../components/SluzbaNova.astro';
+
+const d = {
+  pathname: '/sluzby/expanzia-eshopu', pilier: 'Expanzia na nový trh', nazov: 'Expanzia e-shopu',
+  title: 'Expanzia e-shopu do Česka, na Slovensko a do Maďarska — Adlify',
+  description: 'Pripravíme váš e-shop na ďalší trh: audit trhu, preklad, doprava, platby, produktový feed a reklama v jazyku zákazníka.',
+  h1: ['Predávajte aj za hranicou.', 'Bez pobočky a&nbsp;bez skúšania naslepo.'],
+  lead: 'Váš e-shop pripravíme na Česko, Slovensko alebo Maďarsko: preklad, doprava, platby a reklama. Začíname auditom trhu, aby ste vopred vedeli, čo vás čaká a koľko to bude stáť.',
+  prinosyH: ['Štyri veci,', 'ktoré vám nový trh prinesie.'],
+  prinosy: [
+    { i: 'svet', t: 'Ďalší zdroj objednávok', d: 'Ten istý sortiment a sklad, o jeden trh viac zákazníkov. Nestojíte len na domácom trhu.', w: 'kampaniach a produktovom feede v jazyku trhu' },
+    { i: 'audit', t: 'Viete vopred, do čoho idete', d: 'Dopyt, konkurencia, ceny, doprava a náklady na štart spísané skôr, než miniete prvé euro na reklamu.', w: 'audite trhu pre váš sortiment' },
+    { i: 'jazyk', t: 'E-shop, ktorému zákazník rozumie', d: 'Texty, mena, doprava a platby tak, ako je na danom trhu zvykom. Nie strojový preklad.', w: 'lokalizácii e-shopu a kontrole textov' },
+    { i: 'graf', t: 'Čísla za každý trh zvlášť', d: 'Vidíte, koľko vás stojí objednávka doma a koľko za hranicou, a podľa toho rozhodujete.', w: 'meraní oddelenom podľa krajiny' },
+  ],
+  preco: {
+    h: ['Prečo to riešiť', 'teraz'],
+    big: 'Sortiment, sklad aj e-shop už máte. Na ďalšom trhu vám chýba len to, aby vás tam <mark>našli</mark> a <mark>rozumeli</mark> vám.',
+    text: 'Kým doma súťažíte o tých istých zákazníkov, na susednom trhu môže byť pre váš sortiment miesto. Audit ukáže, či to tak je. Keď nie, poviete si to za cenu auditu, nie za cenu neúspešného štartu.',
+    karta: { nazov: 'Audit trhu: Maďarsko', pod: 'E-shop so záhradnou technikou', stav: 'Hotový',
+      riadky: [
+        ['Dopyt po sortimente', 'Čo a ako často ľudia hľadajú'],
+        ['Konkurencia a ceny', 'Kto tam predáva a za koľko'],
+        ['Doprava a platby', 'Dopravcovia, dobierka, miestne zvyky'],
+        ['Na čo sa spýtať účtovníka', 'DPH pri predaji do zahraničia, obchodné podmienky'],
+        ['Odhad nákladov na štart', 'Príprava e-shopu a rozpočet na reklamu'],
+      ],
+      spodok: ['Výsledok', 'Odporúčanie: ísť, alebo nie'] },
+  },
+  spravimeH: ['Celý štart.', 'Nie len preklad.'],
+  spravime: [
+    ['Audit trhu', 'dopyt, konkurencia, ceny, doprava a odhad nákladov'],
+    ['Lokalizácia e-shopu', 'texty, kategórie, e-maily a obchodné podmienky v jazyku trhu'],
+    ['Mena, doprava a platby', 'ceny v miestnej mene, dopravcovia a platobné metódy, na ktoré sú tam zvyknutí'],
+    ['Produktový feed', 'pre Google a miestne porovnávače cien'],
+    ['Reklamné kampane', 'Google a Meta v jazyku trhu, s vlastným rozpočtom a meraním'],
+    ['Vyhodnotenie po prvých týždňoch', 'čo funguje, čo upraviť a či pridať rozpočet'],
+  ],
+  krokyH: ['Od konzultácie', 'po prvú objednávku zo zahraničia'],
+  kroky: [
+    { t: 'Konzultácia', d: 'Prejdeme sortiment, marže a to, ktorý trh dáva zmysel skúsiť prvý.', cas: 'zadarmo' },
+    { t: 'Audit trhu', d: 'Dostanete podklad s číslami a odporúčaním, či a ako začať.', cas: '1–2 týždne' },
+    { t: 'Príprava e-shopu', d: 'Preklad, mena, doprava, platby a produktový feed.', cas: '2–4 týždne' },
+    { t: 'Spustenie reklamy', d: 'Kampane v jazyku trhu, skúšobné objednávky, meranie.', cas: '1 týždeň' },
+    { t: 'Správa', d: 'Úpravy kampaní a rozpočtu podľa toho, čo ukážu čísla.', cas: 'priebežne' },
+  ],
+  porovnanie: {
+    h: ['Tri trhy,', 'na ktorých vieme pomôcť.'],
+    text: 'Každý trh má iné zvyky. Pri konzultácii vám povieme, ktorý je pre váš sortiment najbližší krok.',
+    dt: ['Hodí sa, keď', 'Počítajte s tým, že'],
+    riadky: [
+      { nazov: 'Česko', o: 'Zhruba dvojnásobný trh oproti Slovensku a jazyk, ktorému zákazníci rozumejú. Pre slovenský e-shop najčastejší prvý krok.', a: 'predávate na Slovensku a chcete väčší trh s malou jazykovou bariérou', b: 'platí sa v korunách a zákazníci nakupujú cez vlastné porovnávače a vyhľadávač' },
+      { nazov: 'Slovensko', o: 'Menší trh s eurom. Pre český e-shop prirodzené rozšírenie, pri ktorom sa veľká časť e-shopu dá prevziať.', a: 'predávate v Česku a chcete ďalší trh bez veľkého prerábania', b: 'texty treba preložiť do slovenčiny, čeština v e-shope zákazníkov odrádza' },
+      { nazov: 'Maďarsko', o: 'Trh, na ktorý sa slovenské a české e-shopy púšťajú menej, práve pre jazyk. Konkurencia z nášho regiónu je tam preto slabšia.', a: 'máte sortiment, ktorý sa dá poslať, a chcete trh, kde ešte nie je každý', b: 'bez dobrého prekladu a zákazníckej podpory v maďarčine to nejde' },
+    ],
+  },
+  ceny: [
+    ['Základný audit', 'Rýchly pohľad na váš e-shop a možnosti na novom trhu', 'zadarmo'],
+    ['Audit trhu', 'Dopyt, konkurencia, ceny, doprava, odhad nákladov a odporúčanie', '190 €'],
+    ['Štart na novom trhu', 'Produktový feed, kampane a meranie pre jednu krajinu', '790 €'],
+    ['Lokalizácia e-shopu', 'Preklad, mena, doprava a platby', 'od 490 €'],
+    ['Správa kampaní na novom trhu', 'Pri rozpočte na reklamu nad 3 000 € mesačne 12 % z rozpočtu', '390 € / mes.'],
+  ],
+  cenyPozn: 'Ceny sú bez DPH. Rozpočet na reklamu platíte priamo Googlu a Mete.',
+  dalejH: ['Keď nový trh beží,', 'toto dáva zmysel ďalej'],
+  dalej: [
+    { i: 'kosik', t: 'E-shop', d: 'Ak súčasná platforma viac jazykov a mien nezvláda, pomôžeme s prechodom.', href: '/sluzby/e-shopy' },
+    { i: 'kod', t: 'Úpravy a vývoj na mieru', d: 'Prepojenie so skladom a účtovníctvom pre viac krajín, vlastné funkcie.', href: '/sluzby/upravy-a-vyvoj' },
+    { i: 'hladat', t: 'Reklama na domácom trhu', d: 'To, čo sa osvedčí za hranicou, často pomôže aj doma.', href: '/sluzby/google-ads' },
+    { i: 'graf', t: 'Meranie a reporty', d: 'Jeden prehľad za všetky krajiny.', href: '/sluzby/meranie' },
+  ],
+  faq: [
+    ['Musíme mať v danej krajine firmu alebo sklad?', 'Nie. Väčšina e-shopov začína predajom zo svojho skladu. Daňové a právne povinnosti si potvrďte s účtovníkom, v audite vám napíšeme, na čo sa ho spýtať.'],
+    ['Kto bude odpovedať zákazníkom v cudzom jazyku?', 'Pripravíme vám šablóny najčastejších odpovedí. Ako riešiť podporu ďalej, dohodneme podľa počtu objednávok.'],
+    ['Čo ak audit ukáže, že sa to neoplatí?', 'Potom vám to napíšeme. Zaplatíte len audit a ušetríte náklady na štart, ktorý by sa nevrátil.'],
+    ['Dá sa začať len s jedným trhom?', 'Áno, a odporúčame to. Druhý trh sa pridáva ľahšie, keď prvý beží.'],
+  ],
+  zaver: 'Pozrieme sa na váš sortiment a povieme vám, ktorý trh by sme skúsili prvý a čo by to obnášalo. Nezáväzne.',
+};
+const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]];
+---
+<SluzbaNova d={d}>
+  <div slot="hero" class="v-mk hv-mk">
+    {trhy.map(([k, n, c, ok]) => (
+      <div class={`v-card ${ok ? '' : 'new'}`}><i>{k}</i><div><b>{n}</b><span>{ok ? 'Predávate' : 'Nový trh'}</span></div><em>{c}</em></div>
+    ))}
+  </div>
+  <figure slot="vis" class="shotf">
+    <div class="shotf-bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>
+    <img src="/img/ukazky/kovoinox-okno-kategoria.webp" alt="" width="1700" height="886" loading="lazy" />
+  </figure>
+</SluzbaNova>

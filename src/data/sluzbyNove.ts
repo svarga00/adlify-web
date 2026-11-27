@@ -24,11 +24,11 @@ export const PILIERE: Pilier[] = [
     veta: 'Web alebo e-shop, ktorý vyzerá dôveryhodne a privádza zákazníkov.',
     preKoho: 'Pre toho, kto web nemá, má starý, alebo chce začať predávať online.',
     sluzby: [
-      { slug: 'web-pre-remeselnika', ikona: 'kluc', nazov: 'Web pre remeselníka', veta: 'Jednoduchý web, ktorý nosí dopyty', href: '/sluzby#weby-a-e-shopy' },
+      { slug: 'web-pre-remeselnika', ikona: 'kluc', nazov: 'Web pre remeselníka', veta: 'Jednoduchý web, ktorý nosí dopyty', href: '/sluzby/web-pre-remeselnika' },
       { slug: 'firemny-web', ikona: 'budova', nazov: 'Firemný web', veta: 'Prezentácia firmy a služieb', href: '/sluzby/web' },
       { slug: 'e-shopy', ikona: 'kosik', nazov: 'E-shop', veta: 'Shoptet, Upgates, Shopify, WooCommerce', href: '/sluzby/e-shopy', nova: true },
       { slug: 'sprava-webu', ikona: 'obnova', nazov: 'Správa webu', veta: 'Aktualizácie, úpravy, dohľad', href: '/sluzby#weby-a-e-shopy' },
-      { slug: 'vyvoj-na-mieru', ikona: 'kod', nazov: 'Úpravy a vývoj na mieru', veta: 'Funkcie, ktoré platforma nemá', href: '/sluzby#weby-a-e-shopy' },
+      { slug: 'vyvoj-na-mieru', ikona: 'kod', nazov: 'Úpravy a vývoj na mieru', veta: 'Funkcie, ktoré platforma nemá', href: '/sluzby/upravy-a-vyvoj' },
     ],
   },
   {
@@ -36,7 +36,7 @@ export const PILIERE: Pilier[] = [
     veta: 'Predaj v Česku, na Slovensku a v Maďarsku bez toho, aby ste tam mali človeka.',
     preKoho: 'Pre e-shopy, ktorým sa doma darí a chcú ďalší trh.',
     sluzby: [
-      { slug: 'expanzia-e-shopu', ikona: 'svet', nazov: 'Expanzia e-shopu', veta: 'Kampane, feed a texty v jazyku trhu', href: '/sluzby#expanzia' },
+      { slug: 'expanzia-e-shopu', ikona: 'svet', nazov: 'Expanzia e-shopu', veta: 'Kampane, feed a texty v jazyku trhu', href: '/sluzby/expanzia-eshopu' },
       { slug: 'audit-trhu', ikona: 'audit', nazov: 'Audit trhu', veta: 'Čo vás na novom trhu čaká a koľko to stojí', href: '/sluzby#expanzia' },
       { slug: 'lokalizacia', ikona: 'jazyk', nazov: 'Lokalizácia e-shopu', veta: 'Preklad, doprava, platby, mena', href: '/sluzby#expanzia' },
     ],

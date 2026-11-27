@@ -1,0 +1,97 @@
+---
+/** Stránka služby Úpravy a vývoj na mieru (27. 11. 2026). Ceny a časy sú pracovný návrh, nepotvrdené. */
+import SluzbaNova from '../../components/SluzbaNova.astro';
+
+const d = {
+  pathname: '/sluzby/upravy-a-vyvoj', pilier: 'Weby a e-shopy', nazov: 'Úpravy a vývoj na mieru',
+  title: 'Úpravy e-shopu a vývoj na mieru — Adlify',
+  description: 'Funkcie, ktoré vaša platforma nemá: konfigurátory, veľkoobchodné cenníky, prepojenia so skladom a účtovníctvom, doplnky a aplikácie na mieru.',
+  h1: ['Keď platforma nestačí.', 'Doprogramujeme, čo vám chýba.'],
+  lead: 'Úpravy e-shopu a webu, vlastné funkcie a prepojenia medzi systémami. Od drobnej zmeny v košíku po konfigurátor produktu alebo aplikáciu na mieru.',
+  prinosyH: ['Štyri veci,', 'ktoré vám to prinesie.'],
+  prinosy: [
+    { i: 'kocka', t: 'Funkcia, ktorú konkurencia nemá', d: 'Konfigurátor, kalkulačka ceny alebo objednávka na mieru. Zákazník si vyberie sám a vy dostanete hotové zadanie.', w: 'vývoji presne pre váš sortiment' },
+    { i: 'prepojenie', t: 'Koniec ručného prepisovania', d: 'E-shop, sklad, účtovníctvo a dopravcovia si údaje pošlú samy. Menej chýb, menej hodín pri počítači.', w: 'prepojení systémov cez ich rozhrania' },
+    { i: 'obnova', t: 'Nemusíte meniť platformu', d: 'Väčšinou stačí doplniť to, čo chýba. Prechod inam odporučíme, len keď to inak nejde.', w: 'znalosti toho, čo ktorá platforma dovolí' },
+    { i: 'audit', t: 'Viete, čo dostanete a za koľko', d: 'Zadanie, rozsah a cenu máte napísané skôr, než začneme. Na ostrý e-shop ide zmena až po vašom súhlase.', w: 'písomnom zadaní a skúšobnej verzii' },
+  ],
+  preco: {
+    h: ['Prečo to riešiť', 'teraz'],
+    big: 'Čo dnes obchádzate tabuľkou a telefonátom, vás <mark>stojí čas</mark> pri každej objednávke.',
+    text: 'Jedna objednávka navyše sa dá vybaviť ručne. Pri desiatkach denne z toho býva celé pracovné miesto. Úprava sa platí raz, ručná práca každý deň.',
+    karta: { nazov: 'Zadanie úpravy', pod: 'Veľkoobchodné ceny po prihlásení', stav: 'Nasadené',
+      riadky: [
+        ['Zadanie spísané', 'Čo sa má zmeniť a ako to má fungovať'],
+        ['Rozsah a cena odsúhlasené', 'Pred začatím práce'],
+        ['Hotové na skúšobnej verzii', 'Ostrý e-shop zatiaľ bez zmeny'],
+        ['Skontrolované vami', 'Pripomienky zapracované'],
+        ['Nasadené na e-shop', 'S návodom, ako to používať'],
+      ],
+      spodok: ['Zásah do ostrého e-shopu', 'až po súhlase'] },
+  },
+  spravimeH: ['Od drobnej úpravy', 'po vlastnú aplikáciu.'],
+  spravime: [
+    ['Úpravy vzhľadu a košíka', 'šablóna, detail produktu, pokladňa, texty a e-maily'],
+    ['Vlastné funkcie', 'konfigurátor produktu, kalkulačka ceny, veľkoobchodné cenníky, vernostný program'],
+    ['Prepojenia systémov', 'sklad, účtovníctvo, dopravcovia, platby, CRM'],
+    ['Doplnky a aplikácie', 'pre vašu platformu alebo ako samostatný nástroj'],
+    ['Hromadné úpravy dát', 'import produktov, ceny, kategórie, presmerovania'],
+    ['Odovzdanie a údržba', 'návod, ako to používať, a dohľad po nasadení'],
+  ],
+  krokyH: ['Od zadania', 'po nasadenie'],
+  kroky: [
+    { t: 'Konzultácia', d: 'Ukážete nám, čo vám chýba alebo čo robíte ručne.', cas: 'zadarmo' },
+    { t: 'Zadanie a cena', d: 'Spíšeme, čo spravíme, ako to bude fungovať a koľko to stojí.', cas: 'pár dní' },
+    { t: 'Vývoj', d: 'Pracujeme na skúšobnej verzii, ostrý e-shop beží ďalej.', cas: 'podľa rozsahu' },
+    { t: 'Kontrola', d: 'Vyskúšate si to a pripomienky zapracujeme.', cas: 'pár dní' },
+    { t: 'Nasadenie', d: 'Spustíme, dohliadneme na prvé dni a odovzdáme návod.', cas: 'podľa dohody' },
+  ],
+  porovnanie: {
+    h: ['Čo sa dá na ktorej platforme.', 'A čo nie.'],
+    text: 'Každá platforma dovolí iné zásahy. Pri konzultácii vám povieme, čo je na tej vašej možné, skôr než čokoľvek naceníme.',
+    dt: ['Ide dobre', 'Počítajte s tým, že'],
+    riadky: [
+      { nazov: 'Upgates', o: 'Otvorené rozhranie pre produkty, objednávky, zákazníkov a sklad a možnosť vlastných úprav šablóny.', a: 'prepojenia so skladom a účtovníctvom, cenníky pre veľkoobchod, vlastné prvky v šablóne', b: 'do pokladne a jadra platformy sa nezasahuje' },
+      { nazov: 'Shoptet', o: 'Úpravy vzhľadu a vlastné skripty v šablóne, rozšírenia cez doplnky a rozhranie platformy.', a: 'úpravy šablóny, vlastné prvky na stránke, napojenie cez exporty a rozhranie', b: 'prístup k rozhraniu závisí od tarify a podmienok platformy; overíme ho ako prvé' },
+      { nazov: 'Shopify', o: 'Vlastné aplikácie, úpravy témy a automatizácie nad objednávkami a produktmi.', a: 'vlastné aplikácie, úpravy témy, prepojenia s nástrojmi tretích strán', b: 'pokladňa sa dá meniť len obmedzene a časť funkcií je viazaná na vyšší tarif' },
+      { nazov: 'WooCommerce', o: 'Otvorený kód na vašom hostingu. Upraviť sa dá takmer čokoľvek vrátane košíka a pokladne.', a: 'vlastné doplnky, zásahy do košíka a pokladne, akékoľvek prepojenie', b: 'každú úpravu treba udržiavať pri aktualizáciách; vieme to prevziať v rámci údržby' },
+    ],
+  },
+  ceny: [
+    ['Drobná úprava', 'Jedna jasne ohraničená zmena', '90 €'],
+    ['Balík úprav', '10 hodín práce, čerpáte podľa potreby', '400 €'],
+    ['Prepojenie systémov', 'E-shop so skladom, účtovníctvom alebo dopravcom', 'od 490 €'],
+    ['Doplnok na mieru', 'Nová funkcia pre vašu platformu', 'od 990 €'],
+    ['Aplikácia na mieru', 'Konfigurátor, kalkulačka, portál alebo interný nástroj', 'od 1 490 €'],
+    ['Údržba', 'Dohľad, aktualizácie a drobné opravy toho, čo sme postavili', 'od 79 € / mes.'],
+  ],
+  cenyPozn: 'Ceny sú bez DPH. Poplatky platforme a službám tretích strán platíte priamo poskytovateľom.',
+  dalejH: ['Keď úprava beží,', 'toto dáva zmysel ďalej'],
+  dalej: [
+    { i: 'kocka', t: 'Konfigurátor produktov', d: 'Zákazník si výrobok poskladá sám a hneď vidí cenu.', href: '/sluzby#automatizacie' },
+    { i: 'blesk', t: 'Automatizácie', d: 'Upomienky, hodnotenia, opustený košík a reporty bez ručnej práce.', href: '/sluzby#automatizacie' },
+    { i: 'svet', t: 'Expanzia na ďalší trh', d: 'Viac jazykov, mien a skladov potrebuje e-shop, ktorý je na to pripravený.', href: '/sluzby/expanzia-eshopu' },
+    { i: 'megafon', t: 'Reklama pre e-shop', d: 'Lepší e-shop sa oplatí ukázať viac ľuďom.', href: '/sluzby/google-ads' },
+  ],
+  faq: [
+    ['Neviem presne popísať, čo potrebujem. Vadí to?', 'Nie. Stačí ukázať, čo dnes robíte ručne alebo čo vám chýba. Zadanie spíšeme my a dáme vám ho odsúhlasiť.'],
+    ['Čo ak sa to na našej platforme nedá?', 'Povieme vám to pred začatím práce a navrhneme inú cestu: samostatný nástroj popri e-shope alebo prechod na inú platformu.'],
+    ['Prestane úprava fungovať po aktualizácii platformy?', 'Môže sa to stať. Preto ponúkame údržbu, v ktorej úpravy po aktualizáciách kontrolujeme a opravujeme.'],
+    ['Komu patrí to, čo vyviniete?', 'Po zaplatení vám. Dostanete aj návod a prístupy.'],
+  ],
+  zaver: 'Ukážte nám, čo vám na e-shope chýba alebo čo robíte ručne. Povieme, či sa to dá, ako a za koľko. Nezáväzne.',
+};
+---
+<SluzbaNova d={d}>
+  <div slot="hero" class="v-card v-cfg hv-cfg">
+    <small>Ukážka konfigurátora</small><b>Zábradlie na mieru</b>
+    <div class="v-row"><span>Dĺžka</span><div class="v-bar"><u style="width: 62%"></u></div><em>3,4 m</em></div>
+    <div class="v-row"><span>Výplň</span><div class="v-opts"><i class="on">Sklo</i><i>Lanká</i><i>Tyče</i></div></div>
+    <div class="v-row"><span>Kotvenie</span><div class="v-opts"><i>Zhora</i><i class="on">Z boku</i></div></div>
+    <div class="v-sum"><span>Cena s montážou</span><b>1 284 €</b></div>
+  </div>
+  <figure slot="vis" class="shotf">
+    <div class="shotf-bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>
+    <img src="/img/ukazky/kovoinox-okno-produkt.webp" alt="" width="1700" height="886" loading="lazy" />
+  </figure>
+</SluzbaNova>

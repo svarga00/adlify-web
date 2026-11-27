@@ -1,0 +1,164 @@
+---
+/**
+ * Spoločná kostra stránky služby v novom vzhľade (27. 11. 2026). Zatiaľ len slovensky.
+ * Poradie: úvod → čo vám to prinesie → prečo teraz → čo spravíme → ako to prebieha
+ *          → (voliteľne) porovnanie → cena → čo sa dá pridať → otázky → ďalší krok.
+ * Obrázok do úvodu ide cez slot "hero", ukážka pod „čo spravíme“ cez slot "vis".
+ * Ceny sú pracovný návrh z dokumentu „Adlify — cenník služieb“, nepotvrdené.
+ */
+import Layout from '../layouts/Layout.astro';
+import '../styles/next.css';
+import { ikona } from '../data/ikony';
+
+const { d } = Astro.props;
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+---
+<Layout title={d.title} description={d.description} lang="sk" pathname={d.pathname}>
+  <div class="nx">
+
+    <section class="hero hero-glow">
+      <div class="w hg">
+        <div>
+          <div class="crumb">Služby / {d.pilier} / <b>{d.nazov}</b></div>
+          <h1 class="h1-s"><Fragment set:html={d.h1[0]} /> <span set:html={d.h1[1]} /></h1>
+          <p>{d.lead}</p>
+          <div class="acts">
+            <button type="button" class="btn2 a" data-open-contact data-plan-name={d.nazov}>Chcem konzultáciu zadarmo <Fragment set:html={arrow} /></button>
+            <a class="lnk" href="#cena">Koľko to stojí <Fragment set:html={arrow} /></a>
+          </div>
+        </div>
+        <div class="hero-vis" aria-hidden="true"><slot name="hero" /></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <h2><Fragment set:html={d.prinosyH[0]} /> <span class="gr" set:html={d.prinosyH[1]} /></h2>
+        <div class="rows">
+          {d.prinosy.map((b) => (
+            <div class="row">
+              <i class="ri" set:html={ikona(b.i)} />
+              <h3>{b.t}</h3>
+              <div><p>{b.d}</p><span class="on">{b.w}</span></div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="w g">
+        <div>
+          <h2><Fragment set:html={d.preco.h[0]} /> <span class="gr" set:html={d.preco.h[1]} /></h2>
+          <p class="big" set:html={d.preco.big} />
+          <p style="margin-top: 22px;">{d.preco.text}</p>
+        </div>
+        <div class="ord" aria-label={`Ukážka: ${d.preco.karta.nazov}`}>
+          <div class="ord-head">
+            <div><span class="ord-tag">Ukážka</span><b>{d.preco.karta.nazov}</b><small>{d.preco.karta.pod}</small></div>
+            <span class="ord-ok">{d.preco.karta.stav}</span>
+          </div>
+          <ol>
+            {d.preco.karta.riadky.map(([t, p, c]) => (
+              <li><Fragment set:html={check} /><div><b>{t}</b><span>{p}</span></div>{c && <time>{c}</time>}</li>
+            ))}
+          </ol>
+          <div class="ord-foot"><span>{d.preco.karta.spodok[0]}</span><b>{d.preco.karta.spodok[1]}</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2><Fragment set:html={d.spravimeH[0]} /> <span class="gr" set:html={d.spravimeH[1]} /></h2>
+          <p style="margin-top: 20px;">Rozsah píšeme vopred do ponuky. Čo v nej nie je, neúčtujeme bez vášho súhlasu.</p>
+          <div class="vis" aria-hidden="true"><slot name="vis" /></div>
+        </div>
+        <ul class="chk">
+          {d.spravime.map(([t, p]) => <li><Fragment set:html={check} /><div><b>{t}</b><span>{p}</span></div></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="time pil">
+      <div class="w">
+        <h2><Fragment set:html={d.krokyH[0]} /> <span class="gr" set:html={d.krokyH[1]} /></h2>
+        <div class="tl">
+          {d.kroky.map((s) => (<div><small>{s.cas}</small><h3>{s.t}</h3><p>{s.d}</p></div>))}
+        </div>
+      </div>
+    </section>
+
+    {d.porovnanie && (
+      <section class="pil">
+        <div class="w">
+          <h2><Fragment set:html={d.porovnanie.h[0]} /> <span class="gr" set:html={d.porovnanie.h[1]} /></h2>
+          <p style="margin-top: 20px;">{d.porovnanie.text}</p>
+          <div class="plat">
+            {d.porovnanie.riadky.map((x) => (
+              <div>
+                <div class="pn"><strong>{x.nazov}</strong></div>
+                <div>
+                  <p>{x.o}</p>
+                  <dl><dt>{d.porovnanie.dt[0]}</dt><dd>{x.a}</dd><dt>{d.porovnanie.dt[1]}</dt><dd>{x.b}</dd></dl>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+
+    <section id="cena" class="price" style="scroll-margin-top: 70px;">
+      <div class="w">
+        <h2>Koľko to stojí. <span class="gr">Bez prekvapení.</span></h2>
+        <p style="margin-top: 20px;">Presnú cenu dostanete v ponuke ešte pred začatím práce. Čo v nej nie je, neúčtujeme bez vášho súhlasu.</p>
+        <div class="pt">
+          {d.ceny.map(([t, p, c]) => (<div><strong>{t}</strong><em>{c}</em><span>{p}</span></div>))}
+        </div>
+        <p class="fine">{d.cenyPozn}</p>
+        <div class="acts"><button type="button" class="btn2 a" data-open-contact data-plan-name={d.nazov}>Chcem presnú cenu <Fragment set:html={arrow} /></button></div>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2><Fragment set:html={d.dalejH[0]} /> <span class="gr" set:html={d.dalejH[1]} /></h2>
+          <p style="margin-top: 20px;">Nič z toho nie je povinné. Pridáva sa to vtedy, keď na to čísla ukážu.</p>
+        </div>
+        <div class="svc">
+          {d.dalej.map((a) => (
+            <a href={a.href}><i set:html={ikona(a.i)} /><div><b>{a.t}</b><span>{a.d}</span></div><Fragment set:html={arrow} /></a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2>Na čo sa pýtate <span class="gr">najčastejšie</span></h2>
+          <p style="margin-top: 20px;">Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact data-plan-name={d.nazov}>Napíšte nám <Fragment set:html={arrow} /></button></p>
+        </div>
+        <div class="faq">
+          {d.faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
+        </div>
+      </div>
+    </section>
+
+    <section class="end">
+      <div class="w">
+        <h2>Začnime <span class="gr">konzultáciou.</span></h2>
+        <p>{d.zaver}</p>
+        <div class="acts">
+          <button type="button" class="btn2 c" data-open-contact data-plan-name={d.nazov}>Dohodnúť konzultáciu <Fragment set:html={arrow} /></button>
+          <a class="btn2 b" href="/cennik">Celý cenník</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</Layout>
