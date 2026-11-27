@@ -76,9 +76,9 @@ const faq = [
   ['Budeme si vedieť e-shop spravovať sami?', 'Áno. Bežné veci zvládnete po zaškolení sami, zvyšok vieme prevziať v rámci správy.'],
 ];
 const refs = [
-  { img: '/img/ukazky/kovoinox-uvod.jpg', t: 'Úvodná stránka', d: 'Bannery vedú rovno na konkrétne zostavy. Pod nimi päť dôvodov, prečo nakúpiť práve tu: sklad, zákazková výroba, množstevné zľavy.' },
-  { img: '/img/ukazky/kovoinox-kategoria.jpg', t: 'Kategória', d: 'Vyše 6 000 položiek rozdelených tak, aby sa zákazník dostal k správnemu dielu na pár kliknutí.' },
-  { img: '/img/ukazky/kovoinox-produkt.jpg', t: 'Detail produktu', d: 'Dostupnosť, cena bez DPH aj s DPH a vernostné body sú hneď pri tlačidle Kúpiť.' },
+  { img: '/img/ukazky/monitor-kovoinox-uvod.webp', t: 'Úvodná stránka', d: 'Bannery vedú rovno na konkrétne zostavy. Pod nimi päť dôvodov, prečo nakúpiť práve tu: sklad, zákazková výroba, množstevné zľavy.' },
+  { img: '/img/ukazky/monitor-kovoinox-kategoria.webp', t: 'Kategória', d: 'Vyše 6 000 položiek rozdelených tak, aby sa zákazník dostal k správnemu dielu na pár kliknutí.' },
+  { img: '/img/ukazky/monitor-kovoinox-produkt.webp', t: 'Detail produktu', d: 'Dostupnosť, cena bez DPH aj s DPH a vernostné body sú hneď pri tlačidle Kúpiť.' },
 ];
 const flow = [
   { time: '09:14', t: 'Objednávka prijatá', d: 'Zákazník zaplatil kartou, dostal potvrdenie e-mailom' },
@@ -110,15 +110,8 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
           </div>
         </div>
         <figure class="mon" data-mon>
-          <div class="mon-3d">
-          <div class="mon-body">
-            <div class="mon-scr">
-              {refs.map((r, i) => <img src={r.img} alt={`kovoinox.cz, ${r.t.toLowerCase()}`} class={i === 0 ? 'on' : ''} width="1518" height="639" loading={i === 0 ? 'eager' : 'lazy'} />)}
-              <span class="mon-glare"></span>
-            </div>
-            <span class="mon-led"></span>
-          </div>
-          <div class="mon-neck"></div><div class="mon-foot"></div><div class="mon-shadow"></div>
+          <div class="mon-scr">
+            {refs.map((r, i) => <img src={r.img} alt={`kovoinox.cz, ${r.t.toLowerCase()}`} class={i === 0 ? 'on' : ''} width="1560" height="1550" loading={i === 0 ? 'eager' : 'lazy'} />)}
           </div>
           <figcaption>
             <div class="mon-meta"><b>kovoinox.cz</b><span>Referencia · platforma Upgates</span></div>
