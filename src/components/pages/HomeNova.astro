@@ -37,6 +37,14 @@ const ukazky = [
   { img: '/img/ukazky/punds-okno-uvod.webp', bar: 'punds.eu', tab: 'Firemný web', t: 'punds.eu', d: 'Web v slovenčine a nemčine pre firmu, ktorá spája remeselníkov so stavbami v Nemecku.' },
   { img: '/img/ukazky/portal-prehlad.webp', bar: 'Klientsky portál Adlify', tab: 'Klientsky portál', t: 'Klientsky portál', d: 'Výsledky kampaní, schvaľovanie reklám, požiadavky a faktúry na jednom mieste.' },
 ];
+const portfolio = [
+  { nazov: 'KOVOINOX', bar: 'kovoinox.cz', url: 'https://www.kovoinox.cz', typ: 'E-shop', img: '/img/ukazky/kovoinox-okno-uvod.webp',
+    d: 'E-shop na platforme Upgates s tisíckami položiek pre zámočníkov a výrobcov zábradlí.', co: ['E-shop', 'Platforma Upgates', 'Česko'] },
+  { nazov: 'Partner und Service', bar: 'punds.eu', url: 'https://punds.eu', typ: 'Firemný web', img: '/img/ukazky/punds-okno-uvod.webp',
+    d: 'Web pre firmu, ktorá spája remeselníkov so stavbami v Nemecku.', co: ['Firemný web', 'Slovensky a nemecky', 'Dopytový formulár'] },
+  { nazov: 'Klientsky portál Adlify', bar: 'Klientsky portál', url: '', typ: 'Aplikácia na mieru', img: '/img/ukazky/portal-prehlad.webp',
+    d: 'Vlastná aplikácia, v ktorej klienti vidia výsledky, schvaľujú reklamy a majú faktúry.', co: ['Aplikácia na mieru', 'Reporty', 'Schvaľovanie'] },
+];
 const P = Object.fromEntries(PILIERE.map((p) => [p.slug, p]));
 const vyber = (slug, slugs) => P[slug].sluzby.filter((x) => slugs.includes(x.slug));
 const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]];
@@ -108,7 +116,7 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
     <section class="hm-areas">
       <div class="w">
         <div class="hm-head">
-          <h2>Štyri oblasti. <span class="gr">Jeden dodávateľ.</span></h2>
+          <h2>Všetko, čo ponúkame. <span class="gr">Od jedného dodávateľa.</span></h2>
           <a class="lnk" href="/sluzby">Všetky služby <Fragment set:html={arrow} /></a>
         </div>
         <div class="hm-grid">
@@ -116,7 +124,7 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
             <div class="hm-tile-t">
               <h3><a href="/sluzby#reklama">Reklama</a></h3>
               <p>{P.reklama.veta}</p>
-              <ul>{vyber('reklama', ['google-ads', 'meta-ads', 'meranie']).map((x) => <li><a href={x.href}>{x.nazov}</a></li>)}</ul>
+              <ul class="all">{P['reklama'].sluzby.map((x) => <li><a href={x.href}><i set:html={ikona(x.ikona)} />{x.nazov}</a></li>)}</ul>
             </div>
             <div class="hm-tile-v" aria-hidden="true">
               <div class="v-card v-ad"><small>Sponzorované · ukážka</small><b>Kúrenár Nitra · Príchod do 24 hodín</b><span>Montáž a servis kotlov. Cenová ponuka zadarmo, zavolajte ešte dnes.</span><em>Zavolať</em></div>
@@ -127,7 +135,7 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
             <div class="hm-tile-t">
               <h3><a href="/sluzby#weby-a-e-shopy">Weby a e&#8209;shopy</a></h3>
               <p>{P['weby-a-e-shopy'].veta}</p>
-              <ul>{vyber('weby-a-e-shopy', ['web-pre-remeselnika', 'e-shopy', 'vyvoj-na-mieru']).map((x) => <li><a href={x.href}>{x.nazov}</a></li>)}</ul>
+              <ul class="all">{P['weby-a-e-shopy'].sluzby.map((x) => <li><a href={x.href}><i set:html={ikona(x.ikona)} />{x.nazov}</a></li>)}</ul>
             </div>
             <div class="hm-tile-v shot" aria-hidden="true">
               <figure class="shotf">
@@ -140,7 +148,7 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
             <div class="hm-tile-t">
               <h3><a href="/sluzby#expanzia">Expanzia na nový trh</a></h3>
               <p>{P.expanzia.veta}</p>
-              <ul>{P.expanzia.sluzby.map((x) => <li><a href={x.href}>{x.nazov}</a></li>)}</ul>
+              <ul class="all">{P.expanzia.sluzby.map((x) => <li><a href={x.href}><i set:html={ikona(x.ikona)} />{x.nazov}</a></li>)}</ul>
             </div>
             <div class="hm-tile-v" aria-hidden="true">
               <div class="v-mk">
@@ -154,7 +162,7 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
             <div class="hm-tile-t">
               <h3><a href="/sluzby#automatizacie">Automatizácie a aplikácie</a></h3>
               <p>{P.automatizacie.veta}</p>
-              <ul>{vyber('automatizacie', ['konfigurator-produktov', 'dopytovy-formular', 'prepojenie-systemov']).map((x) => <li><a href={x.href}>{x.nazov}</a></li>)}</ul>
+              <ul class="all">{P['automatizacie'].sluzby.map((x) => <li><a href={x.href}><i set:html={ikona(x.ikona)} />{x.nazov}</a></li>)}</ul>
             </div>
             <div class="hm-tile-v" aria-hidden="true">
               <div class="v-card v-cfg">
@@ -182,22 +190,30 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
       </div>
     </section>
 
-    <section class="hm-work">
-      <div class="w" data-work>
+    <section class="hm-work" id="portfolio" style="scroll-margin-top: 70px;">
+      <div class="w">
         <div class="hm-head">
-          <h2>Ukážky <span class="gr">našej práce</span></h2>
-          <div class="hm-tabs" role="tablist" aria-label="Ukážky práce">
-            {ukazky.map((u, i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} class={i === 0 ? 'on' : ''} data-i={i}>{u.tab}</button>)}
-          </div>
+          <h2>Portfólio. <span class="gr">Práca, ktorá beží naostro.</span></h2>
+          <p style="max-width: 38ch;">Ukazujeme len to, čo si viete sami otvoriť a preklikať.</p>
         </div>
-        <figure class="hm-win">
-          <div class="shotf-bar"><i></i><i></i><i></i><span data-bar>{ukazky[0].bar}</span></div>
-          <div class="hm-win-s">
-            {ukazky.map((u, i) => <img src={u.img} alt={`${u.t}, ukážka`} class={i === 0 ? 'on' : ''} data-bar={u.bar} loading="lazy" />)}
-          </div>
-        </figure>
-        <div class="hm-cap">
-          {ukazky.map((u, i) => <p class={i === 0 ? 'on' : ''}><strong>{u.t}.</strong> {u.d}</p>)}
+        <div class="hm-port">
+          {portfolio.map((x, i) => (
+            <article class={`hm-case ${i === 0 ? 'big' : ''}`}>
+              <figure class="hm-case-v">
+                <div class="shotf-bar"><i></i><i></i><i></i><span>{x.bar}</span></div>
+                <img src={x.img} alt={`${x.nazov}, ukážka`} loading="lazy" />
+              </figure>
+              <div class="hm-case-t">
+                <div>
+                  <span class="typ">{x.typ}</span>
+                  <h3>{x.nazov}</h3>
+                  <p>{x.d}</p>
+                </div>
+                <ul>{x.co.map((c) => <li>{c}</li>)}</ul>
+                {x.url && <a class="lnk" href={x.url} target="_blank" rel="noopener">Otvoriť {x.bar} <Fragment set:html={arrow} /></a>}
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>
@@ -242,22 +258,6 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
         dots.forEach(function (d) { d.addEventListener('click', function () { show(+d.dataset.i); play(); }); });
         m.addEventListener('mouseenter', stop); m.addEventListener('mouseleave', play);
         play();
-      });
-    })();
-  </script>
-  <script is:inline>
-    (function () {
-      document.querySelectorAll('[data-work]').forEach(function (w) {
-        var tabs = w.querySelectorAll('.hm-tabs button'), imgs = w.querySelectorAll('.hm-win-s img'), caps = w.querySelectorAll('.hm-cap p'), bar = w.querySelector('[data-bar]');
-        tabs.forEach(function (t) {
-          t.addEventListener('click', function () {
-            var n = +t.dataset.i;
-            tabs.forEach(function (x, i) { x.classList.toggle('on', i === n); x.setAttribute('aria-selected', i === n ? 'true' : 'false'); });
-            imgs.forEach(function (x, i) { x.classList.toggle('on', i === n); });
-            caps.forEach(function (x, i) { x.classList.toggle('on', i === n); });
-            if (bar) bar.textContent = imgs[n].dataset.bar;
-          });
-        });
       });
     })();
   </script>
