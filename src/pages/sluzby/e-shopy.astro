@@ -110,6 +110,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
           </div>
         </div>
         <figure class="mon" data-mon>
+          <div class="mon-3d">
           <div class="mon-body">
             <div class="mon-scr">
               {refs.map((r, i) => <img src={r.img} alt={`kovoinox.cz, ${r.t.toLowerCase()}`} class={i === 0 ? 'on' : ''} width="1518" height="639" loading={i === 0 ? 'eager' : 'lazy'} />)}
@@ -118,6 +119,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
             <span class="mon-led"></span>
           </div>
           <div class="mon-neck"></div><div class="mon-foot"></div><div class="mon-shadow"></div>
+          </div>
           <figcaption>
             <div class="mon-meta"><b>kovoinox.cz</b><span>Referencia · platforma Upgates</span></div>
             <div class="mon-txt">
