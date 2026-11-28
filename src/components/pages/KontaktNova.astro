@@ -6,7 +6,8 @@ import '../../styles/home.css';
 import { fetchSettings } from '../../lib/content';
 const settings = await fetchSettings('sk');
 const email = settings.contact_email || 'info@adlify.eu';
-const phone = settings.contact_phone || '+421944184045';
+// Číslo potvrdil Štefan 28. 11. 2026; berie sa priamo, nie z nastavení v databáze (tam môže byť staré).
+const phone = '+421903633670';
 const phoneShow = phone.replace(/^\+421(\d{3})(\d{3})(\d{3})$/, '+421 $1 $2 $3');
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 ---
