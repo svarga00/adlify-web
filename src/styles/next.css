@@ -513,3 +513,10 @@
   .nx .door-img .door-v { padding: 20px 0 0 20px; max-height: 240px; overflow: hidden; }
   .nx .sl-hero h1 { font-size: clamp(34px, 9.6vw, 56px); }
 }
+@media (max-width: 900px) {
+  .nx .hero .hg, .nx .hg { grid-template-columns: minmax(0, 1fr) !important; gap: 36px; }
+  .nx .hero-vis { justify-items: start; }
+  .nx .hero .hv-mk .v-card { transform: none !important; }
+  .nx .hero .h1-s, .nx .hero h1 { font-size: clamp(34px, 9.6vw, 56px); }
+  .nx .hero .mon { max-width: 100%; }
+}
