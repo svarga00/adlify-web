@@ -1,0 +1,7 @@
+---
+// Stránka služby v novom vzhľade; obsah je v src/data/sluzbyStranky.ts
+import SluzbaNova from '../../components/SluzbaNova.astro';
+import { STRANKY } from '../../data/sluzbyStranky';
+const d = { ...STRANKY['tiktok-a-linkedin'], pathname: '/sluzby/tiktok-a-linkedin' };
+---
+<SluzbaNova d={d} />

@@ -9,6 +9,7 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/next.css';
 import { ikona } from '../data/ikony';
+import Vizual from './Vizual.astro';
 
 const { d } = Astro.props;
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
@@ -28,7 +29,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
             <a class="lnk" href="#cena">Koľko to stojí <Fragment set:html={arrow} /></a>
           </div>
         </div>
-        <div class="hero-vis" aria-hidden="true"><slot name="hero" /></div>
+        <div class="hero-vis" aria-hidden="true"><slot name="hero">{d.hero && <Vizual typ={d.hero} miesto="hero" riadky={d.heroRiadky} />}</slot></div>
       </div>
     </section>
 
@@ -74,7 +75,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
         <div class="st">
           <h2><Fragment set:html={d.spravimeH[0]} /> <span class="gr" set:html={d.spravimeH[1]} /></h2>
           <p style="margin-top: 20px;">Rozsah píšeme vopred do ponuky. Čo v nej nie je, neúčtujeme bez vášho súhlasu.</p>
-          <div class="vis" aria-hidden="true"><slot name="vis" /></div>
+          <div class="vis" aria-hidden="true"><slot name="vis">{d.vis && <Vizual typ={d.vis} miesto="vis" riadky={d.visRiadky} />}</slot></div>
         </div>
         <ul class="chk">
           {d.spravime.map(([t, p]) => <li><Fragment set:html={check} /><div><b>{t}</b><span>{p}</span></div></li>)}

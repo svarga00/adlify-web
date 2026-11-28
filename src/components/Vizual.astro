@@ -1,0 +1,53 @@
+---
+/** Ukážky do stránok služieb. `typ` určuje obsah, `miesto` ('hero' | 'vis') veľkosť a podklad. Všetko vymyslené je označené „Ukážka“. */
+import { ikona } from '../data/ikony';
+const { typ, miesto = 'hero', riadky = [] } = Astro.props;
+const okna = {
+  'okno-punds': ['punds.eu', '/img/ukazky/punds-okno-uvod.webp', 1334, 695],
+  'okno-kovoinox': ['kovoinox.cz', '/img/ukazky/kovoinox-okno-uvod.webp', 1700, 886],
+  'okno-kategoria': ['kovoinox.cz', '/img/ukazky/kovoinox-okno-kategoria.webp', 1700, 886],
+  'okno-produkt': ['kovoinox.cz', '/img/ukazky/kovoinox-okno-produkt.webp', 1700, 886],
+  'portal': ['Klientsky portál Adlify', '/img/ukazky/portal-prehlad.webp', 1518, 695],
+};
+const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]];
+const h = miesto === 'hero';
+---
+{okna[typ] && (
+  <figure class={h ? 'shotf hv-win' : 'shotf'}>
+    <div class="shotf-bar"><i></i><i></i><i></i><span>{okna[typ][0]}</span></div>
+    <img src={okna[typ][1]} alt="" width={okna[typ][2]} height={okna[typ][3]} loading={h ? 'eager' : 'lazy'} />
+  </figure>
+)}
+{typ === 'monitor-punds' && <img class="hv-mon" src="/img/ukazky/punds-monitor-b-uvod.webp" alt="" width="1800" height="1299" />}
+{typ === 'reklama' && (
+  <div class={h ? 'hv-ad' : 'vv-ad'}>
+    <div class="v-card v-ad"><small>Sponzorované · ukážka</small><b>Kúrenár Nitra · Príchod do 24 hodín</b><span>Montáž a servis kotlov. Cenová ponuka zadarmo, zavolajte ešte dnes.</span><em>Zavolať</em></div>
+    <div class="v-card v-note"><i set:html={ikona('sprava')} /><div><b>Nový dopyt z webu</b><span>Výmena kotla, rodinný dom · pred 2 min</span></div></div>
+  </div>
+)}
+{typ === 'prispevok' && (
+  <div class={`v-card v-post ${h ? 'hv-post' : ''}`}>
+    <div class="v-post-h"><u></u><div><b>Kúrenár Nitra</b><small>Sponzorované · ukážka</small></div></div>
+    <p>Kotol pred zimou? Prídeme do 24 hodín a cenovú ponuku máte zadarmo.</p>
+    <img src="/img/foto/remeselnik-dodavka.webp" alt="" width="1152" height="864" loading={h ? 'eager' : 'lazy'} />
+    <div class="v-post-f"><span>kurenar-nitra.sk</span><em>Zistiť viac</em></div>
+  </div>
+)}
+{typ === 'trhy' && (
+  <div class={`v-mk ${h ? 'hv-mk' : ''}`}>
+    {trhy.map(([k, n, c, ok]) => (<div class={`v-card ${ok ? '' : 'new'}`}><i>{k}</i><div><b>{n}</b><span>{ok ? 'Predávate' : 'Nový trh'}</span></div><em>{c}</em></div>))}
+  </div>
+)}
+{typ === 'tok' && (
+  <div class={`v-mk ${h ? 'hv-mk hv-tok' : ''}`}>
+    {riadky.map(([n, p, c], i) => (<div class="v-card"><i>{i + 1}</i><div><b>{n}</b><span>{p}</span></div><em>{c}</em></div>))}
+  </div>
+)}
+{typ === 'konfig' && (
+  <div class={`v-card v-cfg ${h ? 'hv-cfg' : ''}`}>
+    <small>Ukážka konfigurátora</small><b>Zábradlie na mieru</b>
+    <div class="v-row"><span>Dĺžka</span><div class="v-bar"><u style="width: 62%"></u></div><em>3,4 m</em></div>
+    <div class="v-row"><span>Výplň</span><div class="v-opts"><i class="on">Sklo</i><i>Lanká</i><i>Tyče</i></div></div>
+    <div class="v-sum"><span>Cena s montážou</span><b>1 284 €</b></div>
+  </div>
+)}

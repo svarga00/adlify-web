@@ -1283,3 +1283,20 @@ textarea.field { resize: vertical; font-family: inherit; }
 .to-top:hover { background: linear-gradient(100deg, #F16434, #E85D9C); }
 .to-top:focus-visible { outline: 2px solid #F16434; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }
+
+/* Kontaktný panel zboku v novom vzhľade (28. 11. 2026). Panel skladá adlify-app.js s vlastnými štýlmi v riadku, preto !important. */
+.cdrw { background: #fff !important; color: #0B0B0C !important; width: min(540px, 100vw) !important; box-shadow: -30px 0 80px -30px rgba(11,11,12,.35) !important; }
+.cdrw > div:first-child { padding: 28px 32px 24px !important; border-bottom: 1px solid rgba(11,11,12,.1) !important; align-items: flex-start !important; }
+.cdrw > div:first-child > div > div:first-child { display: none !important; }
+.cdrw [data-drawer-heading] { font-size: 28px !important; line-height: 1.08 !important; letter-spacing: -0.035em !important; font-weight: 600 !important; margin-top: 0 !important; max-width: 14ch; }
+.cdrw [data-drawer-chip] { background: #F7F6F3 !important; color: #0B0B0C !important; font-size: 13.5px !important; font-weight: 500 !important; padding: 7px 13px !important; margin-top: 14px !important; }
+.cdrw [data-drawer-close] { border: 1px solid rgba(11,11,12,.14) !important; color: #0B0B0C !important; width: 44px !important; height: 44px !important; flex: none; transition: background .2s ease; }
+.cdrw [data-drawer-close]:hover { background: #F7F6F3 !important; }
+.cdrw > div:nth-child(2) { padding: 28px 32px 40px !important; }
+.cdrw > div:nth-child(2) > p { font-size: 17px !important; line-height: 1.5 !important; opacity: 1 !important; color: #5E5B56 !important; margin-bottom: 28px !important; }
+.cdrw label { font-family: inherit !important; font-size: 14.5px !important; font-weight: 600 !important; opacity: 1 !important; color: #0B0B0C !important; letter-spacing: 0 !important; text-transform: none !important; }
+.cdrw input:not([type="hidden"]), .cdrw textarea { background: #F7F6F3 !important; border: 1px solid transparent !important; border-radius: 12px !important; color: #0B0B0C !important; padding: 14px 16px !important; font-size: 16.5px !important; transition: border-color .15s ease, background .15s ease; }
+.cdrw input:not([type="hidden"]):focus, .cdrw textarea:focus { outline: none !important; background: #fff !important; border-color: #F16434 !important; box-shadow: 0 0 0 3px rgba(241,100,52,.16) !important; }
+.cdrw form > div { margin-bottom: 18px !important; }
+.cdrw button[type="submit"] { border-radius: 999px !important; padding: 17px !important; font-size: 17px !important; font-weight: 600 !important; margin-top: 6px; }
+.cdrw form ~ *, .cdrw form > div:last-child, .cdrw form > p { color: #5E5B56 !important; opacity: 1 !important; font-size: 14.5px !important; }

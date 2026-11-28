@@ -14,8 +14,8 @@ export const PILIERE: Pilier[] = [
     sluzby: [
       { slug: 'google-ads', ikona: 'hladat', nazov: 'Google Ads', veta: 'Vyhľadávanie, Nákupy a YouTube', href: '/sluzby/google-ads' },
       { slug: 'meta-ads', ikona: 'sprava', nazov: 'Meta Ads', veta: 'Facebook a Instagram', href: '/sluzby/meta-ads' },
-      { slug: 'reklama-v-okoli', ikona: 'miesto', nazov: 'Reklama v okolí', veta: 'Pre remeselníkov a lokálne firmy', href: '/sluzby#reklama' },
-      { slug: 'tiktok-linkedin', ikona: 'video', nazov: 'TikTok a LinkedIn', veta: 'Keď je vaša cieľovka práve tam', href: '/sluzby#reklama' },
+      { slug: 'reklama-v-okoli', ikona: 'miesto', nazov: 'Reklama v okolí', veta: 'Pre remeselníkov a lokálne firmy', href: '/sluzby/reklama-v-okoli' },
+      { slug: 'tiktok-linkedin', ikona: 'video', nazov: 'TikTok a LinkedIn', veta: 'Keď je vaša cieľovka práve tam', href: '/sluzby/tiktok-a-linkedin' },
       { slug: 'meranie', ikona: 'graf', nazov: 'Meranie a reporty', veta: 'Aby ste videli, čo sa vám vracia', href: '/sluzby/meranie' },
     ],
   },
@@ -25,9 +25,9 @@ export const PILIERE: Pilier[] = [
     preKoho: 'Pre toho, kto web nemá, má starý, alebo chce začať predávať online.',
     sluzby: [
       { slug: 'web-pre-remeselnika', ikona: 'kluc', nazov: 'Web pre remeselníka', veta: 'Jednoduchý web, ktorý nosí dopyty', href: '/sluzby/web-pre-remeselnika' },
-      { slug: 'firemny-web', ikona: 'budova', nazov: 'Firemný web', veta: 'Prezentácia firmy a služieb', href: '/sluzby/web' },
+      { slug: 'firemny-web', ikona: 'budova', nazov: 'Firemný web', veta: 'Prezentácia firmy a služieb', href: '/sluzby/firemny-web' },
       { slug: 'e-shopy', ikona: 'kosik', nazov: 'E-shop', veta: 'Shoptet, Upgates, Shopify, WooCommerce', href: '/sluzby/e-shopy', nova: true },
-      { slug: 'sprava-webu', ikona: 'obnova', nazov: 'Správa webu', veta: 'Aktualizácie, úpravy, dohľad', href: '/sluzby#weby-a-e-shopy' },
+      { slug: 'sprava-webu', ikona: 'obnova', nazov: 'Správa webu', veta: 'Aktualizácie, úpravy, dohľad', href: '/sluzby/sprava-webu' },
       { slug: 'vyvoj-na-mieru', ikona: 'kod', nazov: 'Úpravy a vývoj na mieru', veta: 'Funkcie, ktoré platforma nemá', href: '/sluzby/upravy-a-vyvoj' },
     ],
   },
@@ -37,8 +37,8 @@ export const PILIERE: Pilier[] = [
     preKoho: 'Pre e-shopy, ktorým sa doma darí a chcú ďalší trh.',
     sluzby: [
       { slug: 'expanzia-e-shopu', ikona: 'svet', nazov: 'Expanzia e-shopu', veta: 'Kampane, feed a texty v jazyku trhu', href: '/sluzby/expanzia-eshopu' },
-      { slug: 'audit-trhu', ikona: 'audit', nazov: 'Audit trhu', veta: 'Čo vás na novom trhu čaká a koľko to stojí', href: '/sluzby#expanzia' },
-      { slug: 'lokalizacia', ikona: 'jazyk', nazov: 'Lokalizácia e-shopu', veta: 'Preklad, doprava, platby, mena', href: '/sluzby#expanzia' },
+      { slug: 'audit-trhu', ikona: 'audit', nazov: 'Audit trhu', veta: 'Čo vás na novom trhu čaká a koľko to stojí', href: '/sluzby/audit-trhu' },
+      { slug: 'lokalizacia', ikona: 'jazyk', nazov: 'Lokalizácia e-shopu', veta: 'Preklad, doprava, platby, mena', href: '/sluzby/lokalizacia-eshopu' },
     ],
   },
   {
@@ -46,11 +46,11 @@ export const PILIERE: Pilier[] = [
     veta: 'Menej ručnej práce. Konfigurátory, formuláre a systémy, ktoré si dáta posielajú samy.',
     preKoho: 'Pre firmy, kde sa to isté prepisuje z jedného miesta na druhé.',
     sluzby: [
-      { slug: 'automatizacia-procesov', ikona: 'blesk', nazov: 'Automatizácia procesov', veta: 'Dopyty, ponuky, upomienky, reporty', href: '/sluzby#automatizacie' },
-      { slug: 'prepojenie-systemov', ikona: 'prepojenie', nazov: 'Prepojenie systémov', veta: 'E-shop, sklad, účtovníctvo, CRM', href: '/sluzby#automatizacie' },
+      { slug: 'automatizacia-procesov', ikona: 'blesk', nazov: 'Automatizácia procesov', veta: 'Dopyty, ponuky, upomienky, reporty', href: '/sluzby/automatizacia-procesov' },
+      { slug: 'prepojenie-systemov', ikona: 'prepojenie', nazov: 'Prepojenie systémov', veta: 'E-shop, sklad, účtovníctvo, CRM', href: '/sluzby/prepojenie-systemov' },
       { slug: 'konfigurator-produktov', ikona: 'kocka', nazov: 'Konfigurátor produktov', veta: 'Zákazník si výrobok poskladá sám, aj v 3D', href: '/sluzby/konfigurator-produktov' },
       { slug: 'dopytovy-formular', ikona: 'formular', nazov: 'Dopytový formulár na mieru', veta: 'Podrobný dopyt krok za krokom, s cenou hneď', href: '/sluzby/dopytovy-formular' },
-      { slug: 'aplikacia-na-mieru', ikona: 'aplikacia', nazov: 'Aplikácia na mieru', veta: 'Portál, kalkulačka, interný nástroj', href: '/sluzby#automatizacie' },
+      { slug: 'aplikacia-na-mieru', ikona: 'aplikacia', nazov: 'Aplikácia na mieru', veta: 'Portál, kalkulačka, interný nástroj', href: '/sluzby/aplikacia-na-mieru' },
     ],
   },
 ];

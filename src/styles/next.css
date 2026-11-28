@@ -451,3 +451,27 @@
 
 /* širší stĺpec na veľkých obrazovkách, rovnako ako na úvode */
 .nx .w { max-width: 1400px; }
+
+/* ukážky v úvode stránok služieb: okno prehliadača, monitor, príspevok, kroky */
+.nx .hero-vis > .hv-win { max-width: 620px; margin: 0; background: #fff; border-radius: 12px; overflow: hidden; -webkit-mask-image: none; mask-image: none; border: 0; box-shadow: 0 50px 100px -30px rgba(0,0,0,.85); }
+.nx .hero-vis > .hv-win img { display: block; width: 100%; height: auto; }
+.nx .hero-vis > .hv-mon { max-width: 680px; height: auto; filter: drop-shadow(0 34px 44px rgba(0,0,0,.5)); }
+.nx .v-post { padding: 0; overflow: hidden; border-radius: 14px; }
+.nx .v-post-h { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: center; padding: 16px 18px 0; }
+.nx .v-post-h u { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(120deg, #F16434, #E85D9C); }
+.nx .v-post-h b { display: block; font-size: 15.5px; font-weight: 600; color: var(--ink); }
+.nx .v-post-h small { display: block; font-size: 12.5px; color: var(--sub); }
+.nx .v-post p { padding: 12px 18px 14px; margin: 0; font-size: 15.5px; color: var(--ink); max-width: none; }
+.nx .hero .v-post p { color: var(--ink); font-size: 15.5px; margin: 0; }
+.nx .v-post img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.nx .v-post-f { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 18px; background: #F7F6F3; }
+.nx .v-post-f span { font-size: 13.5px; color: var(--sub); }
+.nx .v-post-f em { font-style: normal; font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 8px; background: var(--ink); color: #fff; }
+.nx .hero .hv-post { max-width: 400px; box-shadow: 0 50px 100px -30px rgba(0,0,0,.85); }
+.nx .hero .hv-tok .v-card:nth-child(n) { transform: none; }
+.nx .hero .hv-tok i { background: linear-gradient(120deg, #F16434, #E85D9C); }
+.nx .hero .hv-tok em { font-size: 14px; font-weight: 600; color: var(--sub); }
+.nx .vis .vv-ad .v-note { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 12px; align-items: center; width: 84%; margin: -14px 0 0 auto; position: relative; padding: 14px 16px; }
+.nx .vis .vv-ad .v-note i { color: var(--brand); display: grid; }
+.nx .vis .vv-ad .v-note svg { width: 24px; height: 24px; }
+.nx .vis .v-post { max-width: 360px; margin: 0 auto; }

@@ -232,16 +232,16 @@
   const drawerI18n = {
     eyebrow:    { sk: 'Kontakt',   cs: '[ KONTAKT ]',   hu: '[ KAPCSOLAT ]', en: '[ CONTACT ]', de: '[ KONTAKT ]' },
     heading:    { sk: 'Audit zadarmo do 24 hodín', cs: 'Audit zdarma do 24 hodin', hu: 'Ingyenes audit 24 órán belül', en: 'Free audit within 24 hours', de: 'Kostenloser Audit innerhalb 24 Stunden' },
-    lead:       { sk: 'Napíšte nám pár viet o tom, čo riešite. Pozrieme sa na vaše účty, meranie, a dáme konkrétne odporúčania. Bez záväzku.', cs: 'Napište nám pár vět o tom, co řešíte. Podíváme se na vaše účty, měření a dáme konkrétní doporučení. Bez závazku.', hu: 'Írjon nekünk pár mondatot arról, amit megold. Megnézzük fiókjait, méréseit, és konkrét ajánlásokat adunk. Kötelezettség nélkül.', en: 'Write us a few sentences about your situation. We will review your accounts, tracking, and provide concrete recommendations. No obligation.', de: 'Schreiben Sie uns ein paar Sätze über Ihre Situation. Wir prüfen Ihre Konten, Messung und geben konkrete Empfehlungen. Ohne Bindung.' },
-    lblName:    { sk: 'MENO *',        cs: 'JMÉNO *',       hu: 'NÉV *',         en: 'NAME *',       de: 'NAME *' },
-    lblEmail:   { sk: 'E-MAIL *',      cs: 'E-MAIL *',      hu: 'E-MAIL *',      en: 'E-MAIL *',     de: 'E-MAIL *' },
-    lblCompany: { sk: 'FIRMA / WEB',   cs: 'FIRMA / WEB',   hu: 'CÉG / WEB',     en: 'COMPANY / WEB',de: 'FIRMA / WEB' },
-    lblMessage: { sk: 'SPRÁVA *',      cs: 'ZPRÁVA *',      hu: 'ÜZENET *',       en: 'MESSAGE *',    de: 'NACHRICHT *' },
+    lead:       { sk: 'Napíšte pár viet o tom, čo robíte a čo potrebujete. Ozveme sa vám a dohodneme si krátky rozhovor.', cs: 'Napište nám pár vět o tom, co řešíte. Podíváme se na vaše účty, měření a dáme konkrétní doporučení. Bez závazku.', hu: 'Írjon nekünk pár mondatot arról, amit megold. Megnézzük fiókjait, méréseit, és konkrét ajánlásokat adunk. Kötelezettség nélkül.', en: 'Write us a few sentences about your situation. We will review your accounts, tracking, and provide concrete recommendations. No obligation.', de: 'Schreiben Sie uns ein paar Sätze über Ihre Situation. Wir prüfen Ihre Konten, Messung und geben konkrete Empfehlungen. Ohne Bindung.' },
+    lblName:    { sk: 'Meno *',        cs: 'JMÉNO *',       hu: 'NÉV *',         en: 'NAME *',       de: 'NAME *' },
+    lblEmail:   { sk: 'E-mail *',      cs: 'E-MAIL *',      hu: 'E-MAIL *',      en: 'E-MAIL *',     de: 'E-MAIL *' },
+    lblCompany: { sk: 'Firma alebo web',   cs: 'FIRMA / WEB',   hu: 'CÉG / WEB',     en: 'COMPANY / WEB',de: 'FIRMA / WEB' },
+    lblMessage: { sk: 'Správa *',      cs: 'ZPRÁVA *',      hu: 'ÜZENET *',       en: 'MESSAGE *',    de: 'NACHRICHT *' },
     btnSubmit:  { sk: 'Odoslať správu', cs: 'Odeslat zprávu', hu: 'Üzenet küldése', en: 'Send message', de: 'Nachricht senden' },
     sending:    { sk: 'Odosielame…',   cs: 'Odesíláme…',    hu: 'Küldés…',        en: 'Sending…',     de: 'Wird gesendet…' },
     success:    { sk: '✓ Ďakujeme! Ozveme sa do 24 hodín.', cs: '✓ Děkujeme! Ozveme se do 24 hodin.', hu: '✓ Köszönjük! 24 órán belül jelentkezünk.', en: '✓ Thank you! We will get back to you within 24 hours.', de: '✓ Vielen Dank! Wir melden uns innerhalb von 24 Stunden.' },
     error:      { sk: 'Nepodarilo sa odoslať. Napíšte priamo na info@adlify.eu.', cs: 'Nepodařilo se odeslat. Napište přímo na info@adlify.eu.', hu: 'A küldés nem sikerült. Írjon közvetlenül az info@adlify.eu címre.', en: 'Failed to send. Please write directly to info@adlify.eu.', de: 'Senden fehlgeschlagen. Schreiben Sie direkt an info@adlify.eu.' },
-    footer:     { sk: 'Odpovieme do 24 hodín. Bez predajného tlaku.', cs: 'Odpovíme do 24 hodin. Bez prodejního tlaku.', hu: 'Válaszolunk 24 órán belül. Értékesítési nyomás nélkül.', en: 'We respond within 24 hours. No sales pressure.', de: 'Wir antworten innerhalb von 24 Stunden. Ohne Verkaufsdruck.' },
+    footer:     { sk: 'Odpovieme do 24 hodín. Nezáväzne.', cs: 'Odpovíme do 24 hodin. Bez prodejního tlaku.', hu: 'Válaszolunk 24 órán belül. Értékesítési nyomás nélkül.', en: 'We respond within 24 hours. No sales pressure.', de: 'Wir antworten innerhalb von 24 Stunden. Ohne Verkaufsdruck.' },
     close:      { sk: 'Zavrieť',       cs: 'Zavřít',         hu: 'Bezárás',        en: 'Close',        de: 'Schließen' },
     planPrefix: { sk: 'Záujem o',  cs: 'Zájem o plán',   hu: 'Érdeklődés a csomagról:', en: 'Interest in plan', de: 'Interesse an Paket' },
     planChip:   { sk: 'Záujem o:',          cs: 'Plán:',          hu: 'Csomag:',        en: 'Plan:',        de: 'Paket:' },
@@ -262,6 +262,7 @@
 
     // Drawer panel
     const drawer = document.createElement('aside');
+    drawer.className = 'cdrw';
     drawer.setAttribute('aria-hidden', 'true');
     drawer.style.cssText = `
       position: fixed; top: 0; right: 0; height: 100dvh;
