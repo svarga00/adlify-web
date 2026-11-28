@@ -1,0 +1,48 @@
+---
+/** Blog (28. 11. 2026), slovenský zoznam článkov v novom vzhľade. Články sa načítavajú z databázy rovnako ako predtým. */
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/next.css';
+import '../../styles/home.css';
+import { fetchAllPosts } from '../../lib/content';
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const posts = await fetchAllPosts('sk');
+const datum = (iso: string) => new Date(iso).toLocaleDateString('sk-SK', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Layout title="Blog — Adlify" description="Praktické články o weboch, e-shopoch, reklame a automatizácii pre remeselníkov, miestne firmy a e-shopy." lang="sk" pathname="/blog">
+  <div class="nx hm">
+    <section class="hero hero-glow pg-hero">
+      <div class="w">
+        <h1>Blog. <span>Z toho, čo naozaj robíme.</span></h1>
+        <p>Praktické články o weboch, e&#8209;shopoch, reklame a automatizácii. Bez poučiek, s tým, čo sa dá použiť hneď.</p>
+      </div>
+    </section>
+    <section>
+      <div class="w">
+        {posts.length === 0 ? (
+          <div class="bl-empty">
+            <h2>Prvé články <span class="gr">pripravujeme.</span></h2>
+            <p>Medzitým si pozrite, čo robíme, alebo nám napíšte otázku. Odpovieme vám priamo.</p>
+            <div class="acts">
+              <a class="btn2 a" href="/sluzby">Pozrieť služby <Fragment set:html={arrow} /></a>
+              <button type="button" class="lnk" data-open-contact data-plan-name="odpoveď na otázku">Napísať otázku <Fragment set:html={arrow} /></button>
+            </div>
+          </div>
+        ) : (
+          <div class="bl-grid">
+            {posts.map((p: any, i: number) => (
+              <a class={`bl-card ${i === 0 ? 'big' : ''}`} href={`/blog/${p.slug}`}>
+                <div class="bl-img" style={p.cover_image_url ? `background-image: url('${p.cover_image_url}')` : `background: ${p.cover_gradient || 'linear-gradient(110deg, #F16434, #E85D9C)'}`}></div>
+                <div class="bl-t">
+                  <span class="typ">{p.category}{p.published_at ? `, ${datum(p.published_at)}` : ''}</span>
+                  <h3>{p.title}</h3>
+                  {p.excerpt && <p>{p.excerpt}</p>}
+                  <span class="go">Čítať {p.read_time_min ? `(${p.read_time_min} min)` : ''} <Fragment set:html={arrow} /></span>
+                </div>
+              </a>
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
+  </div>
+</Layout>

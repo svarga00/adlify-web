@@ -221,3 +221,46 @@
   .nx.hm .pg-hero h1, .nx.hm .hm-hero h1 { font-size: clamp(38px, 11vw, 60px); }
   .nx.hm .end h2 { font-size: clamp(36px, 10vw, 60px); }
 }
+
+/* bezplatný audit: text vľavo, formulár vpravo */
+.nx.hm .aud-g { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(32px, 5vw, 96px); align-items: start; }
+.nx.hm .aud-hero h1 { font-size: clamp(40px, 5.2vw, 92px); max-width: 13ch; }
+.nx.hm .aud-no { list-style: none; margin-top: clamp(32px, 4vw, 56px); padding-top: 28px; border-top: 1px solid rgba(255,255,255,.16); display: grid; gap: 12px; max-width: 520px; }
+.nx.hm .aud-no li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 12px; align-items: start; font-size: 16.5px; color: rgba(255,255,255,.78); }
+.nx.hm .aud-no li:first-child { display: block; color: #fff; font-size: 18px; margin-bottom: 4px; }
+.nx.hm .aud-no li b { font-weight: 600; }
+.nx.hm .aud-no svg { width: 18px; height: 18px; margin-top: 3px; color: #F47F3F; }
+.nx.hm .aud-card { background: #fff; color: var(--ink); border-radius: 22px; padding: clamp(24px, 3vw, 44px); box-shadow: 0 60px 120px -40px rgba(0,0,0,.8); scroll-margin-top: 90px; }
+.nx.hm .aud-card h2 { font-size: clamp(26px, 2.4vw, 36px); color: var(--ink); max-width: none; }
+.nx.hm .aud-card > p { color: var(--sub); font-size: 17px; margin: 10px 0 24px; }
+.nx.hm .aud-card form { display: grid; gap: 16px; }
+.nx.hm .aud-card label { display: grid; gap: 8px; font-size: 14.5px; font-weight: 600; color: var(--ink); }
+.nx.hm .aud-card label small { font-weight: 400; color: var(--sub); }
+.nx.hm .aud-card input, .nx.hm .aud-card select { width: 100%; font: inherit; font-weight: 400; font-size: 16.5px; padding: 14px 16px; border-radius: 12px; background: var(--soft); border: 1px solid transparent; color: var(--ink); transition: border-color .15s ease, background .15s ease; }
+.nx.hm .aud-card input:focus, .nx.hm .aud-card select:focus { outline: none; background: #fff; border-color: #F16434; box-shadow: 0 0 0 3px rgba(241,100,52,.16); }
+.nx.hm .aud-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.nx.hm .aud-card .btn2 { width: 100%; justify-content: center; margin-top: 6px; }
+.nx.hm .aud-msg { padding: 14px 16px; border-radius: 12px; font-size: 15.5px; font-weight: 500; }
+.nx.hm .aud-msg.ok { background: #E9F6EE; color: #14532D; }
+.nx.hm .aud-msg.err { background: #FDECEC; color: #7F1D1D; }
+.nx.hm .aud-foot { display: block; margin-top: 16px; font-size: 14.5px; color: var(--sub); text-align: center; }
+.nx.hm .aud-12 { columns: 2; column-gap: 40px; }
+.nx.hm .aud-12 li { break-inside: avoid; }
+
+/* blog */
+.nx.hm .bl-empty { padding: clamp(40px, 6vw, 96px); border-radius: 22px; background: var(--soft); }
+.nx.hm .bl-empty p { margin-top: 18px; font-size: 20px; }
+.nx.hm .bl-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.nx.hm .bl-card { display: grid; grid-template-rows: auto 1fr; background: var(--soft); border-radius: 22px; overflow: hidden; transition: transform .2s ease; }
+.nx.hm .bl-card:hover { transform: translateY(-3px); }
+.nx.hm .bl-card.big { grid-column: 1 / -1; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); grid-template-rows: auto; }
+.nx.hm .bl-img { aspect-ratio: 16 / 10; background-size: cover; background-position: center; }
+.nx.hm .bl-card.big .bl-img { aspect-ratio: auto; min-height: 340px; }
+.nx.hm .bl-t { padding: clamp(22px, 2.4vw, 36px); display: flex; flex-direction: column; gap: 12px; }
+.nx.hm .bl-t .typ { font-size: 14.5px; color: var(--sub); }
+.nx.hm .bl-t h3 { font-size: clamp(22px, 2vw, 30px); letter-spacing: -0.03em; font-weight: 600; line-height: 1.1; }
+.nx.hm .bl-card.big h3 { font-size: clamp(28px, 3vw, 46px); }
+.nx.hm .bl-t p { font-size: 17px; }
+.nx.hm .bl-t .go { margin-top: auto; display: inline-flex; gap: 10px; align-items: center; font-weight: 600; }
+.nx.hm .bl-t .go svg { width: 20px; height: 20px; }
+@media (max-width: 900px) { .nx.hm .aud-g, .nx.hm .bl-grid, .nx.hm .bl-card.big { grid-template-columns: minmax(0, 1fr); } .nx.hm .aud-12 { columns: 1; } .nx.hm .aud-row { grid-template-columns: minmax(0, 1fr); } }

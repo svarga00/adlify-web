@@ -1,0 +1,148 @@
+---
+/**
+ * Bezplatný audit (28. 11. 2026), len slovensky. Nahrádza samostatný súbor public/audit.html.
+ * Formulár posiela na tú istú funkciu ako predtým (audit-intake) s rovnakými poľami, vrátane parametra ?src=.
+ * Vynechané oproti starej stránke: tri „prípadové štúdie“ s číslami a citátmi, ktoré nie sú overené.
+ */
+import Layout from '../layouts/Layout.astro';
+import '../styles/next.css';
+import '../styles/home.css';
+import { ikona } from '../data/ikony';
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+const dostanete = [
+  { i: 'audit', t: '12-bodová kontrola účtov', d: 'Štruktúra kampaní, kľúčové slová, publiká, reklamy, ponuky, meranie, vylúčenia a časovanie.', w: 'ručnej kontrole, nie automatickom exporte' },
+  { i: 'graf', t: 'Porovnanie s odvetvím', d: 'Cena za klik, miera prekliku a podiel objednávok oproti bežným hodnotám vo vašom odbore.', w: 'údajoch z vašich účtov' },
+  { i: 'kluc', t: 'Tri až päť konkrétnych odporúčaní', d: 'Presné kroky: čo zmeniť, prečo a čo od toho čakať. Žiadne „skúste viac kľúčových slov“.', w: 'tom, čo v účtoch naozaj nájdeme' },
+  { i: 'hladat', t: 'Potenciál trhu', d: 'Koľko ľudí mesačne hľadá vaše služby alebo produkty vo vašom regióne.', w: 'údajoch o hľadaní na Googli' },
+];
+const nedostanete = ['Automatický report vyexportovaný z nástroja', 'Vtieravý „zoznamovací hovor“ o vašom podnikaní', 'Všeobecné rady, ktoré platia pre každého', 'Tlak na okamžité rozhodnutie alebo viazanosť'];
+const body = ['Štruktúra kampaní a reklamných skupín', 'Kľúčové slová a hľadané výrazy', 'Vylučujúce slová', 'Texty a obrázky reklám', 'Publiká a oslovenie návštevníkov webu', 'Nastavenie ponúk a návratnosť', 'Meranie hovorov, dopytov a objednávok', 'Stránky, na ktoré reklama vedie', 'Časovanie a denný rozpočet', 'Produktový feed (pri e-shope)', 'Porovnanie s odvetvím', 'Pohľad na konkurenciu'];
+const faq = [
+  ['Je audit naozaj zadarmo? Aký je háčik?', 'Žiadny. Pre nás je to najlepší spôsob, ako ukázať, čo vieme, a pre vás najmenej riskantný spôsob, ako si nás vyskúšať. Keď si report necháte a neozvete sa, je to v poriadku.'],
+  ['Čo ak ešte reklamu nerobím?', 'Pripravíme pohľad na potenciál: koľko ľudí vaše služby hľadá, aká je konkurencia a s akým rozpočtom má zmysel začať.'],
+  ['Musím dať prístup do reklamného účtu?', 'Ideálne áno, stačí prístup len na čítanie. Bez neho vieme posúdiť web, meranie, konkurenciu a potenciál hľadania. Postup pošleme e-mailom po vyplnení formulára.'],
+  ['Ako dlho to trvá?', 'Report dostanete do 48 hodín od vyplnenia formulára. Robíme ho ručne.'],
+];
+---
+<Layout title="Bezplatný audit kampaní — Adlify" description="12-bodová kontrola vašich Google a Meta kampaní. Report s konkrétnymi odporúčaniami do 48 hodín, bez záväzku." lang="sk" pathname="/audit">
+  <div class="nx hm">
+    <section class="hero hero-glow pg-hero aud-hero">
+      <div class="w aud-g">
+        <div>
+          <h1>Audit vašich kampaní. <span>Zadarmo a bez predajného hovoru.</span></h1>
+          <p>Prejdeme vaše Google a Meta kampane v dvanástich bodoch a pošleme vám, kde sa stráca rozpočet a čo s tým spraviť. Či nás potom potrebujete, rozhodnete vy.</p>
+          <ul class="aud-no">
+            <li><b>Čo nedostanete</b></li>
+            {nedostanete.map((x) => <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>{x}</li>)}
+          </ul>
+        </div>
+        <div class="aud-card" id="formular">
+          <h2>Požiadajte o audit</h2>
+          <p>Vyplnenie zaberie asi minútu. Report príde do 48 hodín.</p>
+          <form id="auditForm" novalidate={false}>
+            <label>Názov firmy<input type="text" name="company" required autocomplete="organization" /></label>
+            <label>Web alebo e-shop<input type="text" name="website" placeholder="www.firma.sk" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" /></label>
+            <div class="aud-row">
+              <label>Rozpočet na reklamu mesačne
+                <select name="budget"><option value="">Vyberte…</option><option>Zatiaľ nerobím reklamu</option><option>Do 500 €</option><option>500 – 1 500 €</option><option>1 500 – 5 000 €</option><option>Nad 5 000 €</option></select>
+              </label>
+              <label>Odbor
+                <select name="segment"><option value="">Vyberte…</option><option>E-shop</option><option>Stavba / Remeslo</option><option>Výroba / B2B</option><option>Zdravotníctvo</option><option>Fotovoltika / OZE</option><option>Reality</option><option>Gastro / Hotel</option><option>Beauty / Wellness</option><option>Služby</option><option>Iné</option></select>
+              </label>
+            </div>
+            <label>E-mail<input type="email" name="email" required autocomplete="email" /></label>
+            <label>Telefón <small>(nepovinné)</small><input type="tel" name="phone" autocomplete="tel" /></label>
+            <button type="submit" class="btn2 a" id="submitBtn">Požiadať o audit zadarmo</button>
+            <div class="aud-msg" id="auditMsg" role="status" hidden></div>
+          </form>
+          <small class="aud-foot">Bez platobnej karty a bez záväzku.</small>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <h2>Čo v reporte <span class="gr">dostanete</span></h2>
+        <div class="rows">
+          {dostanete.map((b) => (
+            <div class="row"><i class="ri" set:html={ikona(b.i)} /><h3>{b.t}</h3><div><p>{b.d}</p><span class="on">{b.w}</span></div></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="w two">
+        <div class="st">
+          <h2>Dvanásť bodov, <span class="gr">ktoré kontrolujeme</span></h2>
+          <p style="margin-top: 20px; font-size: 20px;">Ručne, účet po účte. Preto to trvá dva dni, nie dve minúty.</p>
+        </div>
+        <ul class="chk aud-12">
+          {body.map((t) => <li><Fragment set:html={check} /><div><b>{t}</b></div></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2>Ako to <span class="gr">prebieha</span></h2>
+          <p style="margin-top: 20px; font-size: 20px;">Vy vyplníte formulár. Zvyšok je na nás.</p>
+        </div>
+        <ol class="hm-steps">
+          <li><div><b>Vyplníte formulár</b><span>Základné údaje o firme a reklame.</span></div><em>asi minúta</em></li>
+          <li><div><b>Prejdeme účty</b><span>Kampane, web, meranie a konkurenciu.</span></div><em>ručne</em></li>
+          <li><div><b>Pripravíme report</b><span>Dvanásť bodov, porovnanie a odporúčania.</span></div><em>do 48 hodín</em></li>
+          <li><div><b>Pošleme ho e-mailom</b><span>Zavoláme len vtedy, keď o to požiadate.</span></div><em>bez záväzku</em></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st"><h2>Na čo sa pýtate <span class="gr">najčastejšie</span></h2></div>
+        <div class="faq">{faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}</div>
+      </div>
+    </section>
+
+    <section class="end">
+      <div class="w">
+        <h2>Zistite, <span class="gr">kde sa stráca rozpočet.</span></h2>
+        <p>Formulár zaberie minútu. Report dostanete do 48 hodín a k ničomu vás nezaväzuje.</p>
+        <div class="acts"><a class="btn2 c" href="#formular">Požiadať o audit zadarmo <Fragment set:html={arrow} /></a></div>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var form = document.getElementById('auditForm'); if (!form) return;
+      var btn = document.getElementById('submitBtn'), msg = document.getElementById('auditMsg'), label = btn.textContent;
+      function say(text, ok) { msg.hidden = false; msg.textContent = text; msg.className = 'aud-msg ' + (ok ? 'ok' : 'err'); }
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        btn.disabled = true; btn.textContent = 'Odosielame…'; msg.hidden = true;
+        var fd = new FormData(form);
+        var website = (fd.get('website') || '').trim(), budget = (fd.get('budget') || '').trim(), segment = (fd.get('segment') || '').trim();
+        var parts = [];
+        if (website) parts.push('Web: ' + website);
+        if (budget) parts.push('Budget: ' + budget);
+        if (segment) parts.push('Segment: ' + segment);
+        var payload = {
+          company_name: fd.get('company') || '', email: fd.get('email') || '', domain: website || null, phone: fd.get('phone') || null,
+          industry: segment || null, priority: 'more_leads', note: parts.join(' | ') || null,
+          source: new URLSearchParams(window.location.search).get('src') || 'landing-audit'
+        };
+        fetch('https://adlify-app.netlify.app/.netlify/functions/audit-intake', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+          .then(function (res) { return res.json().then(function (data) { if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status)); }); })
+          .then(function () {
+            if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'audit_request' });
+            form.reset(); btn.disabled = false; btn.textContent = label;
+            say('Ďakujeme, žiadosť sme prijali. Report vám pošleme e-mailom do 48 hodín.', true);
+          })
+          .catch(function () { btn.disabled = false; btn.textContent = label; say('Odoslanie sa nepodarilo. Skúste to znova alebo napíšte na info@adlify.eu.', false); });
+      });
+    })();
+  </script>
+</Layout>
