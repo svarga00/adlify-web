@@ -78,3 +78,5 @@
 /pripadove-studie    /portfolio   301!
 /pripadove-studie/*  /portfolio   301!
 /sluzby/web          /sluzby/firemny-web  301!
+/s-cim-pracujeme     /o-nas       301!
+/odvetvia/*          /sluzby      301!

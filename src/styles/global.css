@@ -1301,3 +1301,40 @@ textarea.field { resize: vertical; font-family: inherit; }
 .cdrw button[type="submit"] { border-radius: 999px !important; padding: 17px !important; font-size: 17px !important; font-weight: 600 !important; margin-top: 6px; }
 .cdrw form ~ *, .cdrw form > div:last-child, .cdrw form > p { color: #5E5B56 !important; opacity: 1 !important; font-size: 14.5px !important; }
 .cdrw [data-drawer-chip] { display: none !important; }
+
+/* ===== Nový vzhľad pre staršie stránky (28. 11. 2026) ===== */
+/* žiadne strojové písmo a žiadne malé štítky nad nadpismi */
+:root { --mono: var(--font); }
+.eyebrow, .legal-eyebrow, .legal-sidebar-eyebrow { display: none !important; }
+
+/* spoločný úvod (PageHero) */
+.ph { position: relative; isolation: isolate; overflow: hidden; background: #0B0B0C; color: #fff; padding: clamp(64px, 8vw, 136px) 0 clamp(56px, 7vw, 112px); }
+.ph::before { content: ''; position: absolute; z-index: -1; right: -10%; top: -30%; width: 70%; height: 160%; background: radial-gradient(closest-side, rgba(241,100,52,.30), rgba(232,93,156,.12) 46%, rgba(11,11,12,0) 72%); pointer-events: none; }
+.ph-w { max-width: 1400px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); }
+.ph h1 { font-size: clamp(42px, 6.4vw, 116px); line-height: .96; letter-spacing: -0.05em; font-weight: 600; max-width: 16ch; color: #fff; }
+.ph h1 span { display: block; padding-bottom: .1em; background: linear-gradient(100deg, #F16434, #F47F3F 50%, #E85D9C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ph p { font-size: clamp(18px, 1.45vw, 23px); line-height: 1.55; max-width: 56ch; margin-top: clamp(20px, 2.4vw, 36px); color: rgba(255,255,255,.76); }
+.ph + .section { padding-top: clamp(56px, 7vw, 112px) !important; }
+
+/* právne stránky */
+.legal-hero { position: relative; isolation: isolate; overflow: hidden; background: #0B0B0C; color: #fff; border-bottom: 0; padding: clamp(64px, 8vw, 128px) 0 clamp(48px, 6vw, 96px); }
+.legal-hero::before { content: ''; position: absolute; z-index: -1; right: -10%; top: -30%; width: 70%; height: 160%; background: radial-gradient(closest-side, rgba(241,100,52,.28), rgba(232,93,156,.10) 46%, rgba(11,11,12,0) 72%); pointer-events: none; }
+.legal-hero .container { max-width: 1400px !important; }
+.legal-breadcrumb, .legal-breadcrumb a { color: rgba(255,255,255,.6); font-size: 15px; }
+.legal-breadcrumb a:hover { color: #fff; }
+.legal-h1 { font-size: clamp(40px, 5.6vw, 96px); font-weight: 600; letter-spacing: -0.045em; line-height: .98; max-width: 18ch; color: #fff; margin-top: 20px; }
+.legal-lead { font-size: clamp(18px, 1.4vw, 22px); color: rgba(255,255,255,.76); max-width: 56ch; }
+.legal-meta-row { font-size: 15px; color: rgba(255,255,255,.6); }
+.legal-meta-row strong { color: rgba(255,255,255,.85); }
+.legal-meta-row a { color: #F47F3F; }
+.legal-prose { font-size: 17.5px; line-height: 1.65; }
+.legal-prose h2 { font-size: clamp(24px, 2.2vw, 32px); letter-spacing: -0.03em; font-weight: 600; }
+
+/* lišta s cookies */
+#cookie-banner { background: #fff !important; color: #0B0B0C !important; border-radius: 18px !important; padding: 22px 24px !important; max-width: 460px !important; margin: 0 !important; right: auto !important; left: clamp(16px, 2.4vw, 32px) !important; bottom: clamp(16px, 2.4vw, 32px) !important; box-shadow: 0 30px 70px -24px rgba(11,11,12,.45), 0 0 0 1px rgba(11,11,12,.08) !important; }
+#cookie-banner > div:first-child { font-size: 15.5px !important; line-height: 1.5 !important; color: #5E5B56; }
+#cookie-banner a { color: #0B0B0C !important; }
+#cookie-banner button { font-size: 15px !important; padding: 13px 16px !important; font-family: inherit; }
+#cookie-accept-all { background: #0B0B0C !important; }
+#cookie-accept-essential { color: #0B0B0C !important; border-color: rgba(11,11,12,.16) !important; }
+@media (max-width: 560px) { #cookie-banner { right: 16px !important; left: 16px !important; max-width: none !important; } }

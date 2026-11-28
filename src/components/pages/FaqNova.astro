@@ -1,0 +1,61 @@
+---
+/** Otázky a odpovede (28. 11. 2026), len slovensky. Krátke a všeobecné; podrobné otázky sú na stránkach služieb. */
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/next.css';
+import '../../styles/home.css';
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const casti = [
+  { nazov: 'Spolupráca', o: [
+    ['Ako spolupráca začína?', 'Krátkym rozhovorom, ktorý je zadarmo. Povieme si, čo robíte a čo potrebujete, a pošleme vám návrh s rozsahom a cenou.'],
+    ['Musím sa na niečo viazať?', 'Podmienky sú napísané v ponuke. Nič nepodpisujete naslepo a pred podpisom viete, ako sa dá spolupráca ukončiť.'],
+    ['S kým budem komunikovať?', 'Máte jeden kontakt na všetko: web, reklamu aj úpravy. Požiadavky sa dajú zadávať aj cez klientsky portál.'],
+    ['Robíte aj pre malé firmy a živnostníkov?', 'Áno, práve pre nich. Remeselníci a miestne firmy sú popri e-shopoch naša hlavná skupina.'],
+  ] },
+  { nazov: 'Ceny a platby', o: [
+    ['Koľko to bude stáť?', 'Orientačné ceny sú v cenníku. Presnú sumu dostanete v ponuke ešte pred začatím práce.'],
+    ['Je rozpočet na reklamu v cene?', 'Nie. Rozpočet na reklamu platíte priamo Googlu alebo Mete, my účtujeme správu kampaní.'],
+    ['Čo ak sa rozsah počas práce zmení?', 'Povieme vám to vopred aj s cenou. Čo v ponuke nie je, neúčtujeme bez vášho súhlasu.'],
+    ['Čo platím okrem vašej práce?', 'Podľa služby: doménu a hosting, poplatky platforme e-shopu alebo rozpočet na reklamu. Vždy priamo poskytovateľovi.'],
+  ] },
+  { nazov: 'Výsledky', o: [
+    ['Kedy uvidím výsledky?', 'Pri reklame prichádzajú prvé dopyty zvyčajne v prvých týždňoch. Web a e-shop začínajú pracovať dňom spustenia. Zaručené čísla nesľubujeme.'],
+    ['Ako zistím, či to funguje?', 'V klientskom portáli vidíte, koľko ľudí sa ozvalo alebo nakúpilo a koľko to stálo. Raz mesačne k tomu dostanete zhrnutie.'],
+    ['Čo ak to nebude fungovať?', 'Povieme vám to a navrhneme, čo zmeniť alebo vypnúť. Radšej vás od výdavku odhovoríme, než by sme ho ďalej fakturovali.'],
+  ] },
+  { nazov: 'Vlastníctvo a prístupy', o: [
+    ['Komu patrí web, e-shop a reklamné účty?', 'Vám. Účty zakladáme na vás a prístupy vám ostávajú, aj keby sme spolu skončili.'],
+    ['Viem si veci upravovať sám?', 'Áno. Po zaškolení bežné úpravy zvládnete. Ak nechcete, spravíme ich za vás.'],
+    ['Prevezmete web alebo kampane po inom dodávateľovi?', 'Áno. Najprv si ich pozrieme a povieme, v akom sú stave a čo treba dať do poriadku.'],
+  ] },
+];
+---
+<Layout title="Otázky a odpovede — Adlify" description="Ako spolupráca začína, koľko stojí, kedy prídu výsledky a komu patria účty. Odpovede na najčastejšie otázky." lang="sk" pathname="/faq">
+  <div class="nx hm">
+    <section class="hero hero-glow pg-hero">
+      <div class="w">
+        <h1>Otázky a odpovede. <span>Bez kľučkovania.</span></h1>
+        <p>To, na čo sa ľudia pýtajú pred prvým rozhovorom. Podrobnosti ku konkrétnej službe nájdete na jej stránke.</p>
+      </div>
+    </section>
+    {casti.map((c) => (
+      <section class="pil">
+        <div class="w two">
+          <div class="st"><h2>{c.nazov}</h2></div>
+          <div class="faq">
+            {c.o.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
+          </div>
+        </div>
+      </section>
+    ))}
+    <section class="end">
+      <div class="w">
+        <h2>Nenašli ste <span class="gr">svoju otázku?</span></h2>
+        <p>Napíšte nám ju. Odpovieme a k ničomu vás to nezaväzuje.</p>
+        <div class="acts">
+          <button type="button" class="btn2 c" data-open-contact data-plan-name="odpoveď na otázku">Napísať otázku <Fragment set:html={arrow} /></button>
+          <a class="btn2 b" href="/sluzby">Služby</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>
