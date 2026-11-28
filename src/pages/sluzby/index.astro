@@ -19,24 +19,26 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
 >
   <div class="nx">
 
-    <section class="hero hero-glow">
-      <div class="w hg">
-        <div>
-          <h1 class="h1-s">Reklama, weby, e&#8209;shopy a&nbsp;automatizácie. <span>Od jedného dodávateľa.</span></h1>
+    <section class="hero hero-glow sl-hero">
+      <div class="w">
+        <h1>Reklama, weby, e&#8209;shopy a&nbsp;automatizácie. <span>Od jedného dodávateľa.</span></h1>
+        <div class="sl-sub">
           <p>Nemusíte zháňať agentúru na reklamu, programátora na web a&nbsp;niekoho tretieho, kto to prepojí. Spravíme to celé a&nbsp;ručíme za to, že to spolu funguje.</p>
           <div class="acts">
             <button type="button" class="btn2 a" data-open-contact data-plan-name="bezplatnú konzultáciu">Chcem konzultáciu zadarmo <Fragment set:html={arrow} /></button>
             <a class="lnk" href="/cennik">Pozrieť cenník <Fragment set:html={arrow} /></a>
           </div>
         </div>
-        <div class="stack" aria-hidden="true">
-          <img class="stack-mon" src="/img/ukazky/kovoinox-monitor-b-uvod.webp" alt="" width="1800" height="1299" loading="eager" />
-          <figure class="stack-portal">
-            <div class="shotf-bar"><i></i><i></i><i></i><span>Klientsky portál</span></div>
-            <img src="/img/ukazky/portal-prehlad.webp" alt="" width="1518" height="695" loading="eager" />
-          </figure>
-          <div class="stack-chip"><Fragment set:html={ikona('kocka')} /><div><b>Konfigurátor</b><span>Zábradlie 3,4 m · sklo</span></div><em>1 284 €</em></div>
-        </div>
+        <nav class="sl-jump" aria-label="Oblasti služieb">
+          {PILIERE.map((p) => (
+            <a href={`#${p.slug}`}>
+              <i set:html={ikona(p.ikona)} />
+              <b>{p.nazov}</b>
+              <span>{p.sluzby.length} {p.sluzby.length < 5 ? 'služby' : 'služieb'}</span>
+              <Fragment set:html={arrow} />
+            </a>
+          ))}
+        </nav>
       </div>
     </section>
 

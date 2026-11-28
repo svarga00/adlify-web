@@ -476,3 +476,22 @@
 .nx .vis .vv-ad .v-note svg { width: 24px; height: 24px; }
 .nx .vis .v-post { max-width: 360px; margin: 0 auto; }
 .nx .v-post img { height: auto; }
+
+/* prehľad služieb: úvod bez ukážok, nadpis cez celú šírku a štyri vstupy do oblastí */
+.nx .sl-hero { padding: clamp(56px, 7vw, 120px) 0 clamp(48px, 5vw, 88px); }
+.nx .sl-hero h1 { font-size: clamp(40px, 6.2vw, 112px); line-height: .97; letter-spacing: -0.05em; font-weight: 600; max-width: none; }
+.nx .sl-hero h1 span { display: block; padding-bottom: .1em; }
+.nx .sl-sub { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px 64px; flex-wrap: wrap; margin-top: clamp(24px, 2.6vw, 44px); }
+.nx .sl-sub p { margin: 0; max-width: 52ch; font-size: clamp(18px, 1.45vw, 23px); }
+.nx .sl-sub .acts { margin: 0; }
+.nx .sl-jump { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: clamp(40px, 5vw, 80px); }
+.nx .sl-jump a { position: relative; display: grid; gap: 4px; padding: 24px 24px 22px; border-radius: 16px; background: rgba(255,255,255,.07); color: #fff; transition: background .2s ease, transform .2s ease; }
+.nx .sl-jump a:hover { background: rgba(255,255,255,.13); transform: translateY(-3px); }
+.nx .sl-jump i { display: grid; width: 30px; height: 30px; margin-bottom: 26px; color: #F47F3F; }
+.nx .sl-jump i svg { width: 30px; height: 30px; stroke-width: 1.4; }
+.nx .sl-jump b { font-size: clamp(18px, 1.5vw, 23px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
+.nx .sl-jump span { font-size: 15px; color: rgba(255,255,255,.62); }
+.nx .sl-jump a > svg { position: absolute; right: 22px; top: 26px; width: 20px; height: 20px; opacity: .5; transform: rotate(90deg); transition: opacity .2s ease; }
+.nx .sl-jump a:hover > svg { opacity: 1; }
+@media (max-width: 900px) { .nx .sl-jump { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .nx .sl-jump { grid-template-columns: minmax(0, 1fr); } }
