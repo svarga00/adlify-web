@@ -204,9 +204,34 @@ const PRIMARY = '#0F2540';
 
     .foot { text-align: center; margin-top: 36px; font-family: var(--mono); font-size: 11px; color: var(--muted-2); letter-spacing: 0.04em; }
     .foot a { color: var(--muted); }
+
+    /* ===== Nový vzhľad (28. 11. 2026): rovnaké písmo, plochy a úvod ako zvyšok webu ===== */
+    :root { --mono: 'Figtree', -apple-system, system-ui, sans-serif; --navy: #0B0B0C; --bg-soft: #F7F6F3; }
+    body { background: #F7F6F3; }
+    .wb-top { position: relative; isolation: isolate; overflow: hidden; background: #0B0B0C; color: #fff; padding: 28px 20px clamp(48px, 7vw, 96px); }
+    .wb-top::before { content: ''; position: absolute; z-index: -1; right: -10%; top: -40%; width: 70%; height: 180%; background: radial-gradient(closest-side, rgba(241,100,52,.30), rgba(232,93,156,.12) 46%, rgba(11,11,12,0) 72%); }
+    .wb-top-in { max-width: 760px; margin: 0 auto; }
+    .wb-logo { display: inline-flex; margin-bottom: clamp(40px, 6vw, 80px); background: #fff; padding: 10px 16px; border-radius: 12px; }
+    .wb-logo img { height: 26px; width: auto; display: block; }
+    .wb-top h1 { font-size: clamp(36px, 6vw, 72px); line-height: .98; letter-spacing: -0.045em; font-weight: 600; }
+    .wb-top h1 span { display: block; padding-bottom: .1em; background: linear-gradient(100deg, #F16434, #F47F3F 50%, #E85D9C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .wb-top p { margin-top: 22px; font-size: clamp(17px, 1.6vw, 21px); color: rgba(255,255,255,.76); max-width: 52ch; }
+    .wb-top p strong { color: #fff; font-weight: 600; }
+    .head { display: none; }
+    .wrap { padding-top: 28px; }
+    .card { border-radius: 22px; border-color: transparent; box-shadow: none; }
+    .card-num { background: linear-gradient(120deg, #F16434, #E85D9C); font-weight: 600; }
+    .progress-label, .foot { letter-spacing: 0; font-size: 13.5px; text-transform: none; }
   </style>
 </head>
 <body>
+  <header class="wb-top">
+    <div class="wb-top-in">
+      <a class="wb-logo" href="/" aria-label="Adlify, úvodná stránka"><img src="/img/logo.webp" alt="Adlify" /></a>
+      <h1>Povedzte nám o <span>vašom novom webe.</span></h1>
+      <p>Vyplňte tento formulár <strong>raz</strong> a pripravíme návrh podľa vašich predstáv. Čím viac podrobností, tým presnejší prvý návrh.</p>
+    </div>
+  </header>
   <div class="wrap">
 
     <!-- Progress -->
