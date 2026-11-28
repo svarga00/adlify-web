@@ -495,3 +495,13 @@
 .nx .sl-jump a:hover > svg { opacity: 1; }
 @media (max-width: 900px) { .nx .sl-jump { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .nx .sl-jump { grid-template-columns: minmax(0, 1fr); } }
+
+/* záruka: farebný pás v prechode značky */
+.nx .zaruka { padding: clamp(40px, 5vw, 80px) 0 0; }
+.nx .zaruka-b { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 72px); align-items: center; padding: clamp(32px, 4.5vw, 72px); border-radius: 22px; background: linear-gradient(110deg, #F16434 0%, #F47F3F 45%, #E85D9C 100%); color: #fff; }
+.nx .zaruka-b h2 { color: #fff; max-width: 16ch; font-size: clamp(30px, 3.8vw, 60px); }
+.nx .zaruka-b h2 span { display: block; }
+.nx .zaruka-b p { color: #fff; font-size: clamp(18px, 1.4vw, 21px); max-width: 48ch; }
+.nx .zaruka-b small { display: block; margin-top: 12px; font-size: 14.5px; color: rgba(255,255,255,.82); }
+.nx .zaruka-b .btn2 { margin-top: 26px; }
+@media (max-width: 860px) { .nx .zaruka-b { grid-template-columns: minmax(0, 1fr); } }

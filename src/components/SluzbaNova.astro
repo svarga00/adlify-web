@@ -33,6 +33,21 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
       </div>
     </section>
 
+    {d.zaruka && (
+      <section class="zaruka">
+        <div class="w">
+          <div class="zaruka-b">
+            <h2><Fragment set:html={d.zaruka.h[0]} /> <span set:html={d.zaruka.h[1]} /></h2>
+            <div>
+              <p>{d.zaruka.text}</p>
+              <small>{d.zaruka.pozn}</small>
+              <button type="button" class="btn2 c" data-open-contact data-plan-name={d.nazov}>Chcem konzultáciu zadarmo <Fragment set:html={arrow} /></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    )}
+
     <section>
       <div class="w">
         <h2><Fragment set:html={d.prinosyH[0]} /> <span class="gr" set:html={d.prinosyH[1]} /></h2>

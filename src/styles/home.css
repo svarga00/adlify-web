@@ -198,3 +198,13 @@
 .nx.hm .pg-ways b { font-size: clamp(24px, 3vw, 48px); font-weight: 600; letter-spacing: -0.035em; color: #fff; background-image: linear-gradient(100deg, #F16434, #E85D9C); background-size: 0 3px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .25s ease; }
 .nx.hm .pg-ways a:hover b { background-size: 100% 3px; }
 @media (max-width: 760px) { .nx.hm .pg-ways { grid-template-columns: minmax(0, 1fr); } }
+
+/* prvý banner na úvodnej stránke: ponuka so zárukou */
+.nx.hm .hm-banner { display: inline-grid; grid-template-columns: auto minmax(0, 1fr) 20px; gap: 14px; align-items: center; max-width: 100%; margin-bottom: clamp(28px, 3.4vw, 52px); padding: 10px 20px 10px 10px; border-radius: 999px; background: rgba(255,255,255,.08); box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); color: #fff; font-size: clamp(15px, 1.15vw, 17.5px); line-height: 1.35; transition: background .2s ease; }
+.nx.hm .hm-banner:hover { background: rgba(255,255,255,.14); }
+.nx.hm .hm-banner b { font-size: 14px; font-weight: 600; padding: 7px 14px; border-radius: 999px; background: linear-gradient(100deg, #F16434, #E85D9C); }
+.nx.hm .hm-banner span { color: rgba(255,255,255,.8); }
+.nx.hm .hm-banner strong { color: #fff; font-weight: 600; }
+.nx.hm .hm-banner svg { width: 20px; height: 20px; transition: transform .2s ease; }
+.nx.hm .hm-banner:hover svg { transform: translateX(4px); }
+@media (max-width: 760px) { .nx.hm .hm-banner { border-radius: 18px; grid-template-columns: minmax(0, 1fr) 20px; padding: 14px 16px; } .nx.hm .hm-banner b { justify-self: start; grid-column: 1 / -1; } }

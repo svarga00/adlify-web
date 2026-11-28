@@ -50,6 +50,7 @@ export const PILIERE: Pilier[] = [
       { slug: 'prepojenie-systemov', ikona: 'prepojenie', nazov: 'Prepojenie systémov', veta: 'E-shop, sklad, účtovníctvo, CRM', href: '/sluzby/prepojenie-systemov' },
       { slug: 'konfigurator-produktov', ikona: 'kocka', nazov: 'Konfigurátor produktov', veta: 'Zákazník si výrobok poskladá sám, aj v 3D', href: '/sluzby/konfigurator-produktov' },
       { slug: 'dopytovy-formular', ikona: 'formular', nazov: 'Dopytový formulár na mieru', veta: 'Podrobný dopyt krok za krokom, s cenou hneď', href: '/sluzby/dopytovy-formular' },
+      { slug: 'crm-a-nacenovanie', ikona: 'audit', nazov: 'Interné CRM a naceňovanie', veta: 'Zákazky, cenové ponuky a faktúry na jednom mieste', href: '/sluzby/crm-a-nacenovanie', nova: true },
       { slug: 'aplikacia-na-mieru', ikona: 'aplikacia', nazov: 'Aplikácia na mieru', veta: 'Portál, kalkulačka, interný nástroj', href: '/sluzby/aplikacia-na-mieru' },
     ],
   },
