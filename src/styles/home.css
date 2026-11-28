@@ -208,3 +208,16 @@
 .nx.hm .hm-banner svg { width: 20px; height: 20px; transition: transform .2s ease; }
 .nx.hm .hm-banner:hover svg { transform: translateX(4px); }
 @media (max-width: 760px) { .nx.hm .hm-banner { border-radius: 18px; grid-template-columns: minmax(0, 1fr) 20px; padding: 14px 16px; } .nx.hm .hm-banner b { justify-self: start; grid-column: 1 / -1; } }
+
+/* sekcia hneď pod úvodom musí nechať miesto pre stojan monitora */
+.nx.hm .hm-after { padding-top: calc(min(1040px, 76vw) * 0.2 + clamp(56px, 7vw, 120px)); position: relative; z-index: 1; }
+
+/* ===== telefón (overené na šírke 390 px) ===== */
+@media (max-width: 1100px) { .nx.hm .hm-after { padding-top: calc(92vw * 0.2 + 48px); } }
+@media (max-width: 760px) {
+  .nx.hm h2 { font-size: clamp(27px, 7.4vw, 40px); }
+  .nx.hm .hm-tile.wide { grid-template-columns: minmax(0, 1fr); }
+  .nx.hm .hm-tile-v { margin: 0 12px 12px; }
+  .nx.hm .pg-hero h1, .nx.hm .hm-hero h1 { font-size: clamp(38px, 11vw, 60px); }
+  .nx.hm .end h2 { font-size: clamp(36px, 10vw, 60px); }
+}

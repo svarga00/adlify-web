@@ -505,3 +505,11 @@
 .nx .zaruka-b small { display: block; margin-top: 12px; font-size: 14.5px; color: rgba(255,255,255,.82); }
 .nx .zaruka-b .btn2 { margin-top: 26px; }
 @media (max-width: 860px) { .nx .zaruka-b { grid-template-columns: minmax(0, 1fr); } }
+
+/* ===== telefón (overené na šírke 390 px) ===== */
+@media (max-width: 760px) {
+  .nx h2 { overflow-wrap: anywhere; }
+  .nx .door-l .door-v { aspect-ratio: auto; padding: 20px; }
+  .nx .door-img .door-v { padding: 20px 0 0 20px; max-height: 240px; overflow: hidden; }
+  .nx .sl-hero h1 { font-size: clamp(34px, 9.6vw, 56px); }
+}
