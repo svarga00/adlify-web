@@ -72,3 +72,9 @@
 # ============================================================
 /odvetvia                   /sluzby#odvetvia            301
 /odvetvia/                  /sluzby#odvetvia            301
+
+# Slovenské stránky zlúčené do novej štruktúry (28. 11. 2026)
+/ako-to-funguje      /o-nas       301!
+/pripadove-studie    /portfolio   301!
+/pripadove-studie/*  /portfolio   301!
+/sluzby/web          /sluzby/firemny-web  301!

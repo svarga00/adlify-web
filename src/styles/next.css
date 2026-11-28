@@ -475,3 +475,4 @@
 .nx .vis .vv-ad .v-note i { color: var(--brand); display: grid; }
 .nx .vis .vv-ad .v-note svg { width: 24px; height: 24px; }
 .nx .vis .v-post { max-width: 360px; margin: 0 auto; }
+.nx .v-post img { height: auto; }

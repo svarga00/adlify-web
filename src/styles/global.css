@@ -1300,3 +1300,4 @@ textarea.field { resize: vertical; font-family: inherit; }
 .cdrw form > div { margin-bottom: 18px !important; }
 .cdrw button[type="submit"] { border-radius: 999px !important; padding: 17px !important; font-size: 17px !important; font-weight: 600 !important; margin-top: 6px; }
 .cdrw form ~ *, .cdrw form > div:last-child, .cdrw form > p { color: #5E5B56 !important; opacity: 1 !important; font-size: 14.5px !important; }
+.cdrw [data-drawer-chip] { display: none !important; }
