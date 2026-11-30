@@ -1,0 +1,184 @@
+---
+/**
+ * Vstupná stránka pre oslovovanie firiem s ponukou konfigurátorov na mieru (30. 11. 2026).
+ * Bez hlavného menu (Layout landing). Texty po slovensky, jazykové verzie robí scripts/preklad.mjs.
+ * Cena „od 590 €“ potvrdená Štefanom 30. 11. Formulár ide na web-contact so zdrojom „konfigurator-landing“.
+ */
+import Layout from '../layouts/Layout.astro';
+import '../styles/next.css';
+import '../styles/home.css';
+import { ikona } from '../data/ikony';
+import KonfigUkazky from '../components/KonfigUkazky.astro';
+
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+
+const prinosy = [
+  { i: 'blesk', t: 'Zákazník dostane cenu hneď', d: 'Nemusí písať ani volať a čakať na ponuku. Poskladá si výrobok a cenu vidí pri každej zmene, večer aj cez víkend.', w: 'viac dopytov od ľudí, ktorí by inak odišli' },
+  { i: 'audit', t: 'Vám príde hotové zadanie', d: 'Rozmery, materiál, doplnky a súpis dielov v jednom prehľade. Kombináciu, ktorá sa nedá vyrobiť, konfigurátor nepustí.', w: 'menej času na ručné naceňovanie' },
+  { i: 'kocka', t: 'Zákazník vidí, čo kupuje', d: 'Model sa mení podľa toho, čo si vyberie, a dá sa otáčať. Rozhoduje sa nad výrobkom, nie nad tabuľkou.', w: 'menej nedorozumení a reklamácií' },
+  { i: 'graf', t: 'Vážne dopyty sa oddelia od zvedavých', d: 'Kto si výrobok poskladal do konca a poslal ho, vie, čo chce a koľko to stojí.', w: 'obchodník volá tým, kde to má zmysel' },
+];
+const brand = [
+  ['Vaše farby, logo a písmo', 'konfigurátor vyzerá ako súčasť vášho webu, nie ako cudzí nástroj'],
+  ['Vaše výrobky a varianty', 'rozmery, materiály a doplnky presne podľa toho, čo vyrábate'],
+  ['Vaše pravidlá', 'čo sa s čím dá kombinovať, kedy treba ďalší diel a čo sa vyrobiť nedá'],
+  ['Vaše ceny', 'podľa vášho cenníka; upravujete si ich sami, bez programátora'],
+  ['Vaše jazyky a meny', 'pre každý trh, na ktorom predávate'],
+  ['Na vašom webe alebo e-shope', 'vložený do stránky alebo napojený na košík'],
+];
+const viac = [
+  { nazov: 'Oslovenie zákazníkov', o: 'Konfigurátor sám zákazníkov neprivedie. Pomôžeme vám nájsť firmy a ľudí, ktorým sa váš výrobok hodí, a osloviť ich reklamou alebo priamo.', a: 'reklama na Googli a sociálnych sieťach, ktorá vedie rovno ku skladaniu výrobku, a oslovenie firiem e-mailom', b: 'máte hotový konfigurátor a chcete, aby ho ľudia naozaj používali' },
+  { nazov: 'Ponuky, ktoré zaujmú', o: 'Z každého zadania vie vzniknúť cenová ponuka vo vašom vzhľade: s obrázkom zostavy, súpisom a cenou. Zákazník ju dostane hneď, vy ju len potvrdíte.', a: 'šablóna ponuky, výpočet podľa cenníka, odoslanie e-mailom a pripomenutie, keď zákazník neodpovie', b: 'ponuky dnes píšete ručne a zákazník na ne čaká' },
+  { nazov: 'Administrácia alebo váš systém', o: 'Dopyty môžu chodiť do vlastnej administrácie, kde vidíte zákazníkov, ponuky a zákazky na jednom mieste. Alebo ich napojíme na systém, ktorý už používate.', a: 'vlastná administrácia na mieru, alebo napojenie na váš e-shop, CRM, tabuľku či fakturáciu', b: 'nechcete dopyty prepisovať z e-mailu' },
+];
+const kroky = [
+  ['Krátky rozhovor', 'Ukážete nám výrobok a ako dnes robíte cenové ponuky.', 'zadarmo'],
+  ['Návrh s cenou', 'Spíšeme možnosti, pravidlá a výpočet ceny. Presnú cenu viete pred začatím práce.', 'nezáväzne'],
+  ['Prvá verzia na vyskúšanie', 'Dostanete konfigurátor s jedným výrobkom vo vašom vzhľade.', 'podľa rozsahu'],
+  ['Doladenie a nasadenie', 'Zapracujeme pripomienky, pridáme varianty a napojíme ho na váš web.', 'pár týždňov'],
+];
+---
+<Layout title="Konfigurátor na mieru pre váš výrobok — Adlify" description="Postavíme konfigurátor na čokoľvek, čo vyrábate, vo vašom vzhľade. Zákazník vidí cenu hneď, vám príde hotové zadanie. Od 590 €." lang="sk" pathname="/konfigurator-na-mieru" landing>
+  <div class="nx hm kl">
+
+    <section class="hero hero-glow">
+      <div class="w hg">
+        <div>
+          <h1 class="h1-s">Konfigurátor na čokoľvek, čo vyrábate. <span>Vo vašom vzhľade.</span></h1>
+          <p>Zákazník si výrobok poskladá sám, hneď vidí cenu a vám príde hotové zadanie. Postavíme ho na mieru vašim výrobkom, pravidlám a cenám.</p>
+          <div class="acts">
+            <a class="btn2 a" href="#dopyt">Chcem konfigurátor <Fragment set:html={arrow} /></a>
+            <a class="lnk" href="#ukazky">Vyskúšať ukážky <Fragment set:html={arrow} /></a>
+          </div>
+          <p class="kl-cena"><b>od 590 €</b><span>Presnú cenu dostanete napísanú ešte pred začatím práce.</span></p>
+        </div>
+        <div class="hero-vis">
+          <a class="shotf hv-win kf-hero" href="/konfiguratory/plot/?lang=sk" target="_blank" rel="noopener" aria-label="Otvoriť ukážku konfigurátora plotu a brány">
+            <div class="shotf-bar"><i></i><i></i><i></i><span>Konfigurátor plotu a brány, ukážka</span></div>
+            <img src="/img/ukazky/konfig-okno-plot.webp" alt="Ukážka konfigurátora plotu a brány: 3D model, pôdorys a výber typu plotu" width="1552" height="744" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <h2>Čo vám to <span class="gr">prinesie.</span></h2>
+        <div class="rows">
+          {prinosy.map((b) => (
+            <div class="row">
+              <i class="ri" set:html={ikona(b.i)} />
+              <h3>{b.t}</h3>
+              <div><p>{b.d}</p><span class="on">{b.w}</span></div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="pil kfu-sec" id="ukazky" style="scroll-margin-top: 70px;">
+      <div class="w">
+        <h2>Deväť ukážok. <span class="gr">Vaša môže byť desiata.</span></h2>
+        <p>Vyskúšajte si ich, otvoria sa v novom okne. Vyrábate niečo iné? Ukážky sú príklady, nie zoznam: rovnakým postupom postavíme konfigurátor na váš výrobok.</p>
+        <KonfigUkazky kompakt />
+        <p class="kfu-n">Sortiment, ceny a pravidlá sú v ukážkach vymyslené a dopyty sa z nich neodosielajú.</p>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2>Bude váš. <span class="gr">Nie náš.</span></h2>
+          <p style="margin-top: 20px;">Zákazník nespozná, že konfigurátor robil niekto iný. Vyzerá a správa sa ako váš web a počíta podľa vašich pravidiel.</p>
+        </div>
+        <ul class="chk">
+          {brand.map(([t, p]) => <li><Fragment set:html={check} /><div><b>{t}</b><span>{p}</span></div></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w">
+        <h2>Nekončíme <span class="gr">pri konfigurátore.</span></h2>
+        <p style="margin-top: 20px;">Nič z toho nie je povinné. Pridáme to vtedy, keď vám to ušetrí prácu alebo privedie zákazníkov.</p>
+        <div class="plat">
+          {viac.map((x) => (
+            <div>
+              <div class="pn"><strong>{x.nazov}</strong></div>
+              <div>
+                <p>{x.o}</p>
+                <dl><dt>Čo spravíme</dt><dd>{x.a}</dd><dt>Hodí sa, keď</dt><dd>{x.b}</dd></dl>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <h2>Ako to <span class="gr">prebehne.</span></h2>
+        <ol class="hm-steps" style="margin-top: clamp(32px, 4vw, 56px); max-width: 900px;">
+          {kroky.map(([t, d, c]) => (<li><div><b>{t}</b><span>{d}</span></div><em>{c}</em></li>))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="kt-form" id="dopyt" style="scroll-margin-top: 70px;">
+      <div class="w kt-fg">
+        <div>
+          <h2>Napíšte nám, <span class="gr">čo vyrábate.</span></h2>
+          <p>Stačí pár viet. Ozveme sa a povieme, ako by konfigurátor pre váš výrobok vyzeral a koľko by stál.</p>
+          <ul class="kt-pts">
+            <li>Prvý rozhovor je zadarmo a nezáväzný.</li>
+            <li>Konfigurátor od 590 €, presnú cenu dostanete napísanú.</li>
+            <li>Údaje použijeme len na odpoveď.</li>
+          </ul>
+        </div>
+        <form class="kt-f" data-kt-form novalidate data-m-req="Vyplňte, prosím, meno, platný e-mail a správu." data-m-send="Odosielame…" data-m-ok="Ďakujeme, správa je odoslaná. Ozveme sa vám čo najskôr." data-m-err="Správu sa nepodarilo odoslať. Skúste to znova alebo napíšte na info@adlify.eu.">
+          <div class="kt-2">
+            <label><span>Meno a priezvisko</span><input name="name" autocomplete="name" required /></label>
+            <label><span>Firma <em>nepovinné</em></span><input name="company" autocomplete="organization" /></label>
+          </div>
+          <div class="kt-2">
+            <label><span>E-mail</span><input name="email" type="email" autocomplete="email" required /></label>
+            <label><span>Telefón <em>nepovinné</em></span><input name="phone" type="tel" autocomplete="tel" /></label>
+          </div>
+          <label><span>Web alebo e-shop <em>nepovinné</em></span><input name="website" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" /></label>
+          <label><span>Čo vyrábate a čo by si mal zákazník vedieť poskladať</span><textarea name="message" rows="5" required></textarea></label>
+          <input name="_gotcha" tabindex="-1" autocomplete="off" class="kt-hp" aria-hidden="true" />
+          <input type="hidden" name="topic" value="Konfigurátor produktov" />
+          <input type="hidden" name="source" value="konfigurator-landing" />
+          <div class="kt-end">
+            <button type="submit" class="btn2 a">Odoslať dopyt <Fragment set:html={arrow} /></button>
+            <small>Odoslaním súhlasíte so spracovaním údajov podľa <a href="/ochrana-udajov">zásad ochrany osobných údajov</a>.</small>
+          </div>
+          <p class="kt-st" data-kt-status role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+
+  </div>
+</Layout>
+<script is:inline>
+(function () {
+  var f = document.querySelector('[data-kt-form]'); if (!f) return;
+  var st = f.querySelector('[data-kt-status]'), btn = f.querySelector('button[type=submit]'), lab = btn.innerHTML;
+  var q = new URLSearchParams(location.search), src = q.get('src') || q.get('utm_campaign');
+  if (src) f.querySelector('[name=source]').value = 'konfigurator-landing:' + src.slice(0, 60);
+  function say(t, ok) { st.hidden = false; st.textContent = t; st.className = 'kt-st ' + (ok ? 'ok' : 'err'); }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = {}; f.querySelectorAll('input,textarea,select').forEach(function (el) { if (el.name) d[el.name] = el.value.trim(); });
+    if (!d.name || !d.message || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) { say(f.dataset.mReq, false); return; }
+    d.source = d.source + ' [' + (document.documentElement.lang || 'sk') + ']';
+    if (d.website) d.message = d.message + '\n\nWeb: ' + d.website;
+    btn.disabled = true; btn.textContent = f.dataset.mSend;
+    fetch('/.netlify/functions/web-contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function (r) { if (!r.ok) throw 0; say(f.dataset.mOk, true); f.reset(); if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'konfigurator_landing' }); })
+      .catch(function () { say(f.dataset.mErr, false); })
+      .then(function () { btn.disabled = false; btn.innerHTML = lab; });
+  });
+})();
+</script>

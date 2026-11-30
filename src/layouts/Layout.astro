@@ -35,6 +35,8 @@ interface Props {
    *  - 'localbusiness':     Adds LocalBusiness schema (kontakt page)
    */
   pageType?: 'website' | 'article' | 'localbusiness';
+  /** Vstupná stránka z oslovenia: bez hlavného menu, ostáva logo, jazyk a kontakt. */
+  landing?: boolean;
   /**
    * Article-specific data (only used when pageType='article')
    */
@@ -54,6 +56,7 @@ const {
   ogImage = '/img/og-default.jpg',
   pageType = 'website',
   articleData,
+  landing = false,
 } = Astro.props;
 
 const SITE = 'https://adlify.eu';
@@ -325,7 +328,7 @@ const siteSettings = await fetchSettings(lang);
     </script>
   </head>
 
-  <body>
+  <body class={landing ? 'landing' : undefined}>
     <!-- GTM noscript fallback -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W7CMS4DS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
@@ -419,7 +422,7 @@ const siteSettings = await fetchSettings(lang);
           )}
 
           <!-- CTA -->
-          <a href={`${buildUrl(lang, '/kontakt')}#formular`} class="btn btn-sm btn-ink">
+          <a href={landing ? '#dopyt' : `${buildUrl(lang, '/kontakt')}#formular`} class="btn btn-sm btn-ink">
             {t('cta.freeConsultation', lang)}
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14"></path>
