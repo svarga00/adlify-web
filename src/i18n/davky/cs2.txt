@@ -1,0 +1,429 @@
+919|Vstup pro nové zakázky.
+920|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Aplikácia na mieru">Napište nám {{s0}}</button>
+921|Není levnější koupit hotový program?
+922|Často ano a řekneme vám to. Vlastní nástroj se vyplatí, když hotový neřeší to podstatné nebo ho musíte složitě obcházet.
+923|První použitelnou verzi chceme mít co nejdřív, obvykle v řádu týdnů. Přesný termín je v nabídce.
+924|Komu aplikace patří?
+925|Po zaplacení vám, včetně údajů.
+926|Co když budeme chtít něco změnit?
+927|S tím počítáme. Vývoj jde po částech, změny se naceňují předem.
+928|Řekněte nám, co dnes řešíte tabulkou nebo ručně. Řekneme, jestli se na to vyplatí vlastní nástroj. Nezávazně.
+929|Domluvit konzultaci {{s0}}
+930|Celý ceník
+931|Audit trhu před expanzí e-shopu — Adlify
+932|Dřív než utratíte peníze za překlad a reklamu: zjistíme poptávku, konkurenci, ceny a náklady na start na novém trhu a řekneme, jestli se to vyplatí.
+933|Služby / Expanze na nový trh / <b>Audit trhu</b>
+934|Nejdřív zjistěte, co vás čeká. <span>Teprve potom plaťte za start.</span>
+935|Před vstupem na nový trh prověříme poptávku po vašem sortimentu, konkurenci, ceny, dopravu a náklady na start. Dostanete podklad s doporučením, jestli jít, nebo ne.
+936|Poptávka
+937|Co a jak často lidé hledají
+938|zjištěno
+939|Konkurence
+940|Kdo tam prodává a za kolik
+941|Doprava a platby
+942|Dopravci, dobírka
+943|Doporučení
+944|Jít, nebo ne
+945|napsáno
+946|Čtyři věci, <span class="gr">které vám audit dá.</span>
+947|Odpověď, jestli se to vyplatí
+948|Ne pocit, ale podklad: kolik lidí váš sortiment hledá a kdo jim ho dnes prodává.
+949|údajích o hledání a přehledu konkurence
+950|Odhad nákladů předem
+951|Příprava e-shopu, překlad, rozpočet na reklamu. Víte, s čím počítat.
+952|rozpisu nákladů na start
+953|Víte, který trh zkusit první
+954|Když váháte mezi zeměmi, porovnáme je vedle sebe.
+955|srovnání trhů pro váš sortiment
+956|Seznam toho, co je třeba připravit
+957|Doprava, platby, obchodní podmínky, otázky pro účetního.
+958|kontrolním seznamu před startem
+959|Přeložit e-shop a pustit reklamu <mark>bez průzkumu</mark> je nejdražší způsob, jak zjistit, že trh není váš.
+960|Audit stojí zlomek toho, co start. Když ukáže, že se to nevyplatí, ušetřili jste. Když ukáže, že ano, víte přesně, čím začít.
+961|Ukázka: Obsah auditu
+962|Obsah auditu
+963|Co v podkladu najdete
+964|Poptávka po sortimentu
+965|Konkurence a ceny
+966|Dopravci, dobírka, místní zvyklosti
+967|Na co se zeptat účetního
+968|DPH při prodeji do zahraničí, podmínky
+969|Odhad nákladů na start
+970|Příprava e-shopu a rozpočet na reklamu
+971|Výsledek
+972|Doporučení: jít, nebo ne
+973|Podklad pro rozhodnutí. <span class="gr">Ne padesát stran do šuplíku.</span>
+974|co lidé na daném trhu hledají a jak často
+975|kdo prodává podobný sortiment a za jaké ceny
+976|co je tam zvykem a kolik to stojí
+977|Připravenost e-shopu
+978|co vaše platforma zvládne a co je třeba doplnit
+979|Náklady na start
+980|rozpis podle položek
+981|jít, počkat, nebo nejít, a proč
+982|Od otázky <span class="gr">po odpověď</span>
+983|Sortiment, marže a trh, o kterém uvažujete.
+984|Rychlý pohled, jestli to stojí za podrobný průzkum.
+985|Průzkum
+986|Poptávka, konkurence, ceny, doprava.
+987|na konci
+988|Podklad
+989|Dostanete ho napsaný, se zdroji.
+990|do týdne
+991|Rozhovor
+992|Projdeme ho společně a zodpovíme otázky.
+993|Poptávka, konkurence, ceny, doprava, náklady a doporučení pro jednu zemi
+994|Ceny jsou bez DPH.
+995|Když audit řekne ano, <span class="gr">následuje tohle</span>
+996|Celý start na novém trhu.
+997|Překlad, měna, doprava a platby.
+998|Kampaně v jazyce nového trhu.
+999|Když platforma více zemí nezvládá.
+1000|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Audit trhu">Napište nám {{s0}}</button>
+1001|Pro které země audit děláte?
+1002|Česko, Slovensko a Maďarsko. U jiných trhů řekneme, co umíme zjistit spolehlivě.
+1003|Je audit právní nebo daňové poradenství?
+1004|Ne. Napíšeme, na co se zeptat účetního a právníka, ale jejich práci nenahrazujeme.
+1005|Co když se po auditu rozhodneme nejít?
+1006|Pak audit splnil účel. Nic dalšího neplatíte.
+1007|Započítáte cenu auditu do startu?
+1008|Domluvíme se při nabídce na start.
+1009|Řekněte nám, co prodáváte a o jakém trhu uvažujete. Základní pohled dostanete zdarma.
+1010|Automatizace procesů: méně ruční práce — Adlify
+1011|Poptávky, nabídky, upomínky a reporty, které se vyřídí samy. Zautomatizujeme to, co dnes přepisujete ručně.
+1012|Služby / Automatizace a aplikace / <b>Automatizace procesů</b>
+1013|Co děláte každý den ručně, <span>může běžet samo.</span>
+1014|Potvrzení poptávky, cenová nabídka, upomínka nezaplacené faktury, žádost o hodnocení, týdenní report. Zautomatizujeme to, co se opakuje, a vám zůstane práce, kterou stroj neudělá.
+1015|Poptávka přišla
+1016|Z formuláře na webu
+1017|Zákazník dostal potvrzení
+1018|E-mail s dalším postupem
+1019|Zapsáno v přehledu
+1020|S fotkami a kontaktem
+1021|Připomínka
+1022|Pokud do rána neodpovíte
+1023|Zákazník dostane odpověď hned
+1024|Potvrzení a další postup mu přijde do minuty, i večer a o víkendu.
+1025|automatických odpovědích na poptávku a objednávku
+1026|Nic nezapadne
+1027|Nevyřízená poptávka, nezaplacená faktura, zakázka bez hodnocení. Systém připomene.
+1028|připomínkách podle pravidel, která si určíte
+1029|Konec přepisování
+1030|Údaj se zadá jednou a sám se dostane všude, kam je třeba.
+1031|propojení formulářů, tabulek a systémů
+1032|Přehled bez skládání tabulek
+1033|Report přijde v pondělí ráno sám, s čísly za minulý týden.
+1034|automatických reportech
+1035|Pět minut na jednu poptávku není moc. <mark>Při dvaceti denně</mark> jsou to skoro dvě hodiny.
+1036|Ruční práce roste s každým zákazníkem. Automatizace se platí jednou a potom šetří čas každý den, bez chyb z nepozornosti.
+1037|Ukázka: Co se dá zautomatizovat
+1038|Co se dá zautomatizovat
+1039|Nejčastější případy
+1040|Odpověď na poptávku
+1041|Potvrzení a další postup
+1042|Cenová nabídka
+1043|Ze šablony a zadaných údajů
+1044|Upomínky
+1045|Faktury, termíny, nevyřízené poptávky
+1046|Žádost o hodnocení
+1047|Pár dní po dokončení zakázky
+1048|Týdně nebo měsíčně
+1049|Začínáme
+1050|jednou věcí
+1051|Od jednoho kroku <span class="gr">po celý postup.</span>
+1052|Rozbor postupu
+1053|jak to dnes děláte a kde se ztrácí čas
+1054|Návrh automatizace
+1055|co půjde samo a kde zůstává člověk
+1056|Nastavení a propojení
+1057|formuláře, e-maily, tabulky, systémy
+1058|Šablony
+1059|e-maily a dokumenty ve vašem tónu
+1060|Zkouška na skutečných případech
+1061|před ostrým spuštěním
+1062|Návod a dohled
+1063|abyste věděli, co se děje a jak to změnit
+1064|Od rozboru <span class="gr">po spuštění</span>
+1065|Co vám dnes bere nejvíc času.
+1066|pár dní
+1067|Postup krok za krokem a návrh.
+1068|Nastavení
+1069|První automatizace.
+1070|Zkouška
+1071|Na skutečných případech, s vámi.
+1072|A další kroky, až první poběží.
+1073|Jeden ohraničený postup od spouštěče po výsledek
+1074|Když si mají údaje posílat dva systémy
+1075|Dohled a drobné úpravy
+1076|Ceny jsou bez DPH. Poplatky za služby třetích stran platíte přímo poskytovatelům.
+1077|Když první automatizace běží, <span class="gr">tohle dává smysl dál</span>
+1078|E-shop, sklad, účetnictví.
+1079|Aby poptávka přišla úplná.
+1080|Když tabulka přestane stačit.
+1081|Cenová nabídka, kterou si zákazník udělá sám.
+1082|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Automatizácia procesov">Napište nám {{s0}}</button>
+1083|Musíme kvůli tomu měnit systémy?
+1084|Většinou ne. Propojujeme to, co už používáte.
+1085|Co když se automatizace pokazí?
+1086|Nastavíme upozornění, když něco neproběhne, a v rámci údržby to opravíme.
+1087|Nebude to působit neosobně?
+1088|Automaticky jde to, co je rutina. Texty píšeme ve vašem tónu a osobní odpověď zůstává na vás.
+1089|Čím začít?
+1090|Jedním postupem, který se opakuje nejčastěji. Výsledek uvidíte rychle a další se přidávají snáz.
+1091|Řekněte nám, co děláte každý den ručně. Řekneme, co z toho může běžet samo a kolik by to stálo. Nezávazně.
+1092|Interní CRM a naceňování na míru — Adlify
+1093|Zákazníci, poptávky, cenové nabídky, zakázky a faktury na jednom místě. Interní systém postavený podle toho, jak pracuje vaše firma.
+1094|Služby / Automatizace a aplikace / <b>Interní CRM a naceňování</b>
+1095|Poptávky, nabídky a zakázky <span>na jednom místě. Ne v pěti tabulkách.</span>
+1096|Interní systém pro vaši firmu: evidence zákazníků a poptávek, cenové nabídky poskládané z vašeho ceníku, stav zakázek a faktury. Postavený podle toho, jak pracujete vy.
+1097|Koupelna, 6 m², Brno
+1098|nová
+1099|Poskládaná z vašeho ceníku
+1100|odeslaná
+1101|Zakázka
+1102|Termín a lidé přiřazeni
+1103|běží
+1104|Faktura
+1105|Vystavená z nabídky
+1106|zaplacená
+1107|Cenová nabídka za pár minut
+1108|Vyberete položky z ceníku, systém spočítá částku a vytvoří nabídku ve vaší úpravě.
+1109|ceníku a šablonách nastavených podle vás
+1110|Žádná poptávka nezapadne
+1111|Každá poptávka má stav a člověka, který ji řeší. Vidíte, co čeká na odpověď.
+1112|přehledu poptávek s připomínkami
+1113|Víte, na čem vyděláváte
+1114|Kolik nabídek jste poslali, kolik z nich se stalo zakázkou a které práce se vyplatí.
+1115|přehledech nad vašimi údaji
+1116|Z nabídky rovnou faktura
+1117|Schválená nabídka se změní na zakázku a fakturu bez přepisování.
+1118|propojení nabídek, zakázek a fakturace
+1119|Zatímco nabídku skládáte v tabulce <mark>hodinu</mark>, konkurence ji už poslala.
+1120|Hotové CRM systémy umějí hodně, ale na řemeslo a zakázkovou výrobu obvykle nesedí. Polovinu funkcí nepoužijete a tu jednu, kterou potřebujete, nemají.
+1121|Ukázka: Cenová nabídka č. 2026-118
+1122|Cenová nabídka č. 2026-118
+1123|Rekonstrukce koupelny, 6 m²
+1124|Položky z ceníku
+1125|Obklady, dlažba, sprchový kout
+1126|Materiál a práce
+1127|Spočítáno podle rozměrů
+1128|Sleva a DPH
+1129|Podle vašich pravidel
+1130|Odeslaná zákazníkovi
+1131|E-mailem, s odkazem ke schválení
+1132|Schválená
+1133|Změní se na zakázku a zálohovou fakturu
+1134|Čas na nabídku
+1135|pár minut
+1136|Systém podle vás. <span class="gr">Ne vy podle systému.</span>
+1137|jak dnes evidujete zákazníky, naceňujete a fakturujete
+1138|Evidence zákazníků a poptávek
+1139|se stavy, poznámkami a historií
+1140|Ceník a naceňování
+1141|položky, výpočty podle rozměrů, slevy
+1142|Cenové nabídky
+1143|ve vaší úpravě, s možností schválit online
+1144|Zakázky a faktury
+1145|z nabídky bez přepisování, s přehledem plateb
+1146|aby systém používali všichni, ne jen vy
+1147|Od rozboru <span class="gr">po první nabídku ze systému</span>
+1148|Ukážete nám, jak dnes pracujete.
+1149|Návrh řešení
+1150|Co systém bude umět a jak bude vypadat.
+1151|Zákazníci, ceník a nabídky.
+1152|2–4 týdny
+1153|Zkušební provoz
+1154|Na skutečných poptávkách, souběžně se starým postupem.
+1155|Zakázky, faktury, přehledy.
+1156|Interní systém na míru
+1157|Evidence, ceník a cenové nabídky v první verzi
+1158|Zakázky, fakturace, přehledy, přístupy pro tým
+1159|Propojení s účetnictvím nebo e-shopem
+1160|Aby se údaje nepřepisovaly
+1161|Dohled, aktualizace a drobné úpravy
+1162|Když systém běží, <span class="gr">tohle dává smysl dál</span>
+1163|Poptávky z webu padají rovnou do systému.
+1164|Připomínky, upomínky a žádosti o hodnocení.
+1165|Účetnictví, sklad, e-shop.
+1166|Zákazník si nabídku poskládá sám.
+1167|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Interné CRM a naceňovanie">Napište nám {{s0}}</button>
+1168|Čím se to liší od hotového CRM?
+1169|Hotový systém se vám snaží vnutit svůj postup. Tenhle postavíme podle toho vašeho a bude umět přesně to, co potřebujete, hlavně naceňování.
+1170|Dají se přenést údaje z tabulek?
+1171|Ano. Zákazníky, ceník i staré nabídky umíme naimportovat.
+1172|Komu systém a údaje patří?
+1173|Vám. Údaje si můžete kdykoli vyexportovat.
+1174|Ukažte nám, jak dnes evidujete zákazníky a děláte cenové nabídky. Navrhneme řešení a řekneme cenu. Nezávazně.
+1175|Podrobný poptávkový formulář na míru — Adlify
+1176|Formulář, který zákazníka provede krok za krokem a vám pošle poptávku se vším, co potřebujete pro cenovou nabídku. I s orientační cenou hned.
+1177|Služby / Automatizace a aplikace / <b>Poptávkový formulář na míru</b>
+1178|Poptávka, ze které umíte udělat nabídku. <span>Bez tří telefonátů navíc.</span>
+1179|Místo políčka „Vaše zpráva“ formulář, který se zákazníka zeptá přesně na to, co potřebujete vědět. Krok za krokem, s fotkami a klidně i s orientační cenou hned.
+1180|Ukázka formuláře · krok 2 ze 4
+1181|Co potřebujete udělat?
+1182|Obklady a dlažba
+1183|Sprchový kout
+1184|Vana
+1185|Elektřina
+1186|Voda a odpad
+1187|Orientační cena
+1188|Poptávky, se kterými se dá pracovat
+1189|Rozměry, místo, termín a fotky přijdou najednou. Nemusíte se doptávat na to, co zákazník zapomněl napsat.
+1190|otázkách sestavených podle vaší práce
+1191|Více lidí formulář dokončí
+1192|Jedna otázka na obrazovku, výběr ťuknutím, na mobilu stejně pohodlně jako na počítači.
+1193|krocích, které zaberou pár sekund
+1194|Víte, která poptávka je vážná
+1195|Kdo vyplní rozměry, termín a přiloží fotky, myslí to vážně. Ostatní vyřídíte krátkou odpovědí.
+1196|podrobnosti poptávky a orientační ceně předem
+1197|Poptávka se zpracuje sama
+1198|Zákazník dostane potvrzení, vy upozornění a poptávka se zapíše tam, kde s ní pracujete.
+1199|napojení na e-mail, tabulku nebo váš systém
+1200|Zpráva „Dobrý den, kolik by stála střecha?“ vás stojí <mark>telefonát</mark>, než zjistíte, o čem je řeč.
+1201|Čím méně zákazník napíše, tím víc času strávíte zjišťováním. A část lidí se mezitím ozve někomu, kdo jim odpověděl rychleji.
+1202|Ukázka: Poptávka č. 318
+1203|Poptávka č. 318
+1204|Rekonstrukce koupelny · přišla v 19:22
+1205|Nová
+1206|Co je třeba udělat
+1207|Rozměry
+1208|6 m², výška stropu 2,6 m
+1209|Kde a kdy
+1210|Brno, do dvou měsíců
+1211|Fotky
+1212|4 přiložené
+1213|Zákazník ji viděl před odesláním
+1214|Vaše práce
+1215|poslat nabídku
+1216|Formulář <span class="gr">postavený na vašich otázkách.</span>
+1217|Vyplněno
+1218|2 vybrané
+1220|Otázky a jejich pořadí
+1221|společně s vámi sepíšeme, co potřebujete vědět pro cenovou nabídku
+1222|Kroky s větvením
+1223|další otázka závisí na předchozí odpovědi, nikdo nevyplňuje zbytečnosti
+1224|Fotky a přílohy
+1225|zákazník je přiloží přímo z mobilu
+1226|pokud se dá spočítat, zákazník ji uvidí před odesláním
+1227|Potvrzení a upozornění
+1228|e-mail zákazníkovi i vám, poptávka zapsaná v přehledu
+1229|Měření
+1230|kolik lidí formulář začalo, dokončilo a kde odcházejí
+1231|Od otázek <span class="gr">po první poptávku</span>
+1232|Řekneme si, jaké poptávky chodí dnes a co v nich chybí.
+1233|Návrh otázek
+1234|Sepíšeme kroky a větvení a dáme vám je odsouhlasit.
+1235|Stavba
+1236|Formulář ve stylu vašeho webu, zkušební odeslání.
+1237|Nasazení
+1238|Vložíme ho na web, nastavíme upozornění a měření.
+1239|Ladění
+1240|Podle čísel upravíme otázky, u kterých lidé odcházejí.
+1241|Kroky, větvení, přílohy, potvrzení a upozornění e-mailem
+1242|S orientační cenou
+1243|Výpočet ceny podle vašeho ceníku před odesláním
+1244|Napojení na váš systém
+1245|Zápis poptávky do CRM, tabulky nebo fakturace
+1246|Dohled, úpravy otázek a cen
+1247|Ceny jsou bez DPH. Formulář umíme vložit na váš současný web, nový web k němu nepotřebujete.
+1248|Když formulář běží, <span class="gr">tohle dává smysl dál</span>
+1249|Kampaně, které lidi přivedou rovnou na formulář.
+1250|Připomínka nevyřízené poptávky, žádost o hodnocení po zakázce.
+1251|Když se výrobek dá poskládat a nacenit přesně.
+1252|Pokud web ještě nemáte nebo ten současný poptávky nenosí.
+1253|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Dopytový formulár na mieru">Napište nám {{s0}}</button>
+1254|Neodradí delší formulář zákazníky?
+1255|Odrazuje dlouhá stránka plná políček. Krátké kroky s výběrem ťuknutím lidé dokončí snáz a měřením uvidíme, kde případně odcházejí.
+1256|Bojím se ukazovat cenu předem.
+1257|Nemusíte. Orientační cena je volitelná a dá se ukázat jako rozpětí s poznámkou, že přesnou nabídku zákazník dostane po prohlídce.
+1258|Dá se formulář vložit na náš současný web?
+1259|Ano, na většinu webů a e-shopů. Ověříme to na začátku.
+1260|Kam poptávky přijdou?
+1261|Na váš e-mail a do přehledu poptávek. Umíme je posílat i do systému, který už používáte.
+1262|Ukažte nám, jaké poptávky vám dnes chodí. Navrhneme otázky, které by v nich neměly chybět, a řekneme cenu. Nezávazně.
+1263|E-shop na míru vašemu sortimentu — Adlify
+1264|Postavíme a spravujeme e-shopy na Shoptetu, Upgates, Shopify a WooCommerce. Doprava, platby, měření, produktový feed a propojení se skladem a účetnictvím.
+1265|Služby / Weby a e-shopy / <b>E-shop</b>
+1266|E‑shop, který prodává. <span>A nepřidělává vám práci.</span>
+1267|Postavíme vám e-shop na platformě, která sedí vašemu sortimentu, a propojíme ho se skladem, účetnictvím a reklamou.
+1268|kovoinox.cz, úvodní stránka
+1269|kovoinox.cz, kategorie
+1270|kovoinox.cz, detail produktu
+1271|Reference · platforma Upgates
+1272|<strong>Úvodní stránka.</strong> Bannery vedou rovnou na konkrétní sestavy. Pod nimi pět důvodů, proč nakoupit právě tady: sklad, zakázková výroba, množstevní slevy.
+1273|<strong>Kategorie.</strong> Přes 6 000 položek rozdělených tak, aby se zákazník dostal ke správnému dílu na pár kliknutí.
+1274|<strong>Detail produktu.</strong> Dostupnost, cena bez DPH i s DPH a věrnostní body jsou hned u tlačítka Koupit.
+1275|Ukázka 1: Úvodní stránka
+1276|Ukázka 2: Kategorie
+1277|Ukázka 3: Detail produktu
+1278|Co vám to přinese
+1279|Více dokončených objednávek
+1280|Košík a pokladna bez zbytečných kroků, jasná doprava a platba ještě před objednáním.
+1281|úpravě košíku a měření, kde lidé odcházejí
+1282|Méně ruční práce
+1283|Objednávky, sklad a faktury se přepíšou samy. Vy řešíte jen výjimky.
+1284|propojení e-shopu se skladem a účetnictvím
+1285|Reklama, která ví, co prodává
+1286|Produkty se do Googlu a srovnávačů dostanou správně a s aktuální cenou.
+1287|čistém produktovém feedu a správném měření
+1288|E-shop připravený na další trh
+1289|Měna, jazyk, doprava a platby se dají rozšířit bez předělávání.
+1290|platformě a nastavení zvolených s výhledem dopředu
+1291|Proč to řešit teď
+1292|Co stojí e-shop, <span class="gr">který „nějak funguje“</span>
+1293|Zákazník, který nenajde cenu dopravy, <mark>odejde</mark>. Objednávka přepsaná ručně se jednou <mark>splete</mark>.
+1294|Reklama s chybným feedem nabízí zboží, které nemáte. Jednotlivě jsou to drobnosti. Dohromady rozhodují, jestli se vám reklama a čas vložený do e-shopu vrátí.
+1295|Ukázka: co se stane s objednávkou bez ruční práce
+1296|Objednávka č. 20412
+1297|Posuvná brána, sada do 400 kg · 1 ks
+1298|Vyřízená
+1299|Objednávka přijata
+1300|Zákazník zaplatil kartou, dostal potvrzení e-mailem
+1301|Zboží rezervováno ve skladu
+1302|Stav zásob se snížil i v e-shopu
+1303|Faktura vystavena
+1304|Odeslaná zákazníkovi a zapsaná v účetnictví
+1305|Štítek pro dopravce připraven
+1306|Zásilka je nahlášená, stačí zabalit
+1307|Zákazník dostal číslo zásilky
+1308|Sleduje ji sám, nemusí volat
+1309|Ruční práce
+1310|0 minut
+1311|Co přesně uděláme
+1312|Hotový e-shop. <span class="gr">Ne polotovar.</span>
+1313|Návrh struktury a kategorií
+1314|podle toho, jak lidé vaše produkty hledají
+1315|Vzhled na míru vaší značce
+1316|úvod, kategorie, detail produktu, košík
+1317|dopravci, výdejní místa, platba kartou a převodem
+1318|Import produktů
+1319|z tabulky, od dodavatele nebo ze starého e-shopu
+1320|Google Analytics, konverze, feed pro Google a srovnávače
+1321|Zaškolení
+1322|jak přidat produkt, vyřídit objednávku a podívat se na čísla
+1323|Jak to probíhá
+1324|Od konzultace <span class="gr">po první objednávku</span>
+1325|1 týden
+1326|Projdeme sortiment, sklad, dopravu a to, co vám dnes bere čas.
+1327|Návrh
+1328|Dostanete strukturu, vzhled hlavních stránek a přesný rozsah s cenou.
+1329|Nastavíme platformu, vzhled, dopravu, platby a nahrajeme produkty.
+1330|Zkušební objednávky, přesměrování ze starého webu, měření.
+1331|Péče
+1332|Úpravy, novinky a reklama podle toho, co ukážou čísla.
+1333|Na jakých platformách
+1334|Vybíráme podle vás. <span class="gr">Ne podle sebe.</span>
+1335|Pracujeme se čtyřmi platformami. Každá je dobrá na něco jiného, proto vám při konzultaci doporučíme jednu a řekneme proč.
+1337|Pronajímaná platforma z Česka, na které u nás běží nejvíc e-shopů. Hosting, aktualizace i bezpečnost řeší za vás, e-shop se dá spustit rychle a rozšiřuje se přes hotové doplňky.
+1338|Hodí se, když
+1339|začínáte nebo máte běžný sortiment a chcete prodávat, ne řešit techniku
+1340|Počítejte s tím, že
+1341|vlastní úpravy mají hranice, které určuje platforma
+1343|Pronajímaná platforma stavěná na větší sortiment. Dobře zvládá varianty, ceníky pro velkoobchod, více jazyků a měn a propojení se skladem přes rozhraní.
+1344|máte tisíce položek, prodáváte firmám i koncovým zákazníkům nebo do více zemí
+1345|nastavení je podrobnější, vyplatí se ho udělat pořádně na začátku
+1347|Celosvětově rozšířená pronajímaná platforma s velkým výběrem šablon a aplikací. Silná v prodeji do zahraničí a v propojení se sociálními sítěmi.
+1348|prodáváte i mimo střední Evropu nebo stavíte značku
+1349|místní dopravci, platby a účetnictví se řeší přes aplikace, pokladna se mění jen omezeně
+1351|Otevřený e-shop postavený na WordPressu. Běží na vašem hostingu, takže se dá upravit téměř cokoli a obsah i e-shop máte na jednom místě.
+1352|potřebujete úplnou volnost úprav nebo už máte web na WordPressu
