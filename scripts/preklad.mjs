@@ -151,10 +151,12 @@ for (const lang of LANGS) {
 }
 for (const f of files) { const fp = path.join(DIST, f), t = fs.readFileSync(fp, 'utf8'); if (!t.includes('data-len')) continue; const doc = parse(t); lenPre(doc, 'sk'); fs.writeFileSync(fp, serialize(doc)); }
 
-// Prehľad postupu prekladu (len pracovná stránka, nie je v menu ani vo vyhľadávačoch)
+// Mapa stránok pre jazykové verzie (slovenskú robí @astrojs/sitemap)
 {
-  const N = { cs: 'Čeština', hu: 'Maďarčina', en: 'Angličtina', de: 'Nemčina' }, kedy = new Date().toLocaleString('sk-SK', { timeZone: 'Europe/Bratislava' });
-  const rows = stav.map(([l, d, m, u]) => { const p = d + m ? Math.round((d / (d + m)) * 100) : 0; return `<div class="r"><b>${N[l]}</b><div class="bar"><i style="width:${p}%"></i></div><span>${p} %</span><small>${u ? 'chýba ' + u + ' textov' : p === 100 ? 'hotovo' : 'nezačaté'}</small>${p ? `<a href="/${l}/">pozrieť</a>` : '<em></em>'}</div>`; }).join('');
-  fs.mkdirSync(path.join(DIST, 'preklad-stav'), { recursive: true });
-  fs.writeFileSync(path.join(DIST, 'preklad-stav', 'index.html'), `<!doctype html><html lang="sk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Stav prekladu webu</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#16181b}h1{font-size:26px;letter-spacing:-.02em}.r{display:grid;grid-template-columns:110px 1fr 52px;gap:6px 12px;align-items:center;padding:16px 0;border-top:1px solid #e6e3dc}.bar{height:10px;background:#eee9df;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(100deg,#F16434,#E85D9C)}.r span{font-weight:650;text-align:right}.r small{grid-column:2;color:#6c6e73}.r a{grid-column:3;color:#E8623B;font-size:14px;text-align:right}p{color:#6c6e73}</style><h1>Stav prekladu webu</h1><p>Naposledy zostavené ${kedy}. Percentá sú podiel preložených textov na všetkých stránkach. Čo chýba, je na stránke zatiaľ po slovensky.</p>${rows}</html>`);
+  const urls = [];
+  for (const lang of LANGS) for (const f of files) { if (f === '404.html' || f.includes('web-brief')) continue; const skPath = '/' + f.replace(/index\.html$/, '').replace(/\.html$/, ''); urls.push(SITE + locPath(skPath, lang)); }
+  fs.writeFileSync(path.join(DIST, 'sitemap-jazyky.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${u}</loc></url>`).join('')}</urlset>`);
+  const ix = path.join(DIST, 'sitemap-index.xml');
+  if (fs.existsSync(ix)) { const t = fs.readFileSync(ix, 'utf8'); if (!t.includes('sitemap-jazyky.xml')) fs.writeFileSync(ix, t.replace('</sitemapindex>', `<sitemap><loc>${SITE}/sitemap-jazyky.xml</loc></sitemap></sitemapindex>`)); }
+  console.log(`[preklad] mapa stránok: ${urls.length} adries v jazykoch`);
 }
