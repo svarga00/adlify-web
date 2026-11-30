@@ -1,5 +1,5 @@
 ---
-/** Osem ukážok konfigurátorov + „všetko robíme na mieru“. Spoločné pre úvod a stránku služby (30. 11. 2026).
+/** Deväť ukážok konfigurátorov + „všetko robíme na mieru“. Spoločné pre úvod a stránku služby (30. 11. 2026).
  *  Ukážky bežia na adlify-konfiguratory-demo.netlify.app; sortiment, ceny a pravidlá sú v nich vymyslené. */
 import { ikona } from '../data/ikony';
 const DEMO = 'https://adlify-konfiguratory-demo.netlify.app';
@@ -30,10 +30,10 @@ const { dalsi = true, kompakt = false } = Astro.props;
         <div><b>{t}</b><span>{d}</span><em>Vyskúšať <Fragment set:html={arrow} /></em></div>
       </a>
     ))}
-    <div class="kfu-c kfu-soon">
-      <img src="/img/ukazky/konfig-3d-zabradlie.webp" alt="Rozpracovaný konfigurátor zábradlia: 3D model schodiska so zábradlím" width="880" height="565" loading="lazy" />
-      <div><b>Zábradlie</b><span>Úseky a schody, výplň, kotvenie, výkres s kótami a súpis s cenou.</span><em>Pripravujeme</em></div>
-    </div>
+    <a class="kfu-c" href={`${DEMO}/zabradlie/`} target="_blank" rel="noopener">
+      <img src="/img/ukazky/konfig-3d-zabradlie.webp" alt="Ukážka konfigurátora: Zábradlie" width="880" height="565" loading="lazy" />
+      <div><b>Zábradlie</b><span>Úseky a schody, výplň, kotvenie, výkres s kótami a súpis s cenou.</span><em>Vyskúšať <Fragment set:html={arrow} /></em></div>
+    </a>
   </div>
   {!kompakt && (<Fragment>
   <p class="kfu-n">Sortiment, ceny a pravidlá sú v ukážkach vymyslené a dopyty sa z nich neodosielajú.</p>

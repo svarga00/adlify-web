@@ -577,10 +577,6 @@
 @media (max-width: 560px) { .nx .kfu-g, .nx .kfu-m ul { grid-template-columns: minmax(0, 1fr); } .nx .kfu-m .acts { flex-direction: column; align-items: flex-start; } }
 .nx .hero-vis > .kf-hero { display: block; max-width: 720px; }
 
-.nx .kfu-soon:hover { transform: none; box-shadow: 0 0 0 1px var(--line); }
-.nx .kfu-soon em { align-self: flex-start; margin-top: auto; padding: 6px 12px; border-radius: 999px; background: rgba(11,11,12,.06); -webkit-background-clip: border-box; background-clip: border-box; color: var(--sub); font-size: 13.5px; }
-.nx .kfu-soon div { gap: 6px; }
-.nx .kfu-soon span { margin-bottom: 10px; }
 
 /* Kompaktné ukážky na úvode */
 .nx .kfu-k .kfu-g { gap: 12px; }
@@ -590,7 +586,6 @@
 .nx .kfu-k .kfu-c b { font-size: 15px; letter-spacing: -0.01em; line-height: 1.25; }
 .nx .kfu-k .kfu-c span { display: none; }
 .nx .kfu-k .kfu-c em { margin: 0; padding: 0; font-size: 0; gap: 0; flex: none; }
-.nx .kfu-k .kfu-soon em { font-size: 11.5px; padding: 3px 8px; }
 .nx.hm .hm-cfg-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(28px, 4vw, 72px); align-items: center; }
 .nx.hm .hm-cfg-l p { margin-top: 20px; max-width: 46ch; }
 .nx.hm .hm-cfg-l .hm-cfg-m { font-size: 16px; color: var(--sub); }
