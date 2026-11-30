@@ -315,17 +315,27 @@
 /* úvod: pás výstrižkov z našej práce namiesto monitora */
 .nx.hm .hm-hero { padding-bottom: clamp(48px, 6vw, 96px); overflow: hidden; }
 .nx.hm .hm-after { padding-top: clamp(72px, 10vw, 148px); }
-.nx.hm .hm-strip { --ch: clamp(200px, 23vw, 400px); margin-top: clamp(40px, 5vw, 84px); -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
-.nx.hm .hm-strip-t { display: flex; align-items: flex-end; gap: clamp(14px, 1.6vw, 28px); width: max-content; animation: hm-strip 70s linear infinite; padding-right: clamp(14px, 1.6vw, 28px); }
-.nx.hm .hm-strip:hover .hm-strip-t { animation-play-state: paused; }
-@keyframes hm-strip { to { transform: translateX(-50%); } }
-.nx.hm .hm-clip { flex: none; margin: 0; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(0,0,0,.75); }
-.nx.hm .hm-clip .shotf-bar { padding: 10px 14px; font-size: 12.5px; background: #F7F6F3; color: #5E5B56; }
-.nx.hm .hm-clip .shotf-bar i { width: 8px; height: 8px; }
-.nx.hm .hm-clip img { display: block; height: var(--ch); width: auto; }
-.nx.hm .hm-clip.is-s img { height: calc(var(--ch) * .72); }
-.nx.hm .hm-clip.is-mock { width: calc(var(--ch) * 1.7); }
-.nx.hm .hm-clip:nth-child(even) { margin-bottom: clamp(16px, 2.4vw, 44px); }
-@media (prefers-reduced-motion: reduce) { .nx.hm .hm-strip-t { animation: none; } }
+/* tri okná v hĺbke: predné je ostré, dve za ním tlmené; menia sa prelínaním, nič sa netočí dokola */
+.nx.hm .hm-deck { --cw: min(940px, 64vw); margin-top: clamp(40px, 5vw, 84px); }
+.nx.hm .hm-deck-s { position: relative; height: calc(var(--cw) * 0.625); max-width: 1600px; margin: 0 auto; }
+.nx.hm .hm-clip { position: absolute; left: 50%; top: 0; width: var(--cw); margin: 0; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 50px 100px -30px rgba(0,0,0,.8); transform: translateX(-50%) scale(.6); opacity: 0; z-index: 0; pointer-events: none; transition: transform 1s cubic-bezier(.3,.7,.2,1), opacity 1s ease, filter 1s ease; will-change: transform, opacity; }
+.nx.hm .hm-clip[data-p="0"] { transform: translateX(-50%) scale(1); opacity: 1; z-index: 3; }
+.nx.hm .hm-clip[data-p="1"] { transform: translateX(-4%) scale(.78); opacity: .42; z-index: 2; filter: blur(1.5px) saturate(.8); pointer-events: auto; cursor: pointer; }
+.nx.hm .hm-clip[data-p="-1"] { transform: translateX(-96%) scale(.78); opacity: .42; z-index: 2; filter: blur(1.5px) saturate(.8); pointer-events: auto; cursor: pointer; }
+.nx.hm .hm-clip[data-p="1"]:hover, .nx.hm .hm-clip[data-p="-1"]:hover { opacity: .6; }
+.nx.hm .hm-clip .shotf-bar { padding: 11px 16px; font-size: 13px; background: #F7F6F3; color: #5E5B56; }
+.nx.hm .hm-clip .shotf-bar i { width: 9px; height: 9px; }
+.nx.hm .hm-clip img { display: block; width: 100%; height: calc(var(--cw) * 0.625 - 40px); object-fit: cover; object-position: left top; }
+.nx.hm .hm-clip.is-mock .am-in { aspect-ratio: auto; height: calc(var(--cw) * 0.625 - 40px); }
+.nx.hm .hm-deck-n { display: flex; justify-content: center; gap: 8px; margin-top: clamp(24px, 2.6vw, 40px); }
+.nx.hm .hm-deck-n button { width: 28px; height: 4px; border-radius: 4px; border: 0; padding: 0; background: rgba(255,255,255,.22); cursor: pointer; transition: background .3s ease, width .3s ease; }
+.nx.hm .hm-deck-n button.on { width: 44px; background: linear-gradient(100deg, #F16434, #E85D9C); }
+.nx.hm .hm-deck-n button:focus-visible { outline: 2px solid #F47F3F; outline-offset: 3px; }
+@media (max-width: 760px) {
+  .nx.hm .hm-deck { --cw: 88vw; }
+  .nx.hm .hm-clip[data-p="1"] { transform: translateX(-38%) scale(.86); opacity: .3; }
+  .nx.hm .hm-clip[data-p="-1"] { transform: translateX(-62%) scale(.86); opacity: .3; }
+}
+@media (prefers-reduced-motion: reduce) { .nx.hm .hm-clip { transition: none; } }
 @media (max-width: 1100px) { .nx.hm .hm-after { padding-top: clamp(64px, 9vw, 120px); } }
 .nx.hm .hm-case-v .am { border-radius: 0 0 10px 10px; box-shadow: 0 0 0 1px var(--line), 0 30px 60px -30px rgba(11,11,12,.35); }
