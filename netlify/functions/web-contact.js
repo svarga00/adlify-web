@@ -14,6 +14,8 @@
  * Anti-spam: jednoduchý honeypot field "_gotcha" — keď je vyplnený, ticho ignorujeme.
  */
 
+import { saveLead } from '../lib/lead.mjs';
+
 export default async (req) => {
   // CORS pre prípadné fetch z iných domén (default: same-origin)
   const corsHeaders = {
@@ -68,12 +70,16 @@ export default async (req) => {
     });
   }
 
+  // Dopyt najprv zapíšeme do aplikácie (Leady); e-mail je druhý krok
+  const leadSaved = await saveLead({ name, company, email, phone, message, topic, plan: plan ? `${plan}${period ? ' (' + period + ')' : ''}` : '', source, website: body.website, lang: body.lang, page: body.page, form: 'kontakt' });
+
   const RESEND_API_KEY  = process.env.RESEND_API_KEY;
   const TO              = process.env.CONTACT_TO_EMAIL || 'info@adlify.eu';
   const FROM            = process.env.CONTACT_FROM     || 'Adlify Web <noreply@adlify.eu>';
 
   if (!RESEND_API_KEY) {
     console.error('[web-contact] RESEND_API_KEY nie je nastavený v Netlify env vars.');
+    if (leadSaved) return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { 'Content-Type': 'application/json', ...corsHeaders } });
     return new Response(JSON.stringify({ error: 'Server konfiguračná chyba.' }), {
       status: 500,
       headers: { 'Content-Type': 'application/json', ...corsHeaders },
@@ -153,6 +159,7 @@ Prijatá: ${new Date().toLocaleString('sk-SK', { timeZone: 'Europe/Bratislava' }
     if (!resp.ok) {
       const errText = await resp.text();
       console.error('[web-contact] Resend API error (notification):', resp.status, errText);
+      if (leadSaved) return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { 'Content-Type': 'application/json', ...corsHeaders } });
       return new Response(JSON.stringify({ error: 'Nepodarilo sa odoslať e-mail.' }), {
         status: 502,
         headers: { 'Content-Type': 'application/json', ...corsHeaders },
@@ -244,6 +251,7 @@ Ak by ste mali otázku okamžite, píšte priamo na info@adlify.eu.`;
     });
   } catch (err) {
     console.error('[web-contact] fetch error:', err);
+    if (leadSaved) return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { 'Content-Type': 'application/json', ...corsHeaders } });
     return new Response(JSON.stringify({ error: 'Sieťová chyba pri odoslaní.' }), {
       status: 500,
       headers: { 'Content-Type': 'application/json', ...corsHeaders },

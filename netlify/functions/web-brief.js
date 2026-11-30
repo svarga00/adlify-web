@@ -17,6 +17,8 @@
  * Anti-spam: honeypot field "_gotcha".
  */
 
+import { saveLead } from '../lib/lead.mjs';
+
 export default async (req) => {
   const corsHeaders = {
     'Access-Control-Allow-Origin': '*',
@@ -69,6 +71,9 @@ export default async (req) => {
       headers: { 'Content-Type': 'application/json', ...corsHeaders },
     });
   }
+
+  // Brief zapíšeme aj do aplikácie (Leady); celý obsah briefu ide e-mailom
+  await saveLead({ name: contactName, company: companyName, email: contactEmail, phone: body.contactPhone, website: body.currentWebsite || body.website || body.domain, topic: 'Web-brief', message: 'Vyplnený web-brief. Celé zadanie prišlo e-mailom.', lang: body.lang, page: body.page, form: 'web-brief' });
 
   const RESEND_API_KEY = process.env.RESEND_API_KEY;
   const TO             = process.env.CONTACT_TO_EMAIL || 'info@adlify.eu';

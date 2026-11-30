@@ -172,7 +172,7 @@ const kroky = [
     e.preventDefault();
     var d = {}; f.querySelectorAll('input,textarea,select').forEach(function (el) { if (el.name) d[el.name] = el.value.trim(); });
     if (!d.name || !d.message || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) { say(f.dataset.mReq, false); return; }
-    d.source = d.source + ' [' + (document.documentElement.lang || 'sk') + ']';
+    d.lang = document.documentElement.lang || 'sk'; d.page = location.pathname;
     if (d.website) d.message = d.message + '\n\nWeb: ' + d.website;
     btn.disabled = true; btn.textContent = f.dataset.mSend;
     fetch('/.netlify/functions/web-contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })

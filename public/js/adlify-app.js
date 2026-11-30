@@ -411,6 +411,7 @@
         if (el.name) data[el.name] = el.value;
       });
 
+      data.lang = document.documentElement.lang || 'sk'; data.page = location.pathname; if (!data.source) data.source = 'bocny-panel';
       const submitBtn = form.querySelector('button[type="submit"]');
       const originalLabel = submitBtn.innerHTML;
       submitBtn.disabled = true;
