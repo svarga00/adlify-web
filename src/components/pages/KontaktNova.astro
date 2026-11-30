@@ -9,12 +9,12 @@ const email = settings.contact_email || 'info@adlify.eu';
 // Číslo potvrdil Štefan 28. 11. 2026; berie sa priamo, nie z nastavení v databáze (tam môže byť staré).
 const phone = '+421903633670';
 const phoneShow = phone.replace(/^\+421(\d{3})(\d{3})(\d{3})$/, '+421 $1 $2 $3');
-// Firemné údaje: doplniť od Štefana. Prázdne riadky sa na stránke nezobrazia. Adresa kancelárie je z nastavení webu (máj 2026), čaká na potvrdenie.
+// Firemné údaje: doplniť od Štefana. Prázdne riadky sa na stránke nezobrazia. 
 const firma = {
-  // Údaje dodal Štefan 30. 11. 2026. Zápis v obchodnom registri (súd, vložka) zatiaľ nedodaný.
-  nazov: 'DANUBRA s. r. o.', sidlo: 'Ulica Jozefa Adamca 9983/24, 917 01 Trnava', ico: '57839875', dic: '2123321761', icDph: 'SK2123321761 (registrácia podľa § 7a)', register: '',
+  // Údaje dodal Štefan 30. 11. 2026. Kanceláriu v Nových Zámkoch potvrdil.
+  nazov: 'DANUBRA s. r. o.', sidlo: 'Ulica Jozefa Adamca 9983/24, 917 01 Trnava', ico: '57839875', dic: '2123321761', icDph: 'SK2123321761 (registrácia podľa § 7a)', register: 'Obchodný register Okresného súdu Trnava, oddiel Sro, vložka č. 64552/T',
   kancelaria: 'Podzámska 4/A, 940 01 Nové Zámky',
-  hodiny: '',
+  hodiny: 'Pondelok až piatok, 8:00 – 18:00',
 };
 const udaje = [['Obchodné meno', firma.nazov], ['Sídlo', firma.sidlo], ['IČO', firma.ico], ['DIČ', firma.dic], ['IČ DPH', firma.icDph], ['Zápis', firma.register]].filter(([, v]) => v);
 const mapa = firma.kancelaria ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(firma.kancelaria)}` : '';
