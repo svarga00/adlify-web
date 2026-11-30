@@ -1,0 +1,533 @@
+0|Stránka sa nenašla — Adlify
+1|Táto stránka neexistuje. Vráťte sa na úvod alebo si pozrite služby.
+2|Adlify
+3|Služby {{s0}}
+4|Služby
+5|<i>{{s0}}</i>Reklama
+6|Kampane, ktoré privedú ľudí, čo práve hľadajú to, čo ponúkate.
+7|Google Ads
+8|Vyhľadávanie, Nákupy a YouTube
+9|Meta Ads
+10|Facebook a Instagram
+11|Reklama v okolí
+12|Pre remeselníkov a lokálne firmy
+13|TikTok a LinkedIn
+14|Keď je vaša cieľovka práve tam
+15|Meranie a reporty
+16|Aby ste videli, čo sa vám vracia
+17|<i>{{s0}}</i>Weby a e-shopy
+18|Web alebo e-shop, ktorý vyzerá dôveryhodne a privádza zákazníkov.
+19|Web pre remeselníka
+20|Jednoduchý web, ktorý nosí dopyty
+21|Firemný web
+22|Prezentácia firmy a služieb
+23|E-shop
+24|Shoptet, Upgates, Shopify, WooCommerce
+25|Správa webu
+26|Aktualizácie, úpravy, dohľad
+27|Úpravy a vývoj na mieru
+28|Funkcie, ktoré platforma nemá
+29|<i>{{s0}}</i>Expanzia na nový trh
+30|Predaj v Česku, na Slovensku a v Maďarsku bez toho, aby ste tam mali človeka.
+31|Expanzia e-shopu
+32|Kampane, feed a texty v jazyku trhu
+33|Audit trhu
+34|Čo vás na novom trhu čaká a koľko to stojí
+35|Lokalizácia e-shopu
+36|Preklad, doprava, platby, mena
+37|<i>{{s0}}</i>Automatizácie a aplikácie
+38|Menej ručnej práce. Konfigurátory, formuláre a systémy, ktoré si dáta posielajú samy.
+39|Automatizácia procesov
+40|Dopyty, ponuky, upomienky, reporty
+41|Prepojenie systémov
+42|E-shop, sklad, účtovníctvo, CRM
+43|Konfigurátor produktov
+44|Zákazník si výrobok poskladá sám, aj v 3D
+45|Dopytový formulár na mieru
+46|Podrobný dopyt krok za krokom, s cenou hneď
+47|Interné CRM a naceňovanie
+48|Zákazky, cenové ponuky a faktúry na jednom mieste
+49|Aplikácia na mieru
+50|Portál, kalkulačka, interný nástroj
+51|Neviete, čo z toho potrebujete?
+52|Pozrieme sa na váš web alebo e-shop a povieme vám, čím začať. Zadarmo.
+53|bezplatnú konzultáciu
+54|Chcem konzultáciu zadarmo
+55|Všetky služby
+56|Portfólio
+57|Cenník
+58|O nás
+59|Kontakt
+60|SK
+61|{{s0}}Slovenčina
+62|{{s0}}Čeština
+63|CS
+64|{{s0}}Magyar
+65|HU
+66|{{s0}}English
+67|EN
+68|{{s0}}Deutsch
+69|DE
+70|Bezplatná konzultácia {{s0}}
+71|Domov
+72|Zavrieť menu
+73|{{s0}}SK
+74|{{s0}}CS
+75|{{s0}}HU
+76|{{s0}}EN
+77|{{s0}}DE
+78|Táto stránka neexistuje. <span>Ale zvyšok webu áno.</span>
+79|Odkaz bol nesprávny alebo sme stránku presunuli. Skúste to odtiaľto.
+80|Na úvod {{s0}}
+81|Kontakt {{s0}}
+82|Adlify domov
+83|Reklama, weby, e-shopy a automatizácie od jedného dodávateľa.
+84|Reklama
+85|Weby a e-shopy
+86|Expanzia na nový trh
+87|Automatizácie a aplikácie
+88|© 2026 Adlify s.r.o. — Všetky práva vyhradené.
+89|Ochrana údajov
+90|Obchodné podmienky
+91|Cookies
+92|Používame cookies pre fungovanie webu, analytiku a personalizáciu reklamy. Detaily nájdete v <a href="/cookies" style="color: var(--bg); text-decoration: underline;">Cookies</a>.
+93|Prijať všetky
+94|Len nevyhnutné
+95|Späť hore
+96|Bezplatný audit kampaní — Adlify
+97|12-bodová kontrola vašich Google a Meta kampaní. Report s konkrétnymi odporúčaniami do 48 hodín, bez záväzku.
+98|Audit vašich kampaní. <span>Zadarmo a bez predajného hovoru.</span>
+99|Prejdeme vaše Google a Meta kampane v dvanástich bodoch a pošleme vám, kde sa stráca rozpočet a čo s tým spraviť. Či nás potom potrebujete, rozhodnete vy.
+100|Čo nedostanete
+101|{{s0}}Automatický report vyexportovaný z nástroja
+102|{{s0}}Vtieravý „zoznamovací hovor“ o vašom podnikaní
+103|{{s0}}Všeobecné rady, ktoré platia pre každého
+104|{{s0}}Tlak na okamžité rozhodnutie alebo viazanosť
+105|Požiadajte o audit
+106|Vyplnenie zaberie asi minútu. Report príde do 48 hodín.
+107|Názov firmy<input type="text" name="company" required="" autocomplete="organization">
+108|Web alebo e-shop<input type="text" name="website" placeholder="www.firma.sk" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false">
+109|Rozpočet na reklamu mesačne <select name="budget"><option value="">Vyberte…</option><option>Zatiaľ nerobím reklamu</option><option>Do 500 €</option><option>500 – 1 500 €</option><option>1 500 – 5 000 €</option><option>Nad 5 000 €</option></select>
+110|Odbor <select name="segment"><option value="">Vyberte…</option><option>E-shop</option><option>Stavba / Remeslo</option><option>Výroba / B2B</option><option>Zdravotníctvo</option><option>Fotovoltika / OZE</option><option>Reality</option><option>Gastro / Hotel</option><option>Beauty / Wellness</option><option>Služby</option><option>Iné</option></select>
+111|E-mail<input type="email" name="email" required="" autocomplete="email">
+112|Telefón <small>(nepovinné)</small><input type="tel" name="phone" autocomplete="tel">
+113|Požiadať o audit zadarmo
+114|Bez platobnej karty a bez záväzku.
+115|Čo v reporte <span class="gr">dostanete</span>
+116|12-bodová kontrola účtov
+117|Štruktúra kampaní, kľúčové slová, publiká, reklamy, ponuky, meranie, vylúčenia a časovanie.
+118|ručnej kontrole, nie automatickom exporte
+119|Porovnanie s odvetvím
+120|Cena za klik, miera prekliku a podiel objednávok oproti bežným hodnotám vo vašom odbore.
+121|údajoch z vašich účtov
+122|Tri až päť konkrétnych odporúčaní
+123|Presné kroky: čo zmeniť, prečo a čo od toho čakať. Žiadne „skúste viac kľúčových slov“.
+124|tom, čo v účtoch naozaj nájdeme
+125|Potenciál trhu
+126|Koľko ľudí mesačne hľadá vaše služby alebo produkty vo vašom regióne.
+127|údajoch o hľadaní na Googli
+128|Dvanásť bodov, <span class="gr">ktoré kontrolujeme</span>
+129|Ručne, účet po účte. Preto to trvá dva dni, nie dve minúty.
+130|Štruktúra kampaní a reklamných skupín
+131|Kľúčové slová a hľadané výrazy
+132|Vylučujúce slová
+133|Texty a obrázky reklám
+134|Publiká a oslovenie návštevníkov webu
+135|Nastavenie ponúk a návratnosť
+136|Meranie hovorov, dopytov a objednávok
+137|Stránky, na ktoré reklama vedie
+138|Časovanie a denný rozpočet
+139|Produktový feed (pri e-shope)
+140|Pohľad na konkurenciu
+141|Ako to <span class="gr">prebieha</span>
+142|Vy vyplníte formulár. Zvyšok je na nás.
+143|Vyplníte formulár
+144|Základné údaje o firme a reklame.
+145|asi minúta
+146|Prejdeme účty
+147|Kampane, web, meranie a konkurenciu.
+148|ručne
+149|Pripravíme report
+150|Dvanásť bodov, porovnanie a odporúčania.
+151|do 48 hodín
+152|Pošleme ho e-mailom
+153|Zavoláme len vtedy, keď o to požiadate.
+154|bez záväzku
+155|Na čo sa pýtate <span class="gr">najčastejšie</span>
+156|Je audit naozaj zadarmo? Aký je háčik?
+157|Žiadny. Pre nás je to najlepší spôsob, ako ukázať, čo vieme, a pre vás najmenej riskantný spôsob, ako si nás vyskúšať. Keď si report necháte a neozvete sa, je to v poriadku.
+158|Čo ak ešte reklamu nerobím?
+159|Pripravíme pohľad na potenciál: koľko ľudí vaše služby hľadá, aká je konkurencia a s akým rozpočtom má zmysel začať.
+160|Musím dať prístup do reklamného účtu?
+161|Ideálne áno, stačí prístup len na čítanie. Bez neho vieme posúdiť web, meranie, konkurenciu a potenciál hľadania. Postup pošleme e-mailom po vyplnení formulára.
+162|Ako dlho to trvá?
+163|Report dostanete do 48 hodín od vyplnenia formulára. Robíme ho ručne.
+164|Zistite, <span class="gr">kde sa stráca rozpočet.</span>
+165|Formulár zaberie minútu. Report dostanete do 48 hodín a k ničomu vás nezaväzuje.
+166|Požiadať o audit zadarmo {{s0}}
+167|Blog — Adlify
+168|Praktické články o weboch, e-shopoch, reklame a automatizácii pre remeselníkov, miestne firmy a e-shopy.
+169|Blog. <span>Z toho, čo naozaj robíme.</span>
+170|Praktické články o weboch, e‑shopoch, reklame a automatizácii. Bez poučiek, s tým, čo sa dá použiť hneď.
+171|Prvé články <span class="gr">pripravujeme.</span>
+172|Medzitým si pozrite, čo robíme, alebo nám napíšte otázku. Odpovieme vám priamo.
+173|Pozrieť služby {{s0}}
+174|odpoveď na otázku
+175|Napísať otázku {{s0}}
+176|Cenník — Adlify
+177|Ceny za reklamu, weby, e-shopy, expanziu na nový trh a automatizácie. Presnú cenu dostanete v ponuke pred začatím práce.
+178|Cenník. <span>Bez hviezdičiek pod čiarou.</span>
+179|Ceny, od ktorých sa odrážame. Presnú sumu dostanete v ponuke ešte pred začatím práce a čo v nej nie je, neúčtujeme bez vášho súhlasu.
+180|Časti cenníka
+181|Správa kampaní platíte mesačne, rozpočet na reklamu ide priamo Googlu a Mete.
+182|Čo je v cene {{s0}}
+183|Starter
+184|149 € / mes.
+185|Správa kampaní pre menší rozpočet a jeden kanál
+186|Pro
+187|249 € / mes.
+188|Viac kanálov a pravidelné vyhodnocovanie
+189|Enterprise
+190|399 € / mes.
+191|Rozsiahlejšie kampane a produktové reklamy
+192|Premium
+193|od 799 € / mes.
+194|Rozsah a cena podľa dohody
+195|Meranie a produktový feed
+196|Jednorazové nastavenie pre web alebo e-shop, ktorý už beží
+197|Jednorazová cena za stavbu, potom voliteľná mesačná správa.
+198|Jednostránkový web
+199|od 390 €
+200|Ponuka, ukážky práce, kontakt a dopytový formulár
+201|Web s podstránkami
+202|od 890 €
+203|Úvod, stránky služieb, ukážky práce, Google profil a meranie
+204|od 1 490 €
+205|Nastavenie platformy, vzhľad, doprava a platby, import produktov, meranie
+206|Správa webu alebo e-shopu
+207|od 39 € / mes.
+208|Aktualizácie, drobné úpravy, dohľad
+209|Drobná úprava
+210|Jedna jasne ohraničená zmena
+211|Balík úprav
+212|10 hodín práce, čerpáte podľa potreby
+213|Práca nad rámec
+214|45 € / hod.
+215|Podľa skutočne odpracovaného času
+216|Začína sa auditom. Až podľa neho sa rozhodnete, či ísť ďalej.
+217|Základný audit
+218|zadarmo
+219|Rýchly pohľad na váš e-shop a možnosti na novom trhu
+220|Dopyt, konkurencia, ceny, doprava, odhad nákladov a odporúčanie
+221|Štart na novom trhu
+222|Produktový feed, kampane a meranie pre jednu krajinu
+223|od 490 €
+224|Preklad, mena, doprava a platby
+225|Správa kampaní na novom trhu
+226|390 € / mes.
+227|Pri rozpočte na reklamu nad 3 000 € mesačne 12 % z rozpočtu
+228|Cena závisí od rozsahu. Dostanete ju napísanú pred začatím práce.
+229|Automatizácia procesu
+230|od 290 €
+231|Dopyty, ponuky, upomienky alebo reporty bez ručnej práce
+232|Kroky, vetvenie, prílohy, potvrdenie e-mailom
+233|E-shop so skladom, účtovníctvom alebo dopravcom
+234|Doplnok na mieru
+235|od 990 €
+236|Nová funkcia pre vašu platformu
+237|Evidencia zákazníkov, cenník a cenové ponuky v prvej verzii
+238|od 590 €
+239|Kroky, pravidlá, výpočet ceny a odoslanie dopytu
+240|Kalkulačka, portál, interný nástroj
+241|Údržba
+242|od 79 € / mes.
+243|Dohľad, aktualizácie a drobné opravy toho, čo sme postavili
+244|Ceny sú bez DPH
+245|Poplatky platformám, doménu, hosting a rozpočet na reklamu platíte priamo poskytovateľom.
+246|„Od“ znamená najmenší rozsah
+247|Čo presne potrebujete, zistíme pri konzultácii. Tá je zadarmo.
+248|Žiadna viazanosť naslepo
+249|Podmienky spolupráce máte v ponuke skôr, než čokoľvek podpíšete.
+250|Chcete <span class="gr">presnú cenu?</span>
+251|Povedzte nám, čo potrebujete. Pošleme vám ponuku s rozsahom a sumou. Nezáväzne.
+252|cenovú ponuku
+253|Chcem cenovú ponuku {{s0}}
+254|Cookies — Adlify
+255|Aké cookies používame a prečo.
+256|Breadcrumb
+257|DOMOV
+258|COOKIES
+259|[ Právny dokument · Cookies ]
+260|Cookies a sledovanie
+261|Aké cookies používame, prečo a ako môžete svoje rozhodnutie kedykoľvek zmeniť.
+262|Účinnosť od:
+263|Verzia:
+264|Spravovať súhlas
+265|1. Čo sú cookies
+266|Cookies sú malé textové súbory, ktoré sa pri návšteve webu uložia do vášho prehliadača. Pomáhajú webu fungovať lepšie, zapamätať si vaše preferencie a v niektorých prípadoch sledovať, ako web používate (na účely analytiky alebo reklamy).
+267|2. Aké cookies používame
+268|A) Nevyhnutné cookies (vždy aktívne)
+269|Bez týchto web nemôže fungovať. Nevyžadujú váš súhlas.
+270|Názov
+271|Účel
+272|Trvanie
+273|adlify_consent
+274|Pamätá si vaše rozhodnutie o cookies
+275|12 mesiacov
+276|language
+277|Zvolený jazyk webu
+278|B) Analytické cookies (vyžadujú súhlas)
+279|Pomáhajú nám pochopiť, ako návštevníci používajú web. Nikoho neidentifikujú osobne.
+280|Poskytovateľ
+281|_ga, _ga_*
+282|Google Analytics
+283|Štatistika návštevnosti
+284|2 roky
+285|_gid
+286|Identifikácia relácie
+287|24 hodín
+288|_clck, _clsk
+289|Microsoft Clarity
+290|Heatmapy a session recordings
+291|1 rok
+292|C) Marketingové cookies (vyžadujú súhlas)
+293|Slúžia na zobrazovanie relevantných reklám na iných weboch a meranie ich účinnosti.
+294|_fbp
+295|Meta (Facebook)
+296|Identifikácia návštevníka
+297|3 mesiace
+298|_gcl_au
+299|Konverzné sledovanie
+300|3. Ako spravovať svoj súhlas
+301|Pri prvej návšteve sa zobrazuje cookie banner, kde môžete jednotlivé kategórie cookies prijať alebo odmietnuť. Svoje rozhodnutie môžete kedykoľvek zmeniť:
+302|Klinutím na <a href="#" data-cookie-reset="">„Spravovať cookies"</a> (otvorí banner znova)
+303|Vymazaním cookies vo vašom prehliadači
+304|Cookies môžete spravovať aj priamo v nastaveniach prehliadača:
+305|Google Chrome
+306|Mozilla Firefox
+307|Safari
+308|Microsoft Edge
+309|4. Dôsledky odmietnutia
+310|Ak odmietnete analytické a marketingové cookies, web bude fungovať bez problémov. Strácame iba prehľad o tom, ako návštevníci web používajú, a nemôžeme zobrazovať relevantné reklamy. Nevyhnutné cookies sa neukladajú vôbec, ak nesúhlasíte.
+311|5. Ďalšie informácie
+312|Bližšie informácie o spracovaní osobných údajov nájdete v <a href="/ochrana-udajov">Ochrane osobných údajov</a>.
+313|Posledná aktualizácia: 30. 11. 2026<br> Otázky? Píšte na: <a href="mailto:info@adlify.eu">info@adlify.eu</a>
+314|[ Obsah ]
+315|Obsah dokumentu
+316|Čo sú cookies
+317|Aké cookies používame
+318|Ako spravovať súhlas
+319|Dôsledky odmietnutia
+320|Ďalšie informácie
+321|Otázky a odpovede — Adlify
+322|Ako spolupráca začína, koľko stojí, kedy prídu výsledky a komu patria účty. Odpovede na najčastejšie otázky.
+323|Otázky a odpovede. <span>Bez kľučkovania.</span>
+324|To, na čo sa ľudia pýtajú pred prvým rozhovorom. Podrobnosti ku konkrétnej službe nájdete na jej stránke.
+325|Spolupráca
+326|Ako spolupráca začína?
+327|Krátkym rozhovorom, ktorý je zadarmo. Povieme si, čo robíte a čo potrebujete, a pošleme vám návrh s rozsahom a cenou.
+328|Musím sa na niečo viazať?
+329|Podmienky sú napísané v ponuke. Nič nepodpisujete naslepo a pred podpisom viete, ako sa dá spolupráca ukončiť.
+330|S kým budem komunikovať?
+331|Máte jeden kontakt na všetko: web, reklamu aj úpravy. Požiadavky sa dajú zadávať aj cez klientsky portál.
+332|Robíte aj pre malé firmy a živnostníkov?
+333|Áno, práve pre nich. Remeselníci a miestne firmy sú popri e-shopoch naša hlavná skupina.
+334|Ceny a platby
+335|Koľko to bude stáť?
+336|Orientačné ceny sú v cenníku. Presnú sumu dostanete v ponuke ešte pred začatím práce.
+337|Je rozpočet na reklamu v cene?
+338|Nie. Rozpočet na reklamu platíte priamo Googlu alebo Mete, my účtujeme správu kampaní.
+339|Čo ak sa rozsah počas práce zmení?
+340|Povieme vám to vopred aj s cenou. Čo v ponuke nie je, neúčtujeme bez vášho súhlasu.
+341|Čo platím okrem vašej práce?
+342|Podľa služby: doménu a hosting, poplatky platforme e-shopu alebo rozpočet na reklamu. Vždy priamo poskytovateľovi.
+343|Výsledky
+344|Kedy uvidím výsledky?
+345|Pri reklame prichádzajú prvé dopyty zvyčajne v prvých týždňoch. Web a e-shop začínajú pracovať dňom spustenia. Zaručené čísla nesľubujeme.
+346|Ako zistím, či to funguje?
+347|V klientskom portáli vidíte, koľko ľudí sa ozvalo alebo nakúpilo a koľko to stálo. Raz mesačne k tomu dostanete zhrnutie.
+348|Čo ak to nebude fungovať?
+349|Povieme vám to a navrhneme, čo zmeniť alebo vypnúť. Radšej vás od výdavku odhovoríme, než by sme ho ďalej fakturovali.
+350|Vlastníctvo a prístupy
+351|Komu patrí web, e-shop a reklamné účty?
+352|Vám. Účty zakladáme na vás a prístupy vám ostávajú, aj keby sme spolu skončili.
+353|Viem si veci upravovať sám?
+354|Áno. Po zaškolení bežné úpravy zvládnete. Ak nechcete, spravíme ich za vás.
+355|Prevezmete web alebo kampane po inom dodávateľovi?
+356|Áno. Najprv si ich pozrieme a povieme, v akom sú stave a čo treba dať do poriadku.
+357|Nenašli ste <span class="gr">svoju otázku?</span>
+358|Napíšte nám ju. Odpovieme a k ničomu vás to nezaväzuje.
+359|Adlify — reklama, weby, e-shopy a automatizácie
+360|Pre remeselníkov, miestne firmy a e-shopy: reklama, weby, e-shopy, expanzia na ďalší trh a automatizácie od jedného dodávateľa.
+361|Nové
+362|<strong>3D konfigurátory na mieru.</strong> Deväť ukážok si môžete vyskúšať hneď.
+363|Viac zákazníkov. <span>Menej ručnej práce.</span>
+364|Weby, e‑shopy, reklama a automatizácie pre remeselníkov, miestne firmy a e‑shopy. Od jedného dodávateľa, ktorý ručí za to, že to spolu funguje.
+365|Chcem konzultáciu zadarmo {{s0}}
+366|Konfigurátor plotu a brány
+367|Interný systém Partner und Service
+368|punds
+369|Dnes
+370|Prehľad dňa
+371|Úlohy<em>12</em>
+372|Kalendár
+373|Zákazky
+374|Dopyty
+375|Ponuky
+376|Zmluvy
+377|Hodiny
+378|Ubytovania
+379|Ľudia
+380|Živnostníci
+381|Nábor
+382|Kandidáti
+383|Hľadať mesto, meno, číslo objednávky…
+384|Týždeň 49
+385|Ukážka s vymyslenými údajmi · 6 ľudí na stavbách
+386|Sedem krokov od dopytu po faktúru
+387|Dopyt a ponuka
+388|2 dopyty čakajú na odpoveď
+389|Odpovedať
+390|Ľudia na stavbu
+391|3 ľudia čakajú na telefonát
+392|Ozvať sa
+393|Zmluva s odberateľom
+394|1 stavba beží bez zmluvy
+395|Doriešiť
+396|Papiere ľudí
+397|Všetko v poriadku
+398|Pozrieť
+399|Zmluvy a objednávky
+400|2 objednávky na doplnenie
+401|Doplniť
+402|Ubytovanie a doprava
+403|Hodiny a faktúra
+404|4 výkazy na schválenie
+405|Schváliť
+406|Danubra
+407|Konfigurátor zábradlia
+408|punds.eu
+409|Klientsky portál
+410|kovoinox.cz
+411|Ukážka 1: Konfigurátor plotu a brány
+412|Ukážka 2: Interný systém Partner und Service
+413|Ukážka 3: Danubra
+414|Ukážka 4: Konfigurátor zábradlia
+415|Ukážka 5: punds.eu
+416|Ukážka 6: Klientsky portál
+417|Ukážka 7: kovoinox.cz
+418|Vyberte si, <span class="gr">čo je vám bližšie</span>
+419|Som remeselník alebo miestna firma
+420|Potrebujem, aby ma ľudia v okolí našli a ozvali sa. Web, Google profil a reklama, ktorá nosí dopyty.
+421|Ukázať, ako na to {{s0}}
+422|Sponzorované · ukážka
+423|Kúrenár Nitra · Príchod do 24 hodín
+424|Montáž a servis kotlov. Cenová ponuka zadarmo, zavolajte ešte dnes.
+425|Zavolať
+426|Nový dopyt z webu
+427|Výmena kotla, rodinný dom · pred 2 min
+428|Mám e‑shop
+429|Chcem viac objednávok, menej ručnej práce alebo predávať aj v ďalšej krajine.
+430|Slovensko
+431|Predávate
+432|CZ
+433|Česko
+434|6 290 Kč
+435|Maďarsko
+436|Nový trh
+437|99 900 Ft
+438|3D konfigurátory. <span class="gr">Na mieru vašim výrobkom.</span>
+439|Zákazník zadá rozmery, vyberie varianty a hneď vidí 3D model, súpis materiálu a cenu. Vám príde hotový dopyt.
+440|Deväť ukážok si môžete vyskúšať hneď. Váš postavíme podľa vašich výrobkov, pravidiel, cien a vzhľadu.
+441|Chcem takýto pre svoju firmu {{s0}}
+442|Ako to funguje a koľko to stojí {{s0}}
+443|Ukážka konfigurátora: Plot a brána
+444|Plot a brána
+445|Pôdorys pozemku, päť výplní, brány, rezný plán a súpis materiálu.
+446|Vyskúšať {{s0}}
+447|Ukážka konfigurátora: Pergola
+448|Pergola
+449|Voľne stojaca alebo pri dome, tri strechy, bočné steny a doplnky.
+450|Ukážka konfigurátora: Okná a balkónové dvere
+451|Okná a balkónové dvere
+452|Viac okien naraz, krídla, profil, zasklenie a montáž.
+453|Ukážka konfigurátora: Garážová brána
+454|Garážová brána
+455|Sekčná alebo rolovacia, dizajn, okienka a pohon.
+456|Ukážka konfigurátora: Zasklenie terasy
+457|Zasklenie terasy
+458|Posuvné alebo zhrňovacie, jedna až tri strany.
+459|Ukážka konfigurátora: Tieniaca technika
+460|Tieniaca technika
+461|Žalúzie, rolety a screeny podľa rozmeru okna.
+462|Ukážka konfigurátora: Terasa
+463|Terasa
+464|Tvar, dosky, smer kladenia, rošt a schody.
+465|Ukážka konfigurátora: Podlahové kúrenie
+466|Podlahové kúrenie
+467|Miestnosti, okruhy, rozdeľovač a výkon.
+468|Ukážka konfigurátora: Zábradlie
+469|Zábradlie
+470|Úseky a schody, výplň, kotvenie, výkres s kótami a súpis s cenou.
+471|Automatizácia podľa odvetvia. <span class="gr">Nie jedna šablóna pre všetkých.</span>
+472|Každý odbor stráca čas inde. Najprv zistíme, kde ho strácate vy, a zautomatizujeme práve to.
+473|Ploty, brány a zábradlia
+474|Konfigurátor s cenou a súpisom materiálu
+475|Dopyt rovno ako podklad pre výrobu
+476|Cenová ponuka zo zadaných rozmerov
+477|Kúrenie, voda a elektro
+478|Dopyt s fotkami a rozmermi
+479|Plánovanie výjazdov a pripomienky
+480|Žiadosť o hodnotenie po zákazke
+481|Stavba a rekonštrukcie
+482|Naceňovanie z vlastného cenníka
+483|Stav zákaziek a ľudí na jednom mieste
+484|Z ponuky rovno zálohová faktúra
+485|Výroba na mieru
+486|Zadanie od zákazníka bez telefonovania
+487|Zoznam dielov a rezný plán
+488|Prepojenie so skladom
+489|E-shopy
+490|Objednávka sama do skladu a účtovníctva
+491|Upomienky, hodnotenia, opustený košík
+492|Čísla za každý trh zvlášť
+493|Personálne a servisné firmy
+494|Evidencia ľudí, zmlúv a dokladov
+495|Dopyty od uchádzačov aj od firiem
+496|Podklady na fakturáciu bez prepisovania
+497|Ako automatizácia prebieha {{s0}}
+498|Všetko, čo ponúkame. <span class="gr">Od jedného dodávateľa.</span>
+499|Všetky služby {{s0}}
+500|<i>{{s0}}</i>Google Ads
+501|<i>{{s0}}</i>Meta Ads
+502|<i>{{s0}}</i>Reklama v okolí
+503|<i>{{s0}}</i>TikTok a LinkedIn
+504|<i>{{s0}}</i>Meranie a reporty
+505|Výmena kotla · pred 2 min
+506|Weby a e‑shopy
+507|<i>{{s0}}</i>Web pre remeselníka
+508|<i>{{s0}}</i>Firemný web
+509|<i>{{s0}}</i>E-shop
+510|<i>{{s0}}</i>Správa webu
+511|<i>{{s0}}</i>Úpravy a vývoj na mieru
+512|<i>{{s0}}</i>Expanzia e-shopu
+513|<i>{{s0}}</i>Audit trhu
+514|<i>{{s0}}</i>Lokalizácia e-shopu
+515|<i>{{s0}}</i>Automatizácia procesov
+516|<i>{{s0}}</i>Prepojenie systémov
+517|<i>{{s0}}</i>Konfigurátor produktov
+518|<i>{{s0}}</i>Dopytový formulár na mieru
+519|<i>{{s0}}</i>Interné CRM a naceňovanie
+520|<i>{{s0}}</i>Aplikácia na mieru
+521|Ukážka konfigurátora
+522|Zábradlie na mieru
+523|Dĺžka
+524|3,4 m
+525|Cena s montážou
+526|Od reklamy po dopyt. <span class="gr">Jedna zákazka, nie tri.</span>
+527|Reklama privedie človeka na web a web z neho spraví dopyt. Keď to robia traja dodávatelia, za výsledok neručí nikto.
+528|Klikne na reklamu
+529|Hľadal „výmena kotla Nitra“.
+530|Príde na web
+531|Stránka presne o tom, čo hľadal.
+532|Pošle dopyt

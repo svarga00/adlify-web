@@ -89,8 +89,9 @@ if (process.argv[2] === 'extract') {
   process.exit(0);
 }
 
+const stav = [];
 for (const lang of LANGS) {
-  const fp = path.join(I18N, lang + '.json'); if (!fs.existsSync(fp)) { console.log(`[preklad] ${lang}: slovník chýba, preskakujem`); continue; }
+  const fp = path.join(I18N, lang + '.json'); if (!fs.existsSync(fp)) { console.log(`[preklad] ${lang}: slovník chýba, preskakujem`); stav.push([lang, 0, 1, 0]); continue; }
   const dict = JSON.parse(fs.readFileSync(fp, 'utf8')); let miss = 0, done = 0; const missing = new Set();
   const tr = (k) => { if (!hasLetters(k)) return null; if (k in dict) { done++; return dict[k]; } miss++; missing.add(k); return null; };
   for (const f of files) {
@@ -114,5 +115,14 @@ for (const lang of LANGS) {
     fs.mkdirSync(path.dirname(outFile), { recursive: true }); fs.writeFileSync(outFile, serialize(doc));
   }
   fs.writeFileSync(path.join(I18N, `chyba-${lang}.json`), JSON.stringify([...missing], null, 0));
+  stav.push([lang, done, miss, missing.size]);
   console.log(`[preklad] ${lang}: ${files.length} stránok, preložených jednotiek ${done}, chýba ${miss} (${missing.size} rôznych)`);
+}
+
+// Prehľad postupu prekladu (len pracovná stránka, nie je v menu ani vo vyhľadávačoch)
+{
+  const N = { cs: 'Čeština', hu: 'Maďarčina', en: 'Angličtina', de: 'Nemčina' }, kedy = new Date().toLocaleString('sk-SK', { timeZone: 'Europe/Bratislava' });
+  const rows = stav.map(([l, d, m, u]) => { const p = d + m ? Math.round((d / (d + m)) * 100) : 0; return `<div class="r"><b>${N[l]}</b><div class="bar"><i style="width:${p}%"></i></div><span>${p} %</span><small>${u ? 'chýba ' + u + ' textov' : p === 100 ? 'hotovo' : 'nezačaté'}</small>${p ? `<a href="/${l}/">pozrieť</a>` : '<em></em>'}</div>`; }).join('');
+  fs.mkdirSync(path.join(DIST, 'preklad-stav'), { recursive: true });
+  fs.writeFileSync(path.join(DIST, 'preklad-stav', 'index.html'), `<!doctype html><html lang="sk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Stav prekladu webu</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#16181b}h1{font-size:26px;letter-spacing:-.02em}.r{display:grid;grid-template-columns:110px 1fr 52px;gap:6px 12px;align-items:center;padding:16px 0;border-top:1px solid #e6e3dc}.bar{height:10px;background:#eee9df;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(100deg,#F16434,#E85D9C)}.r span{font-weight:650;text-align:right}.r small{grid-column:2;color:#6c6e73}.r a{grid-column:3;color:#E8623B;font-size:14px;text-align:right}p{color:#6c6e73}</style><h1>Stav prekladu webu</h1><p>Naposledy zostavené ${kedy}. Percentá sú podiel preložených textov na všetkých stránkach. Čo chýba, je na stránke zatiaľ po slovensky.</p>${rows}</html>`);
 }

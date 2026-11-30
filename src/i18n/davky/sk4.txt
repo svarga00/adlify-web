@@ -1,0 +1,443 @@
+1714|Budeme si vedieť meniť ceny sami?
+1715|Áno. Výrobky, ceny a pravidlá si upravujete sami v administrácii. Ceny sa dajú brať aj priamo z e-shopu.
+1716|Nemáme 3D modely. Vadí to?
+1717|Nie. Model v konfigurátore sa skladá z rozmerov a pravidiel, hotové 3D súbory k tomu väčšinou netreba. Pri zložitejších tvaroch ich pripravíme.
+1718|Sú ukážky hotové produkty, ktoré si môžeme kúpiť?
+1719|Nie. Ukazujú, čo vieme postaviť. Sortiment, ceny a pravidlá sú v nich vymyslené; váš konfigurátor postavíme podľa vašich výrobkov, cenníka a vzhľadu.
+1720|Vyrábame niečo iné, než je v ukážkach. Dá sa to?
+1721|Áno. Ukážky sú príklady, nie zoznam. Rovnaký postup sa dá použiť na väčšinu výrobkov, ktoré sa robia na mieru.
+1722|Ukážte nám výrobok a spôsob, akým ho dnes naceňujete. Povieme, aký konfigurátor by dával zmysel a koľko by stál. Nezáväzne.
+1723|Lokalizácia e-shopu: preklad, mena, doprava, platby — Adlify
+1724|Pripravíme váš e-shop pre zákazníkov v ďalšej krajine: texty v ich jazyku, ceny v ich mene, doprava a platby, na ktoré sú zvyknutí.
+1725|Služby / Expanzia na nový trh / <b>Lokalizácia e-shopu</b>
+1726|E-shop, ktorému zákazník rozumie. <span>V jeho jazyku aj mene.</span>
+1727|Preklad je len začiatok. Pripravíme texty, ceny v miestnej mene, dopravu, platby a e-maily tak, aby zákazník v inej krajine nakúpil bez zaváhania.
+1728|Texty, ktoré znejú prirodzene
+1729|Nie strojový preklad. Názvy produktov a kategórií tak, ako ich tam ľudia naozaj hľadajú.
+1730|preklade s kontrolou a miestnych výrazoch
+1731|Menej opustených košíkov
+1732|Zákazník vidí cenu vo svojej mene, svojho dopravcu a platbu, ktorú pozná.
+1733|nastavení meny, dopravy a platieb pre daný trh
+1734|Podmienky a e-maily v poriadku
+1735|Potvrdenie objednávky, faktúra a obchodné podmienky v jazyku zákazníka.
+1736|preklade všetkých textov, ktoré zákazník dostane
+1737|Nájdu vás aj tamojšie vyhľadávače
+1738|Jazyková verzia má vlastné adresy a popisy, takže sa ukáže vo výsledkoch.
+1739|správnom technickom nastavení jazykových verzií
+1740|Prečo to riešiť <span class="gr">poriadne</span>
+1741|Zákazník, ktorý v e-shope narazí na <mark>cudzí jazyk v košíku</mark>, nákup nedokončí.
+1742|Polovičná lokalizácia je horšia než žiadna. Preložený úvod a nepreložené e-maily alebo doprava len do jednej krajiny pôsobia nedôveryhodne.
+1743|Ukážka: Čo všetko sa prekladá
+1744|Čo všetko sa prekladá
+1745|Častejšie zabudnuté položky sú dole
+1746|Produkty a kategórie
+1747|Názvy, popisy, parametre
+1748|Košík a pokladňa
+1749|Všetky kroky a hlášky
+1750|E-maily
+1751|Potvrdenie, odoslanie, faktúra
+1752|A reklamačný poriadok
+1753|Filtre a vyhľadávanie
+1754|Aby našli to, čo hľadajú
+1755|Skúšobná objednávka
+1756|pred spustením
+1757|Celý e-shop. <span class="gr">Nie len úvodná stránka.</span>
+1758|Preklad a kontrola textov
+1759|produkty, kategórie, stránky, e-maily
+1760|Mena a ceny
+1761|cenotvorba pre daný trh, zaokrúhlenie
+1762|Doprava
+1763|dopravcovia a výdajné miesta v danej krajine
+1764|Platby
+1765|metódy, na ktoré sú tam zvyknutí
+1766|Technické nastavenie
+1767|jazykové verzie, adresy, presmerovania
+1768|Skúšobné objednávky
+1769|celý nákup od košíka po e-mail
+1770|Od rozboru <span class="gr">po prvú objednávku</span>
+1771|Platforma, sortiment, cieľový trh.
+1772|Čo platforma zvládne a čo treba doplniť.
+1773|1–3 týždne
+1774|Preklad
+1775|Texty, kontrola, miestne výrazy.
+1776|Mena, doprava, platby, e-maily.
+1777|Skúška a spustenie
+1778|Skúšobné objednávky, potom naostro.
+1779|Mena, doprava, platby, e-maily a technické nastavenie pre jednu krajinu
+1780|Preklad textov
+1781|Podľa počtu produktov a rozsahu textov
+1782|Ak ešte neviete, či sa trh oplatí
+1783|Ceny sú bez DPH. Poplatky dopravcom a platobným bránam platíte priamo poskytovateľom.
+1784|Keď je e-shop pripravený, <span class="gr">toto dáva zmysel ďalej</span>
+1785|Reklama a feed pre nový trh.
+1786|Ak ešte váhate, ktorý trh.
+1787|Sklad a účtovníctvo pre viac krajín.
+1788|Čísla za každú krajinu zvlášť.
+1789|Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Lokalizácia e-shopu">Napíšte nám {{s0}}</button>
+1790|Kto texty prekladá?
+1791|Prekladateľ so znalosťou jazyka a odboru, nie len stroj. Technické výrazy konzultujeme s vami.
+1792|Zvládne to naša platforma?
+1793|Upgates a Shopify majú viac jazykov a mien priamo, pri Shoptete a WooCommerce záleží na nastavení. Overíme to ako prvé.
+1794|Máme tisíce produktov. Dá sa to?
+1795|Áno, po častiach. Začneme sortimentom, ktorý má na novom trhu najväčšiu šancu.
+1796|Kto bude odpovedať zákazníkom?
+1797|Pripravíme šablóny najčastejších odpovedí. Ďalšiu podporu dohodneme podľa počtu objednávok.
+1798|Povedzte nám, na akej platforme e-shop beží a kam chcete predávať. Povieme, čo to obnáša. Nezáväzne.
+1799|Meranie a reporty: viete, čo sa vám vracia — Adlify
+1800|Nastavíme meranie hovorov, dopytov a objednávok a výsledky vám ukážeme v klientskom portáli zrozumiteľne, bez skratiek.
+1801|Služby / Reklama / <b>Meranie a reporty</b>
+1802|Viete, čo sa vám vracia. <span>A čo len stojí peniaze.</span>
+1803|Nastavíme meranie hovorov, dopytov a objednávok a výsledky vám ukážeme zrozumiteľne. Bez tabuliek plných skratiek, s jednou odpoveďou: čo fungovalo a čo nie.
+1804|Rozhodujete podľa čísel
+1805|Vidíte, odkiaľ prišiel každý dopyt a objednávka, nie len koľko ľudí web navštívilo.
+1806|meraní hovorov, formulárov a nákupov
+1807|Viete, ktorá reklama zarába
+1808|Kampane, ktoré nosia zákazníkov, dostanú viac. Tie ostatné vypneme.
+1809|prepojení reklamy s výsledkami na webe
+1810|Výsledky máte kedykoľvek po ruke
+1811|Nečakáte na e-mail s prílohou. Otvoríte portál a vidíte aktuálny stav.
+1812|klientskom portáli
+1813|Reporty, ktorým rozumiete
+1814|Píšeme, čo sa stalo, prečo a čo navrhujeme. Po slovensky.
+1815|mesačnom prehľade s odporúčaním
+1816|Bez merania <mark>neviete</mark>, či reklama zarába, alebo len míňa. A agentúra to nevie tiež.
+1817|Počet kliknutí a návštev nič nehovorí o tom, koľko ľudí sa ozvalo. Kým sa nemerajú dopyty a objednávky, každé rozhodnutie o rozpočte je odhad.
+1818|Ukážka: Čo všetko meriame
+1819|Čo všetko meriame
+1820|Podľa toho, čo na webe máte
+1821|Telefonáty z webu a reklamy
+1822|Ťuknutie na číslo
+1823|Odoslané formuláre
+1824|Dopyty a žiadosti o ponuku
+1825|Objednávky a ich hodnota
+1826|Pri e-shope
+1827|Odkiaľ zákazník prišiel
+1828|Google, Meta, vyhľadávanie, priamo
+1829|Kde ľudia odchádzajú
+1830|Košík, formulár, stránka
+1831|Súhlas s cookies
+1832|riešime správne
+1833|Meranie, ktoré sedí. <span class="gr">A prehľad, ktorý dáva zmysel.</span>
+1834|Kontrola súčasného stavu
+1835|čo sa meria, čo nie a čo sa meria zle
+1836|Nastavenie merania
+1837|Google Analytics, značky, konverzie
+1838|aby meranie bolo v poriadku aj po právnej stránke
+1839|pre e-shopy: Google Nákupy a porovnávače
+1840|Prehľad v portáli
+1841|výsledky kampaní na jednom mieste
+1842|Mesačný report
+1843|čo sa stalo a čo navrhujeme
+1844|Od kontroly <span class="gr">po prvý report</span>
+1845|Čo potrebujete vedieť o svojich zákazníkoch.
+1846|Kontrola
+1847|Prejdeme, čo sa dnes meria a ako.
+1848|Meranie, súhlas s cookies, feed.
+1849|Overenie
+1850|Skúšobné dopyty a objednávky.
+1851|Prehľad v portáli a mesačné zhrnutie.
+1852|Jednorazové nastavenie pre web alebo e-shop
+1853|Reporty v klientskom portáli
+1854|v cene správy
+1855|Súčasť správy kampaní
+1856|Úpravy merania
+1857|Keď meranie beží, <span class="gr">toto dáva zmysel ďalej</span>
+1858|Kampane, ktoré sa dajú riadiť podľa čísel.
+1859|Facebook a Instagram s rovnakým meraním.
+1860|Úpravy košíka tam, kde ľudia odchádzajú.
+1861|Reporty, ktoré sa pošlú samy.
+1862|Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Meranie a reporty">Napíšte nám {{s0}}</button>
+1863|Máme Google Analytics. Nestačí to?
+1864|Často je nainštalovaný, ale nemeria to podstatné: dopyty, hovory a objednávky. Skontrolujeme to a povieme, čo chýba.
+1865|Čo s lištou na cookies?
+1866|Bez správne nastaveného súhlasu je meranie nepresné a právne sporné. Nastavíme ho tak, aby sedelo oboje.
+1867|Uvidím výsledky aj sám?
+1868|Áno, v klientskom portáli kedykoľvek. Prístup do Google Analytics vám ostáva tiež.
+1869|Robíte meranie aj bez reklamy?
+1870|Áno. Hodí sa aj vtedy, keď chcete len vedieť, odkiaľ zákazníci chodia.
+1871|Pozrieme sa, čo sa na vašom webe meria dnes, a povieme, čo chýba. Nezáväzne.
+1872|Meta Ads: reklama na Facebooku a Instagrame — Adlify
+1873|Reklama na Facebooku a Instagrame pre firmy, ktoré chcú osloviť ľudí vo svojom okolí alebo predávať cez e-shop.
+1874|Služby / Reklama / <b>Meta Ads</b>
+1875|Ukážte sa ľuďom, <span>ktorí o vás ešte nevedia.</span>
+1876|Reklama na Facebooku a Instagrame. Osloví ľudí vo vašom okolí alebo zákazníkov, ktorí si u vás niečo pozreli a nekúpili.
+1877|Kúrenár Nitra
+1878|Kotol pred zimou? Prídeme do 24 hodín a cenovú ponuku máte zadarmo.
+1879|kurenar-nitra.sk
+1880|Zistiť viac
+1881|Noví ľudia z vášho okolia
+1882|Reklama sa ukáže ľuďom vo vašom meste alebo tým, ktorí sa zaujímajú o to, čo robíte.
+1883|zacielení podľa miesta a záujmov
+1884|Druhá šanca na zákazníka
+1885|Kto si u vás niečo pozrel a odišiel, uvidí to znova. Časť sa vráti a nakúpi.
+1886|kampaniach pre návštevníkov vášho webu
+1887|Reklama, ktorá ukáže vašu prácu
+1888|Fotky a krátke videá z realizácií predajú remeslo lepšie než akýkoľvek text.
+1889|obrázkoch a videách z vašich podkladov
+1890|Viete, čo to prinieslo
+1891|Vidíte dopyty a objednávky z reklamy, nie len počet lajkov.
+1892|meraní prepojenom s webom alebo e-shopom
+1893|Väčšina ľudí vás dnes <mark>nehľadá</mark>. Nevedia, že vás potrebujú, kým vás neuvidia.
+1894|Google chytá ľudí, ktorí už hľadajú. Facebook a Instagram oslovia tých ostatných: susedov, ktorí plánujú rekonštrukciu, alebo zákazníkov, ktorí si košík nechali na neskôr.
+1895|Ukážka: Reklama na schválenie
+1896|Reklama na schválenie
+1897|Takto ju uvidíte pred spustením
+1898|Obrázok alebo video
+1899|Z vašich fotiek, alebo pripravíme
+1900|Text reklamy
+1901|Dve až tri verzie na výber
+1902|Komu sa ukáže
+1903|Oblasť, vek, záujmy
+1904|Kam vedie
+1905|Stránka alebo formulár
+1906|Denný rozpočet
+1907|Môžete ho kedykoľvek zmeniť
+1908|Spustí sa
+1909|až po vašom súhlase
+1910|Od prvej reklamy <span class="gr">po pravidelnú správu.</span>
+1911|Návrh kampaní
+1912|koho osloviť, čím a s akým rozpočtom
+1913|Obrázky a texty
+1914|z vašich podkladov, vo viacerých verziách
+1915|prepojenie s webom alebo e-shopom
+1916|každú reklamu vidíte pred spustením
+1917|čo nefunguje, vypíname; čo funguje, posilňujeme
+1918|čo sa minulo a čo to prinieslo
+1919|Koho chcete osloviť a čo mu chcete ponúknuť.
+1920|Kampane, rozpočet a podklady, ktoré od vás potrebujeme.
+1921|Príprava
+1922|Reklamy na schválenie, meranie.
+1923|Skúšame viac verzií a nechávame tie lepšie.
+1924|Nové reklamy a mesačný prehľad.
+1925|Ceny sú bez DPH. Rozpočet na reklamu platíte priamo Mete, nie je v cene správy.
+1926|Pre ľudí, ktorí už hľadajú to, čo ponúkate.
+1927|Keď je vaša cieľovka práve tam.
+1928|Reklama privedie ľudí, e-shop ich musí vedieť obslúžiť.
+1929|Jeden prehľad za všetky kanály.
+1930|Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Meta Ads">Napíšte nám {{s0}}</button>
+1931|Nemáme pekné fotky. Vadí to?
+1932|Skutočné fotky z práce fungujú lepšie než dokonalé obrázky z fotobanky. Poradíme, čo odfotiť mobilom.
+1933|Je lepší Facebook alebo Google?
+1934|Robia inú prácu. Google chytá dopyt, ktorý už existuje, Meta ho vytvára. Čím začať, povieme pri konzultácii.
+1935|Budete nám spravovať aj stránku na Facebooku?
+1936|Správa profilu nie je súčasťou reklamy. Ak ju potrebujete, dohodneme ju zvlášť.
+1937|Vám. Prístup vám ostáva, aj keby sme spolu skončili.
+1938|Povedzte nám, koho chcete osloviť. Povieme, či má reklama na Facebooku a Instagrame pre vás zmysel. Nezáväzne.
+1939|Prepojenie e-shopu so skladom, účtovníctvom a dopravcami — Adlify
+1940|E-shop, sklad, účtovníctvo, dopravcovia a CRM si posielajú údaje samy. Koniec prepisovania objednávok a nesúhlasiacich stavov.
+1941|Služby / Automatizácie a aplikácie / <b>Prepojenie systémov</b>
+1942|Systémy, ktoré sa rozprávajú. <span>Aby ste nemuseli prepisovať vy.</span>
+1943|Prepojíme e-shop so skladom, účtovníctvom, dopravcami alebo CRM. Objednávka sa zapíše raz a ostatné systémy o nej vedia hneď.
+1944|Nová objednávka
+1945|odoslané
+1946|Sklad
+1947|Stav znížený
+1948|prijaté
+1949|Účtovníctvo
+1950|Dopravca
+1951|Štítok pripravený
+1952|Objednávka sa zapíše len raz
+1953|Z e-shopu ide sama do skladu, účtovníctva aj k dopravcovi.
+1954|prepojení cez rozhrania systémov
+1955|Sklad sedí s e-shopom
+1956|Nepredáte tovar, ktorý už nemáte, a neskrývate ten, ktorý práve prišiel.
+1957|priebežnom prenose skladových stavov
+1958|Menej chýb z prepisovania
+1959|Zlá adresa, preklep v sume, zabudnutá faktúra. Čo sa neprepisuje, sa nepokazí.
+1960|jednom zdroji údajov
+1961|Čísla na jednom mieste
+1962|Tržby, zásoby a objednávky vidíte spolu, nie v troch programoch.
+1963|spoločnom prehľade
+1964|Kým máte desať objednávok denne, <mark>prepisovanie sa dá vydržať</mark>. Pri päťdesiatich z neho býva celé pracovné miesto.
+1965|Každý systém navyše znamená ďalšie miesto, kde treba údaj zadať znova. Prepojenie sa platí raz, ručná práca každý deň.
+1966|Ukážka: Objednávka č. 20412
+1967|Od zaplatenia po odoslanie
+1968|Objednávka prijatá a zaplatená
+1969|Tovar rezervovaný, stav znížený
+1970|Faktúra vystavená a odoslaná
+1971|Štítok pripravený na tlač
+1972|Zákazník
+1973|Dostal číslo zásielky
+1974|Prepojenie, <span class="gr">ktoré vydrží.</span>
+1975|Rozbor systémov
+1976|čo používate a čo ich rozhrania dovolia
+1977|Návrh toku údajov
+1978|čo, kam a kedy sa posiela
+1979|Vývoj prepojenia
+1980|na skúšobných údajoch
+1981|Ošetrenie chýb
+1982|čo sa stane, keď jeden systém neodpovedá
+1983|popri ručnom postupe, kým si neoveríte, že sedí
+1984|Dohľad a údržba
+1985|pri zmenách na strane systémov
+1986|Od rozboru <span class="gr">po ostrú prevádzku</span>
+1987|Aké systémy máte a čo medzi nimi prepisujete.
+1988|Overíme, čo rozhrania dovolia.
+1989|Zadanie a cena
+1990|Čo sa prepojí a ako.
+1991|Vývoj a skúška
+1992|Na skúšobných údajoch.
+1993|S dohľadom nad prvými dňami.
+1994|Keď prepojenie potrebuje vlastnú funkciu v e-shope
+1995|Dohľad, aktualizácie a opravy pri zmenách
+1996|Ceny sú bez DPH. Poplatky za prístup k rozhraniam platíte priamo poskytovateľom.
+1997|Keď systémy spolupracujú, <span class="gr">toto dáva zmysel ďalej</span>
+1998|Upomienky, hodnotenia a reporty.
+1999|Funkcie, ktoré platforma nemá.
+2000|Viac krajín, jeden sklad.
+2001|Vlastný nástroj nad vašimi údajmi.
+2002|Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Prepojenie systémov">Napíšte nám {{s0}}</button>
+2003|Aké systémy viete prepojiť?
+2004|Tie, ktoré majú rozhranie alebo aspoň export a import. Overíme to pred nacenením.
+2005|Čo ak náš účtovný program rozhranie nemá?
+2006|Hľadáme inú cestu, napríklad automatický export a import. Ak to nejde, povieme to hneď.
+2007|Čo keď jeden systém vypadne?
+2008|Údaje sa nestratia. Prepojenie ich odošle znova a vás upozorní.
+2009|Komu prepojenie patrí?
+2010|Po zaplatení vám, s popisom, ako funguje.
+2011|Povedzte nám, aké systémy používate a čo medzi nimi prepisujete. Povieme, či a ako sa dajú prepojiť. Nezáväzne.
+2012|Reklama v okolí pre remeselníkov a miestne firmy — Adlify
+2013|Google reklama a Google profil pre remeselníkov a miestne firmy. Ukážete sa ľuďom vo svojom meste presne vtedy, keď vás hľadajú.
+2014|Služby / Reklama / <b>Reklama v okolí</b>
+2015|Zákazníci z vášho mesta. <span>Nie kliknutia z druhého konca krajiny.</span>
+2016|Reklama pre remeselníkov a miestne firmy. Ukáže sa len ľuďom vo vašom okolí, keď hľadajú to, čo robíte, a vedie rovno na telefonát alebo dopyt.
+2017|Ukážete sa v správnom meste
+2018|Reklama beží len tam, kam naozaj chodíte. Kliknutie zo vzdialeného mesta neplatíte.
+2019|zacielení na mesto, okres alebo okruh v kilometroch
+2020|Telefón zvoní aj mimo sezóny
+2021|Keď je práce menej, reklamu pridáte. Keď máte plno, stlmíte ju.
+2022|rozpočte, ktorý sa dá meniť z týždňa na týždeň
+2023|Ste na mape Google
+2024|Kto hľadá remeselníka „v okolí“, vidí vás s hodnotením, číslom a otváracími hodinami.
+2025|upravenom Google Firemnom profile
+2026|Viete, koľko stál jeden dopyt
+2027|Koľko ľudí zavolalo a napísalo a koľko ste za to zaplatili.
+2028|meraní hovorov a formulárov
+2029|Keď niekomu tečie kotol, <mark>nehľadá na druhej strane výsledkov</mark>. Zavolá prvým trom.
+2030|Odporúčania sú najlepšia reklama, ale neprídu na objednávku. Reklama v okolí vám dá kohútik, ktorý viete otvoriť, keď potrebujete prácu.
+2031|Ukážka: Týždeň kampane
+2032|Týždeň kampane
+2033|Vymyslený príklad prehľadu
+2034|Kde reklama bežala
+2035|Nitra a okolie do 25 km
+2036|Čo ľudia hľadali
+2037|Výmena kotla, servis kotla, kúrenár
+2038|Kto sa ozval
+2039|Hovory a dopyty z formulára
+2040|Čo sme upravili
+2041|Vypnuté slová bez výsledku
+2042|Rozpočet na ďalší týždeň
+2043|Podľa toho, koľko práce chcete
+2044|Rozpočet meníte
+2045|kedykoľvek
+2046|Reklama aj všetko okolo nej. <span class="gr">Aby telefón zvonil.</span>
+2047|Návrh kampane
+2048|na aké služby a v akej oblasti
+2049|Reklamy vo vyhľadávaní
+2050|s číslom, na ktoré sa dá ťuknúť
+2051|Google Firemný profil
+2052|založenie alebo úprava, fotky, služby
+2053|Stránka, kam reklama vedie
+2054|ak web nemáte, pripravíme jednoduchú
+2055|Meranie hovorov a dopytov
+2056|aby bolo vidieť, čo reklama priniesla
+2057|Pravidelná správa
+2058|úpravy podľa sezóny a vyťaženosti
+2059|Od konzultácie <span class="gr">po prvý telefonát</span>
+2060|Čo robíte, kde a koľko zákaziek zvládnete.
+2061|Služby, oblasť a rozpočet.
+2062|Reklamy, Google profil, meranie.
+2063|Prvé dopyty a ladenie.
+2064|Pridávame a uberáme podľa vás.
+2065|Správa reklamy v okolí
+2066|Kampane vo vyhľadávaní pre jednu oblasť
+2067|Jednorazové nastavenie
+2068|Ak nemáte kam reklamu nasmerovať
+2069|Ceny sú bez DPH. Rozpočet na reklamu platíte priamo Googlu.
+2070|Keď reklama beží, <span class="gr">toto dáva zmysel ďalej</span>
+2071|Vlastný web, ktorý z návštevy spraví dopyt.
+2072|Dopyt s rozmermi, fotkami a termínom.
+2073|Ukážky práce pre ľudí z vášho okolia.
+2074|Potvrdenie dopytu a žiadosť o hodnotenie bez ručnej práce.
+2075|Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Reklama v okolí">Napíšte nám {{s0}}</button>
+2076|Nemám web. Dá sa to aj tak?
+2077|Áno. Reklama môže viesť na jednoduchú stránku, ktorú pripravíme, alebo rovno na telefonát.
+2078|Koľko mám dať na reklamu?
+2079|Závisí od remesla a mesta. Povieme vám sumu, od ktorej to má zmysel, a začneme radšej opatrne.
+2080|Čo ak budem mať práce priveľa?
+2081|Reklamu stlmíme alebo pozastavíme. Neplatíte za kliknutia, ktoré nestíhate vybaviť.
+2082|Pomôžete aj s hodnoteniami na Googli?
+2083|Áno. Nastavíme jednoduchý spôsob, ako o hodnotenie požiadať zákazníka po zákazke.
+2084|Povedzte nám, čo robíte a v akom okolí. Povieme, čo by reklama stála a čo od nej čakať. Nezáväzne.
+2085|Správa webu a e-shopu: aktualizácie, úpravy, dohľad — Adlify
+2086|Staráme sa o váš web alebo e-shop: aktualizácie, zálohy, drobné úpravy a kontrola, že formuláre a objednávky fungujú.
+2087|Služby / Weby a e-shopy / <b>Správa webu</b>
+2088|Web, o ktorý sa nemusíte starať. <span>Stará sa oň niekto, kto vie ako.</span>
+2089|Aktualizácie, zálohy, drobné úpravy a dohľad nad tým, že web beží a formuláre aj objednávky prichádzajú. Vy len napíšete, čo treba zmeniť.
+2090|Aktualizácie
+2091|Systém a doplnky
+2092|hotovo
+2093|Záloha
+2094|Uložená mimo webu
+2095|Kontrola formulára
+2096|Skúšobný dopyt dorazil
+2097|v poriadku
+2098|Úprava na požiadanie
+2099|Nové fotky v ukážkach práce
+2100|Web je stále aktuálny
+2101|Nové fotky, zmena cien, nová služba. Napíšete a je to tam.
+2102|úpravách v rámci mesačnej správy
+2103|Chyby zistíme skôr než zákazník
+2104|Kontrolujeme, či formuláre a objednávky naozaj prichádzajú.
+2105|pravidelných skúšobných odoslaniach
+2106|Menšie riziko výpadku
+2107|Neaktualizovaný web je najčastejší dôvod, prečo ho niekto napadne.
+2108|aktualizáciách a zálohách
+2109|Jeden kontakt na všetko
+2110|Nemusíte zháňať programátora na každú drobnosť.
+2111|požiadavkách cez klientsky portál
+2112|Pokazený formulár si <mark>nevšimnete</mark>. Všimnete si až to, že dopyty prestali chodiť.
+2113|Web nie je hotový dňom spustenia. Bez údržby postupne starne, spomaľuje sa a občas sa potichu niečo pokazí.
+2114|Ukážka: Mesačná správa
+2115|Mesačná správa
+2116|Čo sa za mesiac spravilo
+2117|Zálohy
+2118|Uložené mimo webu
+2119|Kontrola formulárov
+2120|Skúšobné odoslania
+2121|Úpravy na požiadanie
+2122|Texty, fotky, ceny
+2123|Zhrnutie
+2124|Čo sme spravili a čo odporúčame
+2125|Požiadavky zadávate
+2126|v portáli
+2127|Údržba aj úpravy. <span class="gr">V jednej mesačnej sume.</span>
+2128|systému, šablóny a doplnkov
+2129|pravidelné, uložené mimo webu
+2130|Dohľad
+2131|či web beží a formuláre fungujú
+2132|Drobné úpravy
+2133|texty, fotky, ceny, nové podstránky v dohodnutom rozsahu
+2134|Pomoc, keď sa niečo pokazí
+2135|obnova zo zálohy a oprava
+2136|Mesačné zhrnutie
+2137|čo sa spravilo
+2138|Od prevzatia <span class="gr">po pravidelnú správu</span>
+2139|Aký web máte a čo na ňom treba.
+2140|Prevzatie
+2141|Prístupy, prvá záloha, kontrola stavu.
+2142|podľa stavu
+2143|Úvodné opravy
+2144|Čo treba dať do poriadku hneď.
+2145|každý mesiac
+2146|Aktualizácie, zálohy, dohľad.
+2147|Úpravy
+2148|Na požiadanie.
+2149|Aktualizácie, zálohy, dohľad, drobné úpravy
+2150|Jedna jasne ohraničená zmena mimo správy
+2151|Keď je web v poriadku, <span class="gr">toto dáva zmysel ďalej</span>
+2152|Nové funkcie, ktoré platforma nemá.
+2153|Koľko ľudí sa cez web ozvalo.
+2154|Viac ľudí na web, ktorý funguje.
+2155|Keď sa starý web už neoplatí opravovať.
+2156|Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Správa webu">Napíšte nám {{s0}}</button>

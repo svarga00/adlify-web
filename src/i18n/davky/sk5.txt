@@ -1,0 +1,399 @@
+2157|Web nám robil niekto iný. Prevezmete ho?
+2158|Áno. Najprv si ho pozrieme a povieme, v akom je stave a čo treba opraviť.
+2159|Čo všetko je „drobná úprava“?
+2160|Zmena textu, fotiek, cien alebo pridanie jednoduchej podstránky. Väčšie zmeny naceníme zvlášť vopred.
+2161|Na akých platformách spravujete?
+2162|Shoptet, Upgates, Shopify, WooCommerce a weby na WordPresse. Pri iných sa pozrieme a povieme.
+2163|Dá sa správa kedykoľvek zrušiť?
+2164|Podmienky sú v ponuke. Prístupy a zálohy vám ostávajú.
+2165|Pošlite nám adresu webu. Povieme, v akom je stave a čo by správa obnášala. Nezáväzne.
+2166|Reklama na TikToku a LinkedIne — Adlify
+2167|Reklama na TikToku pre mladšie publikum a na LinkedIne pre firmy, ktoré predávajú iným firmám.
+2168|Služby / Reklama / <b>TikTok a LinkedIn</b>
+2169|Keď vaši zákazníci nie sú na Facebooku. <span>Ale sú inde.</span>
+2170|TikTok pre mladšie publikum a krátke videá, LinkedIn pre firmy, ktoré predávajú iným firmám. Odporučíme ich len vtedy, keď tam vaša cieľová skupina naozaj je.
+2171|Publikum, ktoré inde nezastihnete
+2172|Mladší zákazníci trávia čas na TikToku, rozhodovatelia vo firmách na LinkedIne.
+2173|výbere kanála podľa toho, komu predávate
+2174|Oslovíte konkrétne firmy a pozície
+2175|Na LinkedIne sa dá cieliť podľa odboru, veľkosti firmy a pracovnej pozície.
+2176|zacielení na ľudí, ktorí o nákupe rozhodujú
+2177|Reklama v podobe, akú tam ľudia čakajú
+2178|Krátke video na TikTok, vecný príspevok na LinkedIn. Rovnaká reklama všade nefunguje.
+2179|obsahu pripravenom pre daný kanál
+2180|Porovnanie s ostatnými kanálmi
+2181|Vidíte vedľa seba, čo stojí zákazník z Googlu, Mety a odtiaľto.
+2182|spoločnom meraní všetkých kampaní
+2183|Kedy to má <span class="gr">zmysel</span>
+2184|Nie každá firma tieto kanály potrebuje. <mark>Povieme vám úprimne</mark>, či tá vaša áno.
+2185|Väčšine remeselníkov a miestnych firiem stačí Google a Meta. TikTok a LinkedIn dávajú zmysel pri mladšom publiku, pri nábore ľudí alebo pri predaji firmám.
+2186|Ukážka: Kedy ktorý kanál
+2187|Kedy ktorý kanál
+2188|Hrubé vodidlo, nie pravidlo
+2189|Google
+2190|Ľudia, ktorí už hľadajú
+2191|Meta
+2192|Ľudia z okolia a návrat k rozhodnutiu
+2193|TikTok
+2194|Mladšie publikum, krátke video
+2195|LinkedIn
+2196|Predaj firmám, nábor
+2197|Jedným kanálom, nie všetkými naraz
+2198|pri konzultácii
+2199|Jeden kanál navyše. <span class="gr">Spravený poriadne.</span>
+2200|Posúdenie, či to má zmysel
+2201|podľa vašej cieľovej skupiny a rozpočtu
+2202|komu, čo a s akým rozpočtom
+2203|Obsah reklám
+2204|videá a príspevky z vašich podkladov
+2205|Správa a ladenie
+2206|podľa výsledkov, nie podľa dojmu
+2207|Porovnanie kanálov
+2208|v jednom prehľade
+2209|Komu predávate a kde ho zastihnúť.
+2210|Kanál, rozpočet, podklady.
+2211|1 mesiac
+2212|Skúšobný beh
+2213|Menší rozpočet, kým neuvidíme čísla.
+2214|podľa čísel
+2215|Rozhodnutie
+2216|Pokračovať, upraviť alebo skončiť.
+2217|Správa kampaní
+2218|od 249 € / mes.
+2219|V balíku Pro a vyššie ako ďalší kanál
+2220|Samostatná kampaň
+2221|Ceny sú bez DPH. Rozpočet na reklamu platíte priamo platforme.
+2222|Keď to funguje, <span class="gr">toto dáva zmysel ďalej</span>
+2223|Základ pre väčšinu firiem.
+2224|Facebook a Instagram.
+2225|Všetky kanály v jednom prehľade.
+2226|Stránka, na ktorú sa reklama oplatí posielať.
+2227|Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="TikTok a LinkedIn">Napíšte nám {{s0}}</button>
+2228|Musím točiť videá?
+2229|Na TikToku áno, ale stačí mobil. Poradíme, čo natočiť, a zostrih pripravíme.
+2230|Je LinkedIn drahý?
+2231|Kliknutie tam stojí viac než inde. Oplatí sa, keď jeden zákazník znamená veľkú zákazku.
+2232|Dá sa to len vyskúšať?
+2233|Áno. Navrhneme skúšobný mesiac s menším rozpočtom a potom sa rozhodnete podľa čísel.
+2234|Povieme vám to a odporučíme rozpočet presunúť tam, kde sa vracia.
+2235|Povedzte nám, komu predávate. Povieme, či má TikTok alebo LinkedIn pre vás zmysel, alebo radšej nie. Nezáväzne.
+2236|Úpravy e-shopu a vývoj na mieru — Adlify
+2237|Funkcie, ktoré vaša platforma nemá: konfigurátory, veľkoobchodné cenníky, prepojenia so skladom a účtovníctvom, doplnky a aplikácie na mieru.
+2238|Služby / Weby a e-shopy / <b>Úpravy a vývoj na mieru</b>
+2239|Keď platforma nestačí. <span>Doprogramujeme, čo vám chýba.</span>
+2240|Úpravy e-shopu a webu, vlastné funkcie a prepojenia medzi systémami. Od drobnej zmeny v košíku po konfigurátor produktu alebo aplikáciu na mieru.
+2241|Funkcia, ktorú konkurencia nemá
+2242|Konfigurátor, kalkulačka ceny alebo objednávka na mieru. Zákazník si vyberie sám a vy dostanete hotové zadanie.
+2243|vývoji presne pre váš sortiment
+2244|Koniec ručného prepisovania
+2245|E-shop, sklad, účtovníctvo a dopravcovia si údaje pošlú samy. Menej chýb, menej hodín pri počítači.
+2246|prepojení systémov cez ich rozhrania
+2247|Nemusíte meniť platformu
+2248|Väčšinou stačí doplniť to, čo chýba. Prechod inam odporučíme, len keď to inak nejde.
+2249|znalosti toho, čo ktorá platforma dovolí
+2250|Viete, čo dostanete a za koľko
+2251|Zadanie, rozsah a cenu máte napísané skôr, než začneme. Na ostrý e-shop ide zmena až po vašom súhlase.
+2252|písomnom zadaní a skúšobnej verzii
+2253|Čo dnes obchádzate tabuľkou a telefonátom, vás <mark>stojí čas</mark> pri každej objednávke.
+2254|Jedna objednávka navyše sa dá vybaviť ručne. Pri desiatkach denne z toho býva celé pracovné miesto. Úprava sa platí raz, ručná práca každý deň.
+2255|Ukážka: Zadanie úpravy
+2256|Zadanie úpravy
+2257|Veľkoobchodné ceny po prihlásení
+2258|Nasadené
+2259|Zadanie spísané
+2260|Čo sa má zmeniť a ako to má fungovať
+2261|Rozsah a cena odsúhlasené
+2262|Pred začatím práce
+2263|Hotové na skúšobnej verzii
+2264|Ostrý e-shop zatiaľ bez zmeny
+2265|Skontrolované vami
+2266|Pripomienky zapracované
+2267|Nasadené na e-shop
+2268|S návodom, ako to používať
+2269|Zásah do ostrého e-shopu
+2270|až po súhlase
+2271|Od drobnej úpravy <span class="gr">po vlastnú aplikáciu.</span>
+2272|Úpravy vzhľadu a košíka
+2273|šablóna, detail produktu, pokladňa, texty a e-maily
+2274|Vlastné funkcie
+2275|konfigurátor produktu, kalkulačka ceny, veľkoobchodné cenníky, vernostný program
+2276|Prepojenia systémov
+2277|sklad, účtovníctvo, dopravcovia, platby, CRM
+2278|Doplnky a aplikácie
+2279|pre vašu platformu alebo ako samostatný nástroj
+2280|Hromadné úpravy dát
+2281|import produktov, ceny, kategórie, presmerovania
+2282|Odovzdanie a údržba
+2283|návod, ako to používať, a dohľad po nasadení
+2284|Od zadania <span class="gr">po nasadenie</span>
+2285|Ukážete nám, čo vám chýba alebo čo robíte ručne.
+2286|Spíšeme, čo spravíme, ako to bude fungovať a koľko to stojí.
+2287|Vývoj
+2288|Pracujeme na skúšobnej verzii, ostrý e-shop beží ďalej.
+2289|Vyskúšate si to a pripomienky zapracujeme.
+2290|podľa dohody
+2291|Spustíme, dohliadneme na prvé dni a odovzdáme návod.
+2292|Čo sa dá na ktorej platforme. <span class="gr">A čo nie.</span>
+2293|Každá platforma dovolí iné zásahy. Pri konzultácii vám povieme, čo je na tej vašej možné, skôr než čokoľvek naceníme.
+2294|Otvorené rozhranie pre produkty, objednávky, zákazníkov a sklad a možnosť vlastných úprav šablóny.
+2295|Ide dobre
+2296|prepojenia so skladom a účtovníctvom, cenníky pre veľkoobchod, vlastné prvky v šablóne
+2297|do pokladne a jadra platformy sa nezasahuje
+2298|Úpravy vzhľadu a vlastné skripty v šablóne, rozšírenia cez doplnky a rozhranie platformy.
+2299|úpravy šablóny, vlastné prvky na stránke, napojenie cez exporty a rozhranie
+2300|prístup k rozhraniu závisí od tarify a podmienok platformy; overíme ho ako prvé
+2301|Vlastné aplikácie, úpravy témy a automatizácie nad objednávkami a produktmi.
+2302|vlastné aplikácie, úpravy témy, prepojenia s nástrojmi tretích strán
+2303|pokladňa sa dá meniť len obmedzene a časť funkcií je viazaná na vyšší tarif
+2304|Otvorený kód na vašom hostingu. Upraviť sa dá takmer čokoľvek vrátane košíka a pokladne.
+2305|vlastné doplnky, zásahy do košíka a pokladne, akékoľvek prepojenie
+2306|každú úpravu treba udržiavať pri aktualizáciách; vieme to prevziať v rámci údržby
+2307|Kalkulačka, portál alebo interný nástroj
+2308|Ceny sú bez DPH. Poplatky platforme a službám tretích strán platíte priamo poskytovateľom.
+2309|Keď úprava beží, <span class="gr">toto dáva zmysel ďalej</span>
+2310|Zákazník si výrobok poskladá sám a hneď vidí cenu.
+2311|Viac jazykov, mien a skladov potrebuje e-shop, ktorý je na to pripravený.
+2312|Lepší e-shop sa oplatí ukázať viac ľuďom.
+2313|Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Úpravy a vývoj na mieru">Napíšte nám {{s0}}</button>
+2314|Neviem presne popísať, čo potrebujem. Vadí to?
+2315|Nie. Stačí ukázať, čo dnes robíte ručne alebo čo vám chýba. Zadanie spíšeme my a dáme vám ho odsúhlasiť.
+2316|Čo ak sa to na našej platforme nedá?
+2317|Povieme vám to pred začatím práce a navrhneme inú cestu: samostatný nástroj popri e-shope alebo prechod na inú platformu.
+2318|Prestane úprava fungovať po aktualizácii platformy?
+2319|Môže sa to stať. Preto ponúkame údržbu, v ktorej úpravy po aktualizáciách kontrolujeme a opravujeme.
+2320|Komu patrí to, čo vyviniete?
+2321|Po zaplatení vám. Dostanete aj návod a prístupy.
+2322|Ukážte nám, čo vám na e-shope chýba alebo čo robíte ručne. Povieme, či sa to dá, ako a za koľko. Nezáväzne.
+2323|Web pre remeselníkov a miestne firmy — Adlify
+2324|Jednoduchý web, ktorý nosí dopyty: čo robíte, kde, ukážky práce a formulár, cez ktorý sa zákazník ozve. Vrátane Google profilu a merania.
+2325|Služby / Weby a e-shopy / <b>Web pre remeselníka</b>
+2326|Web, ktorý vám nosí dopyty. <span>Nie len vizitka na internete.</span>
+2327|Pre remeselníkov a miestne firmy. Zákazník na ňom hneď vidí, čo robíte, kde a ako vyzerá vaša práca, a jedným ťuknutím zavolá alebo pošle dopyt.
+2328|Nájdu vás ľudia z okolia
+2329|Keď niekto hľadá vaše remeslo vo vašom meste, ukážete sa mu vy, nie len konkurencia.
+2330|webe písanom pre vaše služby a okolie a na Google profile
+2331|Zákazník sa ozve sám
+2332|Číslo, na ktoré sa dá ťuknúť, a krátky formulár. Dopyt vám príde aj s tým, čo a kde treba spraviť.
+2333|dopytovom formulári a jasnej výzve na každej stránke
+2334|Pôsobíte dôveryhodne
+2335|Fotky skutočnej práce, kontakty a údaje o firme. Zákazník vie, s kým má do činenia, skôr než zavolá.
+2336|ukážkach vašej práce a prehľadnom vzhľade
+2337|Viete, odkiaľ dopyty chodia
+2338|Vidíte, koľko ľudí zavolalo a napísalo a či prišli z Googlu, z reklamy alebo z odporúčania.
+2339|Kto vás na internete nenájde, <mark>zavolá inému</mark>. Aj keď by ste to spravili lepšie.
+2340|Odporúčania fungujú, ale nedajú sa pridať, keď práve nemáte prácu. Web s dopytovým formulárom pracuje aj vtedy, keď ste na stavbe a telefón nedvíhate.
+2341|Ukážka: Nový dopyt z webu
+2342|Prišiel e-mailom, kým ste boli na zákazke
+2343|Výmena kotla, rodinný dom
+2344|Kde
+2345|Nitra a okolie
+2346|Kedy
+2347|Čo najskôr
+2348|2 priložené
+2349|Telefón a e-mail zákazníka
+2350|zavolať späť
+2351|Hotový web. <span class="gr">Bez starostí s technikou.</span>
+2352|Úvod s jasnou ponukou
+2353|čo robíte, kde pôsobíte a ako vás kontaktovať
+2354|Stránky služieb
+2355|každá služba zvlášť, aby vás našli aj pri konkrétnom hľadaní
+2356|z fotiek, ktoré nám pošlete; poradíme, čo a ako odfotiť
+2357|Dopytový formulár a číslo na ťuknutie
+2358|dopyt príde na váš e-mail
+2359|založenie alebo úprava, aby ste boli na mape
+2360|koľko ľudí sa ozvalo a ako si web upraviť
+2361|Od konzultácie <span class="gr">po prvý dopyt</span>
+2362|Povieme si, čo robíte, kde a akých zákazníkov chcete.
+2363|Podklady
+2364|Pošlete fotky a pár viet o službách. Texty napíšeme my.
+2365|Návrh a stavba
+2366|Dostanete web na pozretie a pripomienky zapracujeme.
+2367|Doména, Google profil, meranie, skúšobný dopyt.
+2368|Nové fotky, úpravy a aktualizácie riešime za vás.
+2369|Ponuka, ukážky práce, kontakt a dopytový formulár na jednej stránke
+2370|Úvod, stránky služieb, ukážky práce, kontakt, Google profil a meranie
+2371|Ceny sú bez DPH. Doménu a hosting platíte priamo poskytovateľovi, pomôžeme s výberom.
+2372|Google reklama len pre vaše mesto a okolie, keď potrebujete dopyty hneď.
+2373|Zákazník krok za krokom zadá, čo potrebuje, a vy dostanete podklad na cenovú ponuku.
+2374|Potvrdenie dopytu, pripomienky a žiadosť o hodnotenie bez ručnej práce.
+2375|Raz mesačne prehľad, koľko dopytov prišlo a odkiaľ.
+2376|Nenašli ste svoju otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Web pre remeselníka">Napíšte nám {{s0}}</button>
+2377|Nemám čas písať texty. Vadí to?
+2378|Nie. Stačí nám krátky rozhovor a fotky, texty napíšeme a dáme vám ich schváliť.
+2379|Mám len stránku na Facebooku. Potrebujem aj web?
+2380|Facebook nájdu tí, čo vás už poznajú. Kto hľadá remeselníka cez Google, nájde skôr web a Google profil.
+2381|Budem si vedieť web upraviť sám?
+2382|Áno, bežné veci ako fotky a texty po zaškolení zvládnete. Ak nechcete, spravíme to v rámci správy.
+2383|Doménu a hosting, spolu obvykle niekoľko desiatok eur ročne. Presnú sumu vám napíšeme vopred.
+2384|Povieme si, čo robíte a akých zákazníkov chcete, a navrhneme vám web aj s cenou. Nezáväzne.
+2385|Web brief — Adlify
+2386|Podklad pre návrh vašej novej webovej stránky.
+2387|Adlify, úvodná stránka
+2388|Povedzte nám o <span data-astro-cid-wqdzicrf="">vašom novom webe.</span>
+2389|Vyplňte tento formulár <strong data-astro-cid-wqdzicrf="">raz</strong> a pripravíme návrh podľa vašich predstáv. Čím viac podrobností, tým presnejší prvý návrh.
+2390|0 % vyplnené
+2391|Adlify · Podklad pre web
+2392|Povedzte nám o <span class="grad-text" data-astro-cid-wqdzicrf="">vašom novom webe</span>
+2393|Vyplňte tento formulár <strong data-astro-cid-wqdzicrf="">raz</strong> a my pripravíme návrh presne podľa vašich predstáv. Čím viac detailov, tým presnejší prvý návrh.
+2394|Nevypĺňajte<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" data-astro-cid-wqdzicrf="">
+2395|Komu sa ozveme s návrhom
+2396|Meno a priezvisko<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2397|Ján Novák
+2398|E-mail<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2399|jan@firma.sk
+2400|Telefón<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2401|Vaša pozícia<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2402|Konateľ, marketing…
+2403|Čím sa zaoberáte
+2404|Názov firmy / značky<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2405|Firma s.r.o.
+2406|Odvetvie<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2407|Vyberte odvetvie…
+2408|HVAC / tepelné čerpadlá
+2409|Stavebníctvo / rekonštrukcie
+2410|Auto služby
+2411|Svadobné služby
+2412|E-shop / predaj
+2413|Solár / fotovoltika
+2414|Reality
+2415|Beauty / wellness
+2416|Gastro / reštaurácia
+2417|Služby (iné)
+2418|Iné…
+2419|Napíšte vaše odvetvie
+2420|Súčasný web<span class="opt" data-astro-cid-wqdzicrf="">ak máte</span>
+2421|www.vasaweb.sk / nemám
+2422|Sídlo / pôsobnosť<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2423|Bratislava / celé SK
+2424|Veľkosť firmy<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2425|SZČO / 1 osoba
+2426|Projekt a ciele
+2427|Čo má web dosiahnuť
+2428|Typ projektu<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2429|Nový web od nuly
+2430|Redizajn existujúceho
+2431|Landing page
+2432|Hlavné ciele webu<span class="opt" data-astro-cid-wqdzicrf="">vyberte všetko relevantné</span>
+2433|Získavať dopyty
+2434|Predávať online
+2435|Budovať značku
+2436|Rezervácie
+2437|Informovať
+2438|Iný cieľ
+2439|Aká je hlavná akcia, ktorú má návštevník urobiť?<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2440|Napr. „Zavolať“, „Vyplniť dopytový formulár“, „Kúpiť produkt“, „Rezervovať termín“.
+2441|Vyplniť dopytový formulár
+2442|Predstava termínu<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2443|Vyberte…
+2444|Do 2 týždňov
+2445|Do 1 mesiaca
+2446|Do 2–3 mesiacov
+2447|Nemám pevný termín
+2448|Orientačný rozpočet<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2449|Do 500 €
+2450|Zatiaľ neviem
+2451|Cieľové publikum
+2452|Pre koho web tvoríme
+2453|Komu predávate / kto je váš zákazník?<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2454|Napr. majitelia rodinných domov 35–55 rokov, ktorí riešia kúrenie…
+2455|Jazyky webu<span class="opt" data-astro-cid-wqdzicrf="">vyberte všetko</span>
+2456|Trhy / krajiny<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2457|SK, CZ…
+2458|Obsah a funkcie
+2459|Čo všetko web potrebuje
+2460|Predpokladané sekcie / podstránky<span class="opt" data-astro-cid-wqdzicrf="">vyberte všetko</span>
+2461|Služby / produkty
+2462|Referencie
+2463|Blog
+2464|FAQ
+2465|Iná sekcia
+2466|Funkcie<span class="opt" data-astro-cid-wqdzicrf="">vyberte všetko</span>
+2467|Kontaktný formulár
+2468|E-shop / platby
+2469|Newsletter
+2470|Mapa
+2471|Galéria
+2472|Chat
+2473|Klientská zóna
+2474|Iná funkcia
+2475|Stav obsahu (texty, fotky)<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2476|Mám hotové texty aj fotky
+2477|Mám čiastočne, niečo treba doplniť
+2478|Nemám nič, potrebujem pomoc
+2479|Podklady<span class="opt" data-astro-cid-wqdzicrf="">zaškrtnite čo platí</span>
+2480|Mám logo
+2481|Mám vlastné fotky
+2482|Potrebujem napísať texty
+2483|Dizajn a vizuál
+2484|Ako má web pôsobiť a vyzerať
+2485|Štýl<span class="opt" data-astro-cid-wqdzicrf="">vyberte všetko, čo sa vám páči</span>
+2486|Moderný / čistý
+2487|Minimalistický
+2488|Luxusný
+2489|Hravý / odvážny
+2490|Korporátny
+2491|Prírodný
+2492|Technologický
+2493|Retro
+2494|Farebná schéma
+2495|Začnite z predvoľby alebo si nastavte vlastné farby. Nemusíte trafiť presne — slúži to ako smer.
+2496|Teplá energia
+2497|navy + coral
+2498|Tech mint
+2499|tmavá + zelená
+2500|Prémium zlatá
+2501|čierna + zlatá
+2502|Prírodná
+2503|zelená + krémová
+2504|Dôveryhodná modrá
+2505|korporát
+2506|Primárna
+2507|Sekundárna
+2508|Akcent
+2509|Poznámka k farbám<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2510|Napr. mám firemné farby z loga…
+2511|Typ písma
+2512|Moderný bezpätkový
+2513|Klasický pätkový
+2514|Technický mono
+2515|Nechám na vás
+2516|Svetlá alebo tmavá?
+2517|☀ Svetlá
+2518|☾ Tmavá
+2519|Weby, ktoré sa vám páčia<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2520|Vložte 1–3 odkazy na weby, ktorých štýl sa vám páči (aj konkurencia).
+2521|https://... https://...
+2522|Čo sa vám naopak nepáči?<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2523|Čomu sa chceme vyhnúť (farby, prvky, štýl)…
+2524|Máte brand manuál / dizajn manuál?<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2525|Áno
+2526|Nie
+2527|Technické detaily
+2528|Doména, hosting, napojenia
+2529|Doména<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2530|vasadomena.sk
+2531|Stav domény<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2532|Mám a funguje
+2533|Mám, ale treba presmerovať
+2534|Ešte nemám
+2535|Potrebujem pomôcť vybrať
+2536|Hosting<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2537|Mám vlastný hosting
+2538|Nemám, riešte to za mňa
+2539|Neviem
+2540|Potrebné napojenia / integrácie<span class="opt" data-astro-cid-wqdzicrf="">vyberte všetko</span>
+2541|Analytics
+2542|Meta Pixel
+2543|CRM / Newsletter
+2544|Mapy / soc. siete
+2545|Iná integrácia
+2546|Má byť web viacjazyčný?<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2547|Čokoľvek ďalšie
+2548|Voľný priestor pre vaše myšlienky
+2549|Dodatočné poznámky<span class="opt" data-astro-cid-wqdzicrf="">nepovinné</span>
+2550|Čokoľvek dôležité, čo sme sa nespýtali — špeciálne požiadavky, vaša vízia, obavy…
+2551|Odoslať podklad →
+2552|Odoslaním súhlasíte so spracovaním údajov za účelom prípravy návrhu. Údaje nezdieľame s tretími stranami.
+2553|Ďakujeme! Podklad máme.
+2554|Prešli sme si vaše predstavy a pripravíme prvý návrh. Ozveme sa vám e-mailom hneď, ako budeme mať vizuály pripravené.
+2555|ADLIFY · <a href="https://adlify.eu" data-astro-cid-wqdzicrf="">adlify.eu</a>

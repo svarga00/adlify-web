@@ -1,0 +1,386 @@
+533|Formulár s fotkami, vyplnený za tri minúty.
+534|Dostane potvrdenie
+535|Vám príde upozornenie na telefón.
+536|Dopyt je v prehľade
+537|Vidíte, z ktorej reklamy prišiel a čo stál.
+538|Dodávateľov, ktorých ste na to museli zháňať
+539|jeden
+540|Nehráme sa na najlepších. <span class="gr">Rozumieme tomu, čo robíme.</span>
+541|Nesľubujeme prvé miesta ani zázraky do týždňa. Najprv chceme pochopiť, ako vaša firma zarába, a až potom niečo navrhneme.
+542|Povieme aj to, čo nechcete počuť
+543|Keď sa vám niečo neoplatí, napíšeme vám to skôr, než za to zaplatíte.
+544|Cenu viete vopred
+545|Rozsah a suma sú v ponuke. Čo v nej nie je, neúčtujeme bez vášho súhlasu.
+546|Výsledky si pozriete sami
+547|Čísla máte v klientskom portáli, nečakáte na to, čo vám ukážeme my.
+548|Naše posledné <span class="gr">projekty</span>
+549|Všetky projekty {{s0}}
+550|Konfigurátor plotu a brány, ukážka
+551|3D konfigurátor
+552|Zákazník si nakreslí pozemok, vyberie typ plotu a brány a dostane model, súpis materiálu a orientačnú cenu.
+553|3D model
+554|Pôdorys
+555|Súpis materiálu
+556|Rezný plán
+557|Otvoriť ukážku {{s0}}
+558|Interný systém
+559|Administrácia na mieru
+560|Vedie firmu od dopytu po faktúru: zákazky, ľudia, zmluvy, doklady, ubytovanie a hodiny.
+561|Ľudia a doklady
+562|Fakturácia
+563|Danubra, ukážka
+564|Web pre službu, ktorá firmám vybavuje ubytovanie pre vyslaných pracovníkov.
+565|Viac jazykov
+566|Dopytový formulár
+567|Otvoriť danubra.netlify.app {{s0}}
+568|Ako s nami <span class="gr">začnete</span>
+569|Prvý krok vás nič nestojí a k ničomu nezaväzuje.
+570|Konzultácia
+571|Povieme si, čo robíte a čo vás brzdí.
+572|Návrh s cenou
+573|Dostanete napísané, čo spravíme, v akom poradí a za koľko.
+574|do pár dní
+575|Práca
+576|Staviame, nastavujeme a priebežne ukazujeme, kde sme.
+577|podľa rozsahu
+578|Spustenie
+579|Vyskúšame to spolu a pustíme naostro.
+580|po vašom súhlase
+581|Čísla vidíte v klientskom portáli, kedykoľvek chcete.
+582|priebežne
+583|Neviete, <span class="gr">čím začať?</span>
+584|Pozrieme sa na váš web alebo e-shop a povieme vám, čo by sme spravili ako prvé a koľko by to stálo. Nezáväzne.
+585|Kontakt — Adlify
+586|Napíšte alebo zavolajte. Prvá konzultácia je zadarmo a k ničomu vás nezaväzuje.
+587|Napíšte nám. <span>Prvá konzultácia je zadarmo.</span>
+588|Stačí pár viet o tom, čo robíte a čo potrebujete. Ozveme sa vám a dohodneme si krátky rozhovor.
+589|Napísať správu {{s0}}
+590|E-mail
+591|info@adlify.eu
+592|Telefón
+593|Napíšte nám <span class="gr">rovno odtiaľto</span>
+594|Stačí pár viet. Odpovieme vám e-mailom alebo zavoláme, podľa toho, čo uvediete.
+595|Prvá konzultácia je zadarmo a nezáväzná.
+596|Návrh s cenou dostanete napísaný.
+597|Údaje použijeme len na odpoveď.
+598|Vyplňte, prosím, meno, platný e-mail a správu.
+599|Odosielame…
+600|Ďakujeme, správa je odoslaná. Ozveme sa vám čo najskôr.
+601|Správu sa nepodarilo odoslať. Skúste to znova alebo napíšte na info@adlify.eu.
+602|Meno a priezvisko
+603|Firma <em>nepovinné</em>
+604|Telefón <em>nepovinné</em>
+605|S čím vám môžeme pomôcť
+606|Vyberte tému
+607|Web alebo e-shop
+608|Automatizácia a aplikácie
+609|Niečo iné
+610|Správa
+611|Odoslať správu {{s0}}
+612|Odoslaním súhlasíte so spracovaním údajov podľa <a href="/ochrana-udajov">zásad ochrany osobných údajov</a>.
+613|Kde nás nájdete <span class="gr">a kto sme</span>
+614|Kedy nás zastihnete
+615|Pondelok až piatok, 8:00 – 18:00
+616|Kancelária
+617|Adresa
+618|Podzámska 4/A, 940 01 Nové Zámky
+619|Stretnutie si, prosím, dohodnite vopred.
+620|Otvoriť v mape {{s0}}
+621|Prevádzkovateľ
+622|Obchodné meno
+623|DANUBRA s. r. o.
+624|Sídlo
+625|Ulica Jozefa Adamca 9983/24, 917 01 Trnava
+626|IČO
+627|DIČ
+628|IČ DPH
+629|SK2123321761 (registrácia podľa § 7a)
+630|Zápis
+631|Obchodný register Okresného súdu Trnava, oddiel Sro, vložka č. 64552/T
+632|Čo sa stane, <span class="gr">keď sa ozvete</span>
+633|Ozveme sa späť
+634|E-mailom alebo telefonicky, podľa toho, čo ste uviedli.
+635|čo najskôr
+636|Krátky rozhovor
+637|Povieme si, čo robíte, čo vás brzdí a čo by ste chceli dosiahnuť.
+638|Dostanete napísané, čo by sme spravili, v akom poradí a za koľko.
+639|nezáväzne
+640|O nás — Adlify
+641|Agentúra pre remeselníkov, miestne firmy a e-shopy. Weby, e-shopy, reklama a automatizácie od jedného dodávateľa.
+642|Nehráme sa na najlepších. <span>Rozumieme tomu, čo robíme.</span>
+643|Adlify robí weby, e‑shopy, reklamu a automatizácie pre remeselníkov, miestne firmy a e‑shopy. Všetko pod jednou strechou, aby ste nemuseli zháňať troch dodávateľov a dúfať, že sa dohodnú.
+644|Pre koho <span class="gr">pracujeme</span>
+645|Remeselníci
+646|Kúrenári, elektrikári, stolári, zámočníci. Potrebujete dopyty z okolia, nie stránku do šuplíka.
+647|web, Google profil, reklama v okolí
+648|Miestne firmy
+649|Služby a prevádzky, ktoré žijú zo zákazníkov vo svojom meste a okolí.
+650|firemný web, reklama, meranie dopytov
+651|Chcete viac objednávok, menej ručnej práce alebo predávať aj za hranicou.
+652|e-shop, reklama, expanzia, úpravy na mieru
+653|Ako <span class="gr">pracujeme</span>
+654|Šesť vecí, ktoré platia pri každej zákazke, malej aj veľkej.
+655|Ponuka je napísaná vopred
+656|Rozsah, termín a cena. Čo v ponuke nie je, neúčtujeme bez vášho súhlasu.
+657|Najprv skúšobná verzia
+658|Zmeny uvidíte a odsúhlasíte skôr, než pôjdu na ostrý web alebo e-shop.
+659|Hovoríme po ľudsky
+660|Nemusíte poznať skratky. Vysvetlíme, čo robíme a prečo.
+661|Výsledky vidíte sami
+662|V klientskom portáli máte čísla, reklamy na schválenie aj faktúry.
+663|Povieme, keď sa to neoplatí
+664|Radšej vás od zbytočného výdavku odhovoríme, než by sme ho fakturovali.
+665|Čo postavíme, je vaše
+666|Prístupy, účty aj obsah ostávajú vám, aj keby sme sa rozišli.
+667|S čím <span class="gr">pracujeme</span>
+668|Google Ads, Meta (Facebook a Instagram), Google Analytics, produktové feedy a porovnávače cien.
+669|Shoptet, Upgates, Shopify, WooCommerce a weby na mieru.
+670|Automatizácie
+671|Prepojenia e-shopu so skladom a účtovníctvom, konfigurátory, formuláre a aplikácie na mieru.
+672|Pozrieť portfólio {{s0}}
+673|Začnime <span class="gr">konzultáciou.</span>
+674|Povedzte nám, čo robíte a čo vás brzdí. Povieme, čo by sme spravili ako prvé a koľko by to stálo. Nezáväzne.
+675|Obchodné podmienky — Adlify
+676|Všeobecné obchodné podmienky pre poskytovanie marketingových služieb.
+677|OBCHODNÉ PODMIENKY
+678|[ Právny dokument · Podmienky ]
+679|Tieto všeobecné obchodné podmienky upravujú zmluvný vzťah medzi [názov firmy] a jej klientmi.
+680|1. Všeobecné ustanovenia
+681|Tieto všeobecné obchodné podmienky (ďalej len <strong>„VOP"</strong>) upravujú zmluvný vzťah medzi spoločnosťou <strong>[názov firmy]</strong>, IČO: [IČO], DIČ: [DIČ], so sídlom [sídlo] (<strong>„poskytovateľ"</strong>) a klientom. (<strong>„objednávateľ"</strong>).
+682|Predmetom zmluvy je poskytovanie marketingových služieb v oblasti online reklamy (Google Ads, Meta Ads), SEO, e-mail marketingu, analytiky a súvisiacich služieb.
+683|2. Uzatvorenie zmluvy
+684|Zmluva medzi poskytovateľom a objednávateľom vzniká písomným potvrdením cenovej ponuky alebo elektronicky cez e-mail z adresy [e-mail]. Súčasťou zmluvy sú tieto VOP.
+685|3. Cena a platobné podmienky
+686|Cena za služby je dohodnutá individuálne a uvedená v cenovej ponuke alebo zmluve.
+687|Mediálne náklady (Google Ads, Meta Ads atď.) si objednávateľ uhrádza priamo platforme.
+688|Prvá faktúra je splatná vopred pred začiatkom poskytovania služieb. Ďalšie faktúry vystavujeme mesačne so splatnosťou podľa individuálnej dohody.
+689|Pri omeškaní s platbou má poskytovateľ právo prerušiť poskytovanie služieb až do úhrady.
+690|Cena nezahŕňa náklady na licencie tretích strán (e-mail platformy, hosting atď.), ak nie je dohodnuté inak.
+691|4. Práva a povinnosti poskytovateľa
+692|Poskytovať služby s odbornou starostlivosťou v súlade s dohodnutým rozsahom.
+693|Pravidelne reportovať výsledky kampaní (mesačne alebo podľa dohodnutej frekvencie).
+694|Chrániť dôverné informácie objednávateľa (NDA podpisujeme na požiadanie).
+695|Garantovať doby reakcie podľa zvoleného balíka služieb.
+696|5. Práva a povinnosti objednávateľa
+697|Poskytnúť včas všetky podklady potrebné na realizáciu kampaní (prístupy, kreatívy, briefy).
+698|Uhradiť faktúry v termíne splatnosti.
+699|Schvaľovať materiály v dohodnutom termíne; pri omeškaní sa o tento čas posúva harmonogram.
+700|Garantovať pravdivosť dodaných údajov a obsahu.
+701|6. Garancie a zodpovednosť
+702|Poskytovateľ <strong>nezaručuje</strong> konkrétnu výkonnostnú metriku (napr. počet objednávok, ROAS, CPC), pretože tieto výsledky závisia od mnohých faktorov mimo jeho kontroly (sezónnosť, trh, cena produktu, kvalita webu).
+703|Poskytovateľ však garantuje:
+704|Profesionálne nastavenie kampaní a meraní.
+705|Pravidelný reporting a komunikáciu.
+706|Implementáciu best practice z oblasti performance marketingu.
+707|V prípade nespokojnosti so službami má objednávateľ právo požiadať o nápravu do 14 dní. Ak sa náprava nedosiahne, môže zmluvu vypovedať bez výpovednej lehoty ku koncu prebiehajúceho fakturačného obdobia.
+708|7. Trvanie a ukončenie zmluvy
+709|Zmluva sa uzatvára na dobu neurčitú alebo na dobu definovanú v cenovej ponuke (napr. 6 alebo 12 mesiacov pri zľavnenej cene).
+710|Pri zmluve na dobu neurčitú má každá strana právo zmluvu kedykoľvek vypovedať bez udania dôvodu - výpoveď je účinná ku koncu prebiehajúceho fakturačného obdobia (mesiaca).
+711|Pri zmluve na pevné obdobie (6 alebo 12 mesiacov) sa zľavnená cena viaže na uzatvorenie celého obdobia. V prípade predčasného ukončenia zo strany objednávateľa je objednávateľ povinný doplatiť rozdiel medzi zaplatenou zľavnenou cenou a štandardnou mesačnou cenou za obdobie využívania služieb.
+712|Pri závažnom porušení (omeškanie s platbou viac ako 30 dní, porušenie NDA atď.) je možné odstúpiť okamžite.
+713|Po ukončení zmluvy poskytovateľ odovzdá objednávateľovi prístupy k jeho účtom a relevantné údaje do 7 pracovných dní.
+714|8. Duševné vlastníctvo
+715|Po úhrade všetkých faktúr prechádzajú práva k vytvoreným kreatívam, copy a kampaňovým dátam na objednávateľa. Poskytovateľ má právo používať dosiahnuté výsledky (anonymizovane alebo so súhlasom) ako prípadovú štúdiu.
+716|9. Mlčanlivosť
+717|Obe strany sa zaväzujú zachovávať mlčanlivosť o dôverných informáciách, ktoré získajú počas spolupráce. Mlčanlivosť trvá aj po ukončení zmluvy. Na požiadanie podpisujeme samostatnú zmluvu o mlčanlivosti (NDA).
+718|10. Reklamácie
+719|Reklamácie ohľadom kvality služieb sa uplatňujú písomne na e-mail [e-mail] do 14 dní od zistenia nedostatku. Poskytovateľ na reklamáciu odpovedá do 7 pracovných dní.
+720|11. Záverečné ustanovenia
+721|Vzťahy neupravené týmito VOP sa riadia Obchodným zákonníkom (513/1991 Zb.) a Občianskym zákonníkom Slovenskej republiky.
+722|Spory sa primárne riešia mimosúdne; ak sa to nepodarí, príslušné sú súdy SR.
+723|Poskytovateľ si vyhradzuje právo VOP meniť. O zmenách informuje objednávateľa minimálne 30 dní vopred.
+724|Všeobecné ustanovenia
+725|Uzatvorenie zmluvy
+726|Cena a platobné podmienky
+727|Práva poskytovateľa
+728|Práva objednávateľa
+729|Garancie a zodpovednosť
+730|Trvanie a ukončenie
+731|Duševné vlastníctvo
+732|Mlčanlivosť
+733|Reklamácie
+734|Záverečné ustanovenia
+735|Ochrana osobných údajov — Adlify
+736|Ako spracúvame vaše osobné údaje. Súlad s GDPR.
+737|OCHRANA ÚDAJOV
+738|[ Právny dokument · GDPR ]
+739|Ochrana osobných údajov
+740|Ako spracúvame, chránime a používame vaše osobné údaje v súlade s GDPR a slovenskou legislatívou.
+741|1. Prevádzkovateľ
+742|Prevádzkovateľom v zmysle GDPR (Nariadenie EÚ 2016/679) a zákona č. 18/2018 Z. z. o ochrane osobných údajov je:
+743|[názov firmy]
+744|IČO: [IČO]
+745|Sídlo: [sídlo]
+746|Kontakt: [e-mail]
+747|Vzhľadom na rozsah činnosti nemáme povinnosť vymenovať Zodpovednú osobu (DPO). V prípade akýchkoľvek otázok ohľadne osobných údajov nás kontaktujte na uvedenom e-maile.
+748|2. Aké údaje spracúvame
+749|A) Údaje z kontaktného formulára
+750|E-mailová adresa
+751|Názov firmy / web (voliteľné)
+752|Telefón (voliteľné)
+753|Obsah správy
+754|<strong>Účel:</strong> spracovanie vašej požiadavky a kontaktovanie zo strany našej agentúry.
+755|<strong>Právny základ:</strong> Váš súhlas (čl. 6 ods. 1 písm. a GDPR), prípadne predzmluvný vzťah (čl. 6 ods. 1 písm. b).
+756|<strong>Doba uchovávania:</strong> 24 mesiacov od posledného kontaktu, ak nedôjde k uzavretiu zmluvy. Pri zmluvnom vzťahu po dobu jeho trvania + 10 rokov (zákonná archivácia).
+757|B) Údaje z newsletter prihlásenia
+758|Meno (voliteľné)
+759|<strong>Účel:</strong> zasielanie marketingových a obchodných oznámení.
+760|<strong>Právny základ:</strong> Váš súhlas (čl. 6 ods. 1 písm. a GDPR).
+761|<strong>Doba uchovávania:</strong> do odvolania súhlasu (odhlásenie cez link v každom e-maile).
+762|C) Údaje zo zmluvných vzťahov
+763|Fakturačné údaje (názov firmy, IČO, DIČ, adresa)
+764|Mená kontaktných osôb
+765|Komunikácia v rámci projektu
+766|<strong>Účel:</strong> plnenie zmluvy, fakturácia, právna ochrana.
+767|<strong>Právny základ:</strong> Plnenie zmluvy (čl. 6 ods. 1 písm. b GDPR), zákonná povinnosť (čl. 6 ods. 1 písm. c - daňové a účtovné zákony).
+768|<strong>Doba uchovávania:</strong> 10 rokov (zákonná povinnosť pre účtovnú dokumentáciu).
+769|D) Údaje z analytických nástrojov
+770|Pri návšteve webu zbierame anonymizované údaje o správaní (pozri stránku <a href="/cookies">Cookies</a>). Tieto údaje neidentifikujú konkrétnu osobu.
+771|3. Komu odovzdávame údaje (sprostredkovatelia)
+772|Vaše údaje môžu byť odovzdané týmto sprostredkovateľom (vždy s primeranou ochranou):
+773|<strong>Resend</strong> (USA, EU dátové centrá) - odosielanie e-mailov z formulárov
+774|<strong>Netlify</strong> (USA) - hosting webu
+775|<strong>Supabase</strong> (EU dátové centrá) - databáza
+776|<strong>Google</strong> (USA / EU) - Google Ads, Analytics, Tag Manager (ak ste poskytli súhlas s cookies)
+777|<strong>Meta</strong> (USA / EU) - Facebook a Instagram pixel (ak ste poskytli súhlas s cookies)
+778|Účtovník a daňový poradca v rozsahu zákonných povinností
+779|Pri prenose údajov do USA využívame Štandardné zmluvné doložky (SCCs) alebo Privacy Shield Framework. Niektorí dodávatelia sú certifikovaní pod EU-US Data Privacy Framework.
+780|4. Vaše práva
+781|Ako dotknutá osoba máte právo:
+782|<strong>Na prístup</strong> — zistiť, aké údaje o vás spracúvame.
+783|<strong>Na opravu</strong> — požiadať o opravu nesprávnych údajov.
+784|<strong>Na vymazanie</strong> — (právo byť zabudnutý) - ak už nemáme zákonný dôvod pre spracovanie.
+785|<strong>Na obmedzenie</strong> — dočasne pozastaviť spracovanie.
+786|<strong>Na prenosnosť</strong> — získať vaše údaje v štruktúrovanom formáte.
+787|<strong>Namietať</strong> — proti spracovaniu na základe oprávneného záujmu.
+788|<strong>Odvolať súhlas</strong> — kedykoľvek, bez akýchkoľvek dôsledkov.
+789|<strong>Podať sťažnosť</strong> — na Úrad na ochranu osobných údajov SR (<a href="https://dataprotection.gov.sk" target="_blank" rel="noopener">dataprotection.gov.sk</a>).
+790|Pre uplatnenie ktoréhokoľvek z týchto práv nás kontaktujte. Odpoveď garantujeme do 30 dní. <a href="mailto:info@adlify.eu">info@adlify.eu</a>
+791|5. Bezpečnosť údajov
+792|Vaše údaje chránime primeranými technickými a organizačnými opatreniami:
+793|Šifrovaná komunikácia (HTTPS/TLS) pre všetky webové formuláre
+794|Šifrované databázy (Supabase EU)
+795|Prístup k údajom obmedzený len na nevyhnutný personál
+796|Pravidelné zálohy a aktualizácie zabezpečenia
+797|Dvojfaktorová autentifikácia pre administračné účty
+798|6. Cookies a sledovanie
+799|Pravidlá ohľadom cookies sú podrobne popísané na samostatnej stránke <a href="/cookies">Cookies</a>.
+800|7. Zmeny týchto zásad
+801|Tieto zásady môžeme aktualizovať. O podstatných zmenách informujeme e-mailom (registrovaných používateľov) alebo upozornením na webe minimálne 30 dní vopred.
+802|Aké údaje spracúvame
+803|Komu odovzdávame údaje
+804|Vaše práva
+805|Bezpečnosť údajov
+806|Zmeny zásad
+807|Portfólio — Adlify
+808|Weby, e-shopy a aplikácie, ktoré sme postavili a ktoré bežia naostro.
+809|Posledné projekty. <span>Nie všetko, len to čerstvé.</span>
+810|Weby, e‑shopy, konfigurátory a interné systémy z poslednej doby. Čo sa dá otvoriť, si môžete sami preklikať.
+811|Zákazník si nakreslí pozemok, vyberie typ plotu a brány a dostane 3D model, súpis materiálu, rezný plán a orientačnú cenu. Sortiment a ceny v ukážke sú vymyslené.
+812|Vedie firmu, ktorá posiela remeselníkov na stavby, od dopytu po faktúru: zákazky, ľudia, zmluvy, doklady, ubytovanie a hodiny. Na obrázku sú vymyslené údaje.
+813|Zákazky a ponuky
+814|Hodiny a fakturácia
+815|Web pre službu, ktorá firmám vybavuje ubytovanie pre vyslaných pracovníkov v zahraničí.
+816|DANUBRA
+817|Interný systém Danubra
+818|Rovnaký základ ako pri Partner und Service, prispôsobený značke a postupu Danubry. Na obrázku sú vymyslené údaje.
+819|Ubytovanie
+820|Konfigurátor zábradlia, ukážka
+821|3D konfigurátor, pripravujeme
+822|Úseky a schody, výplň, kotvenie, výkres s kótami a rezný plán, s cenami dielov z e-shopu.
+823|Schody
+824|Výkres s kótami
+825|Partner und Service, ukážka
+826|Partner und Service
+827|Web pre firmu, ktorá spája remeselníkov so stavbami v Nemecku.
+828|Slovensky a nemecky
+829|Otvoriť punds.eu {{s0}}
+830|KOVOINOX, ukážka
+831|KOVOINOX
+832|E-shop na platforme Upgates s tisíckami položiek pre zámočníkov a výrobcov zábradlí.
+833|Platforma Upgates
+834|Otvoriť kovoinox.cz {{s0}}
+835|Klientsky portál Adlify, ukážka
+836|Klientsky portál Adlify
+837|Vlastná aplikácia, v ktorej klienti vidia výsledky, schvaľujú reklamy a majú faktúry.
+838|Reporty
+839|Schvaľovanie
+840|Chcete tu <span class="gr">byť ďalší?</span>
+841|Povedzte nám, čo potrebujete. Povieme, čo by sme spravili, ako dlho to potrvá a koľko to bude stáť. Nezáväzne.
+842|Aplikácia na mieru: portál, kalkulačka, interný nástroj — Adlify
+843|Klientsky portál, kalkulačka, objednávkový systém alebo interný nástroj presne podľa toho, ako pracujete. Keď tabuľka prestane stačiť.
+844|Služby / Automatizácie a aplikácie / <b>Aplikácia na mieru</b>
+845|Keď tabuľka prestane stačiť. <span>Nástroj presne na vašu prácu.</span>
+846|Klientsky portál, kalkulačka, objednávkový systém alebo interný nástroj. Postavíme ho podľa toho, ako pracujete vy, nie naopak.
+847|Koľko to stojí {{s0}}
+848|Štyri veci, <span class="gr">ktoré sa zmenia.</span>
+849|Nástroj podľa vašej práce
+850|Nemusíte sa prispôsobovať hotovému programu, ktorý vie sto vecí, len nie tú vašu.
+851|vývoji podľa vášho postupu
+852|Všetko na jednom mieste
+853|Zákazky, dokumenty, termíny a ľudia v jednom prehľade namiesto piatich tabuliek.
+854|jednej databáze namiesto súborov
+855|Zákazníci sa obslúžia sami
+856|Stav zákazky, dokumenty alebo faktúry si pozrú v portáli a nemusia volať.
+857|prístupe pre klientov
+858|Rastie s vami
+859|Začneme tým najpotrebnejším a ďalšie časti pribúdajú, keď ich potrebujete.
+860|postupnom vývoji po častiach
+861|Prečo to riešiť <span class="gr">teraz</span>
+862|Tabuľka, do ktorej píšu <mark>traja ľudia naraz</mark>, je len otázka času, kedy sa niečo prepíše.
+863|Hotové programy vedia veľa, ale zriedka presne to vaše. Vlastný nástroj dáva zmysel, keď ručné obchádzanie stojí viac než jeho vývoj.
+864|Ukážka: Klientsky portál Adlify
+865|Ukážka
+866|Aplikácia, ktorú sme postavili pre seba a klientov
+867|Beží
+868|Výsledky kampaní
+869|Aktuálne čísla bez čakania na report
+870|Schvaľovanie reklám
+871|Klient vidí a potvrdí pred spustením
+872|Požiadavky
+873|Zadanie a stav na jednom mieste
+874|Faktúry a dokumenty
+875|Na stiahnutie kedykoľvek
+876|Správy
+877|Priama komunikácia k zákazke
+878|Postavené
+879|u nás
+880|Od nápadu <span class="gr">po nástroj, ktorý sa používa.</span>
+881|Rozsah píšeme vopred do ponuky. Čo v nej nie je, neúčtujeme bez vášho súhlasu.
+882|Rozbor
+883|ako pracujete a čo má nástroj nahradiť
+884|Návrh obrazoviek
+885|uvidíte ho skôr, než sa začne programovať
+886|Vývoj po častiach
+887|najprv to najpotrebnejšie
+888|Prístupy a roly
+889|kto čo vidí a môže meniť
+890|Prenos údajov
+891|z tabuliek a starých systémov
+892|Zaškolenie a údržba
+893|aby sa nástroj naozaj používal
+894|Od rozboru <span class="gr">po prvú verziu</span>
+895|Čo dnes riešite tabuľkou alebo ručne.
+896|1–2 týždne
+897|Rozbor a návrh
+898|Obrazovky a rozsah prvej verzie.
+899|Prvá verzia
+900|To najpotrebnejšie, na vyskúšanie.
+901|Doladenie
+902|Podľa toho, ako sa používa.
+903|Ďalšie časti
+904|Keď prvá beží.
+905|Koľko to stojí. <span class="gr">Bez prekvapení.</span>
+906|Presnú cenu dostanete v ponuke ešte pred začatím práce. Čo v nej nie je, neúčtujeme bez vášho súhlasu.
+907|Portál, kalkulačka alebo interný nástroj v prvej verzii
+908|Rozšírenia
+909|na mieru
+910|Ďalšie časti podľa dohodnutého rozsahu
+911|Dohľad, aktualizácie a drobné opravy
+912|Ceny sú bez DPH. Presnú cenu určíme po rozbore, ešte pred začatím práce.
+913|Chcem presnú cenu {{s0}}
+914|Keď aplikácia beží, <span class="gr">toto dáva zmysel ďalej</span>
+915|Nič z toho nie je povinné. Pridáva sa to vtedy, keď na to čísla ukážu.
+916|Aby si údaje posielala s e-shopom a účtovníctvom.
+917|Upomienky a reporty priamo z aplikácie.
+918|Zákazník si výrobok poskladá sám.
