@@ -89,6 +89,25 @@ if (process.argv[2] === 'extract') {
   process.exit(0);
 }
 
+// Ceny v mene krajiny (cs → Kč, hu → Ft): kurz, zaokrúhlenie a ručné výnimky sú v src/i18n/ceny.json
+const CENY = JSON.parse(fs.readFileSync(path.join(I18N, 'ceny.json'), 'utf8'));
+const NUM = '(\\d{1,3}(?:[ \\u00a0]\\d{3})+|\\d+)(?:,(\\d+))?';
+const RE_RANGE = new RegExp(NUM + '(\\s*[–-]\\s*)' + NUM + '[ \\u00a0]?€', 'g'), RE_ONE = new RegExp(NUM + '[ \\u00a0]?€', 'g');
+function mena(text, lang) {
+  if (!CENY.kurz[lang] || !text.includes('€')) return text;
+  const conv = (i, d) => { const eur = parseFloat(i.replace(/[  ]/g, '') + (d ? '.' + d : '')), r = CENY.rucne[lang]?.[String(eur)], z = CENY.zaokruhlenie[lang];
+    const v = r ?? Math.max(z, Math.round((eur * CENY.kurz[lang]) / z) * z); return String(v).replace(/\B(?=(\d{3})+$)/g, ' '); };
+  return text.replace(RE_RANGE, (_, a, ad, sep, b, bd) => `${conv(a, ad)}${sep}${conv(b, bd)} ${CENY.mena[lang]}`).replace(RE_ONE, (_, a, ad) => `${conv(a, ad)} ${CENY.mena[lang]}`);
+}
+function menaDoc(node, lang) {
+  for (const c of node.childNodes || []) {
+    if (isText(c)) { c.value = mena(c.value, lang); continue; }
+    if (!c.tagName || ['script', 'style', 'svg', 'code', 'pre'].includes(c.tagName)) continue;
+    for (const a of c.attrs || []) if ([...ATTRS, 'content'].includes(a.name)) a.value = mena(a.value, lang);
+    menaDoc(c.tagName === 'template' ? c.content : c, lang);
+  }
+}
+
 const stav = [];
 for (const lang of LANGS) {
   const fp = path.join(I18N, lang + '.json'); if (!fs.existsSync(fp)) { console.log(`[preklad] ${lang}: slovník chýba, preskakujem`); stav.push([lang, 0, 1, 0]); continue; }
@@ -102,6 +121,7 @@ for (const lang of LANGS) {
     const la = attr(html, 'lang'); if (la) la.value = HTML_LANG[lang];
     visit(doc, (el) => { const u = unitOf(el), t = tr(u.key); if (t == null) return; const frag = parseFragment(el, t.replace(/\{\{s(\d+)\}\}/g, (_, i) => u.svgs[+i] ?? '')); el.childNodes = frag.childNodes; el.childNodes.forEach((c) => (c.parentNode = el)); },
       (el, a) => { const t = tr(norm(a.value)); if (t != null) a.value = t; });
+    menaDoc(doc, lang);
     // odkazy
     const skPath = '/' + f.replace(/index\.html$/, '').replace(/\.html$/, '');
     (function links(n) { for (const c of n.childNodes || []) { if (!c.tagName) continue;
