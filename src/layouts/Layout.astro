@@ -568,7 +568,7 @@ const siteSettings = await fetchSettings(lang);
 
         <!-- Bottom strip -->
         <div class="footer-bottom">
-          <div>{siteSettings.footer_copyright || `© ${new Date().getFullYear()} ${siteSettings.company_name || 'Adlify s.r.o.'} — ${t('footer.copyright', lang)}`}</div>
+          <div>{siteSettings.footer_copyright || `© ${new Date().getFullYear()} Adlify — ${t('footer.copyright', lang)}`}</div>
           <div class="footer-bottom-links">
             {lang === 'sk' && (<>
               <a href="/cennik">Cenník</a>

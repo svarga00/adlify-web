@@ -92,7 +92,9 @@ if (process.argv[2] === 'extract') {
 const stav = [];
 for (const lang of LANGS) {
   const fp = path.join(I18N, lang + '.json'); if (!fs.existsSync(fp)) { console.log(`[preklad] ${lang}: slovník chýba, preskakujem`); stav.push([lang, 0, 1, 0]); continue; }
-  const dict = JSON.parse(fs.readFileSync(fp, 'utf8')); let miss = 0, done = 0; const missing = new Set();
+  // doplnky-<jazyk>.json: preklady pridané po dávkach (majú prednosť)
+  const xp = path.join(I18N, `doplnky-${lang}.json`);
+  const dict = { ...JSON.parse(fs.readFileSync(fp, 'utf8')), ...(fs.existsSync(xp) ? JSON.parse(fs.readFileSync(xp, 'utf8')) : {}) }; let miss = 0, done = 0; const missing = new Set();
   const tr = (k) => { if (!hasLetters(k)) return null; if (k in dict) { done++; return dict[k]; } miss++; missing.add(k); return null; };
   for (const f of files) {
     const doc = parse(fs.readFileSync(path.join(DIST, f), 'utf8'));
