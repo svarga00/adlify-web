@@ -77,12 +77,13 @@ function init3d(canvas){
     tbox(w,h,d,mat,x,y,z,par,noShadow){const m=new THREE.Mesh(uvBox(w,h,d),mat);m.position.set(x,y,z);m.castShadow=!noShadow;m.receiveShadow=true;(par||grp).add(m);return m},
     tween(key,target,fn,dur){let w=TW[key];if(!w)w=TW[key]={v:target,to:target,t0:null};w.fn=fn;if(w.to!==target){w.from=w.v;w.to=target;w.t0=performance.now();w.dur=dur||1100;if(!raf)raf=requestAnimationFrame(tick)}fn(w.v);return w.v},
     /* a whole bungalow: plastered walls with real openings in the front wall, plinth, hipped tile roof, gutters, paved terrace */
-    house(o){const w=o.w,d=o.d||6.4,h=o.h||2.85,T=0.4,g=ctx.group(0,0,0,0),pl=ctx.plaster(o.color||0xe7e1d6),dark=ctx.L(0x3a3e43),zinc=ctx.metal(0x8f969c,0.45);
-      const sh=new THREE.Shape();sh.moveTo(-w/2,0);sh.lineTo(w/2,0);sh.lineTo(w/2,h);sh.lineTo(-w/2,h);sh.lineTo(-w/2,0);(o.openings||[]).forEach(q=>{const p=new THREE.Path();p.moveTo(q.x-q.w/2,q.y);p.lineTo(q.x-q.w/2,q.y+q.h);p.lineTo(q.x+q.w/2,q.y+q.h);p.lineTo(q.x+q.w/2,q.y);p.lineTo(q.x-q.w/2,q.y);sh.holes.push(p)});
-      const fw=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:T,bevelEnabled:false}),pl);fw.position.z=-T;fw.castShadow=true;fw.receiveShadow=true;g.add(fw);g.userData.fitBox=new THREE.Box3(new THREE.Vector3(-w/2,0,-1.2),new THREE.Vector3(w/2,h+0.9,0.6));
+    house(o){const w=o.w,d=o.d||6.4,h=o.h||2.85,T=0.4,g=ctx.group(o.x||0,0,o.z||0,0),al=ctx.L(0x383e42,{roughness:0.45}),pl=ctx.plaster(o.color||0xe7e1d6),dark=ctx.L(0x3a3e43),zinc=ctx.metal(0x8f969c,0.45);
+      (o.patio||[]).forEach(q=>{o.openings=(o.openings||[]).concat([{x:q.x,y:q.y||0.06,w:q.w,h:q.h||2.15,patio:1}])});const sh=new THREE.Shape();sh.moveTo(-w/2,0);sh.lineTo(w/2,0);sh.lineTo(w/2,h);sh.lineTo(-w/2,h);sh.lineTo(-w/2,0);(o.openings||[]).forEach(q=>{const p=new THREE.Path();p.moveTo(q.x-q.w/2,q.y);p.lineTo(q.x-q.w/2,q.y+q.h);p.lineTo(q.x+q.w/2,q.y+q.h);p.lineTo(q.x+q.w/2,q.y);p.lineTo(q.x-q.w/2,q.y);sh.holes.push(p)});
+      const fw=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:T,bevelEnabled:false}),pl);fw.position.z=-T;fw.castShadow=true;fw.receiveShadow=true;g.add(fw);if(o.nofit)g.userData.nofit=true;else g.userData.fitBox=new THREE.Box3(new THREE.Vector3(-w/2,0,-1.2),new THREE.Vector3(w/2,h+0.9,0.6));
+      (o.openings||[]).filter(q=>q.patio).forEach(q=>{const pg=ctx.group(q.x,q.y,-0.2,0,g),k=q.w>1.4?2:1,pw=q.w/k;[[q.w,0.06,0,0.03],[q.w,0.06,0,q.h-0.03]].forEach(([a,b,dx,y])=>ctx.box(a,b,0.1,al,dx,y,0,pg));for(let i=0;i<=k;i++)ctx.box(0.06,q.h,0.1,al,-q.w/2+i*pw+(i===0?0.03:i===k?-0.03:0),q.h/2,0,pg);ctx.box(q.w-0.1,q.h-0.1,0.02,ctx.pane(),0,q.h/2,0,pg,true)});
       ctx.tbox(T,h,d-T,pl,-w/2+T/2,h/2,-T-(d-T)/2,g);ctx.tbox(T,h,d-T,pl,w/2-T/2,h/2,-T-(d-T)/2,g);ctx.tbox(w-2*T,h,T,pl,0,h/2,-d+T/2,g);
       /* room behind the openings: dark, with a floor and a faint back wall so the glass has depth */
-      ctx.box(w-2*T,h-0.1,0.05,ctx.L(0xa39e95,{roughness:1,envMapIntensity:0.35}),0,h/2,-T-3.0,g,true);ctx.box(w-2*T,0.05,3,ctx.L(0xcfcbc4,{roughness:1,envMapIntensity:0.3}),0,h-0.05,-T-1.5,g,true);ctx.box(w-2*T,0.04,2.6,ctx.wood("#8a6a4a",false),0,0.05,-T-1.3,g,true);
+      ctx.box(w-2*T,h-0.1,0.05,ctx.L(0xa39e95,{roughness:1,envMapIntensity:0.35}),0,h/2,-T-3.0,g,true);ctx.box(w-2*T,0.05,3,ctx.L(0xcfcbc4,{roughness:1,envMapIntensity:0.3}),0,h-0.05,-T-1.5,g,true);ctx.box(w-2*T,0.04,2.6,o.garage?ctx.L(0x8f8c86,{roughness:0.95}):ctx.wood("#8a6a4a",false),0,o.garage?-0.02:0.05,-T-1.3,g,true);
       /* plinth */
       const pm=ctx.plaster(0x9c9a95),cuts=(o.openings||[]).filter(q=>q.y<0.36).map(q=>[q.x-q.w/2,q.x+q.w/2]).sort((p,q)=>p[0]-q[0]);let px=-w/2-0.03;cuts.concat([[w/2+0.03,0]]).forEach(q=>{if(q[0]-px>0.02)ctx.tbox(q[0]-px,0.36,0.04,pm,(q[0]+px)/2,0.18,0.02,g);px=q[1]});
       ctx.tbox(0.04,0.36,d,pm,-w/2-0.02,0.18,-d/2,g);ctx.tbox(0.04,0.36,d,pm,w/2+0.02,0.18,-d/2,g);
@@ -97,7 +98,7 @@ function init3d(canvas){
       [zc+hz+0.07,zc-hz-0.07].forEach(z=>{const gu=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,RW+0.1,14),zinc);gu.rotation.z=Math.PI/2;gu.position.set(0,h+0.03,z);gu.castShadow=true;g.add(gu)});
       [-1,1].forEach(q=>{const dp2=new THREE.Mesh(new THREE.CylinderGeometry(0.04,0.04,h,12),zinc);dp2.position.set(q*(w/2-0.12),h/2,0.07);dp2.castShadow=true;g.add(dp2);const el=new THREE.Mesh(new THREE.CylinderGeometry(0.04,0.04,ov,12),zinc);el.rotation.x=Math.PI/2;el.position.set(q*(w/2-0.12),h,0.07+ov/2-0.02);g.add(el)});
       /* terrace and a side window so the other walls are not blank */
-      ctx.nofit(ctx.tbox(w+1.4,0.06,o.terrace||2.6,ctx.paving(),0,0.03,(o.terrace||2.6)/2,g,true));
+      if(o.terrace!==0)ctx.nofit(ctx.tbox(o.terraceW||w+1.4,0.06,o.terrace||2.6,ctx.paving(),0,0.03,(o.terrace||2.6)/2,g,true));
       return{g,T,w,d,h}},
     L:(c,o)=>{const col=lin(c),hsl={h:0,s:0,l:0};new THREE.Color(c).getHSL(hsl);const dark=hsl.l<0.36&&hsl.s<0.35;return new THREE.MeshStandardMaterial(Object.assign({color:col,roughness:dark?0.52:hsl.l>0.82?0.9:0.74,metalness:dark?0.12:0.03,envMapIntensity:dark?1.1:0.55},o||{}))},
     glass:(c,op)=>new THREE.MeshPhysicalMaterial({color:lin(c),transparent:true,opacity:Math.min(0.92,op*0.75+0.12),roughness:0.04,metalness:0,reflectivity:0.9,clearcoat:1,clearcoatRoughness:0.03,envMapIntensity:1.8,side:THREE.DoubleSide,depthWrite:false}),
@@ -174,7 +175,7 @@ function buildUI(){
     hd.innerHTML=`<span class="si">${SV(st?st.icon:IC.list)}</span><span class="stt">${st?t(st.t):t("sumT")}</span>${done?`<span class="sv">${SV(IC.ok)}${val}</span>`:""}${SV(IC.chev).replace("<svg",'<svg class="ch"')}`;hd.onclick=()=>go(i);
     if(st){const b=sec.querySelector(".stb");if(open||!b.childElementCount){b.innerHTML="";st.render(b,S,M)}}});
   $("#progT").textContent=t("prog",{a:Math.min(ui.done,NS()),b:NS()});$("#progB").style.width=Math.min(ui.done,NS())/NS()*100+"%";
-  document.querySelectorAll("[data-view]").forEach(b=>{b.setAttribute("aria-pressed",String(ui.view===b.dataset.view));b.onclick=()=>setView(b.dataset.view)});if($("#go3d"))$("#go3d").onclick=()=>setView("iso");if($("#tgl")){const tg=$("#tgl");tg.textContent=t(ui.tg?C.scene.toggle.on:C.scene.toggle.off);tg.setAttribute("aria-pressed",String(!!ui.tg));tg.onclick=()=>{ui.tg=!ui.tg;if(ui.view==="2d"){ui.view="iso";$("#stage").dataset.mode="3d";G.view("iso");G.resize()}update();buildUI()}}
+  document.querySelectorAll("[data-view]").forEach(b=>{b.setAttribute("aria-pressed",String(ui.view===b.dataset.view));b.onclick=()=>setView(b.dataset.view)});if($("#go3d"))$("#go3d").onclick=()=>setView("iso");if($("#tgl")){const tg=$("#tgl");const TG=C.scene.toggle,on=TG.state?!!TG.state(S):!!ui.tg;tg.style.display=TG.show&&!TG.show(S)?"none":"";tg.textContent=t(on?TG.on:TG.off);tg.setAttribute("aria-pressed",String(on));tg.onclick=()=>{if(TG.click)TG.click(S);else ui.tg=!ui.tg;if(ui.view==="2d"){ui.view="iso";$("#stage").dataset.mode="3d";G.view("iso");G.resize()}update();buildUI()}}
   [["#bReset","reset"],["#bShare","share"],["#bShare2","share"],["#bUndo","undo"],["#bRedo","redo"],["#bBack","backL"],["#full","fullL"]].forEach(([id,k])=>{$(id).title=t(k);$(id).setAttribute("aria-label",t(k))});
   $("#bUndo").disabled=hi<=0;$("#bRedo").disabled=hi>=hist.length-1;
   const nx=$("#bNext"),last=ui.step>=n;nx.classList.toggle("fin",last);nx.innerHTML=`<span>${last?t("send"):t("nextL",{s:ui.step+1<n?t(C.steps[ui.step+1].t):t("sumT")})}</span>${SV(IC.next)}`;$("#bBack").disabled=ui.step<=0;
@@ -203,5 +204,15 @@ function init(cfg){
   if(location.hash.startsWith("#c=")){try{restore(decodeURIComponent(escape(atob(location.hash.slice(3)))));ui.step=NS()-1;ui.done=NS()}catch(e){}}
   render();if(G)G.resize();
 }
-return{get G(){return G},init,t,nf,eur,m1,mk,stepper,field,row,h3,note,chips,cards,tiles,slider,toggle,render:()=>render(),update:()=>update(),go:i=>go(i),ui,get lang(){return lang},WIDE,D2R};
+const d2=(()=>{const f=v=>(+v).toFixed(1),ink="#16181b",dim="#E8623B",sub="#6c6e73";return{f,ink,dim,sub,
+  defs:'<defs><pattern id="hat" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v7" stroke="#d9d5cc" stroke-width="1.4"/></pattern></defs>',
+  rect:(x,y,w,h,fill,sw)=>`<rect x="${f(x)}" y="${f(y)}" width="${f(Math.max(0,w))}" height="${f(Math.max(0,h))}" fill="${fill||"none"}" stroke="${ink}" stroke-width="${sw==null?1.2:sw}"/>`,
+  line:(x1,y1,x2,y2,o)=>`<path d="M${f(x1)} ${f(y1)}L${f(x2)} ${f(y2)}" fill="none" stroke="${(o&&o.c)||ink}" stroke-width="${(o&&o.w)||1}"${o&&o.dash?` stroke-dasharray="${o.dash}"`:""}/>`,
+  text:(x,y,s,o)=>`<text x="${f(x)}" y="${f(y)}" text-anchor="${(o&&o.a)||"middle"}" font-size="${(o&&o.s)||12}" font-weight="${(o&&o.b)?650:450}" fill="${(o&&o.c)||sub}">${s}</text>`,
+  tag:(x,y,s)=>{const w=s.length*6.6+18;return `<rect x="${f(x-w/2)}" y="${f(y-11)}" width="${f(w)}" height="22" rx="11" fill="${ink}"/><text x="${f(x)}" y="${f(y+4)}" text-anchor="middle" font-size="12" font-weight="650" fill="#fff">${s}</text>`},
+  dimH:(x1,x2,y,s)=>`<path d="M${f(x1)} ${f(y)}H${f(x2)}M${f(x1)} ${f(y-5)}v10M${f(x2)} ${f(y-5)}v10" stroke="${dim}" stroke-width="1.2" fill="none"/><text x="${f((x1+x2)/2)}" y="${f(y+17)}" text-anchor="middle" font-size="12.5" font-weight="650" fill="${dim}">${s}</text>`,
+  dimV:(x,y1,y2,s)=>`<path d="M${f(x)} ${f(y1)}V${f(y2)}M${f(x-5)} ${f(y1)}h10M${f(x-5)} ${f(y2)}h10" stroke="${dim}" stroke-width="1.2" fill="none"/><text x="${f(x-8)}" y="${f((y1+y2)/2)}" text-anchor="middle" font-size="12.5" font-weight="650" fill="${dim}" transform="rotate(-90 ${f(x-8)} ${f((y1+y2)/2)})">${s}</text>`,
+  /* fit a wm × hm metre drawing into the stage; returns scale and the pixel position of its top-left corner */
+  fit:(o,wm,hm)=>{const sm=o.W<560,px=sm?34:96,top=o.top+(sm?40:70),bot=o.bottom+(sm?44:70),sc=Math.max(8,Math.min((o.W-2*px)/wm,(o.H-top-bot)/hm));return{sm,sc,x0:(o.W-wm*sc)/2,y0:top+Math.max(0,(o.H-top-bot-hm*sc)/2)}}}})();
+return{get G(){return G},d2,init,t,nf,eur,m1,mk,stepper,field,row,h3,note,chips,cards,tiles,slider,toggle,render:()=>render(),update:()=>update(),go:i=>go(i),ui,get lang(){return lang},WIDE,D2R};
 })();

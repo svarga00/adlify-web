@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Konfigurátor zasklenia terasy · Adlify</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="../kit.css">
+</head>
+<body>
+<script src="../three.min.js"></script>
+<script src="../kit.js"></script>
+<script>
+"use strict";
+const {t,nf,eur,mk,m1}=Kit;
+const COL={7016:"#383e42",9016:"#f1f0ea",9006:"#a3a5a6"};
+const SYS={frameless:{max:0.85,m2:195},framed:{max:1.2,m2:240},fold:{max:0.75,m2:310}};
+const P={g10:22,tint:35,track:38,lock:45,seal:6,handle:12,corner:55,fit:28};
+const S={sys:"frameless",shape:"U",a:4.5,b:3,h:2.3,glass:"clear8",color:"7016",lock:true,seals:true,open:0};
+const T={
+sk:{openB:"Otvoriť zasklenie",closeB:"Zavrieť zasklenie",house2d:"dom",title:"Konfigurátor zasklenia terasy",s0:"Systém",s1:"Tvar a rozmery",s2:"Sklo a doplnky",frameless:"Bezrámové posuvné",framelessS:"Čistý výhľad, panely sa zasúvajú za seba",framed:"Rámové posuvné",framedS:"Hliníkový rám, lepšie tesní",fold:"Zhrňovacie",foldS:"Panely sa poskladajú na jednu stranu",shapeH:"Ktoré strany zaskliť",I:"Len predná",IS:"1 strana",L:"Predná a jedna bočná",LS:"2 strany",U:"Predná a obe bočné",US:"3 strany",a:"Dĺžka prednej strany",b:"Hĺbka terasy",h:"Výška zasklenia",glassH:"Sklo",clear8:"Číre 8 mm",clear8S:"Kalené bezpečnostné",clear10:"Číre 10 mm",clear10S:"Pre vyššie a veternejšie miesta",tint:"Tónované 10 mm",tintS:"Menej prehrievania a viac súkromia",colH:"Farba profilov",c7016:"Antracit RAL 7016",c9016:"Biela RAL 9016",c9006:"Strieborná RAL 9006",lock:"Uzamykanie",lockS:"Zámok na každej strane",seals:"Tesniace kefky a lišty",sealsS:"Menej prievanu medzi panelmi",openH:"Vyskúšajte otvorenie",openS:"posuňte a panely sa odsunú",gGlass:"Sklenené panely",gProf:"Profily a kovanie",gFit:"Montáž",kLen:"dĺžka zasklenia",kPanels:"panelov",kArea:"plocha skla",kSides:"strany",front:"Predná strana",left:"Ľavá strana",right:"Pravá strana",iPanel:"{s}: panel {w}×{h} m",iTrack:"Horná a dolná koľajnica, m",iCorner:"Rohový profil",iLock:"Zámok s kľučkou",iSeal:"Tesnenie panelu",iHandle:"Úchyt",iFit:"Montáž, m² skla",mods:"Panelov na prednej strane: {n}, šírka jedného {w}.",wH:"Pri výške nad 2,6 m odporúčame sklo 10 mm."},
+cs:{openB:"Otevřít zasklení",closeB:"Zavřít zasklení",house2d:"dům",title:"Konfigurátor zasklení terasy",s0:"Systém",s1:"Tvar a rozměry",s2:"Sklo a doplňky",frameless:"Bezrámové posuvné",framelessS:"Čistý výhled, panely se zasouvají za sebe",framed:"Rámové posuvné",framedS:"Hliníkový rám, lépe těsní",fold:"Shrnovací",foldS:"Panely se složí na jednu stranu",shapeH:"Které strany zasklít",I:"Jen přední",IS:"1 strana",L:"Přední a jedna boční",LS:"2 strany",U:"Přední a obě boční",US:"3 strany",a:"Délka přední strany",b:"Hloubka terasy",h:"Výška zasklení",glassH:"Sklo",clear8:"Čiré 8 mm",clear8S:"Kalené bezpečnostní",clear10:"Čiré 10 mm",clear10S:"Pro vyšší a větrnější místa",tint:"Tónované 10 mm",tintS:"Méně přehřívání a více soukromí",colH:"Barva profilů",c7016:"Antracit RAL 7016",c9016:"Bílá RAL 9016",c9006:"Stříbrná RAL 9006",lock:"Zamykání",lockS:"Zámek na každé straně",seals:"Těsnicí kartáčky a lišty",sealsS:"Méně průvanu mezi panely",openH:"Vyzkoušejte otevření",openS:"posuňte a panely se odsunou",gGlass:"Skleněné panely",gProf:"Profily a kování",gFit:"Montáž",kLen:"délka zasklení",kPanels:"panelů",kArea:"plocha skla",kSides:"strany",front:"Přední strana",left:"Levá strana",right:"Pravá strana",iPanel:"{s}: panel {w}×{h} m",iTrack:"Horní a dolní kolejnice, m",iCorner:"Rohový profil",iLock:"Zámek s klikou",iSeal:"Těsnění panelu",iHandle:"Úchyt",iFit:"Montáž, m² skla",mods:"Panelů na přední straně: {n}, šířka jednoho {w}.",wH:"Při výšce nad 2,6 m doporučujeme sklo 10 mm."},
+en:{openB:"Open glazing",closeB:"Close glazing",house2d:"house",title:"Terrace glazing configurator",s0:"System",s1:"Shape and size",s2:"Glass and extras",frameless:"Frameless sliding",framelessS:"Clear view, panels slide behind each other",framed:"Framed sliding",framedS:"Aluminium frame, better sealing",fold:"Folding",foldS:"Panels fold away to one side",shapeH:"Which sides to glaze",I:"Front only",IS:"1 side",L:"Front and one side",LS:"2 sides",U:"Front and both sides",US:"3 sides",a:"Front length",b:"Terrace depth",h:"Glazing height",glassH:"Glass",clear8:"Clear 8 mm",clear8S:"Toughened safety glass",clear10:"Clear 10 mm",clear10S:"For taller and windier spots",tint:"Tinted 10 mm",tintS:"Less overheating, more privacy",colH:"Profile colour",c7016:"Anthracite RAL 7016",c9016:"White RAL 9016",c9006:"Silver RAL 9006",lock:"Locking",lockS:"A lock on every side",seals:"Brush seals and strips",sealsS:"Less draught between panels",openH:"Try opening it",openS:"slide and the panels move away",gGlass:"Glass panels",gProf:"Profiles and hardware",gFit:"Fitting",kLen:"glazed length",kPanels:"panels",kArea:"glass area",kSides:"sides",front:"Front side",left:"Left side",right:"Right side",iPanel:"{s}: panel {w}×{h} m",iTrack:"Top and bottom track, m",iCorner:"Corner profile",iLock:"Lock with handle",iSeal:"Panel seal",iHandle:"Pull handle",iFit:"Fitting, m² of glass",mods:"Panels on the front: {n}, each {w} wide.",wH:"Above 2.6 m high we recommend 10 mm glass."},
+de:{openB:"Verglasung öffnen",closeB:"Verglasung schließen",house2d:"Haus",title:"Konfigurator für Terrassenverglasung",s0:"System",s1:"Form und Maße",s2:"Glas und Zubehör",frameless:"Rahmenlos, schiebbar",framelessS:"Freie Sicht, Elemente schieben hintereinander",framed:"Mit Rahmen, schiebbar",framedS:"Aluminiumrahmen, dichtet besser",fold:"Faltanlage",foldS:"Elemente falten sich zu einer Seite",shapeH:"Welche Seiten verglasen",I:"Nur vorne",IS:"1 Seite",L:"Vorne und eine Seite",LS:"2 Seiten",U:"Vorne und beide Seiten",US:"3 Seiten",a:"Länge der Vorderseite",b:"Tiefe der Terrasse",h:"Höhe der Verglasung",glassH:"Glas",clear8:"Klar 8 mm",clear8S:"Einscheibensicherheitsglas",clear10:"Klar 10 mm",clear10S:"Für höhere und windige Lagen",tint:"Getönt 10 mm",tintS:"Weniger Hitze, mehr Privatsphäre",colH:"Profilfarbe",c7016:"Anthrazit RAL 7016",c9016:"Weiß RAL 9016",c9006:"Silber RAL 9006",lock:"Verriegelung",lockS:"Ein Schloss an jeder Seite",seals:"Bürstendichtungen und Leisten",sealsS:"Weniger Zugluft zwischen den Elementen",openH:"Öffnen ausprobieren",openS:"schieben und die Elemente fahren zur Seite",gGlass:"Glaselemente",gProf:"Profile und Beschläge",gFit:"Montage",kLen:"verglaste Länge",kPanels:"Elemente",kArea:"Glasfläche",kSides:"Seiten",front:"Vorderseite",left:"Linke Seite",right:"Rechte Seite",iPanel:"{s}: Element {w}×{h} m",iTrack:"Obere und untere Laufschiene, m",iCorner:"Eckprofil",iLock:"Schloss mit Griff",iSeal:"Elementdichtung",iHandle:"Griffmuschel",iFit:"Montage, m² Glas",mods:"Elemente an der Vorderseite: {n}, je {w} breit.",wH:"Ab 2,6 m Höhe empfehlen wir 10 mm Glas."}
+};
+function model(S){
+  const sy=SYS[S.sys],warns=[],keys=S.shape==="I"?["front"]:S.shape==="L"?["front","right"]:["front","left","right"];
+  const sides=keys.map(k=>{const len=k==="front"?S.a:S.b,n=Math.ceil(len/sy.max-1e-9);return{k,len,n,pw:len/n}});
+  const len=sides.reduce((s,x)=>s+x.len,0),panels=sides.reduce((s,x)=>s+x.n,0),area=len*S.h;if(S.h>2.6&&S.glass==="clear8")warns.push(t("wH"));
+  return{sides,len,panels,area,warns};
+}
+function bom(M,S){
+  const r=[],add=(g,n,q,p,u)=>r.push({g,n,q,p,u}),sy=SYS[S.sys],gm=sy.m2+(S.glass==="clear8"?0:P.g10)+(S.glass==="tint"?P.tint:0);
+  M.sides.forEach(s=>add("gGlass",t("iPanel",{s:t(s.k),w:nf(s.pw,2),h:nf(S.h,2)})+" · "+t(S.glass).toLowerCase(),s.n,gm*s.pw*S.h));
+  const rails=Math.min(5,Math.max(...M.sides.map(s=>s.n)));add("gProf",t("iTrack"),Math.round(M.len*10)/10,P.track*(1+0.15*Math.max(0,rails-2)),"m");
+  add("gProf",t("iCorner"),M.sides.length-1,P.corner);add("gProf",t("iHandle"),M.sides.length,P.handle);if(S.lock)add("gProf",t("iLock"),M.sides.length,P.lock);if(S.seals)add("gProf",t("iSeal"),M.panels,P.seal);
+  add("gFit",t("iFit"),Math.round(M.area*10)/10,P.fit,"m²");
+  return{rows:r,kpis:[[m1(Math.round(M.len*10)/10),t("kLen")],[M.panels,t("kPanels")],[nf(M.area,1)+" m²",t("kArea")],[M.sides.length,t("kSides")]]};
+}
+function build(M,S,c){
+  const ups=[],a=S.a,b=S.b,h=S.h,fr=c.L(COL[S.color]),str=c.L(0x8e8a82),gl=S.glass==="tint"?c.glass(0x6f8794,.5):c.pane(),hh=h+0.12;
+  c.nofit(c.tbox(a+0.5,0.16,b+0.5,c.paving(),0,0.08,0,null,true));
+  c.house({w:Math.max(a+3,7.4),h:Math.max(2.85,hh+0.7),z:-b/2,nofit:true,terrace:0,patio:[{x:0,y:0.16,w:Math.min(2.2,a-1),h:2.05}]});
+  const y0=0.16;c.box(a+0.3,0.14,b+0.3,str,0,y0+hh+0.07,0);[-1,1].forEach(sx=>c.box(0.12,hh,0.12,str,sx*(a/2-0.06),y0+hh/2,b/2-0.06));
+  const at={front:[0,b/2-0.06,0,a-0.24],left:[-a/2+0.06,-0.06,Math.PI/2,b-0.12],right:[a/2-0.06,-0.06,-Math.PI/2,b-0.12]};
+  M.sides.forEach(s=>{const[x,z,ry,L]=at[s.k],g=c.group(x,y0,z,ry),pw=L/s.n;c.box(L,0.03,0.11,fr,0,0.015,0,g);c.box(L,0.05,0.11,fr,0,h+0.045,0,g);
+    for(let i=0;i<s.n;i++){const x0=-L/2+(i+.5)*pw,zo=(i%Math.min(s.n,5))*0.018-0.03;const w=pw-0.01,p=c.group(x0,0.03,S.sys==="fold"?0:zo,0,g);ups.push(f=>{if(S.sys==="fold"){p.position.x=-L/2+(i+.5)*pw*(1-f*0.86);p.rotation.y=(i%2?1:-1)*f*1.45}else p.position.x=x0-f*i*(pw-0.07)});c.box(w,h,0.01,gl,0,h/2,0,p,true);
+      if(S.sys!=="frameless"){[[w,0.04,0,0.02],[w,0.04,0,h-0.02],[0.035,h,-w/2+0.017,h/2],[0.035,h,w/2-0.017,h/2]].forEach(([q,e,dx,y])=>c.box(q,e,0.03,fr,dx,y,0,p))}else{c.box(w,0.05,0.022,fr,0,0.025,0,p);c.box(w,0.04,0.022,fr,0,h-0.02,0,p)}}
+    if(S.lock)c.box(0.03,0.16,0.04,c.L(0xd7d9dc),L/2-0.12,1.05,0.04,g,true)});
+  c.tween("open",S.open/100,f=>ups.forEach(u=>u(f)),2200);
+  c.label(0,y0,b/2+0.55,m1(a),"g");if(M.sides.length>1)c.label(a/2+0.5,y0,0,m1(b),"g");c.label(-a/2-0.3,y0+h/2,b/2,nf(Math.round(h*100))+" cm");
+}
+function draw(M,S,o){
+  const D=Kit.d2,a=S.a,b=S.b,F=D.fit(o,a+1.6,b+1.3),sc=F.sc,X=v=>F.x0+(v+a/2+0.8)*sc,Y=v=>F.y0+(v+b/2+0.6)*sc;
+  let s=D.defs+`<rect x="${D.f(X(-a/2-0.8))}" y="${D.f(Y(-b/2-0.6))}" width="${D.f((a+1.6)*sc)}" height="${D.f(0.6*sc)}" fill="url(#hat)" stroke="${D.ink}" stroke-width="1.2"/>`+D.text(X(0),Y(-b/2-0.3)+4,t("house2d"),{s:11.5});
+  s+=D.rect(X(-a/2),Y(-b/2),a*sc,b*sc,"#f1efe9",1);
+  M.sides.forEach(q=>{const hor=q.k==="front",x1=hor?-a/2:(q.k==="left"?-a/2:a/2),z1=hor?b/2:-b/2,len=q.len;
+    s+=hor?D.line(X(-a/2),Y(b/2),X(a/2),Y(b/2),{c:"#3b82a6",w:4}):D.line(X(x1),Y(-b/2),X(x1),Y(b/2),{c:"#3b82a6",w:4});
+    for(let i=1;i<q.n;i++){const d=i*len/q.n;s+=hor?D.line(X(-a/2+d),Y(b/2)-6,X(-a/2+d),Y(b/2)+6,{w:1.4}):D.line(X(x1)-6,Y(-b/2+d),X(x1)+6,Y(-b/2+d),{w:1.4})}
+    s+=hor?D.text(X(0),Y(b/2)-12,q.n+"× "+nf(Math.round(q.pw*1000))+" mm",{s:11.5}):""});
+  s+=D.dimH(X(-a/2),X(a/2),Y(b/2)+30,m1(a))+D.dimV(X(-a/2)-22,Y(-b/2),Y(b/2),m1(b))+D.tag(X(0),Y(0),t(S.sys));
+  return s;
+}
+const IC={st0:'<path d="M3 4v16M21 4v16M3 4h18M3 20h18M9 4v16M15 4v16"/>',st1:'<path d="M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2"/>',st2:'<path d="M5 3h14v18H5zM9 8l4-3M9 13l6-5"/>',
+  frameless:'<path d="M6 6h42M6 30h42M16 6v24M27 6v24M38 6v24" stroke-width="1.4"/>',framed:'<path d="M6 6h14v24H6zM20 6h14v24H20zM34 6h14v24H34z"/>',fold:'<path d="M6 6h42M6 30h42M10 8l8 20M18 28l8-20M26 8l8 20M44 6v24"/>',
+  I:'<path d="M8 28h38" stroke="#F16434" stroke-width="3"/><path d="M8 8h38v20M8 8v20" stroke-dasharray="3 3" stroke-width="1.2"/>',L:'<path d="M8 28h38V8" stroke="#F16434" stroke-width="3"/><path d="M8 28V8h38" stroke-dasharray="3 3" stroke-width="1.2"/>',U:'<path d="M8 8v20h38V8" stroke="#F16434" stroke-width="3"/><path d="M8 8h38" stroke-dasharray="3 3" stroke-width="1.2"/>'};
+Kit.init({T,state:S,groups:["gGlass","gProf","gFit"],model,bom,sub:(S)=>t(S.sys)+" · "+t(S.shape+"S")+" · "+t(S.glass),scene:{type:"3d",cam:{th:-0.6,ph:1.3},build,draw,start2d:true,toggle:{on:"closeB",off:"openB",state:S=>S.open>50,click:S=>{S.open=S.open>50?0:100}}},
+  steps:[
+   {t:"s0",icon:IC.st0,val:S=>t(S.sys),render(el){Kit.cards(el,Object.keys(SYS).map(v=>({v,l:t(v),s:t(v+"S"),icon:IC[v]})),()=>S.sys,v=>S.sys=v,"types")}},
+   {t:"s1",icon:IC.st1,val:(S,M)=>t(S.shape+"S")+" · "+m1(Math.round(M.len*10)/10),render(el,S,M){Kit.h3(el,t("shapeH"));Kit.cards(el,["I","L","U"].map(v=>({v,l:t(v),s:t(v+"S"),icon:IC[v]})),()=>S.shape,v=>S.shape=v,"types");
+     Kit.row(el,t("a"),Kit.stepper(mk("div"),{get:()=>S.a,set:v=>S.a=v,min:2,max:9,inc:0.5,label:t("a")}));if(S.shape!=="I")Kit.row(el,t("b"),Kit.stepper(mk("div"),{get:()=>S.b,set:v=>S.b=v,min:1.5,max:5,inc:0.5,label:t("b")}));
+     Kit.row(el,t("h"),Kit.stepper(mk("div"),{get:()=>S.h,set:v=>S.h=v,min:1.9,max:3,inc:0.1,label:t("h")}));Kit.note(el,t("mods",{n:M.sides[0].n,w:m1(Math.round(M.sides[0].pw*100)/100)}),"note")}},
+   {t:"s2",icon:IC.st2,val:S=>t(S.glass),render(el){Kit.h3(el,t("glassH"));Kit.cards(el,["clear8","clear10","tint"].map(v=>({v,l:t(v),s:t(v+"S")})),()=>S.glass,v=>S.glass=v,"types");
+     Kit.h3(el,t("colH"));Kit.tiles(el,Object.keys(COL).map(v=>({v,l:t("c"+v).replace(/^.* RAL /,"RAL "),title:t("c"+v),color:COL[v]})),()=>S.color,v=>S.color=v);
+     Kit.toggle(el,t("lock"),()=>S.lock,v=>S.lock=v,t("lockS"));Kit.toggle(el,t("seals"),()=>S.seals,v=>S.seals=v,t("sealsS"));
+     Kit.h3(el,t("openH"));Kit.slider(el,{get:()=>S.open,set:v=>S.open=v,min:0,max:100,step:5,fmt:v=>v+" %",sub:t("openS"),label:t("openH")})}}],
+  lines:(M,B,S)=>[`${t("s0")}: ${t(S.sys)}`,...M.sides.map(s=>`${t(s.k)}: ${m1(s.len)}, ${s.n}× ${m1(Math.round(s.pw*100)/100)}`),`${t("h")}: ${m1(S.h)} · ${t("glassH")}: ${t(S.glass)} · ${t("colH")}: ${t("c"+S.color)}`]
+});
+</script>
+</body>
+</html>
