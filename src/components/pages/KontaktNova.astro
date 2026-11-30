@@ -9,6 +9,14 @@ const email = settings.contact_email || 'info@adlify.eu';
 // Číslo potvrdil Štefan 28. 11. 2026; berie sa priamo, nie z nastavení v databáze (tam môže byť staré).
 const phone = '+421903633670';
 const phoneShow = phone.replace(/^\+421(\d{3})(\d{3})(\d{3})$/, '+421 $1 $2 $3');
+// Firemné údaje: doplniť od Štefana. Prázdne riadky sa na stránke nezobrazia. Adresa kancelárie je z nastavení webu (máj 2026), čaká na potvrdenie.
+const firma = {
+  nazov: '', sidlo: '', ico: '', dic: '', icDph: '', register: '',
+  kancelaria: 'Podzámska 4/A, 940 01 Nové Zámky',
+  hodiny: '',
+};
+const udaje = [['Obchodné meno', firma.nazov], ['Sídlo', firma.sidlo], ['IČO', firma.ico], ['DIČ', firma.dic], ['IČ DPH', firma.icDph], ['Zápis', firma.register]].filter(([, v]) => v);
+const mapa = firma.kancelaria ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(firma.kancelaria)}` : '';
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 ---
 <Layout title="Kontakt — Adlify" description="Napíšte alebo zavolajte. Prvá konzultácia je zadarmo a k ničomu vás nezaväzuje." lang="sk" pathname="/kontakt">
@@ -21,6 +29,33 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
         <div class="pg-ways">
           <a href={`mailto:${email}`}><small>E-mail</small><b>{email}</b></a>
           <a href={`tel:${phone.replace(/\s/g, '')}`}><small>Telefón</small><b>{phoneShow}</b></a>
+        </div>
+      </div>
+    </section>
+    <section class="kt-info">
+      <div class="w">
+        <h2>Kde nás nájdete <span class="gr">a kto sme</span></h2>
+        <div class="kt-g">
+          <div class="kt-c">
+            <h3>Kontakt</h3>
+            <dl>
+              <dt>E-mail</dt><dd><a href={`mailto:${email}`}>{email}</a></dd>
+              <dt>Telefón</dt><dd><a href={`tel:${phone}`}>{phoneShow}</a></dd>
+              {firma.hodiny && (<Fragment><dt>Kedy nás zastihnete</dt><dd>{firma.hodiny}</dd></Fragment>)}
+            </dl>
+          </div>
+          {firma.kancelaria && (
+          <div class="kt-c">
+            <h3>Kancelária</h3>
+            <dl><dt>Adresa</dt><dd>{firma.kancelaria}</dd></dl>
+            <p>Stretnutie si, prosím, dohodnite vopred.</p>
+            <a class="lnk" href={mapa} target="_blank" rel="noopener">Otvoriť v mape <Fragment set:html={arrow} /></a>
+          </div>)}
+          {udaje.length > 0 && (
+          <div class="kt-c">
+            <h3>Firemné údaje</h3>
+            <dl>{udaje.map(([k, v]) => (<Fragment><dt>{k}</dt><dd>{v}</dd></Fragment>))}</dl>
+          </div>)}
         </div>
       </div>
     </section>
