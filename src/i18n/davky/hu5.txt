@@ -1,0 +1,385 @@
+2157|A weboldalunkat más készítette. Átveszik?
+2158|Igen. Először átnézzük, és megmondjuk, milyen állapotban van, és mit kell megjavítani.
+2159|Mi minden számít „apró módosításnak”?
+2160|Szöveg, fotók vagy árak cseréje, illetve egy egyszerű aloldal hozzáadása. A nagyobb változtatásokat külön, előre beárazzuk.
+2161|Milyen platformokat kezelnek?
+2162|Shoptet, Upgates, Shopify, WooCommerce és WordPress-alapú weboldalak. Más platformnál megnézzük, és megmondjuk.
+2163|Bármikor lemondható a karbantartás?
+2164|A feltételek az ajánlatban szerepelnek. A hozzáférések és a mentések Önnél maradnak.
+2165|Küldje el a weboldal címét. Megmondjuk, milyen állapotban van, és mivel járna a karbantartás. Kötelezettség nélkül.
+2166|Hirdetés a TikTokon és a LinkedInen — Adlify
+2167|Hirdetés a TikTokon a fiatalabb közönségnek, a LinkedInen pedig azoknak a cégeknek, amelyek más cégeknek értékesítenek.
+2168|Szolgáltatások / Hirdetés / <b>TikTok és LinkedIn</b>
+2169|Amikor a vevői nincsenek a Facebookon. <span>De máshol ott vannak.</span>
+2170|TikTok a fiatalabb közönségnek és a rövid videóknak, LinkedIn azoknak a cégeknek, amelyek más cégeknek értékesítenek. Csak akkor ajánljuk őket, ha a célcsoportja valóban ott van.
+2171|Közönség, amelyet máshol nem ér el
+2172|A fiatalabb vevők a TikTokon töltik az idejüket, a céges döntéshozók a LinkedInen.
+2173|a csatorna kiválasztása aszerint, kinek értékesít
+2174|Konkrét cégeket és pozíciókat szólít meg
+2175|A LinkedInen szakterület, cégméret és munkakör szerint lehet célozni.
+2176|célzás azokra, akik a vásárlásról döntenek
+2177|Hirdetés olyan formában, amilyet ott várnak
+2178|Rövid videó a TikTokra, tárgyszerű bejegyzés a LinkedInre. Ugyanaz a hirdetés nem működik mindenhol.
+2179|az adott csatornára készített tartalom
+2180|Összehasonlítás a többi csatornával
+2181|Egymás mellett látja, mennyibe kerül egy vevő a Google-ből, a Metából és innen.
+2182|az összes kampány közös mérése
+2183|Mikor van <span class="gr">értelme</span>
+2184|Nem minden cégnek van szüksége ezekre a csatornákra. <mark>Őszintén megmondjuk</mark>, hogy az Önének van-e.
+2185|A legtöbb szakembernek és helyi cégnek elég a Google és a Meta. A TikToknak és a LinkedInnek fiatalabb közönségnél, munkaerő-toborzásnál vagy cégeknek történő értékesítésnél van értelme.
+2186|Bemutató: Mikor melyik csatorna
+2187|Mikor melyik csatorna
+2188|Hozzávetőleges útmutató, nem szabály
+2190|Akik már keresnek
+2192|A környékbeliek és visszatérés a döntéshez
+2194|Fiatalabb közönség, rövid videó
+2196|Értékesítés cégeknek, toborzás
+2197|Egy csatornával, nem mindegyikkel egyszerre
+2198|a konzultáción
+2199|Egy további csatorna. <span class="gr">Rendesen megcsinálva.</span>
+2200|Annak megítélése, van-e értelme
+2201|az Ön célcsoportja és költségkerete szerint
+2202|kinek, mit és mekkora költségkerettel
+2203|A hirdetések tartalma
+2204|videók és bejegyzések az Ön anyagaiból
+2205|Kezelés és hangolás
+2206|az eredmények, nem a benyomások alapján
+2207|A csatornák összehasonlítása
+2208|egyetlen áttekintésben
+2209|Kinek értékesít, és hol érhető el.
+2210|Csatorna, költségkeret, anyagok.
+2211|1 hónap
+2212|Próbaidőszak
+2213|Kisebb költségkeret, amíg nem látjuk a számokat.
+2214|a számok alapján
+2215|Döntés
+2216|Folytatni, módosítani vagy befejezni.
+2217|Kampánykezelés
+2218|249 € / hó-tól
+2219|A Pro és a magasabb csomagokban további csatornaként
+2220|Önálló kampány
+2221|Az árak áfa nélkül értendők. A hirdetési költségkeretet közvetlenül a platformnak fizeti.
+2222|Ha működik, <span class="gr">ezután ennek van értelme</span>
+2223|Alap a legtöbb cégnek.
+2224|Facebook és Instagram.
+2225|Minden csatorna egyetlen áttekintésben.
+2226|Oldal, amelyre megéri hirdetést irányítani.
+2227|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="TikTok a LinkedIn">Írjon nekünk {{s0}}</button>
+2228|Videókat kell forgatnom?
+2229|A TikTokon igen, de elég hozzá a mobil. Tanácsot adunk, mit vegyen fel, a vágást pedig mi készítjük el.
+2230|Drága a LinkedIn?
+2231|Egy kattintás ott többe kerül, mint máshol. Akkor éri meg, ha egy vevő nagy megbízást jelent.
+2232|Ki lehet csak próbálni?
+2233|Igen. Próbahónapot javaslunk kisebb költségkerettel, utána pedig a számok alapján dönt.
+2234|Megmondjuk, és azt javasoljuk, hogy a költségkeretet oda csoportosítsa át, ahol megtérül.
+2235|Mondja el, kinek értékesít. Megmondjuk, van-e értelme Önnek a TikToknak vagy a LinkedInnek, vagy inkább nincs. Kötelezettség nélkül.
+2236|Webáruház-módosítások és egyedi fejlesztés — Adlify
+2237|Funkciók, amelyeket a platformja nem tud: konfigurátorok, nagykereskedelmi árlisták, összekapcsolás a raktárral és a könyveléssel, egyedi kiegészítők és alkalmazások.
+2238|Szolgáltatások / Weboldalak és webáruházak / <b>Módosítások és egyedi fejlesztés</b>
+2239|Amikor a platform nem elég. <span>Leprogramozzuk, ami hiányzik.</span>
+2240|A webáruház és a weboldal módosításai, egyedi funkciók és rendszerek közötti összekapcsolások. A kosár apró módosításától a termékkonfigurátorig vagy az egyedi alkalmazásig.
+2241|Funkció, amely a versenytársaknál nincs
+2242|Konfigurátor, árkalkulátor vagy egyedi megrendelés. A vevő maga választ, Ön pedig kész megrendelői adatokat kap.
+2243|pontosan az Ön választékára szabott fejlesztés
+2244|Vége a kézi átírásnak
+2245|A webáruház, a raktár, a könyvelés és a futárszolgálatok maguk küldik egymásnak az adatokat. Kevesebb hiba, kevesebb óra a számítógép előtt.
+2246|a rendszerek összekapcsolása az interfészeiken keresztül
+2247|Nem kell platformot váltania
+2248|Többnyire elég kiegészíteni azt, ami hiányzik. Váltást csak akkor javaslunk, ha másként nem megy.
+2249|annak ismerete, melyik platform mit enged meg
+2250|Tudja, mit kap és mennyiért
+2251|A specifikációt, a terjedelmet és az árat írásban megkapja, mielőtt elkezdenénk. Az éles webáruházba a változtatás csak az Ön jóváhagyása után kerül.
+2252|írásos specifikáció és próbaverzió
+2253|Amit ma táblázattal és telefonhívással hidal át, az minden megrendelésnél <mark>az idejébe kerül</mark>.
+2254|Egy további megrendelés kézzel is elintézhető. Napi több tucatnál ebből egy teljes munkahely lesz. A módosítást egyszer kell kifizetni, a kézi munkát minden nap.
+2255|Bemutató: Módosítás specifikációja
+2256|Módosítás specifikációja
+2257|Nagykereskedelmi árak bejelentkezés után
+2258|Élesítve
+2259|Specifikáció leírva
+2260|Minek kell megváltoznia, és hogyan működjön
+2261|Terjedelem és ár jóváhagyva
+2262|A munka megkezdése előtt
+2263|Elkészült a próbaverzión
+2264|Az éles webáruház egyelőre változatlan
+2265|Ön ellenőrizte
+2266|Az észrevételek beépítve
+2267|Élesítve a webáruházban
+2268|Használati útmutatóval
+2269|Beavatkozás az éles webáruházba
+2270|csak jóváhagyás után
+2271|Az apró módosítástól <span class="gr">a saját alkalmazásig.</span>
+2272|A megjelenés és a kosár módosításai
+2273|sablon, termékoldal, pénztár, szövegek és e-mailek
+2274|Egyedi funkciók
+2275|termékkonfigurátor, árkalkulátor, nagykereskedelmi árlisták, hűségprogram
+2276|Rendszerek összekapcsolása
+2277|raktár, könyvelés, futárszolgálatok, fizetés, CRM
+2278|Kiegészítők és alkalmazások
+2279|az Ön platformjához vagy önálló eszközként
+2280|Tömeges adatmódosítások
+2281|termékimport, árak, kategóriák, átirányítások
+2282|Átadás és karbantartás
+2283|használati útmutató és felügyelet az élesítés után
+2284|A specifikációtól <span class="gr">az élesítésig</span>
+2285|Megmutatja, mi hiányzik, vagy mit csinál kézzel.
+2286|Leírjuk, mit csinálunk meg, hogyan fog működni és mennyibe kerül.
+2287|Fejlesztés
+2288|A próbaverzión dolgozunk, az éles webáruház közben tovább működik.
+2289|Kipróbálja, mi pedig beépítjük az észrevételeit.
+2290|megegyezés szerint
+2291|Elindítjuk, felügyeljük az első napokat, és átadjuk az útmutatót.
+2292|Mi oldható meg melyik platformon. <span class="gr">És mi nem.</span>
+2293|Minden platform más beavatkozásokat enged meg. A konzultáción megmondjuk, mi lehetséges az Önén, mielőtt bármit beáraznánk.
+2294|Nyílt interfész a termékekhez, a megrendelésekhez, a vevőkhöz és a raktárhoz, valamint a sablon egyedi módosításának lehetősége.
+2295|Jól megy
+2296|összekapcsolás a raktárral és a könyveléssel, nagykereskedelmi árlisták, egyedi elemek a sablonban
+2297|a pénztárba és a platform magjába nem lehet beavatkozni
+2298|A megjelenés módosításai és egyedi szkriptek a sablonban, bővítés kiegészítőkkel és a platform interfészén keresztül.
+2299|a sablon módosításai, egyedi elemek az oldalon, összekapcsolás exportokon és interfészen keresztül
+2300|az interfészhez való hozzáférés a díjcsomagtól és a platform feltételeitől függ; ezt ellenőrizzük elsőként
+2301|Egyedi alkalmazások, a téma módosításai és automatizálás a megrendelésekre és a termékekre építve.
+2302|egyedi alkalmazások, a téma módosításai, összekapcsolás harmadik felek eszközeivel
+2303|a pénztár csak korlátozottan módosítható, és a funkciók egy része magasabb díjcsomaghoz kötött
+2304|Nyílt forráskód az Ön tárhelyén. Szinte bármi módosítható, a kosarat és a pénztárt is beleértve.
+2305|egyedi kiegészítők, beavatkozás a kosárba és a pénztárba, bármilyen összekapcsolás
+2306|minden módosítást karban kell tartani a frissítéseknél; ezt a karbantartás keretében át tudjuk vállalni
+2307|Kalkulátor, portál vagy belső eszköz
+2308|Az árak áfa nélkül értendők. A platform és a harmadik felek szolgáltatásainak díjait közvetlenül a szolgáltatóknak fizeti.
+2309|Ha a módosítás működik, <span class="gr">ezután ennek van értelme</span>
+2310|A vevő maga állítja össze a terméket, és azonnal látja az árat.
+2311|A több nyelvhez, pénznemhez és raktárhoz olyan webáruház kell, amely fel van erre készítve.
+2312|A jobb webáruházat megéri több embernek megmutatni.
+2313|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Úpravy a vývoj na mieru">Írjon nekünk {{s0}}</button>
+2314|Nem tudom pontosan leírni, mire van szükségem. Baj ez?
+2315|Nem. Elég megmutatnia, mit csinál ma kézzel, vagy mi hiányzik. A specifikációt mi írjuk meg, és jóváhagyásra átadjuk Önnek.
+2316|Mi van, ha ez a mi platformunkon nem oldható meg?
+2317|A munka megkezdése előtt megmondjuk, és más utat javaslunk: önálló eszközt a webáruház mellé, vagy áttérést egy másik platformra.
+2318|Megszűnik működni a módosítás a platform frissítése után?
+2319|Előfordulhat. Ezért kínálunk karbantartást, amelynek keretében a módosításokat a frissítések után ellenőrizzük és javítjuk.
+2320|Kié az, amit kifejlesztenek?
+2321|A kifizetés után az Öné. Útmutatót és hozzáféréseket is kap.
+2322|Mutassa meg, mi hiányzik a webáruházából, vagy mit csinál kézzel. Megmondjuk, megoldható-e, hogyan és mennyiért. Kötelezettség nélkül.
+2323|Weboldal szakembereknek és helyi cégeknek — Adlify
+2324|Egyszerű weboldal, amely ajánlatkéréseket hoz: mivel foglalkozik, hol, munkaminták és űrlap, amelyen a vevő jelentkezhet. Google-profillal és méréssel együtt.
+2325|Szolgáltatások / Weboldalak és webáruházak / <b>Weboldal szakembereknek</b>
+2326|Weboldal, amely ajánlatkéréseket hoz Önnek. <span>Nem csak névjegy az interneten.</span>
+2327|Szakembereknek és helyi cégeknek. A vevő azonnal látja rajta, mivel foglalkozik, hol, és hogyan néz ki a munkája, és egy érintéssel telefonál vagy ajánlatkérést küld.
+2328|Megtalálják a környékbeliek
+2329|Ha valaki az Ön szakmáját keresi a városában, Ön jelenik meg neki, nem csak a versenytársak.
+2330|az Ön szolgáltatásaira és környékére írt weboldal és a Google-profil
+2331|A vevő magától jelentkezik
+2332|Megérinthető telefonszám és rövid űrlap. Az ajánlatkérés azzal együtt érkezik, hogy mit és hol kell elvégezni.
+2333|ajánlatkérő űrlap és világos felhívás minden oldalon
+2334|Megbízhatónak látszik
+2335|Fotók a valódi munkáról, elérhetőségek és cégadatok. A vevő tudja, kivel van dolga, mielőtt telefonálna.
+2336|az Ön munkamintái és áttekinthető megjelenés
+2337|Tudja, honnan érkeznek az ajánlatkérések
+2338|Látja, hányan telefonáltak és írtak, és hogy a Google-ből, hirdetésből vagy ajánlás útján érkeztek-e.
+2339|Aki nem találja meg Önt az interneten, <mark>mást hív fel</mark>. Akkor is, ha Ön jobban megcsinálná.
+2340|Az ajánlások működnek, de nem lehet többet kérni belőlük, amikor éppen nincs munkája. Az ajánlatkérő űrlappal ellátott weboldal akkor is dolgozik, amikor Ön az építkezésen van, és nem veszi fel a telefont.
+2341|Bemutató: Új ajánlatkérés a weboldalról
+2342|E-mailben érkezett, amíg Ön egy megbízáson dolgozott
+2343|Kazáncsere, családi ház
+2344|Hol
+2345|Győr és környéke
+2346|Mikor
+2347|A lehető leghamarabb
+2348|2 csatolva
+2349|A vevő telefonszáma és e-mail-címe
+2350|visszahívni
+2351|Kész weboldal. <span class="gr">Technikai gondok nélkül.</span>
+2352|Nyitóoldal világos kínálattal
+2353|mivel foglalkozik, hol dolgozik, és hogyan érhető el
+2354|Szolgáltatásoldalak
+2355|minden szolgáltatás külön, hogy konkrét keresésnél is megtalálják
+2356|az Ön által küldött fotókból; tanácsot adunk, mit és hogyan fényképezzen
+2357|Ajánlatkérő űrlap és megérinthető telefonszám
+2358|az ajánlatkérés az Ön e-mail-címére érkezik
+2359|létrehozás vagy rendbetétel, hogy rajta legyen a térképen
+2360|hányan jelentkeztek, és hogyan módosíthatja a weboldalt
+2361|A konzultációtól <span class="gr">az első ajánlatkérésig</span>
+2362|Megbeszéljük, mivel foglalkozik, hol, és milyen vevőket szeretne.
+2363|Anyagok
+2364|Elküldi a fotókat és néhány mondatot a szolgáltatásairól. A szövegeket mi írjuk meg.
+2365|Tervezés és elkészítés
+2366|Megkapja a weboldalt megtekintésre, mi pedig beépítjük az észrevételeit.
+2367|Domain, Google-profil, mérés, próba-ajánlatkérés.
+2368|Az új fotókat, a módosításokat és a frissítéseket elintézzük Ön helyett.
+2369|Kínálat, munkaminták, elérhetőség és ajánlatkérő űrlap egyetlen oldalon
+2370|Nyitóoldal, szolgáltatásoldalak, munkaminták, kapcsolat, Google-profil és mérés
+2371|Az árak áfa nélkül értendők. A domaint és a tárhelyet közvetlenül a szolgáltatónak fizeti, a kiválasztásban segítünk.
+2372|Google-hirdetés csak az Ön városára és környékére, amikor azonnal ajánlatkérésekre van szüksége.
+2373|A vevő lépésről lépésre megadja, mire van szüksége, Ön pedig megkapja az árajánlathoz szükséges adatokat.
+2374|Az ajánlatkérés visszaigazolása, emlékeztetők és értékelés kérése kézi munka nélkül.
+2375|Havonta egyszer áttekintés arról, hány ajánlatkérés érkezett és honnan.
+2376|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Web pre remeselníka">Írjon nekünk {{s0}}</button>
+2377|Nincs időm szövegeket írni. Baj ez?
+2378|Nem. Elég egy rövid beszélgetés és néhány fotó, a szövegeket megírjuk, és jóváhagyásra átadjuk Önnek.
+2379|Csak Facebook-oldalam van. Weboldalra is szükségem van?
+2380|A Facebook-oldalt azok találják meg, akik már ismerik Önt. Aki a Google-ben keres szakembert, inkább a weboldalt és a Google-profilt találja meg.
+2381|Tudom majd magam módosítani a weboldalt?
+2382|Igen, a szokásos teendőket, például a fotók és a szövegek cseréjét betanítás után el tudja végezni. Ha nem szeretné, a karbantartás keretében megcsináljuk.
+2383|A domaint és a tárhelyet, együtt általában évi néhány tíz eurót. A pontos összeget előre megírjuk.
+2384|Megbeszéljük, mivel foglalkozik és milyen vevőket szeretne, és javaslatot teszünk a weboldalra az árral együtt. Kötelezettség nélkül.
+2385|Weboldal-brief — Adlify
+2386|Kiindulási anyag az új weboldala tervezéséhez.
+2387|Adlify, nyitóoldal
+2388|Meséljen <span data-astro-cid-wqdzicrf="">az új weboldaláról.</span>
+2389|Töltse ki ezt az űrlapot <strong data-astro-cid-wqdzicrf="">egyszer</strong>, és az elképzelései szerint készítjük el a tervet. Minél több a részlet, annál pontosabb az első terv.
+2390|0 % kitöltve
+2391|Adlify · Weboldal-brief
+2392|Meséljen <span class="grad-text" data-astro-cid-wqdzicrf="">az új weboldaláról</span>
+2393|Töltse ki ezt az űrlapot <strong data-astro-cid-wqdzicrf="">egyszer</strong>, és pontosan az elképzelései szerint készítjük el a tervet. Minél több a részlet, annál pontosabb az első terv.
+2394|Ne töltse ki<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" data-astro-cid-wqdzicrf="">
+2395|Kit keressünk a tervvel
+2396|Vezetéknév és keresztnév<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2397|Kovács János
+2398|E-mail-cím<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2399|janos@ceg.hu
+2400|Telefon<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2401|Az Ön beosztása<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2402|Ügyvezető, marketing…
+2403|Mivel foglalkozik
+2404|A cég / márka neve<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2405|Cég Kft.
+2406|Iparág<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2407|Válasszon iparágat…
+2408|HVAC / hőszivattyúk
+2409|Építőipar / felújítás
+2410|Autós szolgáltatások
+2411|Esküvői szolgáltatások
+2412|Webáruház / értékesítés
+2413|Napelem / fotovoltaika
+2414|Ingatlan
+2415|Szépségipar / wellness
+2416|Vendéglátás / étterem
+2417|Szolgáltatások (egyéb)
+2418|Egyéb…
+2419|Írja be az iparágát
+2420|Jelenlegi weboldal<span class="opt" data-astro-cid-wqdzicrf="">ha van</span>
+2421|www.weboldala.hu / nincs
+2422|Székhely / működési terület<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2423|Budapest / egész Magyarország
+2424|Cégméret<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2425|Egyéni vállalkozó / 1 fő
+2426|Projekt és célok
+2427|Mit érjen el a weboldal
+2428|A projekt típusa<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2429|Új weboldal a nulláról
+2430|Meglévő weboldal újratervezése
+2432|A weboldal fő céljai<span class="opt" data-astro-cid-wqdzicrf="">jelöljön be minden relevánsat</span>
+2433|Ajánlatkérések szerzése
+2434|Online értékesítés
+2435|Márkaépítés
+2436|Foglalások
+2437|Tájékoztatás
+2438|Más cél
+2439|Mi a fő művelet, amelyet a látogatónak el kell végeznie?<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2440|Pl. „Telefonálni”, „Kitölteni az ajánlatkérő űrlapot”, „Megvásárolni a terméket”, „Időpontot foglalni”.
+2441|Kitölteni az ajánlatkérő űrlapot
+2442|Elképzelt határidő<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2443|Válasszon…
+2444|2 héten belül
+2445|1 hónapon belül
+2446|2–3 hónapon belül
+2447|Nincs rögzített határidőm
+2448|Tájékoztató költségkeret<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2449|500 €-ig
+2450|Egyelőre nem tudom
+2451|Célközönség
+2452|Kinek készítjük a weboldalt
+2453|Kinek értékesít / ki a vevője?<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2454|Pl. 35–55 éves családiház-tulajdonosok, akik a fűtésüket szeretnék megoldani…
+2455|A weboldal nyelvei<span class="opt" data-astro-cid-wqdzicrf="">jelöljön be mindent</span>
+2456|Piacok / országok<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2457|HU, SK…
+2458|Tartalom és funkciók
+2459|Mi mindenre van szüksége a weboldalnak
+2460|Tervezett szekciók / aloldalak<span class="opt" data-astro-cid-wqdzicrf="">jelöljön be mindent</span>
+2461|Szolgáltatások / termékek
+2462|Referenciák
+2464|GYIK
+2465|Más szekció
+2466|Funkciók<span class="opt" data-astro-cid-wqdzicrf="">jelöljön be mindent</span>
+2467|Kapcsolatfelvételi űrlap
+2468|Webáruház / fizetés
+2469|Hírlevél
+2470|Térkép
+2473|Ügyfélzóna
+2474|Más funkció
+2475|A tartalom állapota (szövegek, fotók)<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2476|Kész szövegeim és fotóim vannak
+2477|Részben megvan, valamit pótolni kell
+2478|Nincs semmim, segítségre van szükségem
+2479|Anyagok<span class="opt" data-astro-cid-wqdzicrf="">jelölje be, ami érvényes</span>
+2480|Van logóm
+2481|Vannak saját fotóim
+2482|Szövegeket kell íratnom
+2483|Dizájn és látványvilág
+2484|Milyen hatást keltsen és hogyan nézzen ki a weboldal
+2485|Stílus<span class="opt" data-astro-cid-wqdzicrf="">jelöljön be mindent, ami tetszik</span>
+2486|Modern / letisztult
+2487|Minimalista
+2488|Luxus
+2489|Játékos / merész
+2490|Vállalati
+2491|Természetes
+2492|Technológiai
+2494|Színséma
+2495|Induljon ki egy előre beállított sémából, vagy állítson be saját színeket. Nem kell pontosan eltalálnia — iránymutatásként szolgál.
+2496|Meleg energia
+2497|sötétkék + korall
+2499|sötét + zöld
+2500|Prémium arany
+2501|fekete + arany
+2502|Természetes
+2503|zöld + krém
+2504|Megbízható kék
+2505|vállalati
+2506|Elsődleges
+2507|Másodlagos
+2508|Kiemelő
+2509|Megjegyzés a színekhez<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2510|Pl. a logóból származó céges színeim vannak…
+2511|Betűtípus
+2512|Modern talp nélküli
+2513|Klasszikus talpas
+2514|Technikai mono
+2515|Önökre bízom
+2516|Világos vagy sötét?
+2517|☀ Világos
+2518|☾ Sötét
+2519|Weboldalak, amelyek tetszenek Önnek<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2520|Illesszen be 1–3 hivatkozást olyan weboldalakra, amelyeknek a stílusa tetszik Önnek (versenytárs is lehet).
+2522|És mi az, ami nem tetszik?<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2523|Mit szeretnénk elkerülni (színek, elemek, stílus)…
+2524|Van arculati kézikönyve / dizájnkézikönyve?<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2525|Igen
+2526|Nem
+2527|Technikai részletek
+2528|Domain, tárhely, integrációk
+2529|Domain<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2530|sajatdomain.hu
+2531|A domain állapota<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2532|Van, és működik
+2533|Van, de át kell irányítani
+2534|Még nincs
+2535|Segítségre van szükségem a választásban
+2536|Tárhely<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2537|Saját tárhelyem van
+2538|Nincs, intézzék el helyettem
+2539|Nem tudom
+2540|Szükséges összekapcsolások / integrációk<span class="opt" data-astro-cid-wqdzicrf="">jelöljön be mindent</span>
+2543|CRM / Hírlevél
+2544|Térképek / közösségi oldalak
+2545|Más integráció
+2546|Legyen többnyelvű a weboldal?<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2547|Bármi más
+2548|Szabad hely a gondolatainak
+2549|További megjegyzések<span class="opt" data-astro-cid-wqdzicrf="">nem kötelező</span>
+2550|Bármi fontos, amire nem kérdeztünk rá — különleges igények, az Ön elképzelése, aggályok…
+2551|Brief elküldése →
+2552|A küldéssel hozzájárul az adatok kezeléséhez a terv elkészítése céljából. Az adatokat nem osztjuk meg harmadik felekkel.
+2553|Köszönjük! Az anyagot megkaptuk.
+2554|Átnéztük az elképzeléseit, és elkészítjük az első tervet. E-mailben jelentkezünk, amint a látványtervek elkészültek.

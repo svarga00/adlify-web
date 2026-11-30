@@ -1,0 +1,443 @@
+1714|Tudjuk majd magunk módosítani az árakat?
+1715|Igen. A termékeket, az árakat és a szabályokat maga módosítja az adminisztrációs felületen. Az árak közvetlenül a webáruházból is átvehetők.
+1716|Nincsenek 3D modelljeink. Baj ez?
+1717|Nem. A konfigurátorban a modell a méretekből és a szabályokból áll össze, kész 3D fájlokra ehhez többnyire nincs szükség. Összetettebb formáknál elkészítjük őket.
+1718|A bemutatók kész termékek, amelyeket megvásárolhatunk?
+1719|Nem. Azt mutatják, mit tudunk megépíteni. A választék, az árak és a szabályok bennük kitaláltak; az Ön konfigurátorát a saját termékei, árlistája és arculata szerint építjük meg.
+1720|Mást gyártunk, mint ami a bemutatókban van. Megoldható?
+1721|Igen. A bemutatók példák, nem lista. Ugyanez az eljárás a legtöbb egyedi méretre készülő terméknél alkalmazható.
+1722|Mutassa meg a terméket és azt, hogyan árazza ma. Megmondjuk, milyen konfigurátornak lenne értelme, és mennyibe kerülne. Kötelezettség nélkül.
+1723|Webáruház lokalizálása: fordítás, pénznem, szállítás, fizetés — Adlify
+1724|Felkészítjük webáruházát egy további ország vevőire: szövegek az ő nyelvükön, árak az ő pénznemükben, az általuk megszokott szállítás és fizetés.
+1725|Szolgáltatások / Terjeszkedés új piacra / <b>Webáruház lokalizálása</b>
+1726|Webáruház, amelyet a vevő megért. <span>A saját nyelvén és pénznemében.</span>
+1727|A fordítás csak a kezdet. Úgy készítjük elő a szövegeket, a helyi pénznemben megadott árakat, a szállítást, a fizetést és az e-maileket, hogy a másik országbeli vevő habozás nélkül vásároljon.
+1728|Szövegek, amelyek természetesen hangzanak
+1729|Nem gépi fordítás. A termékek és a kategóriák neve úgy, ahogyan ott valóban keresik őket.
+1730|ellenőrzött fordítás és helyi kifejezések
+1731|Kevesebb elhagyott kosár
+1732|A vevő a saját pénznemében látja az árat, a saját futárszolgálatát és azt a fizetési módot, amelyet ismer.
+1733|a pénznem, a szállítás és a fizetés beállítása az adott piacra
+1734|Rendben lévő feltételek és e-mailek
+1735|Rendelés-visszaigazolás, számla és szerződési feltételek a vevő nyelvén.
+1736|minden olyan szöveg lefordítása, amelyet a vevő megkap
+1737|Az ottani keresők is megtalálják
+1738|A nyelvi változatnak saját címei és leírásai vannak, így megjelenik a találatok között.
+1739|a nyelvi változatok helyes technikai beállítása
+1740|Miért érdemes <span class="gr">alaposan</span> megcsinálni
+1741|Az a vevő, aki a webáruházban <mark>idegen nyelvbe ütközik a kosárnál</mark>, nem fejezi be a vásárlást.
+1742|A félig elvégzett lokalizálás rosszabb, mint a semmilyen. A lefordított nyitóoldal a le nem fordított e-mailekkel, vagy a csak egy országba irányuló szállítás megbízhatatlannak hat.
+1743|Bemutató: Mi mindent kell lefordítani
+1744|Mi mindent kell lefordítani
+1745|A gyakrabban elfelejtett tételek lent vannak
+1746|Termékek és kategóriák
+1747|Nevek, leírások, paraméterek
+1748|Kosár és pénztár
+1749|Minden lépés és üzenet
+1750|E-mailek
+1751|Visszaigazolás, feladás, számla
+1752|És a reklamációs szabályzat
+1753|Szűrők és keresés
+1754|Hogy megtalálják, amit keresnek
+1755|Próbamegrendelés
+1756|indítás előtt
+1757|Az egész webáruház. <span class="gr">Nem csak a nyitóoldal.</span>
+1758|A szövegek fordítása és ellenőrzése
+1759|termékek, kategóriák, oldalak, e-mailek
+1760|Pénznem és árak
+1761|árképzés az adott piacra, kerekítés
+1762|Szállítás
+1763|futárszolgálatok és átvevőpontok az adott országban
+1764|Fizetés
+1765|az ott megszokott fizetési módok
+1766|Technikai beállítás
+1767|nyelvi változatok, címek, átirányítások
+1768|Próbamegrendelések
+1769|a teljes vásárlás a kosártól az e-mailig
+1770|Az elemzéstől <span class="gr">az első megrendelésig</span>
+1771|Platform, választék, célpiac.
+1772|Mit tud a platform, és mit kell kiegészíteni.
+1773|1–3 hét
+1774|Fordítás
+1775|Szövegek, ellenőrzés, helyi kifejezések.
+1776|Pénznem, szállítás, fizetés, e-mailek.
+1777|Próba és indítás
+1778|Próbamegrendelések, utána élesben.
+1779|Pénznem, szállítás, fizetés, e-mailek és technikai beállítás egy országra
+1780|A szövegek fordítása
+1781|A termékek száma és a szövegek terjedelme szerint
+1782|Ha még nem tudja, megéri-e a piac
+1783|Az árak áfa nélkül értendők. A futárszolgálatok és a fizetési kapuk díjait közvetlenül a szolgáltatóknak fizeti.
+1784|Ha a webáruház készen áll, <span class="gr">ezután ennek van értelme</span>
+1785|Hirdetés és feed az új piacra.
+1786|Ha még bizonytalan, melyik piac legyen.
+1787|Raktár és könyvelés több országra.
+1788|Számok minden országra külön.
+1789|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Lokalizácia e-shopu">Írjon nekünk {{s0}}</button>
+1790|Ki fordítja a szövegeket?
+1791|A nyelvet és a szakterületet ismerő fordító, nem csak gép. A szakkifejezéseket egyeztetjük Önnel.
+1792|Megbirkózik ezzel a platformunk?
+1793|Az Upgates és a Shopify eleve kezel több nyelvet és pénznemet, a Shoptetnél és a WooCommerce-nél a beállításon múlik. Ezt ellenőrizzük elsőként.
+1794|Több ezer termékünk van. Megoldható?
+1795|Igen, részenként. Azzal a választékkal kezdünk, amelynek az új piacon a legnagyobb az esélye.
+1796|Ki fog válaszolni a vevőknek?
+1797|Sablonokat készítünk a leggyakoribb válaszokhoz. A további ügyfélszolgálatról a megrendelések száma alapján állapodunk meg.
+1798|Mondja el, milyen platformon fut a webáruháza és hová szeretne értékesíteni. Megmondjuk, mivel jár ez. Kötelezettség nélkül.
+1799|Mérés és riportok: tudja, mi térül meg — Adlify
+1800|Beállítjuk a hívások, az ajánlatkérések és a megrendelések mérését, az eredményeket pedig érthetően, rövidítések nélkül mutatjuk meg az ügyfélportálon.
+1801|Szolgáltatások / Hirdetés / <b>Mérés és riportok</b>
+1802|Tudja, mi térül meg. <span>És mi az, ami csak pénzbe kerül.</span>
+1803|Beállítjuk a hívások, az ajánlatkérések és a megrendelések mérését, és az eredményeket érthetően mutatjuk meg. Rövidítésekkel teli táblázatok nélkül, egyetlen válasszal: mi működött és mi nem.
+1804|Számok alapján dönt
+1805|Látja, honnan érkezett minden ajánlatkérés és megrendelés, nem csak azt, hányan látogatták meg a weboldalt.
+1806|a hívások, az űrlapok és a vásárlások mérése
+1807|Tudja, melyik hirdetés hoz pénzt
+1808|A vevőket hozó kampányok többet kapnak. A többit leállítjuk.
+1809|a hirdetés összekapcsolása a weboldalon elért eredményekkel
+1810|Az eredmények bármikor kéznél vannak
+1811|Nem vár mellékletes e-mailre. Megnyitja a portált, és látja az aktuális állapotot.
+1812|ügyfélportál
+1813|Riportok, amelyeket megért
+1814|Leírjuk, mi történt, miért, és mit javaslunk. Közérthetően.
+1815|havi áttekintés javaslattal
+1816|Mérés nélkül <mark>nem tudja</mark>, hogy a hirdetés pénzt hoz-e, vagy csak viszi. És az ügynökség sem tudja.
+1817|A kattintások és a látogatások száma semmit sem mond arról, hányan jelentkeztek. Amíg az ajánlatkéréseket és a megrendeléseket nem mérik, a költségkeretről hozott minden döntés becslés.
+1818|Bemutató: Mi mindent mérünk
+1819|Mi mindent mérünk
+1820|Attól függően, mi van a weboldalán
+1821|Telefonhívások a weboldalról és a hirdetésből
+1822|Érintés a telefonszámon
+1823|Elküldött űrlapok
+1824|Ajánlatkérések és árajánlat iránti kérelmek
+1825|Megrendelések és értékük
+1826|Webáruház esetén
+1827|Honnan érkezett a vevő
+1828|Google, Meta, keresés, közvetlenül
+1829|Hol lépnek ki az emberek
+1830|Kosár, űrlap, oldal
+1831|Hozzájárulás a sütikhez
+1832|helyesen kezeljük
+1833|Mérés, amely pontos. <span class="gr">És áttekintés, amelynek van értelme.</span>
+1834|A jelenlegi állapot ellenőrzése
+1835|mit mérnek, mit nem, és mit mérnek rosszul
+1836|A mérés beállítása
+1837|Google Analytics, címkék, konverziók
+1838|hogy a mérés jogi szempontból is rendben legyen
+1839|webáruházaknak: Google Shopping és ár-összehasonlító oldalak
+1840|Áttekintés a portálon
+1841|a kampányok eredményei egy helyen
+1842|Havi riport
+1843|mi történt, és mit javaslunk
+1844|Az ellenőrzéstől <span class="gr">az első riportig</span>
+1845|Mit kell tudnia a vevőiről.
+1846|Ellenőrzés
+1847|Átnézzük, mit mérnek ma és hogyan.
+1848|Mérés, sütihozzájárulás, feed.
+1849|Hitelesítés
+1850|Próba-ajánlatkérések és próbamegrendelések.
+1851|Áttekintés a portálon és havi összefoglaló.
+1852|Egyszeri beállítás weboldalhoz vagy webáruházhoz
+1853|Riportok az ügyfélportálon
+1854|a kezelés árában
+1855|A kampánykezelés része
+1856|A mérés módosításai
+1857|Ha a mérés működik, <span class="gr">ezután ennek van értelme</span>
+1858|Kampányok, amelyek számok alapján irányíthatók.
+1859|Facebook és Instagram ugyanazzal a méréssel.
+1860|A kosár módosítása ott, ahol az emberek kilépnek.
+1861|Riportok, amelyek maguktól elküldődnek.
+1862|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Meranie a reporty">Írjon nekünk {{s0}}</button>
+1863|Van Google Analyticsünk. Nem elég az?
+1864|Gyakran telepítve van, de a lényeget nem méri: az ajánlatkéréseket, a hívásokat és a megrendeléseket. Ellenőrizzük, és megmondjuk, mi hiányzik.
+1865|Mi legyen a sütisávval?
+1866|Helyesen beállított hozzájárulás nélkül a mérés pontatlan és jogilag vitatható. Úgy állítjuk be, hogy mindkettő rendben legyen.
+1867|Magam is látni fogom az eredményeket?
+1868|Igen, az ügyfélportálon bármikor. A Google Analytics-hozzáférés is Önnél marad.
+1869|Hirdetés nélkül is végeznek mérést?
+1870|Igen. Akkor is hasznos, ha csak azt szeretné tudni, honnan érkeznek a vevők.
+1871|Megnézzük, mit mérnek ma a weboldalán, és megmondjuk, mi hiányzik. Kötelezettség nélkül.
+1872|Meta Ads: hirdetés a Facebookon és az Instagramon — Adlify
+1873|Hirdetés a Facebookon és az Instagramon cégeknek, amelyek a környékbelieket szeretnék megszólítani, vagy webáruházon keresztül értékesítenek.
+1874|Szolgáltatások / Hirdetés / <b>Meta Ads</b>
+1875|Mutassa meg magát azoknak, <span>akik még nem tudnak Önről.</span>
+1876|Hirdetés a Facebookon és az Instagramon. Megszólítja a környékbelieket, vagy azokat a vevőket, akik megnéztek Önnél valamit, de nem vásároltak.
+1877|Fűtésszerelő Győr
+1878|Kazán a tél előtt? 24 órán belül kimegyünk, az árajánlat ingyenes.
+1879|futesszerelo-gyor.hu
+1880|További információ
+1881|Új emberek a környékéről
+1882|A hirdetés a városában élőknek jelenik meg, vagy azoknak, akiket érdekel, amivel Ön foglalkozik.
+1883|hely és érdeklődés szerinti célzás
+1884|Második esély a vevőre
+1885|Aki megnézett Önnél valamit és továbbállt, újra látni fogja. Egy részük visszatér és vásárol.
+1886|kampányok a weboldala látogatóinak
+1887|Hirdetés, amely megmutatja a munkáját
+1888|Az elkészült munkákról készült fotók és rövid videók jobban eladják a szakmát, mint bármilyen szöveg.
+1889|képek és videók az Ön anyagaiból
+1890|Tudja, mit hozott
+1891|A hirdetésből érkező ajánlatkéréseket és megrendeléseket látja, nem csak a lájkok számát.
+1892|a weboldallal vagy a webáruházzal összekapcsolt mérés
+1893|A legtöbben ma <mark>nem keresik</mark> Önt. Nem tudják, hogy szükségük van Önre, amíg meg nem látják.
+1894|A Google azokat éri el, akik már keresnek. A Facebook és az Instagram a többieket szólítja meg: a szomszédokat, akik felújítást terveznek, vagy a vevőket, akik későbbre hagyták a kosarukat.
+1895|Bemutató: Jóváhagyásra váró hirdetés
+1896|Jóváhagyásra váró hirdetés
+1897|Így látja indítás előtt
+1898|Kép vagy videó
+1899|Az Ön fotóiból, vagy mi készítjük el
+1900|A hirdetés szövege
+1901|Két-három változat, amelyből választhat
+1902|Kinek jelenik meg
+1903|Terület, életkor, érdeklődés
+1904|Hová vezet
+1905|Oldal vagy űrlap
+1906|Napi költségkeret
+1907|Bármikor megváltoztathatja
+1908|Elindul
+1909|csak az Ön jóváhagyása után
+1910|Az első hirdetéstől <span class="gr">a rendszeres kezelésig.</span>
+1911|A kampányok terve
+1912|kit szólítsunk meg, mivel és mekkora költségkerettel
+1913|Képek és szövegek
+1914|az Ön anyagaiból, több változatban
+1915|összekapcsolás a weboldallal vagy a webáruházzal
+1916|minden hirdetést lát indítás előtt
+1917|ami nem működik, leállítjuk; ami működik, megerősítjük
+1918|mennyit költöttünk el, és mit hozott
+1919|Kit szeretne megszólítani, és mit szeretne kínálni neki.
+1920|Kampányok, költségkeret és az anyagok, amelyekre Öntől szükségünk van.
+1921|Előkészítés
+1922|Hirdetések jóváhagyásra, mérés.
+1923|Több változatot próbálunk ki, és a jobbakat tartjuk meg.
+1924|Új hirdetések és havi áttekintés.
+1925|Az árak áfa nélkül értendők. A hirdetési költségkeretet közvetlenül a Metának fizeti, a kezelés ára nem tartalmazza.
+1926|Azoknak, akik már azt keresik, amit Ön kínál.
+1927|Ha a célcsoportja éppen ott van.
+1928|A hirdetés elhozza az embereket, a webáruháznak ki kell tudnia szolgálni őket.
+1929|Egyetlen áttekintés minden csatornáról.
+1930|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Meta Ads">Írjon nekünk {{s0}}</button>
+1931|Nincsenek szép fotóink. Baj ez?
+1932|A munkáról készült valódi fotók jobban működnek, mint a képtárak tökéletes képei. Tanácsot adunk, mit érdemes mobillal lefényképezni.
+1933|A Facebook vagy a Google a jobb?
+1934|Más a feladatuk. A Google a már meglévő keresletet éri el, a Meta megteremti azt. Hogy mivel kezdjen, azt a konzultáción megmondjuk.
+1935|A Facebook-oldalunkat is kezelni fogják?
+1936|A profil kezelése nem része a hirdetésnek. Ha szüksége van rá, külön megállapodunk róla.
+1937|Az Öné. A hozzáférés akkor is Önnél marad, ha az együttműködésünk véget ér.
+1938|Mondja el, kit szeretne megszólítani. Megmondjuk, van-e értelme Önnek a Facebook- és Instagram-hirdetésnek. Kötelezettség nélkül.
+1939|A webáruház összekapcsolása a raktárral, a könyveléssel és a futárszolgálatokkal — Adlify
+1940|A webáruház, a raktár, a könyvelés, a futárszolgálatok és a CRM maguk küldik egymásnak az adatokat. Vége a megrendelések átírásának és az eltérő készleteknek.
+1941|Szolgáltatások / Automatizálás és alkalmazások / <b>Rendszerek összekapcsolása</b>
+1942|Rendszerek, amelyek beszélnek egymással. <span>Hogy ne Önnek kelljen átírnia.</span>
+1943|Összekapcsoljuk a webáruházat a raktárral, a könyveléssel, a futárszolgálatokkal vagy a CRM-mel. A megrendelést egyszer kell rögzíteni, és a többi rendszer azonnal tud róla.
+1944|Új megrendelés
+1945|elküldve
+1946|Raktár
+1947|Készlet csökkentve
+1948|fogadva
+1949|Könyvelés
+1950|Futárszolgálat
+1951|Címke elkészült
+1952|A megrendelést csak egyszer kell rögzíteni
+1953|A webáruházból magától eljut a raktárba, a könyvelésbe és a futárszolgálathoz is.
+1954|összekapcsolás a rendszerek interfészein keresztül
+1955|A raktár egyezik a webáruházzal
+1956|Nem ad el olyan árut, amely már elfogyott, és nem marad rejtve az, amely éppen megérkezett.
+1957|a raktárkészletek folyamatos átvitele
+1958|Kevesebb átírási hiba
+1959|Rossz cím, elírt összeg, elfelejtett számla. Amit nem kell átírni, az nem romlik el.
+1960|egyetlen adatforrás
+1961|Számok egy helyen
+1962|A bevételt, a készletet és a megrendeléseket együtt látja, nem három programban.
+1963|közös áttekintés
+1964|Amíg napi tíz megrendelése van, <mark>az átírás még elviselhető</mark>. Ötvennél már egy teljes munkahely lesz belőle.
+1965|Minden további rendszer újabb helyet jelent, ahol az adatot újra meg kell adni. Az összekapcsolást egyszer kell kifizetni, a kézi munkát minden nap.
+1966|Bemutató: 20412. sz. megrendelés
+1967|A fizetéstől a feladásig
+1968|Megrendelés fogadva és kifizetve
+1969|Áru lefoglalva, készlet csökkentve
+1970|Számla kiállítva és elküldve
+1971|A címke nyomtatásra kész
+1972|Vevő
+1973|Megkapta a csomagszámot
+1974|Összekapcsolás, <span class="gr">amely tartós.</span>
+1975|A rendszerek elemzése
+1976|mit használ, és mit engednek meg az interfészeik
+1977|Az adatáramlás terve
+1978|mi, hová és mikor kerül elküldésre
+1979|Az összekapcsolás fejlesztése
+1980|próbaadatokon
+1981|Hibakezelés
+1982|mi történik, ha az egyik rendszer nem válaszol
+1983|a kézi munkamenet mellett, amíg meg nem győződik róla, hogy egyezik
+1984|Felügyelet és karbantartás
+1985|a rendszerek oldalán történő változásoknál
+1986|Az elemzéstől <span class="gr">az éles üzemig</span>
+1987|Milyen rendszerei vannak, és mit ír át közöttük.
+1988|Ellenőrizzük, mit engednek meg az interfészek.
+1989|Specifikáció és ár
+1990|Mit kapcsolunk össze és hogyan.
+1991|Fejlesztés és próba
+1992|Próbaadatokon.
+1993|Az első napok felügyeletével.
+1994|Amikor az összekapcsoláshoz egyedi funkció kell a webáruházban
+1995|Felügyelet, frissítések és javítások változások esetén
+1996|Az árak áfa nélkül értendők. Az interfészekhez való hozzáférés díjait közvetlenül a szolgáltatóknak fizeti.
+1997|Ha a rendszerek együttműködnek, <span class="gr">ezután ennek van értelme</span>
+1998|Emlékeztetők, értékelések és riportok.
+1999|Funkciók, amelyeket a platform nem tud.
+2000|Több ország, egy raktár.
+2001|Saját eszköz az Ön adataira építve.
+2002|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Prepojenie systémov">Írjon nekünk {{s0}}</button>
+2003|Milyen rendszereket tudnak összekapcsolni?
+2004|Azokat, amelyeknek van interfészük, vagy legalább exportjuk és importjuk. Ezt az árazás előtt ellenőrizzük.
+2005|Mi van, ha a könyvelőprogramunknak nincs interfésze?
+2006|Más utat keresünk, például automatikus exportot és importot. Ha nem megy, azonnal megmondjuk.
+2007|Mi van, ha az egyik rendszer kiesik?
+2008|Az adatok nem vesznek el. Az összekapcsolás újra elküldi őket, és értesíti Önt.
+2009|Kié az összekapcsolás?
+2010|A kifizetés után az Öné, a működés leírásával együtt.
+2011|Mondja el, milyen rendszereket használ, és mit ír át közöttük. Megmondjuk, összekapcsolhatók-e, és hogyan. Kötelezettség nélkül.
+2012|Helyi hirdetés szakembereknek és helyi cégeknek — Adlify
+2013|Google-hirdetés és Google-profil szakembereknek és helyi cégeknek. Pontosan akkor jelenik meg a városában élőknek, amikor keresik Önt.
+2014|Szolgáltatások / Hirdetés / <b>Helyi hirdetés</b>
+2015|Vevők a városából. <span>Nem kattintások az ország másik végéből.</span>
+2016|Hirdetés szakembereknek és helyi cégeknek. Csak a környékbelieknek jelenik meg, amikor azt keresik, amivel Ön foglalkozik, és egyenesen telefonhíváshoz vagy ajánlatkéréshez vezet.
+2017|A megfelelő városban jelenik meg
+2018|A hirdetés csak ott fut, ahová valóban kijár. A távoli városból érkező kattintásért nem fizet.
+2019|célzás városra, járásra vagy kilométerben megadott körzetre
+2020|A telefon szezonon kívül is csörög
+2021|Ha kevesebb a munka, növeli a hirdetést. Ha tele van, visszafogja.
+2022|hétről hétre módosítható költségkeret
+2023|Ott van a Google térképén
+2024|Aki „a közelben” keres szakembert, értékeléssel, telefonszámmal és nyitvatartással látja Önt.
+2025|rendbe tett Google Cégprofil
+2026|Tudja, mennyibe került egy ajánlatkérés
+2027|Hányan telefonáltak és írtak, és mennyit fizetett ezért.
+2028|a hívások és az űrlapok mérése
+2029|Akinek folyik a kazánja, <mark>nem a találatok második oldalán keres</mark>. Felhívja az első hármat.
+2030|Az ajánlás a legjobb reklám, de nem érkezik megrendelésre. A helyi hirdetés olyan csapot ad a kezébe, amelyet megnyithat, amikor munkára van szüksége.
+2031|Bemutató: A kampány egy hete
+2032|A kampány egy hete
+2033|Kitalált példa az áttekintésre
+2034|Hol futott a hirdetés
+2035|Győr és 25 km-es környéke
+2036|Mit kerestek az emberek
+2037|Kazáncsere, kazánszerviz, fűtésszerelő
+2038|Ki jelentkezett
+2039|Hívások és ajánlatkérések az űrlapról
+2040|Mit módosítottunk
+2041|Leállított, eredmény nélküli kulcsszavak
+2042|Költségkeret a következő hétre
+2043|Attól függően, mennyi munkát szeretne
+2044|A költségkeretet módosíthatja
+2045|bármikor
+2046|A hirdetés és minden, ami körülötte van. <span class="gr">Hogy csörögjön a telefon.</span>
+2047|A kampány terve
+2048|mely szolgáltatásokra és melyik területen
+2049|Keresési hirdetések
+2050|megérinthető telefonszámmal
+2051|Google Cégprofil
+2052|létrehozás vagy rendbetétel, fotók, szolgáltatások
+2053|Az oldal, amelyre a hirdetés vezet
+2054|ha nincs weboldala, készítünk egy egyszerűt
+2055|Hívások és ajánlatkérések mérése
+2056|hogy látható legyen, mit hozott a hirdetés
+2057|Rendszeres kezelés
+2058|módosítások a szezon és a leterheltség szerint
+2059|A konzultációtól <span class="gr">az első telefonhívásig</span>
+2060|Mivel foglalkozik, hol, és hány megbízást tud elvállalni.
+2061|Szolgáltatások, terület és költségkeret.
+2062|Hirdetések, Google-profil, mérés.
+2063|Az első ajánlatkérések és a hangolás.
+2064|Az Ön igénye szerint növeljük és csökkentjük.
+2065|Helyi hirdetés kezelése
+2066|Keresési kampányok egy területre
+2067|Egyszeri beállítás
+2068|Ha nincs hová irányítania a hirdetést
+2069|Az árak áfa nélkül értendők. A hirdetési költségkeretet közvetlenül a Google-nek fizeti.
+2070|Ha a hirdetés fut, <span class="gr">ezután ennek van értelme</span>
+2071|Saját weboldal, amely a látogatásból ajánlatkérést csinál.
+2072|Ajánlatkérés méretekkel, fotókkal és határidővel.
+2073|Munkaminták a környékbelieknek.
+2074|Az ajánlatkérés visszaigazolása és értékelés kérése kézi munka nélkül.
+2075|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Reklama v okolí">Írjon nekünk {{s0}}</button>
+2076|Nincs weboldalam. Így is megoldható?
+2077|Igen. A hirdetés vezethet egy egyszerű oldalra, amelyet mi készítünk el, vagy egyenesen telefonhíváshoz.
+2078|Mennyit költsek hirdetésre?
+2079|A szakmától és a várostól függ. Megmondjuk azt az összeget, amelytől van értelme, és inkább óvatosan kezdünk.
+2080|Mi van, ha túl sok munkám lesz?
+2081|A hirdetést visszafogjuk vagy szüneteltetjük. Nem fizet olyan kattintásokért, amelyeket nem győz kiszolgálni.
+2082|A Google-értékelésekben is segítenek?
+2083|Igen. Beállítunk egy egyszerű módot arra, hogyan kérjen értékelést a vevőtől a munka után.
+2084|Mondja el, mivel foglalkozik és melyik környéken. Megmondjuk, mennyibe kerülne a hirdetés és mit várhat tőle. Kötelezettség nélkül.
+2085|Weboldal és webáruház karbantartása: frissítések, módosítások, felügyelet — Adlify
+2086|Gondoskodunk a weboldaláról vagy webáruházáról: frissítések, mentések, apró módosítások és annak ellenőrzése, hogy az űrlapok és a megrendelések működnek.
+2087|Szolgáltatások / Weboldalak és webáruházak / <b>Weboldal-karbantartás</b>
+2088|Weboldal, amellyel nem kell törődnie. <span>Olyan valaki gondoskodik róla, aki tudja, hogyan kell.</span>
+2089|Frissítések, mentések, apró módosítások és annak felügyelete, hogy a weboldal működik, az űrlapok és a megrendelések pedig megérkeznek. Ön csak megírja, mit kell megváltoztatni.
+2090|Frissítések
+2091|Rendszer és bővítmények
+2092|kész
+2093|Mentés
+2094|A weboldalon kívül tárolva
+2095|Űrlap ellenőrzése
+2096|A próba-ajánlatkérés megérkezett
+2097|rendben
+2098|Módosítás kérésre
+2099|Új fotók a munkaminták között
+2100|A weboldal mindig naprakész
+2101|Új fotók, árváltozás, új szolgáltatás. Megírja, és már fent is van.
+2102|módosítások a havi karbantartás keretében
+2103|A hibákat előbb vesszük észre, mint a vevő
+2104|Ellenőrizzük, hogy az űrlapok és a megrendelések valóban megérkeznek-e.
+2105|rendszeres próbaküldések
+2106|Kisebb a leállás kockázata
+2107|A nem frissített weboldal a leggyakoribb oka annak, hogy valaki megtámadja.
+2108|frissítések és mentések
+2109|Egyetlen kapcsolattartó mindenre
+2110|Nem kell minden apróság miatt programozót keresnie.
+2111|kérések az ügyfélportálon keresztül
+2112|Az elromlott űrlapot <mark>nem veszi észre</mark>. Csak azt veszi észre, hogy már nem érkeznek ajánlatkérések.
+2113|A weboldal az indítás napjával nincs kész. Karbantartás nélkül fokozatosan elavul, lelassul, és időnként csendben elromlik rajta valami.
+2114|Bemutató: Havi karbantartás
+2115|Havi karbantartás
+2116|Mi készült el a hónap során
+2117|Mentések
+2118|A weboldalon kívül tárolva
+2119|Űrlapok ellenőrzése
+2120|Próbaküldések
+2121|Módosítások kérésre
+2122|Szövegek, fotók, árak
+2123|Összefoglaló
+2124|Mit végeztünk el és mit javaslunk
+2125|A kéréseket itt adja le:
+2126|a portálon
+2127|Karbantartás és módosítások. <span class="gr">Egyetlen havi összegben.</span>
+2128|a rendszer, a sablon és a bővítmények
+2129|rendszeresek, a weboldalon kívül tárolva
+2130|Felügyelet
+2131|működik-e a weboldal, és működnek-e az űrlapok
+2132|Apró módosítások
+2133|szövegek, fotók, árak, új aloldalak a megállapodott terjedelemben
+2134|Segítség, ha valami elromlik
+2135|visszaállítás mentésből és javítás
+2136|Havi összefoglaló
+2137|mi készült el
+2138|Az átvételtől <span class="gr">a rendszeres karbantartásig</span>
+2139|Milyen weboldala van, és mire van rajta szükség.
+2140|Átvétel
+2141|Hozzáférések, első mentés, állapotellenőrzés.
+2142|állapot szerint
+2143|Kezdeti javítások
+2144|Amit azonnal rendbe kell tenni.
+2145|minden hónapban
+2146|Frissítések, mentések, felügyelet.
+2147|Módosítások
+2148|Kérésre.
+2149|Frissítések, mentések, felügyelet, apró módosítások
+2150|Egyetlen, világosan körülhatárolt változtatás a karbantartáson kívül
+2151|Ha a weboldal rendben van, <span class="gr">ezután ennek van értelme</span>
+2152|Új funkciók, amelyeket a platform nem tud.
+2153|Hányan jelentkeztek a weboldalon keresztül.
+2154|Több látogató egy működő weboldalra.
+2155|Amikor a régi weboldalt már nem éri meg javítani.
+2156|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Správa webu">Írjon nekünk {{s0}}</button>

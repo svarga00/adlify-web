@@ -347,7 +347,6 @@
 1266|Webáruház, amely elad. <span>És nem ad Önnek több munkát.</span>
 1267|Olyan platformon építjük meg a webáruházát, amely illik a választékához, és összekapcsoljuk a raktárral, a könyveléssel és a hirdetéssel.
 1268|kovoinox.cz, nyitóoldal
-1269|kovoinox.cz, kategória
 1270|kovoinox.cz, termékoldal
 1271|Referencia · Upgates platform
 1272|<strong>Nyitóoldal.</strong> A bannerek egyenesen konkrét összeállításokhoz vezetnek. Alattuk öt ok, amiért éppen itt érdemes vásárolni: raktárkészlet, egyedi gyártás, mennyiségi kedvezmények.

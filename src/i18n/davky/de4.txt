@@ -1,0 +1,443 @@
+1714|Können wir die Preise selbst ändern?
+1715|Ja. Produkte, Preise und Regeln ändern Sie selbst in der Verwaltung. Die Preise lassen sich auch direkt aus dem Onlineshop übernehmen.
+1716|Wir haben keine 3D-Modelle. Ist das ein Problem?
+1717|Nein. Das Modell im Konfigurator wird aus Maßen und Regeln zusammengesetzt, fertige 3D-Dateien sind dafür meist nicht nötig. Bei komplexeren Formen bereiten wir sie vor.
+1718|Sind die Beispiele fertige Produkte, die wir kaufen können?
+1719|Nein. Sie zeigen, was wir bauen können. Sortiment, Preise und Regeln darin sind erfunden; Ihren Konfigurator bauen wir nach Ihren Produkten, Ihrer Preisliste und Ihrem Erscheinungsbild.
+1720|Wir fertigen etwas anderes als in den Beispielen. Geht das?
+1721|Ja. Die Beispiele sind Beispiele, keine abschließende Liste. Das gleiche Vorgehen lässt sich auf die meisten Produkte anwenden, die nach Maß gefertigt werden.
+1722|Zeigen Sie uns das Produkt und wie Sie es heute kalkulieren. Wir sagen Ihnen, welcher Konfigurator sinnvoll wäre und was er kosten würde. Unverbindlich.
+1723|Lokalisierung des Onlineshops: Übersetzung, Währung, Versand, Zahlungen — Adlify
+1724|Wir bereiten Ihren Onlineshop für Kunden in einem weiteren Land vor: Texte in ihrer Sprache, Preise in ihrer Währung, Versand und Zahlungen, die sie gewohnt sind.
+1725|Leistungen / Expansion in einen neuen Markt / <b>Lokalisierung des Onlineshops</b>
+1726|Ein Onlineshop, den der Kunde versteht. <span>In seiner Sprache und Währung.</span>
+1727|Die Übersetzung ist nur der Anfang. Wir bereiten Texte, Preise in Landeswährung, Versand, Zahlungen und E-Mails so vor, dass ein Kunde in einem anderen Land ohne Zögern einkauft.
+1728|Texte, die natürlich klingen
+1729|Keine maschinelle Übersetzung. Produkt- und Kategorienamen so, wie Menschen dort wirklich danach suchen.
+1730|geprüfte Übersetzung und lokale Begriffe
+1731|Weniger abgebrochene Warenkörbe
+1732|Der Kunde sieht den Preis in seiner Währung, seinen Versanddienstleister und eine Zahlungsart, die er kennt.
+1733|Einrichtung von Währung, Versand und Zahlungen für den jeweiligen Markt
+1734|Bedingungen und E-Mails in Ordnung
+1735|Bestellbestätigung, Rechnung und Geschäftsbedingungen in der Sprache des Kunden.
+1736|Übersetzung aller Texte, die der Kunde erhält
+1737|Auch die dortigen Suchmaschinen finden Sie
+1738|Die Sprachversion hat eigene Adressen und Beschreibungen und erscheint deshalb in den Ergebnissen.
+1739|korrekte technische Einrichtung der Sprachversionen
+1740|Warum es sich lohnt, das <span class="gr">gründlich</span> zu machen
+1741|Ein Kunde, der im Onlineshop auf <mark>eine fremde Sprache im Warenkorb</mark> stößt, schließt den Kauf nicht ab.
+1742|Eine halbe Lokalisierung ist schlechter als keine. Eine übersetzte Startseite und nicht übersetzte E-Mails oder Versand in nur ein Land wirken nicht vertrauenswürdig.
+1743|Beispiel: Was alles übersetzt wird
+1744|Was alles übersetzt wird
+1745|Die häufiger vergessenen Posten stehen unten
+1746|Produkte und Kategorien
+1747|Namen, Beschreibungen, Parameter
+1748|Warenkorb und Kasse
+1749|Alle Schritte und Meldungen
+1750|E-Mails
+1751|Bestätigung, Versand, Rechnung
+1752|Und die Reklamationsordnung
+1753|Filter und Suche
+1754|Damit sie finden, was sie suchen
+1755|Testbestellung
+1756|vor dem Start
+1757|Der gesamte Onlineshop. <span class="gr">Nicht nur die Startseite.</span>
+1758|Übersetzung und Prüfung der Texte
+1759|Produkte, Kategorien, Seiten, E-Mails
+1760|Währung und Preise
+1761|Preisgestaltung für den jeweiligen Markt, Rundung
+1762|Versand
+1763|Versanddienstleister und Abholstellen im jeweiligen Land
+1764|Zahlungen
+1765|Zahlungsarten, die man dort gewohnt ist
+1766|Technische Einrichtung
+1767|Sprachversionen, Adressen, Weiterleitungen
+1768|Testbestellungen
+1769|der gesamte Kauf vom Warenkorb bis zur E-Mail
+1770|Von der Analyse <span class="gr">bis zur ersten Bestellung</span>
+1771|Plattform, Sortiment, Zielmarkt.
+1772|Was die Plattform kann und was zu ergänzen ist.
+1773|1–3 Wochen
+1774|Übersetzung
+1775|Texte, Prüfung, lokale Begriffe.
+1776|Währung, Versand, Zahlungen, E-Mails.
+1777|Test und Start
+1778|Testbestellungen, danach live.
+1779|Währung, Versand, Zahlungen, E-Mails und technische Einrichtung für ein Land
+1780|Übersetzung der Texte
+1781|Je nach Anzahl der Produkte und Umfang der Texte
+1782|Wenn Sie noch nicht wissen, ob sich der Markt lohnt
+1783|Preise verstehen sich zzgl. MwSt. Gebühren an Versanddienstleister und Zahlungsgateways zahlen Sie direkt an die Anbieter.
+1784|Wenn der Onlineshop vorbereitet ist, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1785|Werbung und Feed für den neuen Markt.
+1786|Wenn Sie noch überlegen, welcher Markt.
+1787|Lager und Buchhaltung für mehrere Länder.
+1788|Zahlen für jedes Land getrennt.
+1789|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Lokalizácia e-shopu">Schreiben Sie uns {{s0}}</button>
+1790|Wer übersetzt die Texte?
+1791|Ein Übersetzer mit Kenntnis der Sprache und der Branche, nicht nur eine Maschine. Fachbegriffe stimmen wir mit Ihnen ab.
+1792|Schafft unsere Plattform das?
+1793|Upgates und Shopify bieten mehrere Sprachen und Währungen direkt, bei Shoptet und WooCommerce kommt es auf die Einrichtung an. Das prüfen wir als Erstes.
+1794|Wir haben Tausende Produkte. Geht das?
+1795|Ja, in Teilen. Wir beginnen mit dem Sortiment, das im neuen Markt die größte Chance hat.
+1796|Wer antwortet den Kunden?
+1797|Wir bereiten Vorlagen für die häufigsten Antworten vor. Weiteren Kundenservice vereinbaren wir je nach Anzahl der Bestellungen.
+1798|Sagen Sie uns, auf welcher Plattform Ihr Onlineshop läuft und wohin Sie verkaufen möchten. Wir sagen Ihnen, was das bedeutet. Unverbindlich.
+1799|Messung und Reports: Sie wissen, was zurückkommt — Adlify
+1800|Wir richten die Messung von Anrufen, Anfragen und Bestellungen ein und zeigen Ihnen die Ergebnisse im Kundenportal verständlich, ohne Abkürzungen.
+1801|Leistungen / Werbung / <b>Messung und Reports</b>
+1802|Sie wissen, was zurückkommt. <span>Und was nur Geld kostet.</span>
+1803|Wir richten die Messung von Anrufen, Anfragen und Bestellungen ein und zeigen Ihnen die Ergebnisse verständlich. Ohne Tabellen voller Abkürzungen, mit einer Antwort: was funktioniert hat und was nicht.
+1804|Sie entscheiden nach Zahlen
+1805|Sie sehen, woher jede Anfrage und Bestellung kam, nicht nur, wie viele Menschen die Website besucht haben.
+1806|Messung von Anrufen, Formularen und Käufen
+1807|Sie wissen, welche Werbung Geld bringt
+1808|Kampagnen, die Kunden bringen, bekommen mehr. Die übrigen schalten wir ab.
+1809|Verknüpfung der Werbung mit den Ergebnissen auf der Website
+1810|Die Ergebnisse haben Sie jederzeit zur Hand
+1811|Sie warten nicht auf eine E-Mail mit Anhang. Sie öffnen das Portal und sehen den aktuellen Stand.
+1812|Kundenportal
+1813|Reports, die Sie verstehen
+1814|Wir schreiben, was passiert ist, warum, und was wir vorschlagen. In verständlicher Sprache.
+1815|Monatsübersicht mit Empfehlung
+1816|Ohne Messung <mark>wissen Sie nicht</mark>, ob die Werbung Geld bringt oder nur ausgibt. Und die Agentur weiß es auch nicht.
+1817|Die Zahl der Klicks und Besuche sagt nichts darüber, wie viele Menschen sich gemeldet haben. Solange Anfragen und Bestellungen nicht gemessen werden, ist jede Entscheidung über das Budget eine Schätzung.
+1818|Beispiel: Was wir alles messen
+1819|Was wir alles messen
+1820|Je nachdem, was Sie auf der Website haben
+1821|Anrufe über Website und Werbung
+1822|Antippen der Nummer
+1823|Abgesendete Formulare
+1824|Anfragen und Angebotsanfragen
+1825|Bestellungen und ihr Wert
+1826|Bei Onlineshops
+1827|Woher der Kunde kam
+1828|Google, Meta, Suche, direkt
+1829|Wo Menschen abspringen
+1830|Warenkorb, Formular, Seite
+1831|Cookie-Einwilligung
+1832|lösen wir korrekt
+1833|Eine Messung, die stimmt. <span class="gr">Und eine Übersicht, die Sinn ergibt.</span>
+1834|Prüfung des aktuellen Stands
+1835|was gemessen wird, was nicht und was falsch gemessen wird
+1836|Einrichtung der Messung
+1837|Google Analytics, Tags, Conversions
+1838|damit die Messung auch rechtlich in Ordnung ist
+1839|für Onlineshops: Google Shopping und Preisvergleichsportale
+1840|Übersicht im Portal
+1841|Kampagnenergebnisse an einem Ort
+1842|Monatsreport
+1843|was passiert ist und was wir vorschlagen
+1844|Von der Prüfung <span class="gr">bis zum ersten Report</span>
+1845|Was Sie über Ihre Kunden wissen müssen.
+1846|Prüfung
+1847|Wir gehen durch, was heute gemessen wird und wie.
+1848|Messung, Cookie-Einwilligung, Feed.
+1849|Überprüfung
+1850|Testanfragen und Testbestellungen.
+1851|Übersicht im Portal und monatliche Zusammenfassung.
+1852|Einmalige Einrichtung für Website oder Onlineshop
+1853|Reports im Kundenportal
+1854|im Preis der Betreuung
+1855|Bestandteil der Kampagnenbetreuung
+1856|Anpassungen der Messung
+1857|Wenn die Messung läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1858|Kampagnen, die sich nach Zahlen steuern lassen.
+1859|Facebook und Instagram mit derselben Messung.
+1860|Anpassungen des Warenkorbs dort, wo Menschen abspringen.
+1861|Reports, die sich von selbst verschicken.
+1862|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Meranie a reporty">Schreiben Sie uns {{s0}}</button>
+1863|Wir haben Google Analytics. Reicht das nicht?
+1864|Oft ist es installiert, misst aber nicht das Wesentliche: Anfragen, Anrufe und Bestellungen. Wir prüfen das und sagen Ihnen, was fehlt.
+1865|Was ist mit dem Cookie-Banner?
+1866|Ohne korrekt eingerichtete Einwilligung ist die Messung ungenau und rechtlich angreifbar. Wir richten sie so ein, dass beides stimmt.
+1867|Sehe ich die Ergebnisse auch selbst?
+1868|Ja, jederzeit im Kundenportal. Der Zugang zu Google Analytics bleibt ebenfalls bei Ihnen.
+1869|Richten Sie die Messung auch ohne Werbung ein?
+1870|Ja. Sie ist auch dann nützlich, wenn Sie nur wissen möchten, woher Ihre Kunden kommen.
+1871|Wir sehen uns an, was auf Ihrer Website heute gemessen wird, und sagen Ihnen, was fehlt. Unverbindlich.
+1872|Meta Ads: Werbung auf Facebook und Instagram — Adlify
+1873|Werbung auf Facebook und Instagram für Unternehmen, die Menschen in ihrer Umgebung erreichen oder über einen Onlineshop verkaufen möchten.
+1874|Leistungen / Werbung / <b>Meta Ads</b>
+1875|Zeigen Sie sich Menschen, <span>die Sie noch nicht kennen.</span>
+1876|Werbung auf Facebook und Instagram. Sie erreicht Menschen in Ihrer Umgebung oder Kunden, die sich bei Ihnen etwas angesehen und nicht gekauft haben.
+1877|Heizungsbauer Augsburg
+1878|Heizkessel vor dem Winter? Wir kommen innerhalb von 24 Stunden, und das Angebot ist kostenlos.
+1879|heizungsbauer-augsburg.de
+1880|Mehr erfahren
+1881|Neue Menschen aus Ihrer Umgebung
+1882|Die Anzeige erscheint bei Menschen in Ihrer Stadt oder bei denen, die sich für das interessieren, was Sie machen.
+1883|Ausrichtung nach Ort und Interessen
+1884|Eine zweite Chance beim Kunden
+1885|Wer sich bei Ihnen etwas angesehen hat und gegangen ist, sieht es noch einmal. Ein Teil kommt zurück und kauft.
+1886|Kampagnen für die Besucher Ihrer Website
+1887|Werbung, die Ihre Arbeit zeigt
+1888|Fotos und kurze Videos von ausgeführten Aufträgen verkaufen Handwerk besser als jeder Text.
+1889|Bilder und Videos aus Ihren Unterlagen
+1890|Sie wissen, was es gebracht hat
+1891|Sie sehen Anfragen und Bestellungen aus der Werbung, nicht nur die Zahl der Likes.
+1892|Messung, die mit Website oder Onlineshop verknüpft ist
+1893|Die meisten Menschen <mark>suchen Sie</mark> heute nicht. Sie wissen nicht, dass sie Sie brauchen, bis sie Sie sehen.
+1894|Google erreicht Menschen, die bereits suchen. Facebook und Instagram sprechen die übrigen an: Nachbarn, die eine Sanierung planen, oder Kunden, die ihren Warenkorb für später liegen gelassen haben.
+1895|Beispiel: Anzeige zur Freigabe
+1896|Anzeige zur Freigabe
+1897|So sehen Sie sie vor dem Start
+1898|Bild oder Video
+1899|Aus Ihren Fotos, oder wir bereiten es vor
+1900|Anzeigentext
+1901|Zwei bis drei Versionen zur Auswahl
+1902|Wem sie angezeigt wird
+1903|Gebiet, Alter, Interessen
+1904|Wohin sie führt
+1905|Seite oder Formular
+1906|Tagesbudget
+1907|Sie können es jederzeit ändern
+1908|Sie startet
+1909|erst nach Ihrer Zustimmung
+1910|Von der ersten Anzeige <span class="gr">bis zur regelmäßigen Betreuung.</span>
+1911|Entwurf der Kampagnen
+1912|wen ansprechen, womit und mit welchem Budget
+1913|Bilder und Texte
+1914|aus Ihren Unterlagen, in mehreren Versionen
+1915|Verknüpfung mit Website oder Onlineshop
+1916|jede Anzeige sehen Sie vor dem Start
+1917|was nicht funktioniert, schalten wir ab; was funktioniert, verstärken wir
+1918|was ausgegeben wurde und was es gebracht hat
+1919|Wen Sie ansprechen und was Sie ihm anbieten möchten.
+1920|Kampagnen, Budget und die Unterlagen, die wir von Ihnen brauchen.
+1921|Vorbereitung
+1922|Anzeigen zur Freigabe, Messung.
+1923|Wir testen mehrere Versionen und behalten die besseren.
+1924|Neue Anzeigen und Monatsübersicht.
+1925|Preise verstehen sich zzgl. MwSt. Das Werbebudget zahlen Sie direkt an Meta, es ist nicht im Preis der Betreuung enthalten.
+1926|Für Menschen, die bereits suchen, was Sie anbieten.
+1927|Wenn Ihre Zielgruppe genau dort ist.
+1928|Die Werbung bringt Menschen, der Onlineshop muss sie bedienen können.
+1929|Eine Übersicht für alle Kanäle.
+1930|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Meta Ads">Schreiben Sie uns {{s0}}</button>
+1931|Wir haben keine schönen Fotos. Ist das ein Problem?
+1932|Echte Fotos von der Arbeit funktionieren besser als perfekte Bilder aus der Bilddatenbank. Wir beraten Sie, was Sie mit dem Smartphone fotografieren sollten.
+1933|Ist Facebook oder Google besser?
+1934|Sie erledigen unterschiedliche Aufgaben. Google greift Nachfrage auf, die es bereits gibt, Meta schafft sie. Womit Sie anfangen sollten, sagen wir in der Beratung.
+1935|Betreuen Sie auch unsere Facebook-Seite?
+1936|Die Profilbetreuung ist nicht Bestandteil der Werbung. Wenn Sie sie brauchen, vereinbaren wir sie gesondert.
+1937|Ihnen. Der Zugang bleibt bei Ihnen, auch wenn wir die Zusammenarbeit beenden.
+1938|Sagen Sie uns, wen Sie ansprechen möchten. Wir sagen Ihnen, ob Werbung auf Facebook und Instagram für Sie sinnvoll ist. Unverbindlich.
+1939|Anbindung des Onlineshops an Lager, Buchhaltung und Versanddienstleister — Adlify
+1940|Onlineshop, Lager, Buchhaltung, Versanddienstleister und CRM tauschen ihre Daten selbst aus. Schluss mit dem Abtippen von Bestellungen und mit Beständen, die nicht übereinstimmen.
+1941|Leistungen / Automatisierungen und Anwendungen / <b>Systemanbindung</b>
+1942|Systeme, die miteinander sprechen. <span>Damit Sie nichts abtippen müssen.</span>
+1943|Wir verbinden den Onlineshop mit Lager, Buchhaltung, Versanddienstleistern oder CRM. Die Bestellung wird einmal erfasst, und die anderen Systeme wissen sofort davon.
+1944|Neue Bestellung
+1945|gesendet
+1946|Lager
+1947|Bestand verringert
+1948|empfangen
+1949|Buchhaltung
+1950|Versanddienstleister
+1951|Etikett vorbereitet
+1952|Die Bestellung wird nur einmal erfasst
+1953|Aus dem Onlineshop geht sie von selbst ins Lager, in die Buchhaltung und zum Versanddienstleister.
+1954|Verknüpfung über die Schnittstellen der Systeme
+1955|Das Lager stimmt mit dem Onlineshop überein
+1956|Sie verkaufen keine Ware, die Sie nicht mehr haben, und verstecken keine, die gerade eingetroffen ist.
+1957|laufende Übertragung der Lagerbestände
+1958|Weniger Fehler durch Abtippen
+1959|Falsche Adresse, Tippfehler im Betrag, vergessene Rechnung. Was nicht abgetippt wird, geht nicht schief.
+1960|eine einzige Datenquelle
+1961|Zahlen an einem Ort
+1962|Umsätze, Bestände und Bestellungen sehen Sie zusammen, nicht in drei Programmen.
+1963|gemeinsame Übersicht
+1964|Solange Sie zehn Bestellungen am Tag haben, <mark>lässt sich das Abtippen aushalten</mark>. Bei fünfzig wird daraus oft eine ganze Arbeitsstelle.
+1965|Jedes zusätzliche System bedeutet eine weitere Stelle, an der eine Angabe erneut eingegeben werden muss. Die Anbindung wird einmal bezahlt, die Handarbeit jeden Tag.
+1966|Beispiel: Bestellung Nr. 20412
+1967|Von der Bezahlung bis zum Versand
+1968|Bestellung eingegangen und bezahlt
+1969|Ware reserviert, Bestand verringert
+1970|Rechnung erstellt und gesendet
+1971|Etikett druckbereit
+1972|Kunde
+1973|Hat die Sendungsnummer erhalten
+1974|Eine Anbindung, <span class="gr">die hält.</span>
+1975|Analyse der Systeme
+1976|was Sie nutzen und was deren Schnittstellen zulassen
+1977|Entwurf des Datenflusses
+1978|was wohin und wann gesendet wird
+1979|Entwicklung der Anbindung
+1980|mit Testdaten
+1981|Fehlerbehandlung
+1982|was passiert, wenn ein System nicht antwortet
+1983|parallel zum händischen Ablauf, bis Sie sich überzeugt haben, dass alles stimmt
+1984|Überwachung und Wartung
+1985|bei Änderungen auf Seiten der Systeme
+1986|Von der Analyse <span class="gr">bis zum Livebetrieb</span>
+1987|Welche Systeme Sie haben und was Sie zwischen ihnen abtippen.
+1988|Wir prüfen, was die Schnittstellen zulassen.
+1989|Vorgaben und Preis
+1990|Was verbunden wird und wie.
+1991|Entwicklung und Test
+1992|Mit Testdaten.
+1993|Mit Überwachung in den ersten Tagen.
+1994|Wenn die Anbindung eine eigene Funktion im Onlineshop braucht
+1995|Überwachung, Aktualisierungen und Korrekturen bei Änderungen
+1996|Preise verstehen sich zzgl. MwSt. Gebühren für den Zugang zu Schnittstellen zahlen Sie direkt an die Anbieter.
+1997|Wenn die Systeme zusammenarbeiten, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1998|Erinnerungen, Bewertungen und Reports.
+1999|Funktionen, die die Plattform nicht hat.
+2000|Mehrere Länder, ein Lager.
+2001|Ein eigenes Werkzeug auf Basis Ihrer Daten.
+2002|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Prepojenie systémov">Schreiben Sie uns {{s0}}</button>
+2003|Welche Systeme können Sie verbinden?
+2004|Solche, die eine Schnittstelle oder zumindest Export und Import haben. Das prüfen wir vor der Kalkulation.
+2005|Was, wenn unser Buchhaltungsprogramm keine Schnittstelle hat?
+2006|Dann suchen wir einen anderen Weg, zum Beispiel automatischen Export und Import. Wenn es nicht geht, sagen wir das sofort.
+2007|Was, wenn ein System ausfällt?
+2008|Die Daten gehen nicht verloren. Die Anbindung sendet sie erneut und benachrichtigt Sie.
+2009|Wem gehört die Anbindung?
+2010|Nach der Bezahlung Ihnen, mit einer Beschreibung, wie sie funktioniert.
+2011|Sagen Sie uns, welche Systeme Sie nutzen und was Sie zwischen ihnen abtippen. Wir sagen Ihnen, ob und wie sie sich verbinden lassen. Unverbindlich.
+2012|Lokale Werbung für Handwerker und lokale Unternehmen — Adlify
+2013|Google-Werbung und Google-Profil für Handwerker und lokale Unternehmen. Sie erscheinen bei Menschen in Ihrer Stadt genau dann, wenn sie Sie suchen.
+2014|Leistungen / Werbung / <b>Lokale Werbung</b>
+2015|Kunden aus Ihrer Stadt. <span>Keine Klicks vom anderen Ende des Landes.</span>
+2016|Werbung für Handwerker und lokale Unternehmen. Sie erscheint nur bei Menschen in Ihrer Umgebung, wenn sie suchen, was Sie machen, und führt direkt zu einem Anruf oder einer Anfrage.
+2017|Sie erscheinen in der richtigen Stadt
+2018|Die Werbung läuft nur dort, wohin Sie wirklich fahren. Für einen Klick aus einer entfernten Stadt zahlen Sie nicht.
+2019|Ausrichtung auf Stadt, Landkreis oder Umkreis in Kilometern
+2020|Das Telefon klingelt auch außerhalb der Saison
+2021|Wenn weniger Arbeit da ist, erhöhen Sie die Werbung. Wenn Sie ausgelastet sind, fahren Sie sie zurück.
+2022|ein Budget, das sich von Woche zu Woche ändern lässt
+2023|Sie sind auf der Google-Karte
+2024|Wer einen Handwerker „in der Nähe“ sucht, sieht Sie mit Bewertung, Telefonnummer und Öffnungszeiten.
+2025|gepflegtes Google Unternehmensprofil
+2026|Sie wissen, was eine Anfrage gekostet hat
+2027|Wie viele Menschen angerufen und geschrieben haben und wie viel Sie dafür bezahlt haben.
+2028|Messung von Anrufen und Formularen
+2029|Wenn bei jemandem der Heizkessel leckt, <mark>sucht er nicht auf der zweiten Ergebnisseite</mark>. Er ruft die ersten drei an.
+2030|Empfehlungen sind die beste Werbung, aber sie kommen nicht auf Bestellung. Lokale Werbung gibt Ihnen einen Hahn, den Sie aufdrehen können, wenn Sie Arbeit brauchen.
+2031|Beispiel: Eine Kampagnenwoche
+2032|Eine Kampagnenwoche
+2033|Erfundenes Beispiel einer Übersicht
+2034|Wo die Werbung lief
+2035|Augsburg und Umgebung bis 25 km
+2036|Was Menschen gesucht haben
+2037|Kesseltausch, Kesselwartung, Heizungsbauer
+2038|Wer sich gemeldet hat
+2039|Anrufe und Anfragen aus dem Formular
+2040|Was wir angepasst haben
+2041|Abgeschaltete Keywords ohne Ergebnis
+2042|Budget für die nächste Woche
+2043|Je nachdem, wie viel Arbeit Sie möchten
+2044|Das Budget ändern Sie
+2045|jederzeit
+2046|Die Werbung und alles drumherum. <span class="gr">Damit das Telefon klingelt.</span>
+2047|Entwurf der Kampagne
+2048|für welche Leistungen und in welchem Gebiet
+2049|Suchanzeigen
+2050|mit einer Nummer, die sich antippen lässt
+2051|Google Unternehmensprofil
+2052|Anlegen oder Überarbeiten, Fotos, Leistungen
+2053|Seite, auf die die Werbung führt
+2054|wenn Sie keine Website haben, bereiten wir eine einfache vor
+2055|Messung von Anrufen und Anfragen
+2056|damit sichtbar ist, was die Werbung gebracht hat
+2057|Regelmäßige Betreuung
+2058|Anpassungen nach Saison und Auslastung
+2059|Von der Beratung <span class="gr">bis zum ersten Anruf</span>
+2060|Was Sie machen, wo und wie viele Aufträge Sie schaffen.
+2061|Leistungen, Gebiet und Budget.
+2062|Anzeigen, Google-Profil, Messung.
+2063|Erste Anfragen und Optimierung.
+2064|Wir erhöhen und senken nach Ihren Vorgaben.
+2065|Betreuung der lokalen Werbung
+2066|Suchkampagnen für ein Gebiet
+2067|Einmalige Einrichtung
+2068|Wenn Sie nichts haben, wohin die Werbung führen kann
+2069|Preise verstehen sich zzgl. MwSt. Das Werbebudget zahlen Sie direkt an Google.
+2070|Wenn die Werbung läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+2071|Eine eigene Website, die aus einem Besuch eine Anfrage macht.
+2072|Eine Anfrage mit Maßen, Fotos und Termin.
+2073|Arbeitsbeispiele für Menschen aus Ihrer Umgebung.
+2074|Bestätigung der Anfrage und Bitte um Bewertung ohne Handarbeit.
+2075|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Reklama v okolí">Schreiben Sie uns {{s0}}</button>
+2076|Ich habe keine Website. Geht es trotzdem?
+2077|Ja. Die Werbung kann auf eine einfache Seite führen, die wir vorbereiten, oder direkt zu einem Anruf.
+2078|Wie viel soll ich für Werbung ausgeben?
+2079|Das hängt von Gewerk und Stadt ab. Wir nennen Ihnen den Betrag, ab dem es sinnvoll ist, und beginnen lieber vorsichtig.
+2080|Was, wenn ich zu viel Arbeit habe?
+2081|Dann fahren wir die Werbung zurück oder pausieren sie. Sie zahlen nicht für Klicks, die Sie nicht bearbeiten können.
+2082|Helfen Sie auch bei Google-Bewertungen?
+2083|Ja. Wir richten einen einfachen Weg ein, den Kunden nach dem Auftrag um eine Bewertung zu bitten.
+2084|Sagen Sie uns, was Sie machen und in welcher Umgebung. Wir sagen Ihnen, was die Werbung kosten würde und was davon zu erwarten ist. Unverbindlich.
+2085|Betreuung von Website und Onlineshop: Aktualisierungen, Anpassungen, Überwachung — Adlify
+2086|Wir kümmern uns um Ihre Website oder Ihren Onlineshop: Aktualisierungen, Backups, kleine Anpassungen und die Kontrolle, dass Formulare und Bestellungen funktionieren.
+2087|Leistungen / Websites und Onlineshops / <b>Website-Betreuung</b>
+2088|Eine Website, um die Sie sich nicht kümmern müssen. <span>Darum kümmert sich jemand, der weiß, wie.</span>
+2089|Aktualisierungen, Backups, kleine Anpassungen und die Überwachung, dass die Website läuft und Formulare wie Bestellungen ankommen. Sie schreiben nur, was geändert werden soll.
+2090|Aktualisierungen
+2091|System und Erweiterungen
+2092|erledigt
+2093|Backup
+2094|Außerhalb der Website gespeichert
+2095|Formularprüfung
+2096|Testanfrage angekommen
+2097|in Ordnung
+2098|Anpassung auf Anfrage
+2099|Neue Fotos in den Arbeitsbeispielen
+2100|Die Website ist immer aktuell
+2101|Neue Fotos, Preisänderung, neue Leistung. Sie schreiben, und es ist online.
+2102|Anpassungen im Rahmen der monatlichen Betreuung
+2103|Fehler bemerken wir früher als der Kunde
+2104|Wir prüfen, ob Formulare und Bestellungen wirklich ankommen.
+2105|regelmäßige Testabsendungen
+2106|Geringeres Ausfallrisiko
+2107|Eine nicht aktualisierte Website ist der häufigste Grund, warum sie jemand angreift.
+2108|Aktualisierungen und Backups
+2109|Ein Ansprechpartner für alles
+2110|Sie müssen nicht für jede Kleinigkeit einen Programmierer suchen.
+2111|Anforderungen über das Kundenportal
+2112|Ein defektes Formular <mark>bemerken Sie nicht</mark>. Sie bemerken erst, dass keine Anfragen mehr kommen.
+2113|Eine Website ist am Tag des Starts nicht fertig. Ohne Wartung altert sie nach und nach, wird langsamer, und gelegentlich geht unbemerkt etwas kaputt.
+2114|Beispiel: Monatliche Betreuung
+2115|Monatliche Betreuung
+2116|Was im Monat erledigt wurde
+2117|Backups
+2118|Außerhalb der Website gespeichert
+2119|Formularprüfung
+2120|Testabsendungen
+2121|Anpassungen auf Anfrage
+2122|Texte, Fotos, Preise
+2123|Zusammenfassung
+2124|Was wir erledigt haben und was wir empfehlen
+2125|Anforderungen geben Sie ein
+2126|im Portal
+2127|Wartung und Anpassungen. <span class="gr">In einem monatlichen Betrag.</span>
+2128|von System, Vorlage und Erweiterungen
+2129|regelmäßig, außerhalb der Website gespeichert
+2130|Überwachung
+2131|ob die Website läuft und die Formulare funktionieren
+2132|Kleine Anpassungen
+2133|Texte, Fotos, Preise, neue Unterseiten im vereinbarten Umfang
+2134|Hilfe, wenn etwas kaputtgeht
+2135|Wiederherstellung aus dem Backup und Reparatur
+2136|Monatliche Zusammenfassung
+2137|was erledigt wurde
+2138|Von der Übernahme <span class="gr">bis zur regelmäßigen Betreuung</span>
+2139|Welche Website Sie haben und was daran zu tun ist.
+2140|Übernahme
+2141|Zugänge, erstes Backup, Zustandsprüfung.
+2142|je nach Zustand
+2143|Erste Korrekturen
+2144|Was sofort in Ordnung gebracht werden muss.
+2145|jeden Monat
+2146|Aktualisierungen, Backups, Überwachung.
+2147|Anpassungen
+2148|Auf Anfrage.
+2149|Aktualisierungen, Backups, Überwachung, kleine Anpassungen
+2150|Eine klar abgegrenzte Änderung außerhalb der Betreuung
+2151|Wenn die Website in Ordnung ist, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+2152|Neue Funktionen, die die Plattform nicht hat.
+2153|Wie viele Menschen sich über die Website gemeldet haben.
+2154|Mehr Menschen auf einer Website, die funktioniert.
+2155|Wenn sich die Reparatur der alten Website nicht mehr lohnt.
+2156|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Správa webu">Schreiben Sie uns {{s0}}</button>

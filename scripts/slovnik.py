@@ -15,5 +15,7 @@ for f in sys.argv[2:]:
         strip = lambda xs: [re.sub(r'placeholder="[^"]*"', '', x) for x in xs]
         if strip(tags(u[i])) != strip(tags(t)): bad += 1; print('ZNAČKY NESEDIA', i, u[i][:60], '=>', t[:60])
     for i in range(lo, hi + 1): d[u[i]] = got.get(i, u[i])
+if len(sys.argv) > 7:  # všetkých šesť dávok: zvyšné jednotky ostávajú ako v slovenčine
+    for x in u: d.setdefault(x, x)
 json.dump(d, open(p, 'w'), ensure_ascii=False, indent=0)
 print(lang, 'jednotiek v slovníku', len(d), 'z', len(u), 'chýb značiek', bad)

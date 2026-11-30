@@ -1,0 +1,384 @@
+2157|Unsere Website hat jemand anderes gebaut. Übernehmen Sie sie?
+2158|Ja. Zuerst sehen wir sie uns an und sagen Ihnen, in welchem Zustand sie ist und was repariert werden muss.
+2159|Was alles ist eine „kleine Anpassung“?
+2160|Eine Änderung von Text, Fotos oder Preisen oder das Hinzufügen einer einfachen Unterseite. Größere Änderungen kalkulieren wir vorab gesondert.
+2161|Welche Plattformen betreuen Sie?
+2162|Shoptet, Upgates, Shopify, WooCommerce und Websites auf WordPress. Bei anderen sehen wir sie uns an und geben Bescheid.
+2163|Lässt sich die Betreuung jederzeit kündigen?
+2164|Die Bedingungen stehen im Angebot. Zugänge und Backups bleiben bei Ihnen.
+2165|Schicken Sie uns die Adresse Ihrer Website. Wir sagen Ihnen, in welchem Zustand sie ist und was die Betreuung umfassen würde. Unverbindlich.
+2166|Werbung auf TikTok und LinkedIn — Adlify
+2167|Werbung auf TikTok für ein jüngeres Publikum und auf LinkedIn für Unternehmen, die an andere Unternehmen verkaufen.
+2168|Leistungen / Werbung / <b>TikTok und LinkedIn</b>
+2169|Wenn Ihre Kunden nicht auf Facebook sind. <span>Aber anderswo.</span>
+2170|TikTok für ein jüngeres Publikum und kurze Videos, LinkedIn für Unternehmen, die an andere Unternehmen verkaufen. Wir empfehlen sie nur, wenn Ihre Zielgruppe wirklich dort ist.
+2171|Ein Publikum, das Sie anderswo nicht erreichen
+2172|Jüngere Kunden verbringen ihre Zeit auf TikTok, Entscheider in Unternehmen auf LinkedIn.
+2173|Auswahl des Kanals danach, an wen Sie verkaufen
+2174|Sie erreichen bestimmte Unternehmen und Positionen
+2175|Auf LinkedIn lässt sich nach Branche, Unternehmensgröße und Position ausrichten.
+2176|Ausrichtung auf Menschen, die über den Kauf entscheiden
+2177|Werbung in der Form, die Menschen dort erwarten
+2178|Ein kurzes Video für TikTok, ein sachlicher Beitrag für LinkedIn. Dieselbe Anzeige funktioniert nicht überall.
+2179|Inhalte, die für den jeweiligen Kanal vorbereitet sind
+2180|Vergleich mit den anderen Kanälen
+2181|Sie sehen nebeneinander, was ein Kunde über Google, über Meta und von hier kostet.
+2182|gemeinsame Messung aller Kampagnen
+2183|Wann es <span class="gr">sinnvoll ist</span>
+2184|Nicht jedes Unternehmen braucht diese Kanäle. <mark>Wir sagen Ihnen ehrlich</mark>, ob Ihres sie braucht.
+2185|Den meisten Handwerkern und lokalen Unternehmen genügen Google und Meta. TikTok und LinkedIn sind sinnvoll bei einem jüngeren Publikum, bei der Personalsuche oder beim Verkauf an Unternehmen.
+2186|Beispiel: Wann welcher Kanal
+2187|Wann welcher Kanal
+2188|Eine grobe Orientierung, keine Regel
+2190|Menschen, die bereits suchen
+2192|Menschen aus der Umgebung und Rückkehr zur Entscheidung
+2194|Jüngeres Publikum, kurzes Video
+2196|Verkauf an Unternehmen, Personalsuche
+2197|Mit einem Kanal, nicht mit allen auf einmal
+2198|in der Beratung
+2199|Ein zusätzlicher Kanal. <span class="gr">Gründlich gemacht.</span>
+2200|Einschätzung, ob es sinnvoll ist
+2201|nach Ihrer Zielgruppe und Ihrem Budget
+2202|für wen, was und mit welchem Budget
+2203|Inhalt der Anzeigen
+2204|Videos und Beiträge aus Ihren Unterlagen
+2205|Betreuung und Optimierung
+2206|nach Ergebnissen, nicht nach Eindruck
+2207|Vergleich der Kanäle
+2208|in einer Übersicht
+2209|An wen Sie verkaufen und wo er zu erreichen ist.
+2210|Kanal, Budget, Unterlagen.
+2211|1 Monat
+2212|Testlauf
+2213|Ein kleineres Budget, bis wir Zahlen sehen.
+2214|nach Zahlen
+2215|Entscheidung
+2216|Fortsetzen, anpassen oder beenden.
+2217|Kampagnenbetreuung
+2218|ab 249 € / Monat
+2219|Im Paket Pro und höher als weiterer Kanal
+2220|Eigenständige Kampagne
+2221|Preise verstehen sich zzgl. MwSt. Das Werbebudget zahlen Sie direkt an die Plattform.
+2222|Wenn es funktioniert, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+2223|Die Grundlage für die meisten Unternehmen.
+2224|Facebook und Instagram.
+2225|Alle Kanäle in einer Übersicht.
+2226|Eine Seite, auf die es sich lohnt, Werbung zu leiten.
+2227|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="TikTok a LinkedIn">Schreiben Sie uns {{s0}}</button>
+2228|Muss ich Videos drehen?
+2229|Auf TikTok ja, aber ein Smartphone genügt. Wir beraten Sie, was Sie aufnehmen sollten, und übernehmen den Schnitt.
+2230|Ist LinkedIn teuer?
+2231|Ein Klick kostet dort mehr als anderswo. Es lohnt sich, wenn ein Kunde einen großen Auftrag bedeutet.
+2232|Lässt es sich einfach ausprobieren?
+2233|Ja. Wir schlagen einen Testmonat mit kleinerem Budget vor, und danach entscheiden Sie nach den Zahlen.
+2234|Wir sagen es Ihnen und empfehlen, das Budget dorthin zu verlagern, wo es zurückkommt.
+2235|Sagen Sie uns, an wen Sie verkaufen. Wir sagen Ihnen, ob TikTok oder LinkedIn für Sie sinnvoll ist oder besser nicht. Unverbindlich.
+2236|Anpassungen des Onlineshops und Entwicklung nach Maß — Adlify
+2237|Funktionen, die Ihre Plattform nicht hat: Konfiguratoren, Großhandelspreislisten, Anbindung an Lager und Buchhaltung, Erweiterungen und Anwendungen nach Maß.
+2238|Leistungen / Websites und Onlineshops / <b>Anpassungen und Entwicklung nach Maß</b>
+2239|Wenn die Plattform nicht ausreicht. <span>Wir programmieren, was Ihnen fehlt.</span>
+2240|Anpassungen von Onlineshop und Website, eigene Funktionen und Verknüpfungen zwischen Systemen. Von der kleinen Änderung im Warenkorb bis zum Produktkonfigurator oder zur Anwendung nach Maß.
+2241|Eine Funktion, die der Wettbewerb nicht hat
+2242|Konfigurator, Preisrechner oder Bestellung nach Maß. Der Kunde wählt selbst aus, und Sie erhalten fertige Vorgaben.
+2243|Entwicklung genau für Ihr Sortiment
+2244|Schluss mit dem Abtippen von Hand
+2245|Onlineshop, Lager, Buchhaltung und Versanddienstleister tauschen ihre Daten selbst aus. Weniger Fehler, weniger Stunden am Computer.
+2246|Verknüpfung der Systeme über ihre Schnittstellen
+2247|Sie müssen die Plattform nicht wechseln
+2248|Meistens genügt es, das Fehlende zu ergänzen. Einen Wechsel empfehlen wir nur, wenn es anders nicht geht.
+2249|Wissen darüber, was welche Plattform zulässt
+2250|Sie wissen, was Sie bekommen und zu welchem Preis
+2251|Vorgaben, Umfang und Preis haben Sie schriftlich, bevor wir beginnen. In den Live-Shop geht eine Änderung erst nach Ihrer Zustimmung.
+2252|schriftliche Vorgaben und eine Testversion
+2253|Was Sie heute mit Tabelle und Telefonat umgehen, <mark>kostet Sie Zeit</mark> bei jeder Bestellung.
+2254|Eine zusätzliche Bestellung lässt sich von Hand erledigen. Bei Dutzenden am Tag wird daraus oft eine ganze Arbeitsstelle. Die Anpassung wird einmal bezahlt, die Handarbeit jeden Tag.
+2255|Beispiel: Vorgaben für eine Anpassung
+2256|Vorgaben für eine Anpassung
+2257|Großhandelspreise nach der Anmeldung
+2258|Live
+2259|Vorgaben schriftlich festgehalten
+2260|Was sich ändern soll und wie es funktionieren soll
+2261|Umfang und Preis freigegeben
+2262|Vor Beginn der Arbeit
+2263|Fertig in der Testversion
+2264|Der Live-Shop bleibt vorerst unverändert
+2265|Von Ihnen geprüft
+2266|Anmerkungen eingearbeitet
+2267|Im Onlineshop live geschaltet
+2268|Mit einer Anleitung zur Nutzung
+2269|Eingriff in den Live-Shop
+2270|erst nach Zustimmung
+2271|Von der kleinen Anpassung <span class="gr">bis zur eigenen Anwendung.</span>
+2272|Anpassungen von Design und Warenkorb
+2273|Vorlage, Produktdetail, Kasse, Texte und E-Mails
+2274|Eigene Funktionen
+2275|Produktkonfigurator, Preisrechner, Großhandelspreislisten, Treueprogramm
+2276|Systemanbindungen
+2277|Lager, Buchhaltung, Versanddienstleister, Zahlungen, CRM
+2278|Erweiterungen und Anwendungen
+2279|für Ihre Plattform oder als eigenständiges Werkzeug
+2280|Massenänderungen von Daten
+2281|Produktimport, Preise, Kategorien, Weiterleitungen
+2282|Übergabe und Wartung
+2283|Anleitung zur Nutzung und Überwachung nach der Liveschaltung
+2284|Von den Vorgaben <span class="gr">bis zur Liveschaltung</span>
+2285|Sie zeigen uns, was Ihnen fehlt oder was Sie von Hand erledigen.
+2286|Wir schreiben auf, was wir machen, wie es funktionieren wird und was es kostet.
+2287|Entwicklung
+2288|Wir arbeiten an einer Testversion, der Live-Shop läuft weiter.
+2289|Sie probieren es aus, und wir arbeiten Ihre Anmerkungen ein.
+2290|nach Vereinbarung
+2291|Wir schalten live, begleiten die ersten Tage und übergeben die Anleitung.
+2292|Was auf welcher Plattform geht. <span class="gr">Und was nicht.</span>
+2293|Jede Plattform lässt andere Eingriffe zu. In der Beratung sagen wir Ihnen, was auf Ihrer möglich ist, bevor wir irgendetwas kalkulieren.
+2294|Offene Schnittstelle für Produkte, Bestellungen, Kunden und Lager sowie die Möglichkeit eigener Anpassungen der Vorlage.
+2295|Gut machbar
+2296|Anbindung an Lager und Buchhaltung, Großhandelspreislisten, eigene Elemente in der Vorlage
+2297|in Kasse und Kern der Plattform nicht eingegriffen wird
+2298|Anpassungen des Designs und eigene Skripte in der Vorlage, Erweiterungen über Add-ons und die Schnittstelle der Plattform.
+2299|Anpassungen der Vorlage, eigene Elemente auf der Seite, Anbindung über Exporte und Schnittstelle
+2300|der Zugang zur Schnittstelle von Tarif und Bedingungen der Plattform abhängt; wir prüfen ihn als Erstes
+2301|Eigene Apps, Anpassungen des Themes und Automatisierungen rund um Bestellungen und Produkte.
+2302|eigene Apps, Anpassungen des Themes, Anbindung an Werkzeuge Dritter
+2303|sich die Kasse nur eingeschränkt ändern lässt und ein Teil der Funktionen an einen höheren Tarif gebunden ist
+2304|Offener Code auf Ihrem Hosting. Anpassen lässt sich fast alles, einschließlich Warenkorb und Kasse.
+2305|eigene Erweiterungen, Eingriffe in Warenkorb und Kasse, jede beliebige Anbindung
+2306|jede Anpassung bei Aktualisierungen gepflegt werden muss; das können wir im Rahmen der Wartung übernehmen
+2307|Rechner, Portal oder internes Werkzeug
+2308|Preise verstehen sich zzgl. MwSt. Gebühren an die Plattform und an Dienste Dritter zahlen Sie direkt an die Anbieter.
+2309|Wenn die Anpassung läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+2310|Der Kunde stellt sich das Produkt selbst zusammen und sieht sofort den Preis.
+2311|Mehrere Sprachen, Währungen und Lager brauchen einen Onlineshop, der darauf vorbereitet ist.
+2312|Einen besseren Onlineshop lohnt es sich mehr Menschen zu zeigen.
+2313|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Úpravy a vývoj na mieru">Schreiben Sie uns {{s0}}</button>
+2314|Ich kann nicht genau beschreiben, was ich brauche. Ist das ein Problem?
+2315|Nein. Es genügt zu zeigen, was Sie heute von Hand erledigen oder was Ihnen fehlt. Die Vorgaben schreiben wir auf und legen sie Ihnen zur Freigabe vor.
+2316|Was, wenn es auf unserer Plattform nicht geht?
+2317|Das sagen wir Ihnen vor Beginn der Arbeit und schlagen einen anderen Weg vor: ein eigenständiges Werkzeug neben dem Onlineshop oder den Wechsel auf eine andere Plattform.
+2318|Funktioniert die Anpassung nach einer Aktualisierung der Plattform nicht mehr?
+2319|Das kann passieren. Deshalb bieten wir eine Wartung an, in der wir Anpassungen nach Aktualisierungen prüfen und korrigieren.
+2320|Wem gehört, was Sie entwickeln?
+2321|Nach der Bezahlung Ihnen. Sie erhalten auch die Anleitung und die Zugänge.
+2322|Zeigen Sie uns, was Ihnen im Onlineshop fehlt oder was Sie von Hand erledigen. Wir sagen Ihnen, ob es geht, wie und zu welchem Preis. Unverbindlich.
+2323|Website für Handwerker und lokale Unternehmen — Adlify
+2324|Eine einfache Website, die Anfragen bringt: was Sie machen, wo, Arbeitsbeispiele und ein Formular, über das sich der Kunde meldet. Einschließlich Google-Profil und Messung.
+2325|Leistungen / Websites und Onlineshops / <b>Website für Handwerker</b>
+2326|Eine Website, die Ihnen Anfragen bringt. <span>Nicht nur eine Visitenkarte im Internet.</span>
+2327|Für Handwerker und lokale Unternehmen. Der Kunde sieht darauf sofort, was Sie machen, wo und wie Ihre Arbeit aussieht, und ruft mit einem Antippen an oder schickt eine Anfrage.
+2328|Menschen aus der Umgebung finden Sie
+2329|Wenn jemand Ihr Gewerk in Ihrer Stadt sucht, erscheinen Sie und nicht nur der Wettbewerb.
+2330|eine Website, die für Ihre Leistungen und Ihre Umgebung geschrieben ist, und das Google-Profil
+2331|Der Kunde meldet sich von selbst
+2332|Eine Nummer, die sich antippen lässt, und ein kurzes Formular. Die Anfrage kommt bei Ihnen mit der Angabe an, was wo zu tun ist.
+2333|Anfrageformular und klare Handlungsaufforderung auf jeder Seite
+2334|Sie wirken vertrauenswürdig
+2335|Fotos echter Arbeit, Kontaktdaten und Angaben zum Unternehmen. Der Kunde weiß, mit wem er es zu tun hat, bevor er anruft.
+2336|Beispiele Ihrer Arbeit und übersichtliches Design
+2337|Sie wissen, woher die Anfragen kommen
+2338|Sie sehen, wie viele Menschen angerufen und geschrieben haben und ob sie über Google, über Werbung oder über eine Empfehlung kamen.
+2339|Wer Sie im Internet nicht findet, <mark>ruft einen anderen an</mark>. Auch wenn Sie es besser gemacht hätten.
+2340|Empfehlungen funktionieren, lassen sich aber nicht erhöhen, wenn Sie gerade keine Arbeit haben. Eine Website mit Anfrageformular arbeitet auch dann, wenn Sie auf der Baustelle sind und nicht ans Telefon gehen.
+2341|Beispiel: Neue Anfrage über die Website
+2342|Per E-Mail eingegangen, während Sie bei einem Auftrag waren
+2343|Kesseltausch, Einfamilienhaus
+2344|Wo
+2345|Augsburg und Umgebung
+2346|Wann
+2347|So schnell wie möglich
+2348|2 angehängt
+2349|Telefon und E-Mail des Kunden
+2350|zurückrufen
+2351|Eine fertige Website. <span class="gr">Ohne Sorgen um die Technik.</span>
+2352|Startseite mit klarem Angebot
+2353|was Sie machen, wo Sie tätig sind und wie man Sie erreicht
+2354|Leistungsseiten
+2355|jede Leistung einzeln, damit man Sie auch bei einer konkreten Suche findet
+2356|aus Fotos, die Sie uns schicken; wir beraten, was und wie zu fotografieren ist
+2357|Anfrageformular und Nummer zum Antippen
+2358|die Anfrage kommt an Ihre E-Mail-Adresse
+2359|Anlegen oder Überarbeiten, damit Sie auf der Karte sind
+2360|wie viele Menschen sich gemeldet haben und wie Sie die Website bearbeiten
+2361|Von der Beratung <span class="gr">bis zur ersten Anfrage</span>
+2362|Wir besprechen, was Sie machen, wo und welche Kunden Sie möchten.
+2363|Unterlagen
+2364|Sie schicken Fotos und ein paar Sätze zu Ihren Leistungen. Die Texte schreiben wir.
+2365|Entwurf und Erstellung
+2366|Sie erhalten die Website zur Ansicht, und wir arbeiten Ihre Anmerkungen ein.
+2367|Domain, Google-Profil, Messung, Testanfrage.
+2368|Neue Fotos, Anpassungen und Aktualisierungen erledigen wir für Sie.
+2369|Angebot, Arbeitsbeispiele, Kontakt und Anfrageformular auf einer Seite
+2370|Startseite, Leistungsseiten, Arbeitsbeispiele, Kontakt, Google-Profil und Messung
+2371|Preise verstehen sich zzgl. MwSt. Domain und Hosting zahlen Sie direkt an den Anbieter, bei der Auswahl helfen wir.
+2372|Google-Werbung nur für Ihre Stadt und Umgebung, wenn Sie sofort Anfragen brauchen.
+2373|Der Kunde gibt Schritt für Schritt ein, was er braucht, und Sie erhalten eine Unterlage für das Angebot.
+2374|Bestätigung der Anfrage, Erinnerungen und Bitte um Bewertung ohne Handarbeit.
+2375|Einmal im Monat eine Übersicht, wie viele Anfragen kamen und woher.
+2376|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Web pre remeselníka">Schreiben Sie uns {{s0}}</button>
+2377|Ich habe keine Zeit, Texte zu schreiben. Ist das ein Problem?
+2378|Nein. Uns genügen ein kurzes Gespräch und Fotos, die Texte schreiben wir und legen sie Ihnen zur Freigabe vor.
+2379|Ich habe nur eine Facebook-Seite. Brauche ich auch eine Website?
+2380|Facebook finden diejenigen, die Sie bereits kennen. Wer über Google einen Handwerker sucht, findet eher eine Website und ein Google-Profil.
+2381|Kann ich die Website selbst bearbeiten?
+2382|Ja, das Übliche wie Fotos und Texte schaffen Sie nach einer Einweisung. Wenn Sie nicht möchten, erledigen wir es im Rahmen der Betreuung.
+2383|Domain und Hosting, zusammen in der Regel einige Dutzend Euro pro Jahr. Den genauen Betrag nennen wir Ihnen vorab schriftlich.
+2384|Wir besprechen, was Sie machen und welche Kunden Sie möchten, und schlagen Ihnen eine Website mit Preis vor. Unverbindlich.
+2385|Website-Briefing — Adlify
+2386|Grundlage für den Entwurf Ihrer neuen Website.
+2387|Adlify, Startseite
+2388|Erzählen Sie uns von <span data-astro-cid-wqdzicrf="">Ihrer neuen Website.</span>
+2389|Füllen Sie dieses Formular <strong data-astro-cid-wqdzicrf="">einmal</strong> aus, und wir bereiten einen Entwurf nach Ihren Vorstellungen vor. Je mehr Einzelheiten, desto genauer der erste Entwurf.
+2390|0 % ausgefüllt
+2391|Adlify · Website-Briefing
+2392|Erzählen Sie uns von <span class="grad-text" data-astro-cid-wqdzicrf="">Ihrer neuen Website</span>
+2393|Füllen Sie dieses Formular <strong data-astro-cid-wqdzicrf="">einmal</strong> aus, und wir bereiten einen Entwurf genau nach Ihren Vorstellungen vor. Je mehr Details, desto genauer der erste Entwurf.
+2394|Nicht ausfüllen<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" data-astro-cid-wqdzicrf="">
+2395|Bei wem wir uns mit dem Entwurf melden
+2396|Vor- und Nachname<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2397|Max Mustermann
+2398|E-Mail<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2399|max@firma.de
+2400|Telefon<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2401|Ihre Position<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2402|Geschäftsführer, Marketing…
+2403|Womit Sie sich befassen
+2404|Name des Unternehmens / der Marke<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2405|Firma GmbH
+2406|Branche<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2407|Branche wählen…
+2408|Heizung, Lüftung, Klima / Wärmepumpen
+2409|Bauwesen / Sanierungen
+2410|Kfz-Dienstleistungen
+2411|Hochzeitsdienstleistungen
+2412|Onlineshop / Verkauf
+2413|Solar / Photovoltaik
+2414|Immobilien
+2415|Beauty / Wellness
+2416|Gastronomie / Restaurant
+2417|Dienstleistungen (sonstige)
+2418|Sonstiges…
+2419|Geben Sie Ihre Branche ein
+2420|Aktuelle Website<span class="opt" data-astro-cid-wqdzicrf="">falls vorhanden</span>
+2421|www.ihrewebsite.de / keine
+2422|Sitz / Einsatzgebiet<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2423|Augsburg / ganz Deutschland
+2424|Unternehmensgröße<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2425|Selbstständig / 1 Person
+2426|Projekt und Ziele
+2427|Was die Website erreichen soll
+2428|Art des Projekts<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2429|Neue Website von Grund auf
+2430|Redesign einer bestehenden
+2431|Landingpage
+2432|Hauptziele der Website<span class="opt" data-astro-cid-wqdzicrf="">wählen Sie alles Zutreffende</span>
+2433|Anfragen gewinnen
+2434|Online verkaufen
+2435|Marke aufbauen
+2436|Reservierungen
+2437|Informieren
+2438|Anderes Ziel
+2439|Was ist die wichtigste Handlung, die der Besucher ausführen soll?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2440|Z. B. „Anrufen“, „Anfrageformular ausfüllen“, „Produkt kaufen“, „Termin reservieren“.
+2441|Anfrageformular ausfüllen
+2442|Terminvorstellung<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2443|Bitte wählen…
+2444|Innerhalb von 2 Wochen
+2445|Innerhalb von 1 Monat
+2446|Innerhalb von 2–3 Monaten
+2447|Ich habe keinen festen Termin
+2448|Richtbudget<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2449|Bis 500 €
+2450|Weiß ich noch nicht
+2451|Zielgruppe
+2452|Für wen wir die Website erstellen
+2453|An wen verkaufen Sie / wer ist Ihr Kunde?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2454|Z. B. Eigentümer von Einfamilienhäusern zwischen 35 und 55 Jahren, die sich mit ihrer Heizung befassen…
+2455|Sprachen der Website<span class="opt" data-astro-cid-wqdzicrf="">alles auswählen</span>
+2456|Märkte / Länder<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2457|DE, AT…
+2458|Inhalt und Funktionen
+2459|Was die Website alles braucht
+2460|Voraussichtliche Bereiche / Unterseiten<span class="opt" data-astro-cid-wqdzicrf="">alles auswählen</span>
+2461|Leistungen / Produkte
+2462|Referenzen
+2465|Anderer Bereich
+2466|Funktionen<span class="opt" data-astro-cid-wqdzicrf="">alles auswählen</span>
+2467|Kontaktformular
+2468|Onlineshop / Zahlungen
+2470|Karte
+2471|Galerie
+2473|Kundenbereich
+2474|Andere Funktion
+2475|Stand der Inhalte (Texte, Fotos)<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2476|Ich habe fertige Texte und Fotos
+2477|Ich habe einen Teil, einiges muss ergänzt werden
+2478|Ich habe nichts und brauche Hilfe
+2479|Unterlagen<span class="opt" data-astro-cid-wqdzicrf="">Zutreffendes ankreuzen</span>
+2480|Ich habe ein Logo
+2481|Ich habe eigene Fotos
+2482|Ich brauche Texte
+2483|Design und Bildsprache
+2484|Wie die Website wirken und aussehen soll
+2485|Stil<span class="opt" data-astro-cid-wqdzicrf="">wählen Sie alles, was Ihnen gefällt</span>
+2486|Modern / klar
+2487|Minimalistisch
+2488|Luxuriös
+2489|Verspielt / mutig
+2490|Geschäftlich
+2491|Natürlich
+2492|Technisch
+2494|Farbschema
+2495|Beginnen Sie mit einer Vorgabe oder stellen Sie eigene Farben ein. Sie müssen es nicht genau treffen — es dient als Richtung.
+2496|Warme Energie
+2497|Marineblau + Koralle
+2499|dunkel + grün
+2500|Premium Gold
+2501|schwarz + gold
+2502|Natürlich
+2503|grün + creme
+2504|Vertrauenswürdiges Blau
+2505|geschäftlich
+2506|Primärfarbe
+2507|Sekundärfarbe
+2508|Akzent
+2509|Anmerkung zu den Farben<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2510|Z. B. ich habe Firmenfarben aus dem Logo…
+2511|Schriftart
+2512|Moderne Serifenlose
+2513|Klassische Serifenschrift
+2514|Technische Monospace
+2515|Das überlasse ich Ihnen
+2516|Hell oder dunkel?
+2517|☀ Hell
+2518|☾ Dunkel
+2519|Websites, die Ihnen gefallen<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2520|Fügen Sie 1–3 Links zu Websites ein, deren Stil Ihnen gefällt (auch vom Wettbewerb).
+2522|Was gefällt Ihnen dagegen nicht?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2523|Was wir vermeiden sollen (Farben, Elemente, Stil)…
+2524|Haben Sie ein Brand Manual / Design Manual?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2525|Ja
+2526|Nein
+2527|Technische Details
+2528|Domain, Hosting, Anbindungen
+2529|Domain<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2530|ihredomain.de
+2531|Stand der Domain<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2532|Vorhanden und funktioniert
+2533|Vorhanden, muss aber weitergeleitet werden
+2534|Noch nicht vorhanden
+2535|Ich brauche Hilfe bei der Auswahl
+2536|Hosting<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2537|Ich habe eigenes Hosting
+2538|Habe ich nicht, bitte kümmern Sie sich darum
+2539|Weiß ich nicht
+2540|Benötigte Anbindungen / Integrationen<span class="opt" data-astro-cid-wqdzicrf="">alles auswählen</span>
+2544|Karten / soziale Netzwerke
+2545|Andere Integration
+2546|Soll die Website mehrsprachig sein?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2547|Alles Weitere
+2548|Freier Raum für Ihre Gedanken
+2549|Zusätzliche Anmerkungen<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2550|Alles Wichtige, wonach wir nicht gefragt haben — besondere Anforderungen, Ihre Vision, Bedenken…
+2551|Briefing absenden →
+2552|Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Daten zum Zweck der Erstellung des Entwurfs zu. Die Daten geben wir nicht an Dritte weiter.
+2553|Vielen Dank! Wir haben Ihr Briefing erhalten.
+2554|Wir sind Ihre Vorstellungen durchgegangen und bereiten den ersten Entwurf vor. Wir melden uns per E-Mail, sobald die Entwürfe fertig sind.

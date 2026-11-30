@@ -146,7 +146,6 @@
 164|Tudja meg, <span class="gr">hol vész el a költségkeret.</span>
 165|Az űrlap egy percet vesz igénybe. A riportot 48 órán belül megkapja, és semmire sem kötelezi.
 166|Ingyenes auditot kérek {{s0}}
-167|Blog — Adlify
 168|Gyakorlati cikkek weboldalakról, webáruházakról, hirdetésről és automatizálásról szakembereknek, helyi cégeknek és webáruházaknak.
 169|Blog. <span>Abból, amit valóban csinálunk.</span>
 170|Gyakorlati cikkek weboldalakról, webáruházakról, hirdetésről és automatizálásról. Közhelyek nélkül, azzal, ami azonnal használható.
