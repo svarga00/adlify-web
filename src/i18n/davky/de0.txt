@@ -1,0 +1,481 @@
+0|Seite nicht gefunden — Adlify
+1|Diese Seite gibt es nicht. Gehen Sie zurück zur Startseite oder sehen Sie sich unsere Leistungen an.
+3|Leistungen {{s0}}
+4|Leistungen
+5|<i>{{s0}}</i>Werbung
+6|Kampagnen, die Menschen zu Ihnen bringen, die gerade suchen, was Sie anbieten.
+8|Suche, Shopping und YouTube
+10|Facebook und Instagram
+11|Lokale Werbung
+12|Für Handwerker und lokale Unternehmen
+13|TikTok und LinkedIn
+14|Wenn Ihre Zielgruppe genau dort ist
+15|Messung und Reports
+16|Damit Sie sehen, was zurückkommt
+17|<i>{{s0}}</i>Websites und Onlineshops
+18|Eine Website oder ein Onlineshop, der vertrauenswürdig wirkt und Kunden bringt.
+19|Website für Handwerker
+20|Eine einfache Website, die Anfragen bringt
+21|Firmenwebsite
+22|Präsentation von Unternehmen und Leistungen
+23|Onlineshop
+25|Website-Betreuung
+26|Aktualisierungen, Anpassungen, Überwachung
+27|Anpassungen und Entwicklung nach Maß
+28|Funktionen, die die Plattform nicht hat
+29|<i>{{s0}}</i>Expansion in einen neuen Markt
+30|Verkauf in Tschechien, der Slowakei und Ungarn, ohne dort eigene Mitarbeiter zu haben.
+31|Expansion des Onlineshops
+32|Kampagnen, Feed und Texte in der Sprache des Marktes
+33|Marktanalyse
+34|Was Sie im neuen Markt erwartet und was es kostet
+35|Lokalisierung des Onlineshops
+36|Übersetzung, Versand, Zahlungen, Währung
+37|<i>{{s0}}</i>Automatisierungen und Anwendungen
+38|Weniger Handarbeit. Konfiguratoren, Formulare und Systeme, die ihre Daten selbst austauschen.
+39|Prozessautomatisierung
+40|Anfragen, Angebote, Erinnerungen, Reports
+41|Systemanbindung
+42|Onlineshop, Lager, Buchhaltung, CRM
+43|Produktkonfigurator
+44|Der Kunde stellt sich das Produkt selbst zusammen, auch in 3D
+45|Anfrageformular nach Maß
+46|Detaillierte Anfrage Schritt für Schritt, mit Preis sofort
+47|Internes CRM und Kalkulation
+48|Aufträge, Angebote und Rechnungen an einem Ort
+49|Anwendung nach Maß
+50|Portal, Rechner, internes Werkzeug
+51|Sie wissen nicht, was davon Sie brauchen?
+52|Wir sehen uns Ihre Website oder Ihren Onlineshop an und sagen Ihnen, womit Sie anfangen sollten. Kostenlos.
+53|kostenlose Beratung
+54|Kostenlose Beratung anfragen
+55|Alle Leistungen
+56|Portfolio
+57|Preise
+58|Über uns
+70|Kostenlose Beratung {{s0}}
+71|Startseite
+72|Menü schließen
+78|Diese Seite gibt es nicht. <span>Den Rest der Website aber schon.</span>
+79|Der Link war fehlerhaft oder wir haben die Seite verschoben. Versuchen Sie es von hier aus.
+80|Zur Startseite {{s0}}
+82|Adlify Startseite
+83|Werbung, Websites, Onlineshops und Automatisierungen aus einer Hand.
+84|Werbung
+85|Websites und Onlineshops
+86|Expansion in einen neuen Markt
+87|Automatisierungen und Anwendungen
+88|© 2026 Adlify s.r.o. — Alle Rechte vorbehalten.
+89|Datenschutz
+90|Geschäftsbedingungen
+92|Wir verwenden Cookies für den Betrieb der Website, für Analysen und für die Personalisierung von Werbung. Details finden Sie unter <a href="/cookies" style="color: var(--bg); text-decoration: underline;">Cookies</a>.
+93|Alle akzeptieren
+94|Nur notwendige
+95|Nach oben
+96|Kostenloses Kampagnen-Audit — Adlify
+97|Prüfung Ihrer Google- und Meta-Kampagnen in 12 Punkten. Report mit konkreten Empfehlungen innerhalb von 48 Stunden, unverbindlich.
+98|Audit Ihrer Kampagnen. <span>Kostenlos und ohne Verkaufsgespräch.</span>
+99|Wir gehen Ihre Google- und Meta-Kampagnen in zwölf Punkten durch und schicken Ihnen, wo Budget verloren geht und was sich dagegen tun lässt. Ob Sie uns danach brauchen, entscheiden Sie.
+100|Was Sie nicht bekommen
+101|{{s0}}Einen automatischen Report, der aus einem Tool exportiert wurde
+102|{{s0}}Ein aufdringliches „Kennenlerngespräch“ über Ihr Geschäft
+103|{{s0}}Allgemeine Ratschläge, die für jeden gelten
+104|{{s0}}Druck, sich sofort zu entscheiden oder zu binden
+105|Audit anfordern
+106|Das Ausfüllen dauert etwa eine Minute. Der Report kommt innerhalb von 48 Stunden.
+107|Firmenname<input type="text" name="company" required="" autocomplete="organization">
+108|Website oder Onlineshop<input type="text" name="website" placeholder="www.firma.de" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false">
+109|Werbebudget pro Monat <select name="budget"><option value="">Bitte wählen…</option><option>Ich schalte noch keine Werbung</option><option>Bis 500 €</option><option>500 – 1.500 €</option><option>1.500 – 5.000 €</option><option>Über 5.000 €</option></select>
+110|Branche <select name="segment"><option value="">Bitte wählen…</option><option>Onlineshop</option><option>Bau / Handwerk</option><option>Produktion / B2B</option><option>Gesundheitswesen</option><option>Photovoltaik / erneuerbare Energien</option><option>Immobilien</option><option>Gastronomie / Hotel</option><option>Beauty / Wellness</option><option>Dienstleistungen</option><option>Sonstiges</option></select>
+111|E-Mail<input type="email" name="email" required="" autocomplete="email">
+112|Telefon <small>(optional)</small><input type="tel" name="phone" autocomplete="tel">
+113|Kostenloses Audit anfordern
+114|Ohne Kreditkarte und unverbindlich.
+115|Was Sie im Report <span class="gr">bekommen</span>
+116|Kontoprüfung in 12 Punkten
+117|Kampagnenstruktur, Keywords, Zielgruppen, Anzeigen, Gebote, Messung, Ausschlüsse und Zeitplanung.
+118|manuelle Prüfung, kein automatischer Export
+119|Branchenvergleich
+120|Klickpreis, Klickrate und Anteil der Bestellungen im Vergleich zu den üblichen Werten Ihrer Branche.
+121|Daten aus Ihren Konten
+122|Drei bis fünf konkrete Empfehlungen
+123|Genaue Schritte: was zu ändern ist, warum und was davon zu erwarten ist. Kein „probieren Sie mehr Keywords“.
+124|das, was wir in den Konten tatsächlich finden
+125|Marktpotenzial
+126|Wie viele Menschen pro Monat in Ihrer Region nach Ihren Leistungen oder Produkten suchen.
+127|Suchdaten von Google
+128|Zwölf Punkte, <span class="gr">die wir prüfen</span>
+129|Von Hand, Konto für Konto. Deshalb dauert es zwei Tage und nicht zwei Minuten.
+130|Struktur der Kampagnen und Anzeigengruppen
+131|Keywords und Suchbegriffe
+132|Auszuschließende Keywords
+133|Texte und Bilder der Anzeigen
+134|Zielgruppen und Ansprache von Website-Besuchern
+135|Gebotseinstellungen und Rentabilität
+136|Messung von Anrufen, Anfragen und Bestellungen
+137|Seiten, auf die die Werbung führt
+138|Zeitplanung und Tagesbudget
+139|Produktfeed (bei Onlineshops)
+140|Blick auf den Wettbewerb
+141|So <span class="gr">läuft es ab</span>
+142|Sie füllen das Formular aus. Der Rest liegt bei uns.
+143|Sie füllen das Formular aus
+144|Grunddaten zu Unternehmen und Werbung.
+145|etwa eine Minute
+146|Wir gehen die Konten durch
+147|Kampagnen, Website, Messung und Wettbewerb.
+148|von Hand
+149|Wir erstellen den Report
+150|Zwölf Punkte, Vergleich und Empfehlungen.
+151|innerhalb von 48 Stunden
+152|Wir schicken ihn per E-Mail
+153|Wir rufen nur an, wenn Sie darum bitten.
+154|unverbindlich
+155|Was Sie <span class="gr">am häufigsten fragen</span>
+156|Ist das Audit wirklich kostenlos? Wo ist der Haken?
+157|Es gibt keinen. Für uns ist es der beste Weg zu zeigen, was wir können, und für Sie der risikoärmste Weg, uns auszuprobieren. Wenn Sie den Report behalten und sich nicht melden, ist das in Ordnung.
+158|Was, wenn ich noch keine Werbung schalte?
+159|Wir bereiten eine Einschätzung des Potenzials vor: wie viele Menschen nach Ihren Leistungen suchen, wie der Wettbewerb aussieht und mit welchem Budget ein Start sinnvoll ist.
+160|Muss ich Zugang zum Werbekonto geben?
+161|Am besten ja, ein reiner Lesezugriff genügt. Ohne ihn können wir Website, Messung, Wettbewerb und Suchpotenzial beurteilen. Die Anleitung schicken wir nach dem Ausfüllen des Formulars per E-Mail.
+162|Wie lange dauert es?
+163|Den Report erhalten Sie innerhalb von 48 Stunden nach dem Ausfüllen des Formulars. Wir erstellen ihn von Hand.
+164|Finden Sie heraus, <span class="gr">wo Budget verloren geht.</span>
+165|Das Formular dauert eine Minute. Den Report erhalten Sie innerhalb von 48 Stunden, und er verpflichtet Sie zu nichts.
+166|Kostenloses Audit anfordern {{s0}}
+168|Praktische Artikel über Websites, Onlineshops, Werbung und Automatisierung für Handwerker, lokale Unternehmen und Onlineshops.
+169|Blog. <span>Aus dem, was wir wirklich tun.</span>
+170|Praktische Artikel über Websites, Onlineshops, Werbung und Automatisierung. Ohne Lehrsätze, mit dem, was sich sofort anwenden lässt.
+171|Die ersten Artikel <span class="gr">sind in Vorbereitung.</span>
+172|Sehen Sie sich in der Zwischenzeit an, was wir machen, oder schreiben Sie uns Ihre Frage. Wir antworten Ihnen direkt.
+173|Leistungen ansehen {{s0}}
+174|Antwort auf eine Frage
+175|Frage schreiben {{s0}}
+176|Preise — Adlify
+177|Preise für Werbung, Websites, Onlineshops, Expansion in einen neuen Markt und Automatisierungen. Den genauen Preis erhalten Sie im Angebot vor Beginn der Arbeit.
+178|Preise. <span>Ohne Sternchen im Kleingedruckten.</span>
+179|Preise, von denen wir ausgehen. Den genauen Betrag erhalten Sie im Angebot, noch bevor die Arbeit beginnt, und was nicht darin steht, berechnen wir nicht ohne Ihre Zustimmung.
+180|Abschnitte der Preisliste
+181|Die Kampagnenbetreuung zahlen Sie monatlich, das Werbebudget geht direkt an Google und Meta.
+182|Was im Preis enthalten ist {{s0}}
+184|149 € / Monat
+185|Kampagnenbetreuung für ein kleineres Budget und einen Kanal
+187|249 € / Monat
+188|Mehrere Kanäle und regelmäßige Auswertung
+190|399 € / Monat
+191|Umfangreichere Kampagnen und Produktanzeigen
+193|ab 799 € / Monat
+194|Umfang und Preis nach Vereinbarung
+195|Messung und Produktfeed
+196|Einmalige Einrichtung für eine Website oder einen Onlineshop, der bereits läuft
+197|Einmaliger Preis für die Erstellung, danach optionale monatliche Betreuung.
+198|Einseitige Website
+199|ab 390 €
+200|Angebot, Arbeitsbeispiele, Kontakt und Anfrageformular
+201|Website mit Unterseiten
+202|ab 890 €
+203|Startseite, Leistungsseiten, Arbeitsbeispiele, Google-Profil und Messung
+204|ab 1.490 €
+205|Einrichtung der Plattform, Design, Versand und Zahlungen, Produktimport, Messung
+206|Betreuung von Website oder Onlineshop
+207|ab 39 € / Monat
+208|Aktualisierungen, kleine Anpassungen, Überwachung
+209|Kleine Anpassung
+210|Eine klar abgegrenzte Änderung
+211|Anpassungspaket
+212|10 Arbeitsstunden, die Sie nach Bedarf abrufen
+213|Zusätzliche Arbeit
+214|45 € / Std.
+215|Nach tatsächlich geleisteter Zeit
+216|Es beginnt mit einem Audit. Erst danach entscheiden Sie, ob Sie weitermachen.
+217|Basis-Audit
+218|kostenlos
+219|Ein kurzer Blick auf Ihren Onlineshop und die Möglichkeiten im neuen Markt
+220|Nachfrage, Wettbewerb, Preise, Versand, Kostenschätzung und Empfehlung
+221|Start im neuen Markt
+222|Produktfeed, Kampagnen und Messung für ein Land
+223|ab 490 €
+224|Übersetzung, Währung, Versand und Zahlungen
+225|Kampagnenbetreuung im neuen Markt
+226|390 € / Monat
+227|Bei einem Werbebudget über 3.000 € pro Monat 12 % des Budgets
+228|Der Preis hängt vom Umfang ab. Sie erhalten ihn schriftlich vor Beginn der Arbeit.
+229|Automatisierung eines Prozesses
+230|ab 290 €
+231|Anfragen, Angebote, Erinnerungen oder Reports ohne Handarbeit
+232|Schritte, Verzweigungen, Anhänge, Bestätigung per E-Mail
+233|Onlineshop mit Lager, Buchhaltung oder Versanddienstleister
+234|Erweiterung nach Maß
+235|ab 990 €
+236|Eine neue Funktion für Ihre Plattform
+237|Kundenverwaltung, Preisliste und Angebote in der ersten Version
+238|ab 590 €
+239|Schritte, Regeln, Preisberechnung und Absenden der Anfrage
+240|Rechner, Portal, internes Werkzeug
+241|Wartung
+242|ab 79 € / Monat
+243|Überwachung, Aktualisierungen und kleine Korrekturen an dem, was wir gebaut haben
+244|Preise verstehen sich zzgl. MwSt.
+245|Plattformgebühren, Domain, Hosting und Werbebudget zahlen Sie direkt an die Anbieter.
+246|„Ab“ bedeutet den kleinsten Umfang
+247|Was genau Sie brauchen, klären wir in der Beratung. Sie ist kostenlos.
+248|Keine blinde Vertragsbindung
+249|Die Bedingungen der Zusammenarbeit stehen im Angebot, bevor Sie irgendetwas unterschreiben.
+250|Möchten Sie <span class="gr">einen genauen Preis?</span>
+251|Sagen Sie uns, was Sie brauchen. Wir schicken Ihnen ein Angebot mit Umfang und Betrag. Unverbindlich.
+252|Angebot
+253|Angebot anfordern {{s0}}
+255|Welche Cookies wir verwenden und warum.
+256|Navigationspfad
+257|STARTSEITE
+259|[ Rechtsdokument · Cookies ]
+260|Cookies und Tracking
+261|Welche Cookies wir verwenden, warum, und wie Sie Ihre Entscheidung jederzeit ändern können.
+262|Gültig ab:
+263|Version:
+264|Einwilligung verwalten
+265|1. Was sind Cookies
+266|Cookies sind kleine Textdateien, die beim Besuch einer Website in Ihrem Browser gespeichert werden. Sie helfen der Website, besser zu funktionieren, sich Ihre Einstellungen zu merken und in manchen Fällen zu erfassen, wie Sie die Website nutzen (für Analyse- oder Werbezwecke).
+267|2. Welche Cookies wir verwenden
+268|A) Notwendige Cookies (immer aktiv)
+269|Ohne diese kann die Website nicht funktionieren. Sie erfordern keine Einwilligung.
+270|Name
+271|Zweck
+272|Dauer
+274|Merkt sich Ihre Entscheidung zu Cookies
+275|12 Monate
+277|Gewählte Sprache der Website
+278|B) Analyse-Cookies (erfordern eine Einwilligung)
+279|Sie helfen uns zu verstehen, wie Besucher die Website nutzen. Sie identifizieren niemanden persönlich.
+280|Anbieter
+283|Besucherstatistik
+284|2 Jahre
+286|Identifizierung der Sitzung
+287|24 Stunden
+290|Heatmaps und Sitzungsaufzeichnungen
+291|1 Jahr
+292|C) Marketing-Cookies (erfordern eine Einwilligung)
+293|Sie dienen dazu, relevante Werbung auf anderen Websites anzuzeigen und deren Wirksamkeit zu messen.
+296|Identifizierung des Besuchers
+297|3 Monate
+299|Conversion-Tracking
+300|3. So verwalten Sie Ihre Einwilligung
+301|Beim ersten Besuch wird ein Cookie-Banner angezeigt, in dem Sie die einzelnen Cookie-Kategorien annehmen oder ablehnen können. Ihre Entscheidung können Sie jederzeit ändern:
+302|Mit einem Klick auf <a href="#" data-cookie-reset="">„Cookies verwalten“</a> (öffnet das Banner erneut)
+303|Durch Löschen der Cookies in Ihrem Browser
+304|Cookies können Sie auch direkt in den Einstellungen Ihres Browsers verwalten:
+309|4. Folgen einer Ablehnung
+310|Wenn Sie Analyse- und Marketing-Cookies ablehnen, funktioniert die Website ohne Einschränkungen. Wir verlieren lediglich den Überblick darüber, wie Besucher die Website nutzen, und können keine relevante Werbung anzeigen. Notwendige Cookies werden gar nicht gespeichert, wenn Sie nicht zustimmen.
+311|5. Weitere Informationen
+312|Nähere Informationen zur Verarbeitung personenbezogener Daten finden Sie in der <a href="/ochrana-udajov">Datenschutzerklärung</a>.
+313|Letzte Aktualisierung: 30. 11. 2026<br> Fragen? Schreiben Sie an: <a href="mailto:info@adlify.eu">info@adlify.eu</a>
+314|[ Inhalt ]
+315|Inhalt des Dokuments
+316|Was sind Cookies
+317|Welche Cookies wir verwenden
+318|So verwalten Sie Ihre Einwilligung
+319|Folgen einer Ablehnung
+320|Weitere Informationen
+321|Fragen und Antworten — Adlify
+322|Wie die Zusammenarbeit beginnt, was sie kostet, wann Ergebnisse kommen und wem die Konten gehören. Antworten auf die häufigsten Fragen.
+323|Fragen und Antworten. <span>Ohne Ausflüchte.</span>
+324|Das, was Menschen vor dem ersten Gespräch fragen. Einzelheiten zu einer bestimmten Leistung finden Sie auf ihrer Seite.
+325|Zusammenarbeit
+326|Wie beginnt die Zusammenarbeit?
+327|Mit einem kurzen Gespräch, das kostenlos ist. Wir besprechen, was Sie machen und was Sie brauchen, und schicken Ihnen einen Vorschlag mit Umfang und Preis.
+328|Muss ich mich an etwas binden?
+329|Die Bedingungen stehen im Angebot. Sie unterschreiben nichts blind und wissen vor der Unterschrift, wie sich die Zusammenarbeit beenden lässt.
+330|Mit wem werde ich kommunizieren?
+331|Sie haben einen Ansprechpartner für alles: Website, Werbung und Anpassungen. Anforderungen lassen sich auch über das Kundenportal eingeben.
+332|Arbeiten Sie auch für kleine Unternehmen und Selbstständige?
+333|Ja, gerade für sie. Handwerker und lokale Unternehmen sind neben Onlineshops unsere wichtigste Kundengruppe.
+334|Preise und Zahlungen
+335|Was wird es kosten?
+336|Richtpreise stehen in der Preisliste. Den genauen Betrag erhalten Sie im Angebot, noch bevor die Arbeit beginnt.
+337|Ist das Werbebudget im Preis enthalten?
+338|Nein. Das Werbebudget zahlen Sie direkt an Google oder Meta, wir berechnen die Kampagnenbetreuung.
+339|Was, wenn sich der Umfang während der Arbeit ändert?
+340|Wir sagen es Ihnen vorab, mit Preis. Was nicht im Angebot steht, berechnen wir nicht ohne Ihre Zustimmung.
+341|Was zahle ich außer Ihrer Arbeit?
+342|Je nach Leistung: Domain und Hosting, Gebühren der Shop-Plattform oder das Werbebudget. Immer direkt an den Anbieter.
+343|Ergebnisse
+344|Wann sehe ich Ergebnisse?
+345|Bei Werbung kommen die ersten Anfragen in der Regel in den ersten Wochen. Website und Onlineshop arbeiten ab dem Tag des Starts. Garantierte Zahlen versprechen wir nicht.
+346|Wie erfahre ich, ob es funktioniert?
+347|Im Kundenportal sehen Sie, wie viele Menschen sich gemeldet oder gekauft haben und was es gekostet hat. Einmal im Monat erhalten Sie dazu eine Zusammenfassung.
+348|Was, wenn es nicht funktioniert?
+349|Wir sagen es Ihnen und schlagen vor, was zu ändern oder abzuschalten ist. Wir raten Ihnen lieber von einer Ausgabe ab, als sie weiter in Rechnung zu stellen.
+350|Eigentum und Zugänge
+351|Wem gehören Website, Onlineshop und Werbekonten?
+352|Ihnen. Die Konten legen wir auf Ihren Namen an, und die Zugänge bleiben bei Ihnen, auch wenn wir die Zusammenarbeit beenden.
+353|Kann ich Dinge selbst anpassen?
+354|Ja. Nach einer Einweisung schaffen Sie die üblichen Anpassungen selbst. Wenn Sie nicht möchten, erledigen wir sie für Sie.
+355|Übernehmen Sie eine Website oder Kampagnen von einem anderen Dienstleister?
+356|Ja. Zuerst sehen wir sie uns an und sagen Ihnen, in welchem Zustand sie sind und was in Ordnung gebracht werden muss.
+357|Ihre Frage <span class="gr">war nicht dabei?</span>
+358|Schreiben Sie sie uns. Wir antworten, und es verpflichtet Sie zu nichts.
+359|Adlify — Werbung, Websites, Onlineshops und Automatisierungen
+360|Für Handwerker, lokale Unternehmen und Onlineshops: Werbung, Websites, Onlineshops, Expansion in einen weiteren Markt und Automatisierungen aus einer Hand.
+361|Neu
+362|<strong>3D-Konfiguratoren nach Maß.</strong> Neun Beispiele können Sie sofort ausprobieren.
+363|Mehr Kunden. <span>Weniger Handarbeit.</span>
+364|Websites, Onlineshops, Werbung und Automatisierungen für Handwerker, lokale Unternehmen und Onlineshops. Aus einer Hand, von einem Anbieter, der dafür einsteht, dass alles zusammen funktioniert.
+365|Kostenlose Beratung anfragen {{s0}}
+366|Konfigurator für Zaun und Tor
+367|Internes System Partner und Service
+369|Heute
+370|Tagesübersicht
+371|Aufgaben<em>12</em>
+372|Kalender
+373|Aufträge
+374|Anfragen
+375|Angebote
+376|Verträge
+377|Stunden
+378|Unterkünfte
+379|Personen
+380|Selbstständige
+381|Rekrutierung
+382|Kandidaten
+383|Stadt, Name, Bestellnummer suchen…
+384|Woche 49
+385|Beispiel mit erfundenen Daten · 6 Personen auf Baustellen
+386|Sieben Schritte von der Anfrage bis zur Rechnung
+387|Anfrage und Angebot
+388|2 Anfragen warten auf Antwort
+389|Antworten
+390|Personal für die Baustelle
+391|3 Personen warten auf einen Anruf
+392|Melden
+393|Vertrag mit dem Auftraggeber
+394|1 Baustelle läuft ohne Vertrag
+395|Klären
+396|Unterlagen der Personen
+397|Alles in Ordnung
+398|Ansehen
+399|Verträge und Bestellungen
+400|2 Bestellungen zu ergänzen
+401|Ergänzen
+402|Unterkunft und Transport
+403|Stunden und Rechnung
+404|4 Stundennachweise zur Freigabe
+405|Freigeben
+407|Geländer-Konfigurator
+409|Kundenportal
+411|Beispiel 1: Konfigurator für Zaun und Tor
+412|Beispiel 2: Internes System Partner und Service
+413|Beispiel 3: Danubra
+414|Beispiel 4: Geländer-Konfigurator
+415|Beispiel 5: punds.eu
+416|Beispiel 6: Kundenportal
+417|Beispiel 7: kovoinox.cz
+418|Wählen Sie, <span class="gr">was Ihnen näher liegt</span>
+419|Ich bin Handwerker oder ein lokales Unternehmen
+420|Ich brauche, dass mich Menschen in der Umgebung finden und sich melden. Website, Google-Profil und Werbung, die Anfragen bringt.
+421|Zeigen, wie es geht {{s0}}
+422|Gesponsert · Beispiel
+423|Heizungsbauer Augsburg · Vor Ort innerhalb von 24 Stunden
+424|Montage und Wartung von Heizkesseln. Kostenloses Angebot, rufen Sie noch heute an.
+425|Anrufen
+426|Neue Anfrage über die Website
+427|Kesseltausch, Einfamilienhaus · vor 2 Min.
+428|Ich habe einen Onlineshop
+429|Ich möchte mehr Bestellungen, weniger Handarbeit oder auch in einem weiteren Land verkaufen.
+430|Slowakei
+431|Hier verkaufen Sie
+433|Tschechien
+434|6.290 Kč
+435|Ungarn
+436|Neuer Markt
+437|99.900 Ft
+438|3D-Konfiguratoren. <span class="gr">Maßgeschneidert für Ihre Produkte.</span>
+439|Der Kunde gibt die Maße ein, wählt Varianten und sieht sofort das 3D-Modell, die Stückliste und den Preis. Bei Ihnen kommt eine fertige Anfrage an.
+440|Neun Beispiele können Sie sofort ausprobieren. Ihren bauen wir nach Ihren Produkten, Regeln, Preisen und Ihrem Erscheinungsbild.
+441|Ich möchte so einen für mein Unternehmen {{s0}}
+442|Wie es funktioniert und was es kostet {{s0}}
+443|Konfigurator-Beispiel: Zaun und Tor
+444|Zaun und Tor
+445|Grundriss des Grundstücks, fünf Füllungen, Tore, Schnittplan und Stückliste.
+446|Ausprobieren {{s0}}
+447|Konfigurator-Beispiel: Pergola
+449|Freistehend oder am Haus, drei Dächer, Seitenwände und Zubehör.
+450|Konfigurator-Beispiel: Fenster und Balkontüren
+451|Fenster und Balkontüren
+452|Mehrere Fenster auf einmal, Flügel, Profil, Verglasung und Montage.
+453|Konfigurator-Beispiel: Garagentor
+454|Garagentor
+455|Sektional- oder Rolltor, Design, Fenster und Antrieb.
+456|Konfigurator-Beispiel: Terrassenverglasung
+457|Terrassenverglasung
+458|Schiebe- oder Faltsystem, eine bis drei Seiten.
+459|Konfigurator-Beispiel: Sonnenschutz
+460|Sonnenschutz
+461|Jalousien, Rollos und Screens nach Fenstermaß.
+462|Konfigurator-Beispiel: Terrasse
+463|Terrasse
+464|Form, Dielen, Verlegerichtung, Unterkonstruktion und Treppe.
+465|Konfigurator-Beispiel: Fußbodenheizung
+466|Fußbodenheizung
+467|Räume, Heizkreise, Verteiler und Leistung.
+468|Konfigurator-Beispiel: Geländer
+469|Geländer
+470|Abschnitte und Treppen, Füllung, Verankerung, Zeichnung mit Maßen und Stückliste mit Preis.
+471|Automatisierung nach Branche. <span class="gr">Nicht eine Vorlage für alle.</span>
+472|Jede Branche verliert ihre Zeit an anderer Stelle. Zuerst finden wir heraus, wo Sie sie verlieren, und automatisieren genau das.
+473|Zäune, Tore und Geländer
+474|Konfigurator mit Preis und Stückliste
+475|Anfrage direkt als Unterlage für die Fertigung
+476|Angebot aus den eingegebenen Maßen
+477|Heizung, Wasser und Elektro
+478|Anfrage mit Fotos und Maßen
+479|Einsatzplanung und Erinnerungen
+480|Bitte um Bewertung nach dem Auftrag
+481|Bau und Sanierung
+482|Kalkulation aus der eigenen Preisliste
+483|Stand der Aufträge und Personen an einem Ort
+484|Aus dem Angebot direkt die Anzahlungsrechnung
+485|Fertigung nach Maß
+486|Vorgaben vom Kunden ohne Telefonieren
+487|Teileliste und Schnittplan
+488|Anbindung an das Lager
+489|Onlineshops
+490|Die Bestellung geht von selbst ins Lager und in die Buchhaltung
+491|Erinnerungen, Bewertungen, abgebrochener Warenkorb
+492|Zahlen für jeden Markt getrennt
+493|Personal- und Serviceunternehmen
+494|Verwaltung von Personen, Verträgen und Dokumenten
+495|Anfragen von Bewerbern und von Unternehmen
+496|Abrechnungsunterlagen ohne Abtippen
+497|Wie die Automatisierung abläuft {{s0}}
+498|Alles, was wir anbieten. <span class="gr">Aus einer Hand.</span>
+499|Alle Leistungen {{s0}}
+502|<i>{{s0}}</i>Lokale Werbung
+503|<i>{{s0}}</i>TikTok und LinkedIn
+504|<i>{{s0}}</i>Messung und Reports
+505|Kesseltausch · vor 2 Min.
+506|Websites und Onlineshops
+507|<i>{{s0}}</i>Website für Handwerker
+508|<i>{{s0}}</i>Firmenwebsite
+509|<i>{{s0}}</i>Onlineshop
+510|<i>{{s0}}</i>Website-Betreuung
+511|<i>{{s0}}</i>Anpassungen und Entwicklung nach Maß
+512|<i>{{s0}}</i>Expansion des Onlineshops
+513|<i>{{s0}}</i>Marktanalyse
+514|<i>{{s0}}</i>Lokalisierung des Onlineshops
+515|<i>{{s0}}</i>Prozessautomatisierung
+516|<i>{{s0}}</i>Systemanbindung
+517|<i>{{s0}}</i>Produktkonfigurator
+518|<i>{{s0}}</i>Anfrageformular nach Maß
+519|<i>{{s0}}</i>Internes CRM und Kalkulation
+520|<i>{{s0}}</i>Anwendung nach Maß
+521|Konfigurator-Beispiel
+522|Geländer nach Maß
+523|Länge
+525|Preis mit Montage
+526|Von der Werbung bis zur Anfrage. <span class="gr">Ein Auftrag, nicht drei.</span>
+527|Die Werbung bringt einen Menschen auf die Website, und die Website macht aus ihm eine Anfrage. Wenn das drei Dienstleister erledigen, steht niemand für das Ergebnis ein.
+528|Klickt auf die Anzeige
+529|Suchte nach „Kesseltausch Augsburg“.
+530|Kommt auf die Website
+531|Eine Seite genau zu dem, was er suchte.
+532|Sendet eine Anfrage

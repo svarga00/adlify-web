@@ -1,0 +1,376 @@
+533|A form with photos, filled in within three minutes.
+534|Gets a confirmation
+535|You get a notification on your phone.
+536|The enquiry is in the overview
+537|You see which ad it came from and what it cost.
+538|Suppliers you had to find for this
+539|one
+540|We don't claim to be the best. <span class="gr">We understand what we do.</span>
+541|We don't promise top positions or miracles within a week. First we want to understand how your company makes money, and only then do we propose anything.
+542|We also tell you what you don't want to hear
+543|When something isn't worth it for you, we write and tell you before you pay for it.
+544|You know the price in advance
+545|The scope and the amount are in the quote. We don't charge for anything outside it without your consent.
+546|You check the results yourself
+547|The figures are in your client portal; you don't wait for what we choose to show you.
+548|Our latest <span class="gr">projects</span>
+549|All projects {{s0}}
+550|Fence and gate configurator, demo
+551|3D configurator
+552|The customer draws their plot, chooses the type of fence and gate and gets a model, a bill of materials and an indicative price.
+554|Floor plan
+555|Bill of materials
+556|Cutting plan
+557|Open the demo {{s0}}
+558|Internal system
+559|Custom administration
+560|Runs the company from enquiry to invoice: jobs, people, contracts, documents, accommodation and hours.
+561|People and documents
+562|Invoicing
+563|Danubra, demo
+564|A website for a service that arranges accommodation for companies' posted workers.
+565|Several languages
+566|Enquiry form
+567|Open danubra.netlify.app {{s0}}
+568|How you <span class="gr">start with us</span>
+569|The first step costs you nothing and commits you to nothing.
+570|Consultation
+571|We talk about what you do and what is holding you back.
+572|Proposal with a price
+573|You get it in writing: what we will do, in what order and for how much.
+574|within a few days
+575|Work
+576|We build, set up and keep showing you where we are.
+577|depending on scope
+578|Launch
+579|We test it together and put it live.
+580|after your approval
+581|You see the figures in the client portal whenever you want.
+582|ongoing
+583|Not sure <span class="gr">where to start?</span>
+584|We'll look at your website or online shop and tell you what we would do first and what it would cost. No obligation.
+585|Contact — Adlify
+586|Write or call. The first consultation is free and commits you to nothing.
+587|Write to us. <span>The first consultation is free.</span>
+588|A few sentences about what you do and what you need are enough. We'll get back to you and arrange a short conversation.
+589|Write a message {{s0}}
+590|Email
+592|Phone
+593|Write to us <span class="gr">straight from here</span>
+594|A few sentences are enough. We'll reply by email or call, depending on what you give us.
+595|The first consultation is free and without obligation.
+596|You get the proposal with a price in writing.
+597|We use your details only to reply.
+598|Please fill in your name, a valid email and a message.
+599|Sending…
+600|Thank you, your message has been sent. We'll get back to you as soon as possible.
+601|The message could not be sent. Try again or write to info@adlify.eu.
+602|First name and surname
+603|Company <em>optional</em>
+604|Phone <em>optional</em>
+605|What can we help you with
+606|Choose a topic
+607|Website or online shop
+608|Automation and apps
+609|Something else
+610|Message
+611|Send message {{s0}}
+612|By sending, you agree to the processing of your data under the <a href="/ochrana-udajov">privacy policy</a>.
+613|Where to find us <span class="gr">and who we are</span>
+614|When you can reach us
+615|Monday to Friday, 8:00 – 18:00
+616|Office
+617|Address
+619|Please arrange a meeting in advance.
+620|Open in the map {{s0}}
+621|Operator
+622|Business name
+624|Registered office
+626|Company ID (IČO)
+627|Tax ID (DIČ)
+628|VAT ID (IČ DPH)
+629|SK2123321761 (registered under § 7a)
+630|Registration
+632|What happens <span class="gr">when you get in touch</span>
+633|We get back to you
+634|By email or phone, depending on what you gave us.
+635|as soon as possible
+636|A short conversation
+637|We talk about what you do, what is holding you back and what you would like to achieve.
+638|You get it in writing: what we would do, in what order and for how much.
+639|no obligation
+640|About us — Adlify
+641|An agency for tradespeople, local businesses and online shops. Websites, online shops, advertising and automation from one supplier.
+642|We don't claim to be the best. <span>We understand what we do.</span>
+643|Adlify builds websites and online shops and runs advertising and automation for tradespeople, local businesses and online shops. All under one roof, so you don't have to find three suppliers and hope they agree with each other.
+644|Who we <span class="gr">work for</span>
+645|Tradespeople
+646|Heating engineers, electricians, joiners, metalworkers. You need enquiries from your area, not a website that sits in a drawer.
+647|website, Google profile, local advertising
+648|Local businesses
+649|Services and premises that live off customers in their town and the surrounding area.
+650|company website, advertising, enquiry tracking
+651|You want more orders, less manual work, or to sell across the border too.
+652|online shop, advertising, expansion, custom changes
+653|How we <span class="gr">work</span>
+654|Six things that apply to every job, small or large.
+655|The quote is written in advance
+656|Scope, deadline and price. We don't charge for anything outside the quote without your consent.
+657|A test version first
+658|You see and approve changes before they go to the live website or online shop.
+659|We speak plainly
+660|You don't need to know the abbreviations. We explain what we do and why.
+661|You see the results yourself
+662|In the client portal you have the figures, ads for approval and invoices.
+663|We say when it isn't worth it
+664|We would rather talk you out of an unnecessary expense than invoice it.
+665|What we build is yours
+666|The access, the accounts and the content stay with you, even if we part ways.
+667|What we <span class="gr">work with</span>
+668|Google Ads, Meta (Facebook and Instagram), Google Analytics, product feeds and price comparison sites.
+669|Shoptet, Upgates, Shopify, WooCommerce and custom websites.
+670|Automation
+671|Connections between an online shop, warehouse and accounting, configurators, forms and custom apps.
+672|View portfolio {{s0}}
+673|Let's start <span class="gr">with a consultation.</span>
+674|Tell us what you do and what is holding you back. We'll say what we would do first and what it would cost. No obligation.
+675|Terms and conditions — Adlify
+676|General terms and conditions for the provision of marketing services.
+677|TERMS AND CONDITIONS
+678|[ Legal document · Terms ]
+679|These general terms and conditions govern the contractual relationship between [názov firmy] and its clients.
+680|1. General provisions
+681|These general terms and conditions (hereinafter <strong>“GTC”</strong>) govern the contractual relationship between <strong>[názov firmy]</strong>, company ID (IČO): [IČO], tax ID (DIČ): [DIČ], with its registered office at [sídlo] (the <strong>“provider”</strong>) and the client. (the <strong>“customer”</strong>).
+682|The subject of the contract is the provision of marketing services in online advertising (Google Ads, Meta Ads), SEO, email marketing, analytics and related services.
+683|2. Conclusion of the contract
+684|The contract between the provider and the customer is formed by written confirmation of the quote or electronically by email from the address [e-mail]. These GTC form part of the contract.
+685|3. Price and payment terms
+686|The price of the services is agreed individually and stated in the quote or the contract.
+687|Media costs (Google Ads, Meta Ads, etc.) are paid by the customer directly to the platform.
+688|The first invoice is payable in advance, before the services begin. We issue further invoices monthly, with the due date as individually agreed.
+689|If payment is late, the provider has the right to suspend the services until payment is made.
+690|The price does not include the cost of third-party licences (email platforms, hosting, etc.) unless agreed otherwise.
+691|4. Rights and obligations of the provider
+692|To provide the services with professional care in line with the agreed scope.
+693|To report campaign results regularly (monthly or at the agreed frequency).
+694|To protect the customer's confidential information (we sign an NDA on request).
+695|To guarantee response times according to the chosen service package.
+696|5. Rights and obligations of the customer
+697|To provide in good time all materials needed to run the campaigns (access, creatives, briefs).
+698|To pay invoices by the due date.
+699|To approve materials by the agreed date; if there is a delay, the schedule moves by that time.
+700|To guarantee that the data and content supplied are truthful.
+701|6. Guarantees and liability
+702|The provider <strong>does not guarantee</strong> any specific performance metric (e.g. number of orders, ROAS, CPC), because these results depend on many factors outside its control (seasonality, the market, product price, website quality).
+703|The provider does, however, guarantee:
+704|Professional setup of campaigns and tracking.
+705|Regular reporting and communication.
+706|Implementation of best practice in performance marketing.
+707|If dissatisfied with the services, the customer has the right to request a remedy within 14 days. If no remedy is achieved, the customer may terminate the contract without a notice period as of the end of the current billing period.
+708|7. Duration and termination of the contract
+709|The contract is concluded for an indefinite period or for the period defined in the quote (e.g. 6 or 12 months at a discounted price).
+710|With a contract for an indefinite period, either party has the right to terminate the contract at any time without giving a reason - the termination takes effect at the end of the current billing period (month).
+711|With a fixed-term contract (6 or 12 months), the discounted price is tied to completing the whole term. If the customer terminates early, the customer is obliged to pay the difference between the discounted price paid and the standard monthly price for the period in which the services were used.
+712|In the event of a serious breach (payment more than 30 days late, breach of the NDA, etc.), withdrawal is possible immediately.
+713|After the contract ends, the provider hands over to the customer the access to its accounts and the relevant data within 7 working days.
+714|8. Intellectual property
+715|Once all invoices have been paid, the rights to the creatives, copy and campaign data produced pass to the customer. The provider has the right to use the results achieved (anonymised or with consent) as a case study.
+716|9. Confidentiality
+717|Both parties undertake to keep confidential the confidential information they obtain during the cooperation. The duty of confidentiality continues after the contract ends. On request we sign a separate non-disclosure agreement (NDA).
+718|10. Complaints
+719|Complaints about the quality of the services are made in writing to the email [e-mail] within 14 days of the defect being found. The provider responds to a complaint within 7 working days.
+720|11. Final provisions
+721|Relationships not governed by these GTC are governed by the Obchodný zákonník (513/1991 Zb.) and the Občiansky zákonník of the Slovak Republic.
+722|Disputes are resolved primarily out of court; if that fails, the courts of the Slovak Republic have jurisdiction.
+723|The provider reserves the right to change the GTC. It informs the customer of changes at least 30 days in advance.
+724|General provisions
+725|Conclusion of the contract
+726|Price and payment terms
+727|Rights of the provider
+728|Rights of the customer
+729|Guarantees and liability
+730|Duration and termination
+731|Intellectual property
+732|Confidentiality
+733|Complaints
+734|Final provisions
+735|Privacy policy — Adlify
+736|How we process your personal data. GDPR compliance.
+737|PRIVACY
+738|[ Legal document · GDPR ]
+739|Privacy policy
+740|How we process, protect and use your personal data in line with the GDPR and Slovak legislation.
+741|1. Controller
+742|The controller within the meaning of the GDPR (Regulation (EU) 2016/679) and zákon č. 18/2018 Z. z. on personal data protection is:
+744|Company ID (IČO): [IČO]
+745|Registered office: [sídlo]
+746|Contact: [e-mail]
+747|Given the scope of our activity, we are not obliged to appoint a Data Protection Officer (DPO). If you have any questions about personal data, contact us at the email given.
+748|2. What data we process
+749|A) Data from the contact form
+750|Email address
+751|Company name / website (optional)
+752|Phone (optional)
+753|Content of the message
+754|<strong>Purpose:</strong> handling your request and our agency contacting you.
+755|<strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR), or a pre-contractual relationship (Art. 6(1)(b)).
+756|<strong>Retention period:</strong> 24 months from the last contact if no contract is concluded. In a contractual relationship, for its duration + 10 years (statutory archiving).
+757|B) Data from newsletter sign-up
+758|Name (optional)
+759|<strong>Purpose:</strong> sending marketing and commercial communications.
+760|<strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR).
+761|<strong>Retention period:</strong> until consent is withdrawn (unsubscribe via the link in every email).
+762|C) Data from contractual relationships
+763|Billing details (company name, IČO, DIČ, address)
+764|Names of contact persons
+765|Communication within the project
+766|<strong>Purpose:</strong> performance of the contract, invoicing, legal protection.
+767|<strong>Legal basis:</strong> performance of a contract (Art. 6(1)(b) GDPR), legal obligation (Art. 6(1)(c) - tax and accounting laws).
+768|<strong>Retention period:</strong> 10 years (statutory obligation for accounting records).
+769|D) Data from analytics tools
+770|When you visit the website we collect anonymised behavioural data (see the <a href="/cookies">Cookies</a> page). This data does not identify a specific person.
+771|3. Who we pass data to (processors)
+772|Your data may be passed to the following processors (always with appropriate protection):
+773|<strong>Resend</strong> (USA, EU data centres) - sending emails from forms
+774|<strong>Netlify</strong> (USA) - website hosting
+775|<strong>Supabase</strong> (EU data centres) - database
+776|<strong>Google</strong> (USA / EU) - Google Ads, Analytics, Tag Manager (if you have consented to cookies)
+777|<strong>Meta</strong> (USA / EU) - Facebook and Instagram pixel (if you have consented to cookies)
+778|An accountant and tax adviser to the extent of statutory obligations
+779|When transferring data to the USA we use Standard Contractual Clauses (SCCs) or the Privacy Shield Framework. Some suppliers are certified under the EU-US Data Privacy Framework.
+780|4. Your rights
+781|As a data subject you have the right:
+782|<strong>Of access</strong> — to find out what data we process about you.
+783|<strong>To rectification</strong> — to ask for incorrect data to be corrected.
+784|<strong>To erasure</strong> — (the right to be forgotten) - if we no longer have a legal reason for processing.
+785|<strong>To restriction</strong> — to suspend processing temporarily.
+786|<strong>To portability</strong> — to obtain your data in a structured format.
+787|<strong>To object</strong> — to processing based on legitimate interest.
+788|<strong>To withdraw consent</strong> — at any time, without any consequences.
+789|<strong>To lodge a complaint</strong> — with the Úrad na ochranu osobných údajov SR (<a href="https://dataprotection.gov.sk" target="_blank" rel="noopener">dataprotection.gov.sk</a>).
+790|To exercise any of these rights, contact us. We guarantee a reply within 30 days. <a href="mailto:info@adlify.eu">info@adlify.eu</a>
+791|5. Data security
+792|We protect your data with appropriate technical and organisational measures:
+793|Encrypted communication (HTTPS/TLS) for all web forms
+794|Encrypted databases (Supabase EU)
+795|Access to data limited to essential staff only
+796|Regular backups and security updates
+797|Two-factor authentication for administration accounts
+798|6. Cookies and tracking
+799|The rules on cookies are described in detail on the separate <a href="/cookies">Cookies</a> page.
+800|7. Changes to this policy
+801|We may update this policy. We give notice of material changes by email (to registered users) or by a notice on the website at least 30 days in advance.
+802|What data we process
+803|Who we pass data to
+804|Your rights
+805|Data security
+806|Changes to the policy
+807|Portfolio — Adlify
+808|Websites, online shops and apps that we have built and that are running live.
+809|Latest projects. <span>Not everything, just the recent work.</span>
+810|Recent websites, online shops, configurators and internal systems. Whatever can be opened, you can click through yourself.
+811|The customer draws their plot, chooses the type of fence and gate and gets a 3D model, a bill of materials, a cutting plan and an indicative price. The range and prices in the demo are made up.
+812|Runs a company that sends tradespeople to building sites, from enquiry to invoice: jobs, people, contracts, documents, accommodation and hours. The data in the picture is made up.
+813|Jobs and quotes
+814|Hours and invoicing
+815|A website for a service that arranges accommodation for companies' workers posted abroad.
+817|Danubra internal system
+818|The same foundation as for Partner und Service, adapted to Danubra's brand and process. The data in the picture is made up.
+819|Accommodation
+820|Railing configurator, demo
+821|3D configurator, in preparation
+822|Sections and stairs, infill, fixing, a dimensioned drawing and a cutting plan, with part prices from the online shop.
+823|Stairs
+824|Dimensioned drawing
+825|Partner und Service, demo
+827|A website for a company that connects tradespeople with building sites in Germany.
+828|In Slovak and German
+829|Open punds.eu {{s0}}
+830|KOVOINOX, demo
+832|An online shop on the Upgates platform with thousands of items for metalworkers and railing manufacturers.
+833|Upgates platform
+834|Open kovoinox.cz {{s0}}
+835|Adlify client portal, demo
+836|Adlify client portal
+837|Our own app in which clients see results, approve ads and have their invoices.
+838|Reports
+839|Approval
+840|Want to be <span class="gr">the next one here?</span>
+841|Tell us what you need. We'll say what we would do, how long it will take and what it will cost. No obligation.
+842|Custom app: portal, calculator, internal tool — Adlify
+843|A client portal, calculator, ordering system or internal tool built exactly around how you work. For when a spreadsheet is no longer enough.
+844|Services / Automation and apps / <b>Custom app</b>
+845|When a spreadsheet is no longer enough. <span>A tool built exactly for your work.</span>
+846|A client portal, calculator, ordering system or internal tool. We build it around how you work, not the other way round.
+847|What it costs {{s0}}
+848|Four things <span class="gr">that change.</span>
+849|A tool that follows your work
+850|You don't have to adapt to an off-the-shelf program that can do a hundred things, just not yours.
+851|development that follows your process
+852|Everything in one place
+853|Jobs, documents, deadlines and people in one overview instead of five spreadsheets.
+854|one database instead of files
+855|Customers serve themselves
+856|They check the job status, documents or invoices in the portal and don't have to call.
+857|access for your clients
+858|It grows with you
+859|We start with what is needed most, and further parts are added when you need them.
+860|gradual development, part by part
+861|Why deal with it <span class="gr">now</span>
+862|With a spreadsheet that <mark>three people write to at once</mark>, it is only a matter of time before something gets overwritten.
+863|Off-the-shelf programs can do a lot, but rarely exactly what you need. Your own tool makes sense when working around things by hand costs more than developing it.
+864|Demo: Adlify client portal
+865|Demo
+866|An app we built for ourselves and our clients
+867|Live
+868|Campaign results
+869|Current figures without waiting for a report
+870|Ad approval
+871|The client sees and confirms before launch
+872|Requests
+873|The brief and its status in one place
+874|Invoices and documents
+875|Available to download at any time
+876|Messages
+877|Direct communication about the job
+878|Built
+879|in-house
+880|From an idea <span class="gr">to a tool that gets used.</span>
+881|We write the scope into the quote in advance. We don't charge for anything outside it without your consent.
+882|Analysis
+883|how you work and what the tool should replace
+884|Screen design
+885|you see it before programming starts
+886|Development in parts
+887|the most needed things first
+888|Access and roles
+889|who sees what and can change it
+890|Data transfer
+891|from spreadsheets and old systems
+892|Training and maintenance
+893|so that the tool really gets used
+894|From analysis <span class="gr">to the first version</span>
+895|What you handle today with a spreadsheet or by hand.
+896|1–2 weeks
+897|Analysis and design
+898|Screens and the scope of the first version.
+899|First version
+900|The most needed things, to try out.
+901|Fine-tuning
+902|Based on how it is used.
+903|Further parts
+904|Once the first one is running.
+905|What it costs. <span class="gr">No surprises.</span>
+906|You get the exact price in a quote before work starts. We don't charge for anything outside it without your consent.
+907|A portal, calculator or internal tool in its first version
+908|Extensions
+909|custom
+910|Further parts according to the agreed scope
+911|Monitoring, updates and minor fixes
+912|Prices are excl. VAT. We set the exact price after the analysis, before work starts.
+913|I'd like an exact price {{s0}}
+914|Once the app is running, <span class="gr">this makes sense next</span>
+915|None of this is compulsory. It is added when the figures point to it.
+916|So that it exchanges data with your online shop and accounting.
+917|Reminders and reports straight from the app.
+918|The customer puts the product together themselves.

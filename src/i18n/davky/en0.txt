@@ -1,0 +1,481 @@
+0|Page not found — Adlify
+1|This page doesn't exist. Go back to the home page or have a look at our services.
+3|Services {{s0}}
+4|Services
+5|<i>{{s0}}</i>Advertising
+6|Campaigns that bring in people who are looking for what you offer right now.
+8|Search, Shopping and YouTube
+10|Facebook and Instagram
+11|Local advertising
+12|For tradespeople and local businesses
+13|TikTok and LinkedIn
+14|When that is where your audience is
+15|Tracking and reports
+16|So you can see what comes back to you
+17|<i>{{s0}}</i>Websites and online shops
+18|A website or online shop that looks trustworthy and brings in customers.
+19|Website for a tradesperson
+20|A simple website that brings in enquiries
+21|Company website
+22|Presenting your company and services
+23|Online shop
+25|Website management
+26|Updates, changes, monitoring
+27|Changes and custom development
+28|Features your platform doesn't have
+29|<i>{{s0}}</i>Expansion into a new market
+30|Selling in Czechia, Slovakia and Hungary without having a person there.
+31|Online shop expansion
+32|Campaigns, feed and copy in the market's language
+33|Market audit
+34|What to expect in the new market and what it costs
+35|Online shop localisation
+36|Translation, shipping, payments, currency
+37|<i>{{s0}}</i>Automation and apps
+38|Less manual work. Configurators, forms and systems that pass data to each other on their own.
+39|Process automation
+40|Enquiries, quotes, reminders, reports
+41|System integration
+42|Online shop, warehouse, accounting, CRM
+43|Product configurator
+44|The customer puts the product together themselves, in 3D too
+45|Custom enquiry form
+46|A detailed enquiry step by step, with the price straight away
+47|Internal CRM and pricing
+48|Jobs, quotes and invoices in one place
+49|Custom app
+50|Portal, calculator, internal tool
+51|Not sure which of these you need?
+52|We'll look at your website or online shop and tell you where to start. Free of charge.
+53|free consultation
+54|I'd like a free consultation
+55|All services
+56|Portfolio
+57|Pricing
+58|About us
+59|Contact
+70|Free consultation {{s0}}
+71|Home
+72|Close menu
+78|This page doesn't exist. <span>But the rest of the website does.</span>
+79|The link was wrong or we moved the page. Try from here.
+80|To the home page {{s0}}
+81|Contact {{s0}}
+82|Adlify home
+83|Advertising, websites, online shops and automation from one supplier.
+84|Advertising
+85|Websites and online shops
+86|Expansion into a new market
+87|Automation and apps
+88|© 2026 Adlify s.r.o. — All rights reserved.
+89|Privacy
+90|Terms and conditions
+92|We use cookies to run the website, for analytics and to personalise advertising. You'll find the details in <a href="/cookies" style="color: var(--bg); text-decoration: underline;">Cookies</a>.
+93|Accept all
+94|Necessary only
+95|Back to top
+96|Free campaign audit — Adlify
+97|A 12-point review of your Google and Meta campaigns. A report with specific recommendations within 48 hours, no obligation.
+98|An audit of your campaigns. <span>Free and without a sales call.</span>
+99|We go through your Google and Meta campaigns in twelve points and send you where the budget is leaking and what to do about it. Whether you need us afterwards is up to you.
+100|What you won't get
+101|{{s0}}An automatic report exported from a tool
+102|{{s0}}A pushy “getting to know you” call about your business
+103|{{s0}}General advice that applies to everyone
+104|{{s0}}Pressure to decide on the spot or a lock-in
+105|Request an audit
+106|Filling it in takes about a minute. The report arrives within 48 hours.
+107|Company name<input type="text" name="company" required="" autocomplete="organization">
+108|Website or online shop<input type="text" name="website" placeholder="www.company.com" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false">
+109|Monthly advertising budget <select name="budget"><option value="">Select…</option><option>I don't advertise yet</option><option>Up to €500</option><option>€500 – €1,500</option><option>€1,500 – €5,000</option><option>Over €5,000</option></select>
+110|Sector <select name="segment"><option value="">Select…</option><option>Online shop</option><option>Construction / Trades</option><option>Manufacturing / B2B</option><option>Healthcare</option><option>Solar / Renewables</option><option>Property</option><option>Food service / Hotel</option><option>Beauty / Wellness</option><option>Services</option><option>Other</option></select>
+111|Email<input type="email" name="email" required="" autocomplete="email">
+112|Phone <small>(optional)</small><input type="tel" name="phone" autocomplete="tel">
+113|Request a free audit
+114|No payment card and no obligation.
+115|What you <span class="gr">get in the report</span>
+116|12-point account review
+117|Campaign structure, keywords, audiences, ads, bids, tracking, exclusions and scheduling.
+118|a manual review, not an automatic export
+119|Industry comparison
+120|Cost per click, click-through rate and share of orders against typical figures in your sector.
+121|data from your accounts
+122|Three to five specific recommendations
+123|Exact steps: what to change, why and what to expect from it. No “try more keywords”.
+124|what we actually find in the accounts
+125|Market potential
+126|How many people a month search for your services or products in your region.
+127|Google search data
+128|Twelve points <span class="gr">that we check</span>
+129|By hand, account by account. That's why it takes two days, not two minutes.
+130|Structure of campaigns and ad groups
+131|Keywords and search terms
+132|Negative keywords
+133|Ad copy and images
+134|Audiences and reaching website visitors
+135|Bid settings and return
+136|Tracking of calls, enquiries and orders
+137|The pages your ads lead to
+138|Scheduling and daily budget
+139|Product feed (for online shops)
+140|A look at the competition
+141|How it <span class="gr">works</span>
+142|You fill in the form. The rest is up to us.
+143|You fill in the form
+144|Basic details about your company and advertising.
+145|about a minute
+146|We go through the accounts
+147|Campaigns, website, tracking and competition.
+148|by hand
+149|We prepare the report
+150|Twelve points, a comparison and recommendations.
+151|within 48 hours
+152|We send it by email
+153|We only call if you ask us to.
+154|no obligation
+155|What you ask <span class="gr">most often</span>
+156|Is the audit really free? What's the catch?
+157|There isn't one. For us it is the best way to show what we can do, and for you the least risky way to try us out. If you keep the report and never get in touch, that's fine.
+158|What if I don't advertise yet?
+159|We prepare a view of the potential: how many people search for your services, what the competition is like and what budget makes sense to start with.
+160|Do I have to give access to my advertising account?
+161|Ideally yes; read-only access is enough. Without it we can assess the website, tracking, competition and search potential. We send the steps by email once you have filled in the form.
+162|How long does it take?
+163|You get the report within 48 hours of filling in the form. We do it by hand.
+164|Find out <span class="gr">where the budget is leaking.</span>
+165|The form takes a minute. You get the report within 48 hours and it commits you to nothing.
+166|Request a free audit {{s0}}
+168|Practical articles on websites, online shops, advertising and automation for tradespeople, local businesses and online shops.
+169|Blog. <span>From the work we actually do.</span>
+170|Practical articles on websites, online shops, advertising and automation. No lectures, just things you can use straight away.
+171|The first articles <span class="gr">are on the way.</span>
+172|In the meantime, have a look at what we do or send us a question. We'll answer you directly.
+173|View services {{s0}}
+174|an answer to your question
+175|Send a question {{s0}}
+176|Pricing — Adlify
+177|Prices for advertising, websites, online shops, expansion into a new market and automation. You get the exact price in a quote before work starts.
+178|Pricing. <span>No small print.</span>
+179|The prices we start from. You get the exact amount in a quote before work starts, and we don't charge for anything outside it without your consent.
+180|Sections of the price list
+181|You pay for campaign management monthly; the advertising budget goes straight to Google and Meta.
+182|What's included {{s0}}
+184|€149 / month
+185|Campaign management for a smaller budget and one channel
+187|€249 / month
+188|More channels and regular evaluation
+190|€399 / month
+191|Larger campaigns and product ads
+193|from €799 / month
+194|Scope and price by agreement
+195|Tracking and product feed
+196|One-off setup for a website or online shop that is already running
+197|A one-off price for the build, then optional monthly management.
+198|One-page website
+199|from €390
+200|Your offer, examples of work, contact details and an enquiry form
+201|Website with subpages
+202|from €890
+203|Home page, service pages, examples of work, Google profile and tracking
+204|from €1,490
+205|Platform setup, design, shipping and payments, product import, tracking
+206|Website or online shop management
+207|from €39 / month
+208|Updates, minor changes, monitoring
+209|Minor change
+210|One clearly defined change
+211|Package of changes
+212|10 hours of work, used as you need them
+213|Additional work
+214|€45 / hour
+215|Based on the time actually worked
+216|It starts with an audit. Only then do you decide whether to go further.
+217|Basic audit
+218|free
+219|A quick look at your online shop and its options in a new market
+220|Demand, competition, prices, shipping, a cost estimate and a recommendation
+221|Launch in a new market
+222|Product feed, campaigns and tracking for one country
+223|from €490
+224|Translation, currency, shipping and payments
+225|Campaign management in a new market
+226|€390 / month
+227|With an advertising budget over €3,000 a month, 12% of the budget
+228|The price depends on the scope. You get it in writing before work starts.
+229|Automation of a process
+230|from €290
+231|Enquiries, quotes, reminders or reports without manual work
+232|Steps, branching, attachments, confirmation by email
+233|Online shop with a warehouse, accounting or a carrier
+234|Custom add-on
+235|from €990
+236|A new feature for your platform
+237|Customer records, a price list and quotes in the first version
+238|from €590
+239|Steps, rules, price calculation and sending the enquiry
+240|Calculator, portal, internal tool
+241|Maintenance
+242|from €79 / month
+243|Monitoring, updates and minor fixes for what we have built
+244|Prices are excl. VAT
+245|Platform fees, the domain, hosting and the advertising budget are paid directly to the providers.
+246|“From” means the smallest scope
+247|We find out exactly what you need during the consultation. It is free.
+248|No blind commitment
+249|You have the terms of cooperation in the quote before you sign anything.
+250|Want <span class="gr">an exact price?</span>
+251|Tell us what you need. We'll send you a quote with the scope and the amount. No obligation.
+252|a quote
+253|I'd like a quote {{s0}}
+255|Which cookies we use and why.
+257|HOME
+259|[ Legal document · Cookies ]
+260|Cookies and tracking
+261|Which cookies we use, why, and how you can change your decision at any time.
+262|Effective from:
+263|Version:
+264|Manage consent
+265|1. What cookies are
+266|Cookies are small text files that are stored in your browser when you visit a website. They help the website work better, remember your preferences and in some cases track how you use the website (for analytics or advertising purposes).
+267|2. Which cookies we use
+268|A) Necessary cookies (always active)
+269|The website cannot work without these. They do not require your consent.
+270|Name
+271|Purpose
+272|Duration
+274|Remembers your decision about cookies
+275|12 months
+277|Selected website language
+278|B) Analytics cookies (require consent)
+279|They help us understand how visitors use the website. They do not identify anyone personally.
+280|Provider
+283|Traffic statistics
+284|2 years
+286|Session identification
+287|24 hours
+290|Heatmaps and session recordings
+291|1 year
+292|C) Marketing cookies (require consent)
+293|They are used to show relevant ads on other websites and to measure their effectiveness.
+296|Visitor identification
+297|3 months
+299|Conversion tracking
+300|3. How to manage your consent
+301|On your first visit a cookie banner is shown where you can accept or reject the individual cookie categories. You can change your decision at any time:
+302|By clicking <a href="#" data-cookie-reset="">“Manage cookies”</a> (opens the banner again)
+303|By deleting cookies in your browser
+304|You can also manage cookies directly in your browser settings:
+309|4. Consequences of rejecting
+310|If you reject analytics and marketing cookies, the website will work without any problems. We only lose the overview of how visitors use the website and cannot show relevant ads. Necessary cookies are not stored at all if you do not consent.
+311|5. Further information
+312|You will find more information about the processing of personal data in the <a href="/ochrana-udajov">Privacy policy</a>.
+313|Last updated: 30 November 2026<br> Questions? Write to: <a href="mailto:info@adlify.eu">info@adlify.eu</a>
+314|[ Contents ]
+315|Document contents
+316|What cookies are
+317|Which cookies we use
+318|How to manage consent
+319|Consequences of rejecting
+320|Further information
+321|Questions and answers — Adlify
+322|How working together starts, what it costs, when results come and who owns the accounts. Answers to the most common questions.
+323|Questions and answers. <span>Straight answers.</span>
+324|What people ask before the first conversation. You'll find details about a specific service on its page.
+325|Working together
+326|How does working together start?
+327|With a short conversation, which is free. We talk about what you do and what you need, and we send you a proposal with the scope and price.
+328|Do I have to commit to anything?
+329|The terms are written in the quote. You sign nothing blind, and before signing you know how the cooperation can be ended.
+330|Who will I be dealing with?
+331|You have one contact for everything: website, advertising and changes. Requests can also be submitted through the client portal.
+332|Do you also work for small businesses and sole traders?
+333|Yes, for them in particular. Alongside online shops, tradespeople and local businesses are our main group.
+334|Prices and payments
+335|How much will it cost?
+336|Indicative prices are in the price list. You get the exact amount in a quote before work starts.
+337|Is the advertising budget included in the price?
+338|No. You pay the advertising budget directly to Google or Meta; we charge for campaign management.
+339|What if the scope changes during the work?
+340|We tell you in advance, with the price. We don't charge for anything outside the quote without your consent.
+341|What do I pay for apart from your work?
+342|Depending on the service: the domain and hosting, online shop platform fees or the advertising budget. Always directly to the provider.
+343|Results
+344|When will I see results?
+345|With advertising, the first enquiries usually come in the first weeks. A website or online shop starts working on the day it launches. We don't promise guaranteed numbers.
+346|How do I know whether it works?
+347|In the client portal you see how many people got in touch or bought and what it cost. Once a month you also get a summary.
+348|What if it doesn't work?
+349|We tell you and suggest what to change or switch off. We would rather talk you out of an expense than keep invoicing it.
+350|Ownership and access
+351|Who owns the website, online shop and advertising accounts?
+352|You do. We set the accounts up in your name and the access stays with you even if we stop working together.
+353|Can I edit things myself?
+354|Yes. After training you can handle routine changes. If you'd rather not, we do them for you.
+355|Will you take over a website or campaigns from another supplier?
+356|Yes. We look at them first and tell you what state they are in and what needs putting in order.
+357|Didn't find <span class="gr">your question?</span>
+358|Send it to us. We'll answer and it commits you to nothing.
+359|Adlify — advertising, websites, online shops and automation
+360|For tradespeople, local businesses and online shops: advertising, websites, online shops, expansion into another market and automation from one supplier.
+361|New
+362|<strong>Custom 3D configurators.</strong> You can try nine demos right now.
+363|More customers. <span>Less manual work.</span>
+364|Websites, online shops, advertising and automation for tradespeople, local businesses and online shops. From one supplier who takes responsibility for it all working together.
+365|I'd like a free consultation {{s0}}
+366|Fence and gate configurator
+367|Partner und Service internal system
+369|Today
+370|Day overview
+371|Tasks<em>12</em>
+372|Calendar
+373|Jobs
+374|Enquiries
+375|Quotes
+376|Contracts
+377|Hours
+378|Accommodation
+379|People
+380|Sole traders
+381|Recruitment
+382|Candidates
+383|Search by town, name, order number…
+384|Week 49
+385|Demo with made-up data · 6 people on sites
+386|Seven steps from enquiry to invoice
+387|Enquiry and quote
+388|2 enquiries waiting for a reply
+389|Reply
+390|People for the site
+391|3 people waiting for a call
+392|Get in touch
+393|Contract with the customer
+394|1 site running without a contract
+395|Resolve
+396|People's paperwork
+397|Everything in order
+398|View
+399|Contracts and orders
+400|2 orders to complete
+401|Complete
+402|Accommodation and transport
+403|Hours and invoice
+404|4 timesheets to approve
+405|Approve
+407|Railing configurator
+409|Client portal
+411|Demo 1: Fence and gate configurator
+412|Demo 2: Partner und Service internal system
+413|Demo 3: Danubra
+414|Demo 4: Railing configurator
+415|Demo 5: punds.eu
+416|Demo 6: Client portal
+417|Demo 7: kovoinox.cz
+418|Choose <span class="gr">what fits you better</span>
+419|I'm a tradesperson or a local business
+420|I need people nearby to find me and get in touch. A website, a Google profile and advertising that brings in enquiries.
+421|Show me how {{s0}}
+422|Sponsored · demo
+423|Heating engineer Nitra · On site within 24 hours
+424|Boiler installation and servicing. Free quote, call today.
+425|Call
+426|New enquiry from the website
+427|Boiler replacement, family house · 2 min ago
+428|I have an online shop
+429|I want more orders, less manual work, or to sell in another country as well.
+430|Slovakia
+431|You sell here
+433|Czechia
+435|Hungary
+436|New market
+438|3D configurators. <span class="gr">Made to measure for your products.</span>
+439|The customer enters the dimensions, chooses the options and immediately sees a 3D model, a bill of materials and the price. You receive a finished enquiry.
+440|You can try nine demos right now. We build yours around your products, rules, prices and look.
+441|I'd like one like this for my company {{s0}}
+442|How it works and what it costs {{s0}}
+443|Configurator demo: Fence and gate
+444|Fence and gate
+445|Plot layout, five infills, gates, a cutting plan and a bill of materials.
+446|Try it {{s0}}
+447|Configurator demo: Pergola
+449|Free-standing or attached to the house, three roofs, side walls and accessories.
+450|Configurator demo: Windows and balcony doors
+451|Windows and balcony doors
+452|Several windows at once, sashes, profile, glazing and installation.
+453|Configurator demo: Garage door
+454|Garage door
+455|Sectional or roller, design, windows and drive.
+456|Configurator demo: Terrace glazing
+457|Terrace glazing
+458|Sliding or folding, one to three sides.
+459|Configurator demo: Shading
+460|Shading
+461|Venetian blinds, roller blinds and screens to the size of the window.
+462|Configurator demo: Decking
+463|Decking
+464|Shape, boards, laying direction, substructure and steps.
+465|Configurator demo: Underfloor heating
+466|Underfloor heating
+467|Rooms, circuits, manifold and output.
+468|Configurator demo: Railing
+469|Railing
+470|Sections and stairs, infill, fixing, a dimensioned drawing and a priced bill of materials.
+471|Automation by industry. <span class="gr">Not one template for everyone.</span>
+472|Every trade loses time somewhere else. We first find out where you lose it and automate exactly that.
+473|Fences, gates and railings
+474|Configurator with a price and a bill of materials
+475|An enquiry that goes straight to production
+476|A quote from the dimensions entered
+477|Heating, plumbing and electrics
+478|An enquiry with photos and dimensions
+479|Visit scheduling and reminders
+480|A review request after the job
+481|Construction and renovation
+482|Pricing from your own price list
+483|Status of jobs and people in one place
+484|From the quote straight to a deposit invoice
+485|Made-to-measure production
+486|A brief from the customer without phone calls
+487|Parts list and cutting plan
+488|Connection to the warehouse
+489|Online shops
+490|The order goes to the warehouse and accounting by itself
+491|Reminders, reviews, abandoned basket
+492|Figures for each market separately
+493|Staffing and service companies
+494|Records of people, contracts and documents
+495|Enquiries from applicants and from companies
+496|Invoicing data without retyping
+497|How automation works {{s0}}
+498|Everything we offer. <span class="gr">From one supplier.</span>
+499|All services {{s0}}
+502|<i>{{s0}}</i>Local advertising
+503|<i>{{s0}}</i>TikTok and LinkedIn
+504|<i>{{s0}}</i>Tracking and reports
+505|Boiler replacement · 2 min ago
+506|Websites and online shops
+507|<i>{{s0}}</i>Website for a tradesperson
+508|<i>{{s0}}</i>Company website
+509|<i>{{s0}}</i>Online shop
+510|<i>{{s0}}</i>Website management
+511|<i>{{s0}}</i>Changes and custom development
+512|<i>{{s0}}</i>Online shop expansion
+513|<i>{{s0}}</i>Market audit
+514|<i>{{s0}}</i>Online shop localisation
+515|<i>{{s0}}</i>Process automation
+516|<i>{{s0}}</i>System integration
+517|<i>{{s0}}</i>Product configurator
+518|<i>{{s0}}</i>Custom enquiry form
+519|<i>{{s0}}</i>Internal CRM and pricing
+520|<i>{{s0}}</i>Custom app
+521|Configurator demo
+522|Made-to-measure railing
+523|Length
+524|3.4 m
+525|Price with installation
+526|From advert to enquiry. <span class="gr">One job, not three.</span>
+527|Advertising brings a person to the website and the website turns them into an enquiry. When three suppliers do it, nobody answers for the result.
+528|Clicks on the ad
+529|Searched for “boiler replacement Nitra”.
+530|Arrives at the website
+531|A page about exactly what they were looking for.
+532|Sends an enquiry

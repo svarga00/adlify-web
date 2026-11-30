@@ -1,0 +1,361 @@
+1353|hosting, updates and backups need looking after; we can take that over as part of management
+1354|Price
+1355|New online shop
+1356|For an online shop that is already running
+1357|10 hours of work on your online shop, used as you need them
+1358|Online shop management
+1359|Prices are excl. VAT. The platform fee, the domain and the payment gateway are paid directly to the providers.
+1360|I'd like an exact price for our online shop {{s0}}
+1361|Once the online shop is running, <span class="gr">this makes sense next</span>
+1362|Advertising for an online shop
+1363|A new online shop without traffic doesn't sell. We launch Google and Meta campaigns on tracking that is already in place.
+1364|Expansion into another market
+1365|Selling at home and doing well? Czechia, Slovakia and Hungary are the nearest step.
+1366|Configurator, wholesale price lists, loyalty programme, custom integrations.
+1367|Reminders, reviews, abandoned basket and reports without manual work.
+1368|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="E-shop">Write to us {{s0}}</button>
+1369|Which platform should I choose?
+1370|It depends on your range, the volume of orders and what you need to connect. At the consultation we recommend one and say why.
+1371|We have an old online shop. Can it be migrated?
+1372|Yes. We move the products, categories and customers and set up redirects so that you don't lose your search positions.
+1373|What do we pay for apart from your work?
+1374|The monthly platform fee, the domain and payment gateway fees. We write down all the amounts for you in advance.
+1375|Will we be able to manage the online shop ourselves?
+1376|Yes. After training you can handle routine things yourselves, and we can take over the rest as part of management.
+1377|We'll look at your range and the current state and tell you what we would do and what it would cost. No obligation.
+1378|Online shop expansion into Czechia, Slovakia and Hungary — Adlify
+1379|We prepare your online shop for another market: market audit, translation, shipping, payments, product feed and advertising in the customer's language.
+1380|Services / Expansion into a new market / <b>Online shop expansion</b>
+1381|Sell across the border too. <span>Without a branch and&nbsp;without guessing.</span>
+1382|We prepare your online shop for Czechia, Slovakia or Hungary: translation, shipping, payments and advertising. We start with a market audit, so you know in advance what to expect and what it will cost.
+1383|Four things <span class="gr">a new market brings you.</span>
+1384|Another source of orders
+1385|The same range and warehouse, one more market of customers. You don't depend on the home market alone.
+1386|campaigns and a product feed in the market's language
+1387|You know in advance what you are getting into
+1388|Demand, competition, prices, shipping and launch costs written down before you spend the first euro on advertising.
+1389|a market audit for your range
+1390|An online shop the customer understands
+1391|Copy, currency, shipping and payments the way they are customary in that market. Not a machine translation.
+1392|localisation of the online shop and a check of the copy
+1393|You see what an order costs you at home and what it costs abroad, and you decide accordingly.
+1394|tracking separated by country
+1395|You already have the range, the warehouse and the online shop. All you lack in the next market is for people there to <mark>find</mark> you and <mark>understand</mark> you.
+1396|While you compete for the same customers at home, there may be room for your range in the neighbouring market. The audit shows whether that is the case. If not, you find out for the price of an audit, not for the price of a failed launch.
+1397|Demo: Market audit: Hungary
+1398|Market audit: Hungary
+1399|Online shop with garden machinery
+1400|Complete
+1401|VAT on cross-border sales, terms and conditions
+1402|The whole launch. <span class="gr">Not just translation.</span>
+1403|demand, competition, prices, shipping and a cost estimate
+1404|copy, categories, emails and terms and conditions in the market's language
+1405|Currency, shipping and payments
+1406|prices in the local currency, and the carriers and payment methods people there are used to
+1407|Product feed
+1408|for Google and local price comparison sites
+1409|Advertising campaigns
+1410|Google and Meta in the market's language, with their own budget and tracking
+1411|Evaluation after the first weeks
+1412|what works, what to adjust and whether to add budget
+1413|From consultation <span class="gr">to the first order from abroad</span>
+1414|We go through your range, margins and which market makes sense to try first.
+1415|You get a document with figures and a recommendation on whether and how to start.
+1416|Preparing the online shop
+1417|Translation, currency, shipping, payments and product feed.
+1418|Starting the advertising
+1419|Campaigns in the market's language, test orders, tracking.
+1420|Changes to campaigns and budget based on what the figures show.
+1421|Three markets <span class="gr">where we can help.</span>
+1422|Every market has different habits. At the consultation we tell you which is the nearest step for your range.
+1423|A market roughly twice the size of Slovakia, and a language customers understand. For a Slovak online shop, the most common first step.
+1424|you sell in Slovakia and want a larger market with a small language barrier
+1425|payment is in Czech koruna, and customers shop through their own price comparison sites and search engine
+1426|A smaller market with the euro. For a Czech online shop, a natural extension where a large part of the shop can be reused.
+1427|you sell in Czechia and want another market without much rebuilding
+1428|the copy needs translating into Slovak; Czech in an online shop puts customers off
+1429|A market that Slovak and Czech online shops enter less often, precisely because of the language. Competition from our region is therefore weaker there.
+1430|you have a range that can be shipped and want a market where not everyone is yet
+1431|it doesn't work without a good translation and customer support in Hungarian
+1432|Prices are excl. VAT. You pay the advertising budget directly to Google and Meta.
+1433|Once the new market is running, <span class="gr">this makes sense next</span>
+1434|If your current platform can't handle several languages and currencies, we help with the move.
+1435|Connection to the warehouse and accounting for several countries, custom features.
+1436|Advertising in the home market
+1437|What proves itself abroad often helps at home too.
+1438|One overview for all countries.
+1439|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Expanzia e-shopu">Write to us {{s0}}</button>
+1440|Do we need a company or a warehouse in that country?
+1441|No. Most online shops start by selling from their own warehouse. Confirm the tax and legal obligations with your accountant; in the audit we write down what to ask them.
+1442|Who will answer customers in a foreign language?
+1443|We prepare templates of the most common replies for you. How to handle support after that we agree according to the number of orders.
+1444|What if the audit shows it isn't worth it?
+1445|Then we tell you so in writing. You pay only for the audit and save the cost of a launch that wouldn't pay off.
+1446|Can we start with just one market?
+1447|Yes, and we recommend it. A second market is easier to add once the first is running.
+1448|We'll look at your range and tell you which market we would try first and what it would involve. No obligation.
+1449|A company website that brings in customers — Adlify
+1450|A website for a company that wants to look trustworthy and receive enquiries. A clear offer, references, several languages and tracking.
+1451|Services / Websites and online shops / <b>Company website</b>
+1452|A website that speaks for you <span>even when you can't.</span>
+1453|A company website with a clear offer, examples of work and a path to an enquiry. For companies for whom a one-page business card isn't enough: more services, more languages, recruitment or branches.
+1454|You come across as a company people can rely on
+1455|A clear offer, examples of work and company details. The customer knows who they are dealing with.
+1456|a look and copy built on your brand
+1457|The website brings in enquiries
+1458|On every page it is clear what the visitor should do next: call, write, ask for a quote.
+1459|enquiry forms and prompts in the right places
+1460|You reach customers abroad too
+1461|A website in several languages, for example Slovak and German, with the same structure.
+1462|language versions prepared from the start
+1463|People find you through Google
+1464|Every service has its own page, so you are found for specific searches too.
+1465|a structure and copy written for search
+1466|The customer <mark>checks you out online</mark> before they pick up the phone. An old website speaks for you.
+1467|A website that falls apart on a mobile or has news from five years ago raises doubts even about a good company. And in the meantime the enquiry ends up with the competition.
+1468|Demo: What the website consists of
+1469|What the website consists of
+1470|An example for a service company
+1471|Home page
+1472|What you do and for whom, in one sentence
+1473|Each on its own page
+1474|Examples of work
+1475|Photos and a short description of jobs
+1476|About the company
+1477|Who you are and how you work
+1478|Contact and enquiry
+1479|Form, phone, map
+1480|Languages
+1481|as needed
+1482|A finished website. <span class="gr">From copy to tracking.</span>
+1483|Structure and copy
+1484|together with you, based on a short conversation
+1485|A look made for the brand
+1486|for computer and mobile
+1487|Service pages and examples of work
+1488|from the materials you supply
+1489|Enquiry forms
+1490|the enquiry arrives by email and in the overview
+1491|Language versions
+1492|if you need them
+1493|Tracking and training
+1494|how many people got in touch and how to edit the website
+1495|From consultation <span class="gr">to launch</span>
+1496|What you do, for whom and what the website should bring.
+1497|A proposal of pages and content for approval.
+1498|Design
+1499|A design of the home page and one subpage.
+1500|2–3 weeks
+1501|All pages, forms, languages.
+1502|Domain, tracking, redirects from the old website.
+1503|Home page, service pages, examples of work, contact, tracking
+1504|When one page with your offer and contact details is enough
+1505|Changes beyond management
+1506|Prices are excl. VAT. You pay for the domain and hosting directly to the provider.
+1507|Once the website is running, <span class="gr">this makes sense next</span>
+1508|So that people come to the new website straight away.
+1509|Updates and changes without the worry.
+1510|A detailed enquiry step by step.
+1511|Where the enquiries come from.
+1512|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Firemný web">Write to us {{s0}}</button>
+1513|We have an old website. What happens to it?
+1514|We move the content that has value and redirect the old addresses so that you don't lose your search positions.
+1515|What will you build the website on?
+1516|That depends on what you need: whether you want to edit it yourselves, how many languages it has and what it should do. We recommend and explain why.
+1517|Who writes the copy?
+1518|We do, after a short conversation with you. You approve it.
+1519|Will we be able to edit the website?
+1520|Yes, after training you can handle routine things. Or leave it to us as part of management.
+1521|Tell us what the website should bring your company. We'll propose a structure and a price. No obligation.
+1522|Google Ads: advertising in Search, Shopping and on YouTube — Adlify
+1523|Google campaigns for tradespeople, local businesses and online shops. You pay for people who are looking for what you offer right now, and you see what they brought you.
+1524|Services / Advertising / <b>Google Ads</b>
+1525|Be where people are looking for you. <span>And pay only for those who come.</span>
+1526|Advertising in Google Search, in Shopping and on YouTube. We set it up, manage it and show you every month how many enquiries or orders it brought and at what cost.
+1527|Four things <span class="gr">you get out of it.</span>
+1528|Customers who are already searching
+1529|The ad is shown to a person who has just typed in what they need. You aren't persuading them that they want it.
+1530|search campaigns for your services and products
+1531|You know what one enquiry costs you
+1532|Not the number of clicks, but how many people called, wrote or bought, and at what price.
+1533|tracking of calls, forms and orders
+1534|Advertising only where you operate
+1535|A town, a district or the whole country. You don't pay for clicks from places you don't travel to.
+1536|targeting by area and time
+1537|The budget isn't wasted
+1538|We switch off keywords and ads that bring no results. The money goes where it comes back.
+1539|regular management and evaluation
+1540|While you aren't on Google, <mark>the competition is</mark>. The customer clicks on the first one to answer them.
+1541|Search advertising is the shortest route to a person who has already decided to buy. Set up badly, though, it can spend the budget on people who were looking for something else entirely.
+1542|Demo: Monthly campaign overview
+1543|Monthly campaign overview
+1544|A made-up example of what the report looks like
+1545|How many people saw the ad
+1546|And how many of them clicked
+1547|How many got in touch
+1548|Calls, forms, orders
+1549|What one enquiry cost
+1550|By campaign and keyword
+1551|What we switched off
+1552|Keywords and ads without results
+1553|What we propose next
+1554|With an estimate of what it will bring
+1555|You see it
+1556|in the client portal
+1557|Full campaign management. <span class="gr">Not just the launch.</span>
+1558|what people search for, what the competition does, what budget makes sense
+1559|Campaigns and ads
+1560|Search, Shopping, YouTube, depending on what you sell
+1561|calls, forms and orders, so that decisions can be based on figures
+1562|you see and approve the ad copy before launch
+1563|Ongoing management
+1564|changes to bids, keywords and ads based on results
+1565|Monthly overview
+1566|what was spent, what it brought and what we propose next
+1567|From consultation <span class="gr">to result</span>
+1568|What you sell, to whom and how much you can afford to pay for a customer.
+1569|Campaigns, budget and what to expect from them.
+1570|Account, tracking, ads for approval.
+1571|In the first weeks we collect data and tune.
+1572|Changes and a monthly overview.
+1573|Prices are excl. VAT. You pay the advertising budget directly to Google; it is not included in the management price.
+1574|Once the campaigns are running, <span class="gr">this makes sense next</span>
+1575|Facebook and Instagram for people who aren't looking for you yet.
+1576|Advertising brings people in; the website has to turn them into an enquiry.
+1577|So that the enquiry arrives with everything you need.
+1578|What works at home can be tried abroad too.
+1579|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Google Ads">Write to us {{s0}}</button>
+1580|What advertising budget do I need?
+1581|It depends on the sector and the area. At the consultation we tell you from what amount it makes sense, and if the budget is too small, we say that too.
+1582|The first enquiries usually come in the first weeks. A campaign can only be judged reliably once data has been collected, so treat the first month as a run-in.
+1583|Who owns the advertising account?
+1584|You do. We set the account up in your name and the access stays with you even if we stop working together.
+1585|Do I have to commit?
+1586|The terms are written in the quote. You sign nothing blind.
+1587|Tell us what you sell and where. We'll say whether Google advertising makes sense for you and with what budget. No obligation.
+1588|Services — advertising, websites, online shops and automation | Adlify
+1589|Advertising on Google and Facebook, websites and online shops, expansion into Czechia and Hungary, automation and custom apps. All from one supplier.
+1590|Advertising, websites, online shops and&nbsp;automation. <span>From one supplier.</span>
+1591|You don't have to find an agency for advertising, a programmer for the website and&nbsp;a third person to connect it all. We do the whole thing and&nbsp;take responsibility for it working together.
+1592|View pricing {{s0}}
+1593|Service areas
+1594|5 services
+1595|3 services
+1596|6 services
+1597|I'm a tradesperson or a local business
+1598|Website for a tradesperson · Local advertising · Enquiry tracking
+1599|Show services {{s0}}
+1600|I have an online shop
+1601|Advertising for an online shop · Expansion into a new market · Changes and custom development
+1602|For companies that want more enquiries or orders and want to know what one costs them.
+1603|Every client sees their campaigns, figures and invoices in their own portal. The picture shows sample data.
+1604|For anyone who has no website, has an old one, or wants to start selling online.
+1605|For online shops that are doing well at home and want another market.
+1606|For companies where the same thing is retyped from one place to another.
+1607|Infill
+1608|Glass
+1609|Cables
+1610|Bars
+1611|Fixing
+1612|Top-mounted
+1613|Side-mounted
+1614|Custom 3D product configurators — Adlify
+1615|The customer enters the dimensions, chooses the options and immediately sees a 3D model, a bill of materials and the price. You receive a finished enquiry. Nine demos to try.
+1616|Services / Automation and apps / <b>Product configurator</b>
+1617|The customer puts the product together themselves. <span>You get a finished brief.</span>
+1618|The customer enters the dimensions, chooses the options and immediately sees a 3D model, a bill of materials and the price. You receive a finished enquiry. We build every configurator to order, around your products, rules and prices.
+1619|Open the fence and gate configurator demo
+1620|Fence and gate configurator demo: 3D model, floor plan and choice of fence type
+1621|Fewer questions before the order
+1622|The customer doesn't have to write or call to find out whether it can be done and what it costs. They see it straight away.
+1623|a price that is recalculated with every change
+1624|A brief without mistakes
+1625|Dimensions, material and accessories arrive in one overview. The configurator doesn't allow a combination that can't be made.
+1626|rules that follow your production
+1627|Even a made-to-measure product can be bought straight away
+1628|The finished configuration goes straight into the basket or as a binding enquiry, not into an email that needs answering.
+1629|a connection to your online shop
+1630|The customer sees what they are buying
+1631|The 3D model changes with what they choose and can be rotated. Fewer misunderstandings and complaints.
+1632|a 3D model, floor plan or drawing
+1633|Nine demos. <span class="gr">Try them out.</span>
+1634|For different products, all with a 3D model, a bill of materials and a price. They open in a new window and nothing is sent from them.
+1635|The range, prices and rules in the demos are made up and no enquiries are sent from them.
+1636|We build every configurator to order.
+1637|Your products
+1638|Dimensions, options and accessories exactly according to what you make.
+1639|Your rules
+1640|What can be combined with what and what can't be made.
+1641|Your prices
+1642|You edit them yourself in the administration.
+1643|Your look and languages
+1644|Colours, logo and languages to match your website.
+1645|All demos in one place {{s0}}
+1646|Every quote written by hand is time that <mark>isn't spent making things</mark>. And meanwhile the customer <mark>waits</mark>.
+1647|With made-to-measure products, what decides is who answers first. The configurator answers straight away, at ten in the evening and at the weekend, and you are left only with orders that are really serious.
+1648|Demo: Brief from the configurator
+1649|Brief from the configurator
+1650|Made-to-measure railing · arrived at 21:47
+1651|Length 3.4 m, height 1.0 m
+1652|Glass, clear
+1653|Side-mounted, into concrete
+1654|Parts list
+1655|Posts, handrail, glass clamps, anchors
+1656|Calculated from your price list
+1657|confirm the date
+1658|A configurator <span class="gr">made exactly for your product.</span>
+1659|Done
+1660|3.4 × 1.0 m
+1661|Product analysis
+1662|what can be changed, what rules each other out and how the price is calculated
+1663|Configuration steps
+1664|so that a customer without technical knowledge can manage them
+1665|Price calculation and bill of materials
+1666|according to your price list and the rules of your production
+1667|3D model, floor plan or drawing
+1668|changes with every choice the customer makes
+1669|Administration
+1670|you edit products, prices and rules yourself, without a programmer
+1671|Your look, languages and connection
+1672|in your website's colours; the configuration goes into the basket or arrives as an enquiry
+1673|From product <span class="gr">to finished configurator</span>
+1674|You show us the product and how you prepare quotes today.
+1675|Brief
+1676|We write down the options, rules and price calculation and give them to you to approve.
+1677|You get a configurator to try out with one product.
+1678|We work in your comments and add further options.
+1679|We connect it to the online shop or website and keep an eye on the first orders.
+1680|Three levels. <span class="gr">Depending on what the product needs.</span>
+1681|The demos are in 3D, but not every product needs that. We recommend the simplest level that is enough for the customer to decide.
+1682|Selection with a price
+1683|The customer chooses from options step by step and the price is recalculated as they go. Without a preview or with photos of the options.
+1684|It suits
+1685|products where choosing the size, material and accessories is enough
+1686|the customer doesn't see the result, only a description and the price
+1687|With a drawing
+1688|The selection is joined by a drawing or floor plan that changes with the dimensions entered.
+1689|railings, fences, gates, furniture, anything where dimensions and shape matter
+1690|rules for how the product is drawn need to be prepared
+1691|In 3D
+1692|The customer rotates the product and looks at it from all sides, and sees materials and colours directly on the model.
+1693|products where appearance decides, and more expensive jobs
+1694|the model is assembled from dimensions and rules; we prepare more complex shapes as ready-made parts
+1695|Configurator with price calculation
+1696|Connection to the online shop basket
+1697|The configuration is added to the basket as an order
+1698|3D model or drawing
+1699|Depending on the complexity of the product and the number of parts
+1700|Monitoring, price changes and minor changes
+1701|Prices are excl. VAT. We set the exact price after the product analysis, before work starts.
+1702|Once the configurator is running, <span class="gr">this makes sense next</span>
+1703|Advertising for the configurator
+1704|Campaigns that bring people straight to putting the product together.
+1705|Connection to the warehouse and production
+1706|The parts list is transferred to the warehouse and orders without manual work.
+1707|For services and jobs where the price can't be calculated straight away.
+1708|If you don't have an online shop yet or the current one can't carry a configurator.
+1709|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Konfigurátor produktov">Write to us {{s0}}</button>
+1710|We have a lot of variants and exceptions. Can it be done at all?
+1711|Mostly yes. It is with many variants that a configurator saves the most time. Exceptions that can't be calculated are sent as an enquiry for manual pricing.
+1712|Which online shop will it work on?
+1713|The configurator runs as a standalone app and we connect it to Upgates, Shoptet, Shopify and WooCommerce. What exactly the platform allows, we check at the start.

@@ -1,0 +1,375 @@
+533|Ein Formular mit Fotos, in drei Minuten ausgefüllt.
+534|Erhält eine Bestätigung
+535|Sie bekommen eine Benachrichtigung aufs Telefon.
+536|Die Anfrage steht in der Übersicht
+537|Sie sehen, aus welcher Anzeige sie kam und was sie gekostet hat.
+538|Dienstleister, die Sie dafür suchen mussten
+539|einer
+540|Wir geben uns nicht als die Besten aus. <span class="gr">Wir verstehen, was wir tun.</span>
+541|Wir versprechen keine ersten Plätze und keine Wunder innerhalb einer Woche. Zuerst wollen wir verstehen, womit Ihr Unternehmen Geld verdient, und erst dann schlagen wir etwas vor.
+542|Wir sagen auch das, was Sie nicht hören möchten
+543|Wenn sich etwas für Sie nicht lohnt, schreiben wir es Ihnen, bevor Sie dafür bezahlen.
+544|Den Preis kennen Sie vorab
+545|Umfang und Betrag stehen im Angebot. Was nicht darin steht, berechnen wir nicht ohne Ihre Zustimmung.
+546|Die Ergebnisse sehen Sie selbst
+547|Die Zahlen haben Sie im Kundenportal, Sie warten nicht darauf, was wir Ihnen zeigen.
+548|Unsere letzten <span class="gr">Projekte</span>
+549|Alle Projekte {{s0}}
+550|Konfigurator für Zaun und Tor, Beispiel
+551|3D-Konfigurator
+552|Der Kunde zeichnet sein Grundstück, wählt die Art von Zaun und Tor und erhält ein Modell, die Stückliste und einen Richtpreis.
+553|3D-Modell
+554|Grundriss
+555|Stückliste
+556|Schnittplan
+557|Beispiel öffnen {{s0}}
+558|Internes System
+559|Verwaltung nach Maß
+560|Führt das Unternehmen von der Anfrage bis zur Rechnung: Aufträge, Personen, Verträge, Dokumente, Unterkunft und Stunden.
+561|Personen und Dokumente
+562|Abrechnung
+563|Danubra, Beispiel
+564|Website für einen Dienst, der Unternehmen Unterkünfte für entsandte Arbeitskräfte besorgt.
+565|Mehrere Sprachen
+566|Anfrageformular
+567|danubra.netlify.app öffnen {{s0}}
+568|So <span class="gr">beginnen Sie mit uns</span>
+569|Der erste Schritt kostet Sie nichts und verpflichtet Sie zu nichts.
+570|Beratung
+571|Wir besprechen, was Sie machen und was Sie bremst.
+572|Vorschlag mit Preis
+573|Sie erhalten schriftlich, was wir machen, in welcher Reihenfolge und zu welchem Preis.
+574|innerhalb weniger Tage
+575|Umsetzung
+576|Wir bauen, richten ein und zeigen laufend, wo wir stehen.
+577|je nach Umfang
+578|Start
+579|Wir testen es gemeinsam und schalten es live.
+580|nach Ihrer Zustimmung
+581|Die Zahlen sehen Sie im Kundenportal, wann immer Sie möchten.
+582|laufend
+583|Sie wissen nicht, <span class="gr">womit Sie anfangen sollen?</span>
+584|Wir sehen uns Ihre Website oder Ihren Onlineshop an und sagen Ihnen, was wir als Erstes tun würden und was es kosten würde. Unverbindlich.
+586|Schreiben Sie uns oder rufen Sie an. Die erste Beratung ist kostenlos und verpflichtet Sie zu nichts.
+587|Schreiben Sie uns. <span>Die erste Beratung ist kostenlos.</span>
+588|Ein paar Sätze darüber, was Sie machen und was Sie brauchen, genügen. Wir melden uns bei Ihnen und vereinbaren ein kurzes Gespräch.
+589|Nachricht schreiben {{s0}}
+590|E-Mail
+592|Telefon
+593|Schreiben Sie uns <span class="gr">direkt von hier</span>
+594|Ein paar Sätze genügen. Wir antworten Ihnen per E-Mail oder rufen an, je nachdem, was Sie angeben.
+595|Die erste Beratung ist kostenlos und unverbindlich.
+596|Den Vorschlag mit Preis erhalten Sie schriftlich.
+597|Ihre Daten verwenden wir nur für die Antwort.
+598|Bitte geben Sie Ihren Namen, eine gültige E-Mail-Adresse und eine Nachricht ein.
+599|Wird gesendet…
+600|Vielen Dank, Ihre Nachricht wurde gesendet. Wir melden uns so schnell wie möglich.
+601|Die Nachricht konnte nicht gesendet werden. Versuchen Sie es erneut oder schreiben Sie an info@adlify.eu.
+602|Vor- und Nachname
+603|Unternehmen <em>optional</em>
+604|Telefon <em>optional</em>
+605|Wobei können wir Ihnen helfen
+606|Thema wählen
+607|Website oder Onlineshop
+608|Automatisierung und Anwendungen
+609|Etwas anderes
+610|Nachricht
+611|Nachricht senden {{s0}}
+612|Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Daten gemäß den <a href="/ochrana-udajov">Datenschutzgrundsätzen</a> zu.
+613|Wo Sie uns finden <span class="gr">und wer wir sind</span>
+614|Wann Sie uns erreichen
+615|Montag bis Freitag, 8:00 – 18:00 Uhr
+616|Büro
+617|Adresse
+619|Bitte vereinbaren Sie ein Treffen im Voraus.
+620|In der Karte öffnen {{s0}}
+621|Betreiber
+622|Firmenname
+624|Sitz
+626|Identifikationsnummer (IČO)
+627|Steuernummer (DIČ)
+628|USt-IdNr. (IČ DPH)
+629|SK2123321761 (Registrierung nach § 7a)
+630|Eintragung
+631|Handelsregister des Bezirksgerichts Trnava, Abteilung Sro, Einlage Nr. 64552/T
+632|Was passiert, <span class="gr">wenn Sie sich melden</span>
+633|Wir melden uns zurück
+634|Per E-Mail oder telefonisch, je nachdem, was Sie angegeben haben.
+635|so schnell wie möglich
+636|Kurzes Gespräch
+637|Wir besprechen, was Sie machen, was Sie bremst und was Sie erreichen möchten.
+638|Sie erhalten schriftlich, was wir machen würden, in welcher Reihenfolge und zu welchem Preis.
+639|unverbindlich
+640|Über uns — Adlify
+641|Agentur für Handwerker, lokale Unternehmen und Onlineshops. Websites, Onlineshops, Werbung und Automatisierungen aus einer Hand.
+642|Wir geben uns nicht als die Besten aus. <span>Wir verstehen, was wir tun.</span>
+643|Adlify macht Websites, Onlineshops, Werbung und Automatisierungen für Handwerker, lokale Unternehmen und Onlineshops. Alles unter einem Dach, damit Sie nicht drei Dienstleister suchen und hoffen müssen, dass sie sich einigen.
+644|Für wen <span class="gr">wir arbeiten</span>
+645|Handwerker
+646|Heizungsbauer, Elektriker, Tischler, Schlosser. Sie brauchen Anfragen aus der Umgebung, keine Website für die Schublade.
+647|Website, Google-Profil, lokale Werbung
+648|Lokale Unternehmen
+649|Dienstleister und Betriebe, die von Kunden in ihrer Stadt und Umgebung leben.
+650|Firmenwebsite, Werbung, Messung von Anfragen
+651|Sie möchten mehr Bestellungen, weniger Handarbeit oder auch über die Grenze verkaufen.
+652|Onlineshop, Werbung, Expansion, Anpassungen nach Maß
+653|Wie <span class="gr">wir arbeiten</span>
+654|Sechs Dinge, die bei jedem Auftrag gelten, ob klein oder groß.
+655|Das Angebot liegt vorab schriftlich vor
+656|Umfang, Termin und Preis. Was nicht im Angebot steht, berechnen wir nicht ohne Ihre Zustimmung.
+657|Zuerst eine Testversion
+658|Änderungen sehen und genehmigen Sie, bevor sie auf die Live-Website oder in den Live-Shop gehen.
+659|Wir sprechen verständlich
+660|Sie müssen keine Abkürzungen kennen. Wir erklären, was wir tun und warum.
+661|Die Ergebnisse sehen Sie selbst
+662|Im Kundenportal haben Sie Zahlen, Anzeigen zur Freigabe und Rechnungen.
+663|Wir sagen, wenn es sich nicht lohnt
+664|Wir raten Ihnen lieber von einer unnötigen Ausgabe ab, als sie in Rechnung zu stellen.
+665|Was wir bauen, gehört Ihnen
+666|Zugänge, Konten und Inhalte bleiben bei Ihnen, auch wenn sich unsere Wege trennen.
+667|Womit <span class="gr">wir arbeiten</span>
+668|Google Ads, Meta (Facebook und Instagram), Google Analytics, Produktfeeds und Preisvergleichsportale.
+669|Shoptet, Upgates, Shopify, WooCommerce und Websites nach Maß.
+670|Automatisierungen
+671|Anbindung des Onlineshops an Lager und Buchhaltung, Konfiguratoren, Formulare und Anwendungen nach Maß.
+672|Portfolio ansehen {{s0}}
+673|Beginnen wir <span class="gr">mit einer Beratung.</span>
+674|Sagen Sie uns, was Sie machen und was Sie bremst. Wir sagen Ihnen, was wir als Erstes tun würden und was es kosten würde. Unverbindlich.
+675|Geschäftsbedingungen — Adlify
+676|Allgemeine Geschäftsbedingungen für die Erbringung von Marketingleistungen.
+677|GESCHÄFTSBEDINGUNGEN
+678|[ Rechtsdokument · Bedingungen ]
+679|Diese Allgemeinen Geschäftsbedingungen regeln das Vertragsverhältnis zwischen [názov firmy] und ihren Kunden.
+680|1. Allgemeine Bestimmungen
+681|Diese Allgemeinen Geschäftsbedingungen (im Folgenden <strong>„AGB“</strong>) regeln das Vertragsverhältnis zwischen der Gesellschaft <strong>[názov firmy]</strong>, IČO: [IČO], DIČ: [DIČ], mit Sitz in [sídlo] (<strong>„Anbieter“</strong>) und dem Kunden (<strong>„Auftraggeber“</strong>).
+682|Gegenstand des Vertrags ist die Erbringung von Marketingleistungen im Bereich Online-Werbung (Google Ads, Meta Ads), SEO, E-Mail-Marketing, Analytik und damit verbundener Leistungen.
+683|2. Vertragsschluss
+684|Der Vertrag zwischen Anbieter und Auftraggeber kommt durch die schriftliche Bestätigung des Angebots oder elektronisch per E-Mail von der Adresse [e-mail] zustande. Diese AGB sind Bestandteil des Vertrags.
+685|3. Preis und Zahlungsbedingungen
+686|Der Preis für die Leistungen wird individuell vereinbart und ist im Angebot oder im Vertrag angegeben.
+687|Mediakosten (Google Ads, Meta Ads usw.) zahlt der Auftraggeber direkt an die Plattform.
+688|Die erste Rechnung ist im Voraus vor Beginn der Leistungserbringung fällig. Weitere Rechnungen stellen wir monatlich aus, mit einer Fälligkeit nach individueller Vereinbarung.
+689|Bei Zahlungsverzug ist der Anbieter berechtigt, die Leistungserbringung bis zur Zahlung zu unterbrechen.
+690|Der Preis enthält keine Kosten für Lizenzen Dritter (E-Mail-Plattformen, Hosting usw.), sofern nichts anderes vereinbart ist.
+691|4. Rechte und Pflichten des Anbieters
+692|Die Leistungen mit fachlicher Sorgfalt und im vereinbarten Umfang zu erbringen.
+693|Regelmäßig über die Ergebnisse der Kampagnen zu berichten (monatlich oder in der vereinbarten Häufigkeit).
+694|Vertrauliche Informationen des Auftraggebers zu schützen (eine NDA unterzeichnen wir auf Wunsch).
+695|Reaktionszeiten gemäß dem gewählten Leistungspaket zu gewährleisten.
+696|5. Rechte und Pflichten des Auftraggebers
+697|Alle für die Umsetzung der Kampagnen nötigen Unterlagen rechtzeitig bereitzustellen (Zugänge, Werbemittel, Briefings).
+698|Rechnungen innerhalb der Fälligkeitsfrist zu begleichen.
+699|Materialien innerhalb der vereinbarten Frist freizugeben; bei Verzug verschiebt sich der Zeitplan um diese Zeit.
+700|Für die Richtigkeit der gelieferten Daten und Inhalte einzustehen.
+701|6. Garantien und Haftung
+702|Der Anbieter <strong>garantiert keine</strong> bestimmte Leistungskennzahl (z. B. Anzahl der Bestellungen, ROAS, CPC), da diese Ergebnisse von vielen Faktoren außerhalb seiner Kontrolle abhängen (Saisonalität, Markt, Produktpreis, Qualität der Website).
+703|Der Anbieter garantiert jedoch:
+704|Die fachgerechte Einrichtung von Kampagnen und Messung.
+705|Regelmäßiges Reporting und Kommunikation.
+706|Die Umsetzung bewährter Verfahren aus dem Performance-Marketing.
+707|Ist der Auftraggeber mit den Leistungen unzufrieden, hat er das Recht, innerhalb von 14 Tagen Abhilfe zu verlangen. Wird keine Abhilfe erreicht, kann er den Vertrag ohne Kündigungsfrist zum Ende des laufenden Abrechnungszeitraums kündigen.
+708|7. Laufzeit und Beendigung des Vertrags
+709|Der Vertrag wird auf unbestimmte Zeit oder für die im Angebot festgelegte Dauer geschlossen (z. B. 6 oder 12 Monate bei einem ermäßigten Preis).
+710|Bei einem Vertrag auf unbestimmte Zeit kann jede Partei den Vertrag jederzeit ohne Angabe von Gründen kündigen - die Kündigung wird zum Ende des laufenden Abrechnungszeitraums (Monats) wirksam.
+711|Bei einem Vertrag mit fester Laufzeit (6 oder 12 Monate) ist der ermäßigte Preis an die Einhaltung der gesamten Laufzeit gebunden. Bei vorzeitiger Beendigung durch den Auftraggeber ist dieser verpflichtet, die Differenz zwischen dem gezahlten ermäßigten Preis und dem regulären Monatspreis für den Zeitraum der Leistungsnutzung nachzuzahlen.
+712|Bei einem schwerwiegenden Verstoß (Zahlungsverzug von mehr als 30 Tagen, Verletzung der NDA usw.) ist ein sofortiger Rücktritt möglich.
+713|Nach Beendigung des Vertrags übergibt der Anbieter dem Auftraggeber innerhalb von 7 Werktagen die Zugänge zu dessen Konten und die relevanten Daten.
+714|8. Geistiges Eigentum
+715|Nach Begleichung aller Rechnungen gehen die Rechte an den erstellten Werbemitteln, Texten und Kampagnendaten auf den Auftraggeber über. Der Anbieter ist berechtigt, die erzielten Ergebnisse (anonymisiert oder mit Zustimmung) als Fallstudie zu verwenden.
+716|9. Vertraulichkeit
+717|Beide Parteien verpflichten sich, über vertrauliche Informationen, die sie im Laufe der Zusammenarbeit erhalten, Stillschweigen zu bewahren. Die Vertraulichkeit gilt auch nach Beendigung des Vertrags. Auf Wunsch unterzeichnen wir eine gesonderte Vertraulichkeitsvereinbarung (NDA).
+718|10. Reklamationen
+719|Reklamationen zur Qualität der Leistungen sind schriftlich per E-Mail an [e-mail] innerhalb von 14 Tagen nach Feststellung des Mangels geltend zu machen. Der Anbieter beantwortet die Reklamation innerhalb von 7 Werktagen.
+720|11. Schlussbestimmungen
+721|Verhältnisse, die diese AGB nicht regeln, richten sich nach dem Handelsgesetzbuch (513/1991 Zb.) und dem Bürgerlichen Gesetzbuch der Slowakischen Republik.
+722|Streitigkeiten werden vorrangig außergerichtlich beigelegt; gelingt das nicht, sind die Gerichte der Slowakischen Republik zuständig.
+723|Der Anbieter behält sich das Recht vor, die AGB zu ändern. Über Änderungen informiert er den Auftraggeber mindestens 30 Tage im Voraus.
+724|Allgemeine Bestimmungen
+725|Vertragsschluss
+726|Preis und Zahlungsbedingungen
+727|Rechte des Anbieters
+728|Rechte des Auftraggebers
+729|Garantien und Haftung
+730|Laufzeit und Beendigung
+731|Geistiges Eigentum
+732|Vertraulichkeit
+733|Reklamationen
+734|Schlussbestimmungen
+735|Datenschutz — Adlify
+736|Wie wir Ihre personenbezogenen Daten verarbeiten. Im Einklang mit der DSGVO.
+737|DATENSCHUTZ
+738|[ Rechtsdokument · DSGVO ]
+739|Schutz personenbezogener Daten
+740|Wie wir Ihre personenbezogenen Daten im Einklang mit der DSGVO und dem slowakischen Recht verarbeiten, schützen und verwenden.
+741|1. Verantwortlicher
+742|Verantwortlicher im Sinne der DSGVO (Verordnung (EU) 2016/679) und des slowakischen Gesetzes Nr. 18/2018 Z. z. über den Schutz personenbezogener Daten ist:
+745|Sitz: [sídlo]
+747|Angesichts des Umfangs unserer Tätigkeit sind wir nicht verpflichtet, einen Datenschutzbeauftragten (DPO) zu benennen. Bei Fragen zu personenbezogenen Daten kontaktieren Sie uns unter der angegebenen E-Mail-Adresse.
+748|2. Welche Daten wir verarbeiten
+749|A) Daten aus dem Kontaktformular
+750|E-Mail-Adresse
+751|Firmenname / Website (optional)
+752|Telefon (optional)
+753|Inhalt der Nachricht
+754|<strong>Zweck:</strong> Bearbeitung Ihrer Anfrage und Kontaktaufnahme durch unsere Agentur.
+755|<strong>Rechtsgrundlage:</strong> Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), gegebenenfalls ein vorvertragliches Verhältnis (Art. 6 Abs. 1 lit. b).
+756|<strong>Speicherdauer:</strong> 24 Monate ab dem letzten Kontakt, sofern kein Vertrag geschlossen wird. Bei einem Vertragsverhältnis für dessen Dauer + 10 Jahre (gesetzliche Aufbewahrung).
+757|B) Daten aus der Newsletter-Anmeldung
+758|Name (optional)
+759|<strong>Zweck:</strong> Zusendung von Marketing- und Geschäftsmitteilungen.
+760|<strong>Rechtsgrundlage:</strong> Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).
+761|<strong>Speicherdauer:</strong> bis zum Widerruf der Einwilligung (Abmeldung über den Link in jeder E-Mail).
+762|C) Daten aus Vertragsverhältnissen
+763|Rechnungsdaten (Firmenname, IČO, DIČ, Adresse)
+764|Namen der Ansprechpartner
+765|Kommunikation im Rahmen des Projekts
+766|<strong>Zweck:</strong> Vertragserfüllung, Rechnungsstellung, Rechtsschutz.
+767|<strong>Rechtsgrundlage:</strong> Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO), gesetzliche Pflicht (Art. 6 Abs. 1 lit. c - Steuer- und Buchführungsgesetze).
+768|<strong>Speicherdauer:</strong> 10 Jahre (gesetzliche Pflicht für Buchhaltungsunterlagen).
+769|D) Daten aus Analysewerkzeugen
+770|Beim Besuch der Website erheben wir anonymisierte Daten zum Nutzungsverhalten (siehe Seite <a href="/cookies">Cookies</a>). Diese Daten identifizieren keine bestimmte Person.
+771|3. An wen wir Daten weitergeben (Auftragsverarbeiter)
+772|Ihre Daten können an folgende Auftragsverarbeiter weitergegeben werden (stets mit angemessenem Schutz):
+773|<strong>Resend</strong> (USA, Rechenzentren in der EU) - Versand von E-Mails aus Formularen
+774|<strong>Netlify</strong> (USA) - Hosting der Website
+775|<strong>Supabase</strong> (Rechenzentren in der EU) - Datenbank
+776|<strong>Google</strong> (USA / EU) - Google Ads, Analytics, Tag Manager (wenn Sie in Cookies eingewilligt haben)
+777|<strong>Meta</strong> (USA / EU) - Facebook- und Instagram-Pixel (wenn Sie in Cookies eingewilligt haben)
+778|Buchhalter und Steuerberater im Umfang der gesetzlichen Pflichten
+779|Bei der Übermittlung von Daten in die USA nutzen wir Standardvertragsklauseln (SCCs) oder das Privacy Shield Framework. Einige Anbieter sind nach dem EU-US Data Privacy Framework zertifiziert.
+780|4. Ihre Rechte
+781|Als betroffene Person haben Sie das Recht:
+782|<strong>Auf Auskunft</strong> — zu erfahren, welche Daten wir über Sie verarbeiten.
+783|<strong>Auf Berichtigung</strong> — die Berichtigung unrichtiger Daten zu verlangen.
+784|<strong>Auf Löschung</strong> — (Recht auf Vergessenwerden) - wenn wir keinen rechtlichen Grund mehr für die Verarbeitung haben.
+785|<strong>Auf Einschränkung</strong> — die Verarbeitung vorübergehend auszusetzen.
+786|<strong>Auf Datenübertragbarkeit</strong> — Ihre Daten in einem strukturierten Format zu erhalten.
+787|<strong>Auf Widerspruch</strong> — gegen eine Verarbeitung auf Grundlage eines berechtigten Interesses.
+788|<strong>Die Einwilligung zu widerrufen</strong> — jederzeit und ohne jegliche Folgen.
+789|<strong>Beschwerde einzulegen</strong> — beim Amt für den Schutz personenbezogener Daten der Slowakischen Republik (<a href="https://dataprotection.gov.sk" target="_blank" rel="noopener">dataprotection.gov.sk</a>).
+790|Um eines dieser Rechte auszuüben, kontaktieren Sie uns. Eine Antwort garantieren wir innerhalb von 30 Tagen. <a href="mailto:info@adlify.eu">info@adlify.eu</a>
+791|5. Datensicherheit
+792|Ihre Daten schützen wir mit angemessenen technischen und organisatorischen Maßnahmen:
+793|Verschlüsselte Kommunikation (HTTPS/TLS) für alle Webformulare
+794|Verschlüsselte Datenbanken (Supabase EU)
+795|Zugriff auf die Daten nur für das unbedingt notwendige Personal
+796|Regelmäßige Backups und Sicherheitsaktualisierungen
+797|Zwei-Faktor-Authentifizierung für Administrationskonten
+798|6. Cookies und Tracking
+799|Die Regeln zu Cookies sind auf der eigenen Seite <a href="/cookies">Cookies</a> ausführlich beschrieben.
+800|7. Änderungen dieser Grundsätze
+801|Diese Grundsätze können wir aktualisieren. Über wesentliche Änderungen informieren wir mindestens 30 Tage im Voraus per E-Mail (registrierte Nutzer) oder durch einen Hinweis auf der Website.
+802|Welche Daten wir verarbeiten
+803|An wen wir Daten weitergeben
+804|Ihre Rechte
+805|Datensicherheit
+806|Änderungen der Grundsätze
+807|Portfolio — Adlify
+808|Websites, Onlineshops und Anwendungen, die wir gebaut haben und die im Livebetrieb laufen.
+809|Letzte Projekte. <span>Nicht alles, nur das Aktuelle.</span>
+810|Websites, Onlineshops, Konfiguratoren und interne Systeme aus der letzten Zeit. Was sich öffnen lässt, können Sie selbst durchklicken.
+811|Der Kunde zeichnet sein Grundstück, wählt die Art von Zaun und Tor und erhält ein 3D-Modell, die Stückliste, den Schnittplan und einen Richtpreis. Sortiment und Preise im Beispiel sind erfunden.
+812|Führt ein Unternehmen, das Handwerker auf Baustellen schickt, von der Anfrage bis zur Rechnung: Aufträge, Personen, Verträge, Dokumente, Unterkunft und Stunden. Das Bild zeigt erfundene Daten.
+813|Aufträge und Angebote
+814|Stunden und Abrechnung
+815|Website für einen Dienst, der Unternehmen Unterkünfte für ins Ausland entsandte Arbeitskräfte besorgt.
+817|Internes System Danubra
+818|Die gleiche Grundlage wie bei Partner und Service, angepasst an Marke und Arbeitsweise von Danubra. Das Bild zeigt erfundene Daten.
+819|Unterkunft
+820|Geländer-Konfigurator, Beispiel
+821|3D-Konfigurator, in Vorbereitung
+822|Abschnitte und Treppen, Füllung, Verankerung, Zeichnung mit Maßen und Schnittplan, mit Teilepreisen aus dem Onlineshop.
+823|Treppen
+824|Zeichnung mit Maßen
+825|Partner und Service, Beispiel
+827|Website für ein Unternehmen, das Handwerker mit Baustellen in Deutschland zusammenbringt.
+828|Slowakisch und Deutsch
+829|punds.eu öffnen {{s0}}
+830|KOVOINOX, Beispiel
+832|Onlineshop auf der Plattform Upgates mit Tausenden Artikeln für Schlosser und Geländerhersteller.
+833|Plattform Upgates
+834|kovoinox.cz öffnen {{s0}}
+835|Adlify-Kundenportal, Beispiel
+836|Adlify-Kundenportal
+837|Eine eigene Anwendung, in der Kunden Ergebnisse sehen, Anzeigen freigeben und ihre Rechnungen haben.
+838|Reports
+839|Freigabe
+840|Möchten Sie <span class="gr">der Nächste hier sein?</span>
+841|Sagen Sie uns, was Sie brauchen. Wir sagen Ihnen, was wir tun würden, wie lange es dauert und was es kosten wird. Unverbindlich.
+842|Anwendung nach Maß: Portal, Rechner, internes Werkzeug — Adlify
+843|Kundenportal, Rechner, Bestellsystem oder internes Werkzeug, genau so, wie Sie arbeiten. Wenn die Tabelle nicht mehr ausreicht.
+844|Leistungen / Automatisierungen und Anwendungen / <b>Anwendung nach Maß</b>
+845|Wenn die Tabelle nicht mehr ausreicht. <span>Ein Werkzeug genau für Ihre Arbeit.</span>
+846|Kundenportal, Rechner, Bestellsystem oder internes Werkzeug. Wir bauen es danach, wie Sie arbeiten, nicht umgekehrt.
+847|Was es kostet {{s0}}
+848|Vier Dinge, <span class="gr">die sich ändern.</span>
+849|Ein Werkzeug nach Ihrer Arbeit
+850|Sie müssen sich nicht an ein fertiges Programm anpassen, das hundert Dinge kann, nur nicht das Ihre.
+851|Entwicklung nach Ihrem Arbeitsablauf
+852|Alles an einem Ort
+853|Aufträge, Dokumente, Termine und Personen in einer Übersicht statt in fünf Tabellen.
+854|eine Datenbank statt einzelner Dateien
+855|Kunden bedienen sich selbst
+856|Auftragsstand, Dokumente oder Rechnungen sehen sie im Portal und müssen nicht anrufen.
+857|Zugang für Kunden
+858|Wächst mit Ihnen
+859|Wir beginnen mit dem Nötigsten, und weitere Teile kommen hinzu, wenn Sie sie brauchen.
+860|schrittweise Entwicklung in Teilen
+861|Warum sich <span class="gr">jetzt</span> darum kümmern
+862|Bei einer Tabelle, in die <mark>drei Personen gleichzeitig</mark> schreiben, ist es nur eine Frage der Zeit, bis etwas überschrieben wird.
+863|Fertige Programme können viel, aber selten genau das, was Sie brauchen. Ein eigenes Werkzeug ist sinnvoll, wenn die händischen Umwege mehr kosten als seine Entwicklung.
+864|Beispiel: Adlify-Kundenportal
+865|Beispiel
+866|Eine Anwendung, die wir für uns und unsere Kunden gebaut haben
+867|In Betrieb
+868|Kampagnenergebnisse
+869|Aktuelle Zahlen, ohne auf den Report zu warten
+870|Freigabe von Anzeigen
+871|Der Kunde sieht und bestätigt sie vor dem Start
+872|Anforderungen
+873|Auftrag und Stand an einem Ort
+874|Rechnungen und Dokumente
+875|Jederzeit zum Herunterladen
+876|Nachrichten
+877|Direkte Kommunikation zum Auftrag
+878|Gebaut
+879|bei uns
+880|Von der Idee <span class="gr">bis zum Werkzeug, das genutzt wird.</span>
+881|Den Umfang halten wir vorab im Angebot fest. Was nicht darin steht, berechnen wir nicht ohne Ihre Zustimmung.
+882|Analyse
+883|wie Sie arbeiten und was das Werkzeug ersetzen soll
+884|Entwurf der Bildschirme
+885|Sie sehen ihn, bevor die Programmierung beginnt
+886|Entwicklung in Teilen
+887|zuerst das Nötigste
+888|Zugänge und Rollen
+889|wer was sieht und ändern darf
+890|Datenübernahme
+891|aus Tabellen und alten Systemen
+892|Einweisung und Wartung
+893|damit das Werkzeug wirklich genutzt wird
+894|Von der Analyse <span class="gr">bis zur ersten Version</span>
+895|Was Sie heute mit einer Tabelle oder von Hand erledigen.
+896|1–2 Wochen
+897|Analyse und Entwurf
+898|Bildschirme und Umfang der ersten Version.
+899|Erste Version
+900|Das Nötigste, zum Ausprobieren.
+901|Feinschliff
+902|Je nachdem, wie es genutzt wird.
+903|Weitere Teile
+904|Wenn der erste läuft.
+905|Was es kostet. <span class="gr">Ohne Überraschungen.</span>
+906|Den genauen Preis erhalten Sie im Angebot, noch bevor die Arbeit beginnt. Was nicht darin steht, berechnen wir nicht ohne Ihre Zustimmung.
+907|Portal, Rechner oder internes Werkzeug in der ersten Version
+908|Erweiterungen
+909|nach Maß
+910|Weitere Teile nach vereinbartem Umfang
+911|Überwachung, Aktualisierungen und kleine Korrekturen
+912|Preise verstehen sich zzgl. MwSt. Den genauen Preis legen wir nach der Analyse fest, noch bevor die Arbeit beginnt.
+913|Ich möchte einen genauen Preis {{s0}}
+914|Wenn die Anwendung läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+915|Nichts davon ist Pflicht. Es kommt dann hinzu, wenn die Zahlen dafür sprechen.
+916|Damit sie Daten mit Onlineshop und Buchhaltung austauscht.
+917|Erinnerungen und Reports direkt aus der Anwendung.
+918|Der Kunde stellt sich das Produkt selbst zusammen.

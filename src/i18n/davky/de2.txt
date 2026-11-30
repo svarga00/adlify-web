@@ -1,0 +1,429 @@
+919|Eingang für neue Aufträge.
+920|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Aplikácia na mieru">Schreiben Sie uns {{s0}}</button>
+921|Ist es nicht günstiger, ein fertiges Programm zu kaufen?
+922|Oft ja, und das sagen wir Ihnen auch. Ein eigenes Werkzeug lohnt sich, wenn das fertige das Wesentliche nicht löst oder Sie es umständlich umgehen müssen.
+923|Die erste nutzbare Version möchten wir so früh wie möglich haben, in der Regel nach einigen Wochen. Der genaue Termin steht im Angebot.
+924|Wem gehört die Anwendung?
+925|Nach der Bezahlung Ihnen, einschließlich der Daten.
+926|Was, wenn wir etwas ändern möchten?
+927|Damit rechnen wir. Die Entwicklung erfolgt in Teilen, Änderungen werden vorab kalkuliert.
+928|Sagen Sie uns, was Sie heute mit einer Tabelle oder von Hand erledigen. Wir sagen Ihnen, ob sich dafür ein eigenes Werkzeug lohnt. Unverbindlich.
+929|Beratung vereinbaren {{s0}}
+930|Alle Preise
+931|Marktanalyse vor der Expansion des Onlineshops — Adlify
+932|Bevor Sie Geld für Übersetzung und Werbung ausgeben: Wir ermitteln Nachfrage, Wettbewerb, Preise und Startkosten im neuen Markt und sagen Ihnen, ob es sich lohnt.
+933|Leistungen / Expansion in einen neuen Markt / <b>Marktanalyse</b>
+934|Finden Sie zuerst heraus, was Sie erwartet. <span>Erst dann zahlen Sie für den Start.</span>
+935|Vor dem Eintritt in einen neuen Markt prüfen wir die Nachfrage nach Ihrem Sortiment, den Wettbewerb, Preise, Versand und Startkosten. Sie erhalten eine Unterlage mit der Empfehlung, ob Sie gehen sollten oder nicht.
+936|Nachfrage
+937|Was und wie oft Menschen suchen
+938|ermittelt
+939|Wettbewerb
+940|Wer dort verkauft und zu welchem Preis
+941|Versand und Zahlungen
+942|Versanddienstleister, Nachnahme
+943|Empfehlung
+944|Gehen oder nicht
+945|schriftlich
+946|Vier Dinge, <span class="gr">die Ihnen die Analyse bringt.</span>
+947|Eine Antwort, ob es sich lohnt
+948|Kein Gefühl, sondern eine Grundlage: wie viele Menschen Ihr Sortiment suchen und wer es ihnen heute verkauft.
+949|Suchdaten und Wettbewerbsübersicht
+950|Kostenschätzung vorab
+951|Vorbereitung des Onlineshops, Übersetzung, Werbebudget. Sie wissen, womit Sie rechnen müssen.
+952|Aufstellung der Startkosten
+953|Sie wissen, welchen Markt Sie zuerst versuchen sollten
+954|Wenn Sie zwischen Ländern schwanken, stellen wir sie nebeneinander.
+955|Vergleich der Märkte für Ihr Sortiment
+956|Eine Liste dessen, was vorzubereiten ist
+957|Versand, Zahlungen, Geschäftsbedingungen, Fragen an den Steuerberater.
+958|Checkliste vor dem Start
+959|Den Onlineshop zu übersetzen und Werbung <mark>ohne Recherche</mark> zu schalten, ist der teuerste Weg herauszufinden, dass der Markt nichts für Sie ist.
+960|Die Analyse kostet einen Bruchteil des Starts. Zeigt sie, dass es sich nicht lohnt, haben Sie gespart. Zeigt sie, dass es sich lohnt, wissen Sie genau, womit Sie anfangen.
+961|Beispiel: Inhalt der Analyse
+962|Inhalt der Analyse
+963|Was Sie in der Unterlage finden
+964|Nachfrage nach dem Sortiment
+965|Wettbewerb und Preise
+966|Versanddienstleister, Nachnahme, lokale Gewohnheiten
+967|Was Sie den Steuerberater fragen sollten
+968|Mehrwertsteuer beim Verkauf ins Ausland, Bedingungen
+969|Schätzung der Startkosten
+970|Vorbereitung des Onlineshops und Werbebudget
+971|Ergebnis
+972|Empfehlung: gehen oder nicht
+973|Eine Entscheidungsgrundlage. <span class="gr">Keine fünfzig Seiten für die Schublade.</span>
+974|was Menschen im jeweiligen Markt suchen und wie oft
+975|wer ein ähnliches Sortiment verkauft und zu welchen Preisen
+976|was dort üblich ist und was es kostet
+977|Bereitschaft des Onlineshops
+978|was Ihre Plattform kann und was zu ergänzen ist
+979|Startkosten
+980|Aufstellung nach Posten
+981|gehen, warten oder nicht gehen, und warum
+982|Von der Frage <span class="gr">bis zur Antwort</span>
+983|Sortiment, Margen und der Markt, über den Sie nachdenken.
+984|Ein kurzer Blick, ob sich eine ausführliche Recherche lohnt.
+985|Recherche
+986|Nachfrage, Wettbewerb, Preise, Versand.
+987|am Ende
+988|Unterlage
+989|Sie erhalten sie schriftlich, mit Quellen.
+990|innerhalb einer Woche
+991|Gespräch
+992|Wir gehen sie gemeinsam durch und beantworten Fragen.
+993|Nachfrage, Wettbewerb, Preise, Versand, Kosten und Empfehlung für ein Land
+994|Preise verstehen sich zzgl. MwSt.
+995|Wenn die Analyse Ja sagt, <span class="gr">folgt das</span>
+996|Der gesamte Start im neuen Markt.
+997|Übersetzung, Währung, Versand und Zahlungen.
+998|Kampagnen in der Sprache des neuen Marktes.
+999|Wenn die Plattform mehrere Länder nicht bewältigt.
+1000|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Audit trhu">Schreiben Sie uns {{s0}}</button>
+1001|Für welche Länder erstellen Sie die Analyse?
+1002|Tschechien, die Slowakei und Ungarn. Bei anderen Märkten sagen wir Ihnen, was wir zuverlässig ermitteln können.
+1003|Ist die Analyse eine Rechts- oder Steuerberatung?
+1004|Nein. Wir schreiben auf, was Sie Steuerberater und Anwalt fragen sollten, ersetzen aber deren Arbeit nicht.
+1005|Was, wenn wir uns nach der Analyse entscheiden, nicht zu gehen?
+1006|Dann hat die Analyse ihren Zweck erfüllt. Sie zahlen nichts weiter.
+1007|Rechnen Sie den Preis der Analyse auf den Start an?
+1008|Das vereinbaren wir beim Angebot für den Start.
+1009|Sagen Sie uns, was Sie verkaufen und über welchen Markt Sie nachdenken. Eine erste Einschätzung erhalten Sie kostenlos.
+1010|Prozessautomatisierung: weniger Handarbeit — Adlify
+1011|Anfragen, Angebote, Erinnerungen und Reports, die sich von selbst erledigen. Wir automatisieren, was Sie heute von Hand abtippen.
+1012|Leistungen / Automatisierungen und Anwendungen / <b>Prozessautomatisierung</b>
+1013|Was Sie jeden Tag von Hand erledigen, <span>kann von selbst laufen.</span>
+1014|Bestätigung der Anfrage, Angebot, Erinnerung an eine unbezahlte Rechnung, Bitte um Bewertung, Wochenreport. Wir automatisieren, was sich wiederholt, und Ihnen bleibt die Arbeit, die keine Maschine erledigt.
+1015|Anfrage eingegangen
+1016|Aus dem Formular auf der Website
+1017|Der Kunde hat eine Bestätigung erhalten
+1018|E-Mail mit den nächsten Schritten
+1019|In der Übersicht erfasst
+1020|Mit Fotos und Kontakt
+1021|Erinnerung
+1022|Wenn Sie bis zum Morgen nicht antworten
+1023|Der Kunde bekommt sofort eine Antwort
+1024|Bestätigung und nächste Schritte erhält er innerhalb einer Minute, auch abends und am Wochenende.
+1025|automatische Antworten auf Anfrage und Bestellung
+1026|Nichts geht unter
+1027|Eine unbearbeitete Anfrage, eine unbezahlte Rechnung, ein Auftrag ohne Bewertung. Das System erinnert daran.
+1028|Erinnerungen nach Regeln, die Sie festlegen
+1029|Schluss mit dem Abtippen
+1030|Eine Angabe wird einmal eingegeben und gelangt von selbst überallhin, wo sie gebraucht wird.
+1031|Verknüpfung von Formularen, Tabellen und Systemen
+1032|Überblick, ohne Tabellen zusammenzustellen
+1033|Der Report kommt am Montagmorgen von selbst, mit den Zahlen der vergangenen Woche.
+1034|automatische Reports
+1035|Fünf Minuten für eine Anfrage sind nicht viel. <mark>Bei zwanzig am Tag</mark> sind es fast zwei Stunden.
+1036|Handarbeit wächst mit jedem Kunden. Eine Automatisierung wird einmal bezahlt und spart danach jeden Tag Zeit, ohne Flüchtigkeitsfehler.
+1037|Beispiel: Was sich automatisieren lässt
+1038|Was sich automatisieren lässt
+1039|Die häufigsten Fälle
+1040|Antwort auf eine Anfrage
+1041|Bestätigung und nächste Schritte
+1042|Angebot
+1043|Aus Vorlage und eingegebenen Daten
+1044|Erinnerungen
+1045|Rechnungen, Termine, unbearbeitete Anfragen
+1046|Bitte um Bewertung
+1047|Einige Tage nach Abschluss des Auftrags
+1048|Wöchentlich oder monatlich
+1049|Wir beginnen
+1050|mit einer Sache
+1051|Von einem Schritt <span class="gr">bis zum gesamten Ablauf.</span>
+1052|Analyse des Ablaufs
+1053|wie Sie es heute machen und wo Zeit verloren geht
+1054|Entwurf der Automatisierung
+1055|was von selbst läuft und wo der Mensch bleibt
+1056|Einrichtung und Verknüpfungen
+1057|Formulare, E-Mails, Tabellen, Systeme
+1058|Vorlagen
+1059|E-Mails und Dokumente in Ihrem Ton
+1060|Test an echten Fällen
+1061|vor dem Livestart
+1062|Anleitung und Überwachung
+1063|damit Sie wissen, was passiert und wie Sie es ändern
+1064|Von der Analyse <span class="gr">bis zum Start</span>
+1065|Was Ihnen heute am meisten Zeit nimmt.
+1066|einige Tage
+1067|Ablauf Schritt für Schritt und Entwurf.
+1068|Einrichtung
+1069|Die erste Automatisierung.
+1070|Test
+1071|An echten Fällen, gemeinsam mit Ihnen.
+1072|Und weitere Schritte, wenn der erste läuft.
+1073|Ein abgegrenzter Ablauf vom Auslöser bis zum Ergebnis
+1074|Wenn zwei Systeme Daten austauschen sollen
+1075|Überwachung und kleine Anpassungen
+1076|Preise verstehen sich zzgl. MwSt. Gebühren für Dienste Dritter zahlen Sie direkt an die Anbieter.
+1077|Wenn die erste Automatisierung läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1078|Onlineshop, Lager, Buchhaltung.
+1079|Damit die Anfrage vollständig ankommt.
+1080|Wenn die Tabelle nicht mehr ausreicht.
+1081|Ein Angebot, das sich der Kunde selbst erstellt.
+1082|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Automatizácia procesov">Schreiben Sie uns {{s0}}</button>
+1083|Müssen wir dafür unsere Systeme wechseln?
+1084|Meistens nicht. Wir verbinden, was Sie bereits nutzen.
+1085|Was, wenn die Automatisierung ausfällt?
+1086|Wir richten eine Benachrichtigung ein, wenn etwas nicht durchläuft, und beheben es im Rahmen der Wartung.
+1087|Wirkt das nicht unpersönlich?
+1088|Automatisch läuft, was Routine ist. Die Texte schreiben wir in Ihrem Ton, und die persönliche Antwort bleibt bei Ihnen.
+1089|Womit anfangen?
+1090|Mit einem Ablauf, der sich am häufigsten wiederholt. Das Ergebnis sehen Sie schnell, und weitere lassen sich leichter ergänzen.
+1091|Sagen Sie uns, was Sie jeden Tag von Hand erledigen. Wir sagen Ihnen, was davon von selbst laufen kann und was es kosten würde. Unverbindlich.
+1092|Internes CRM und Kalkulation nach Maß — Adlify
+1093|Kunden, Anfragen, Angebote, Aufträge und Rechnungen an einem Ort. Ein internes System, gebaut nach der Arbeitsweise Ihres Unternehmens.
+1094|Leistungen / Automatisierungen und Anwendungen / <b>Internes CRM und Kalkulation</b>
+1095|Anfragen, Angebote und Aufträge <span>an einem Ort. Nicht in fünf Tabellen.</span>
+1096|Ein internes System für Ihr Unternehmen: Verwaltung von Kunden und Anfragen, Angebote aus Ihrer Preisliste, Auftragsstand und Rechnungen. Gebaut danach, wie Sie arbeiten.
+1097|Badezimmer, 6 m², Augsburg
+1098|neu
+1099|Zusammengestellt aus Ihrer Preisliste
+1100|gesendet
+1101|Auftrag
+1102|Termin und Personen zugewiesen
+1103|läuft
+1104|Rechnung
+1105|Aus dem Angebot erstellt
+1106|bezahlt
+1107|Ein Angebot in wenigen Minuten
+1108|Sie wählen Posten aus der Preisliste, das System berechnet den Betrag und erstellt das Angebot in Ihrem Layout.
+1109|Preisliste und Vorlagen, die nach Ihren Vorgaben eingerichtet sind
+1110|Keine Anfrage geht unter
+1111|Jede Anfrage hat einen Status und eine Person, die sich darum kümmert. Sie sehen, was auf Antwort wartet.
+1112|Anfragenübersicht mit Erinnerungen
+1113|Sie wissen, womit Sie Geld verdienen
+1114|Wie viele Angebote Sie verschickt haben, wie viele davon zum Auftrag wurden und welche Arbeiten sich lohnen.
+1115|Auswertungen Ihrer eigenen Daten
+1116|Aus dem Angebot direkt die Rechnung
+1117|Ein freigegebenes Angebot wird ohne Abtippen zu Auftrag und Rechnung.
+1118|Verknüpfung von Angeboten, Aufträgen und Abrechnung
+1119|Während Sie das Angebot <mark>eine Stunde</mark> lang in einer Tabelle zusammenstellen, hat der Wettbewerb seines schon verschickt.
+1120|Fertige CRM-Systeme können viel, passen aber zu Handwerk und Auftragsfertigung meist nicht. Die Hälfte der Funktionen nutzen Sie nicht, und die eine, die Sie brauchen, fehlt.
+1121|Beispiel: Angebot Nr. 2026-118
+1122|Angebot Nr. 2026-118
+1123|Badsanierung, 6 m²
+1124|Posten aus der Preisliste
+1125|Wandfliesen, Bodenfliesen, Duschkabine
+1126|Material und Arbeit
+1127|Nach den Maßen berechnet
+1128|Rabatt und MwSt.
+1129|Nach Ihren Regeln
+1130|An den Kunden gesendet
+1131|Per E-Mail, mit Link zur Freigabe
+1132|Freigegeben
+1133|Wird zu Auftrag und Anzahlungsrechnung
+1134|Zeit für das Angebot
+1135|wenige Minuten
+1136|Das System richtet sich nach Ihnen. <span class="gr">Nicht Sie nach dem System.</span>
+1137|wie Sie heute Kunden verwalten, kalkulieren und abrechnen
+1138|Verwaltung von Kunden und Anfragen
+1139|mit Status, Notizen und Verlauf
+1140|Preisliste und Kalkulation
+1141|Posten, Berechnungen nach Maßen, Rabatte
+1142|Angebote
+1143|in Ihrem Layout, mit Möglichkeit zur Online-Freigabe
+1144|Aufträge und Rechnungen
+1145|aus dem Angebot ohne Abtippen, mit Zahlungsübersicht
+1146|damit alle das System nutzen, nicht nur Sie
+1147|Von der Analyse <span class="gr">bis zum ersten Angebot aus dem System</span>
+1148|Sie zeigen uns, wie Sie heute arbeiten.
+1149|Lösungsvorschlag
+1150|Was das System können und wie es aussehen wird.
+1151|Kunden, Preisliste und Angebote.
+1152|2–4 Wochen
+1153|Testbetrieb
+1154|An echten Anfragen, parallel zum bisherigen Ablauf.
+1155|Aufträge, Rechnungen, Auswertungen.
+1156|Internes System nach Maß
+1157|Verwaltung, Preisliste und Angebote in der ersten Version
+1158|Aufträge, Abrechnung, Auswertungen, Zugänge für das Team
+1159|Anbindung an Buchhaltung oder Onlineshop
+1160|Damit Daten nicht abgetippt werden
+1161|Überwachung, Aktualisierungen und kleine Anpassungen
+1162|Wenn das System läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1163|Anfragen von der Website landen direkt im System.
+1164|Erinnerungen, Mahnungen und Bitten um Bewertung.
+1165|Buchhaltung, Lager, Onlineshop.
+1166|Der Kunde stellt sich das Angebot selbst zusammen.
+1167|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Interné CRM a naceňovanie">Schreiben Sie uns {{s0}}</button>
+1168|Worin unterscheidet es sich von einem fertigen CRM?
+1169|Ein fertiges System will Ihnen seinen Ablauf aufzwingen. Dieses bauen wir nach Ihrem, und es kann genau das, was Sie brauchen, vor allem die Kalkulation.
+1170|Lassen sich Daten aus Tabellen übernehmen?
+1171|Ja. Kunden, Preisliste und alte Angebote können wir importieren.
+1172|Wem gehören System und Daten?
+1173|Ihnen. Die Daten können Sie jederzeit exportieren.
+1174|Zeigen Sie uns, wie Sie heute Kunden verwalten und Angebote erstellen. Wir schlagen eine Lösung vor und nennen den Preis. Unverbindlich.
+1175|Detailliertes Anfrageformular nach Maß — Adlify
+1176|Ein Formular, das den Kunden Schritt für Schritt führt und Ihnen eine Anfrage mit allem schickt, was Sie für ein Angebot brauchen. Auf Wunsch mit sofortigem Richtpreis.
+1177|Leistungen / Automatisierungen und Anwendungen / <b>Anfrageformular nach Maß</b>
+1178|Eine Anfrage, aus der Sie ein Angebot machen können. <span>Ohne drei zusätzliche Telefonate.</span>
+1179|Statt eines Feldes „Ihre Nachricht“ ein Formular, das den Kunden genau das fragt, was Sie wissen müssen. Schritt für Schritt, mit Fotos und gern auch mit sofortigem Richtpreis.
+1180|Formular-Beispiel · Schritt 2 von 4
+1181|Was soll gemacht werden?
+1182|Wand- und Bodenfliesen
+1183|Duschkabine
+1184|Badewanne
+1185|Elektrik
+1186|Wasser und Abwasser
+1187|Richtpreis
+1188|Anfragen, mit denen sich arbeiten lässt
+1189|Maße, Ort, Termin und Fotos kommen auf einmal. Sie müssen nicht nachfragen, was der Kunde zu schreiben vergessen hat.
+1190|Fragen, die nach Ihrer Arbeit zusammengestellt sind
+1191|Mehr Menschen füllen das Formular bis zum Ende aus
+1192|Eine Frage pro Bildschirm, Auswahl per Antippen, auf dem Smartphone genauso bequem wie am Computer.
+1193|Schritte, die wenige Sekunden dauern
+1194|Sie wissen, welche Anfrage ernst gemeint ist
+1195|Wer Maße und Termin angibt und Fotos anhängt, meint es ernst. Den Rest können Sie mit einer kurzen Antwort erledigen.
+1196|Details der Anfrage und ein Richtpreis vorab
+1197|Die Anfrage wird von selbst verarbeitet
+1198|Der Kunde erhält eine Bestätigung, Sie eine Benachrichtigung, und die Anfrage wird dort erfasst, wo Sie mit ihr arbeiten.
+1199|Anbindung an E-Mail, Tabelle oder Ihr System
+1200|Die Nachricht „Guten Tag, was würde ein Dach kosten?“ kostet Sie <mark>ein Telefonat</mark>, bis Sie wissen, worum es geht.
+1201|Je weniger der Kunde schreibt, desto mehr Zeit verbringen Sie mit Nachfragen. Und ein Teil der Menschen meldet sich inzwischen bei jemandem, der schneller geantwortet hat.
+1202|Beispiel: Anfrage Nr. 318
+1203|Anfrage Nr. 318
+1204|Badsanierung · eingegangen um 19:22 Uhr
+1205|Neu
+1206|Was zu tun ist
+1207|Maße
+1208|6 m², Deckenhöhe 2,6 m
+1209|Wo und wann
+1210|Augsburg, innerhalb von zwei Monaten
+1211|Fotos
+1212|4 angehängt
+1213|Der Kunde hat ihn vor dem Absenden gesehen
+1214|Ihre Arbeit
+1215|Angebot senden
+1216|Ein Formular, <span class="gr">das auf Ihren Fragen aufbaut.</span>
+1217|Ausgefüllt
+1218|2 ausgewählt
+1220|Fragen und ihre Reihenfolge
+1221|gemeinsam mit Ihnen schreiben wir auf, was Sie für ein Angebot wissen müssen
+1222|Schritte mit Verzweigung
+1223|die nächste Frage hängt von der vorherigen Antwort ab, niemand füllt Unnötiges aus
+1224|Fotos und Anhänge
+1225|der Kunde hängt sie direkt vom Smartphone an
+1226|wenn er sich berechnen lässt, sieht ihn der Kunde vor dem Absenden
+1227|Bestätigung und Benachrichtigung
+1228|E-Mail an den Kunden und an Sie, Anfrage in der Übersicht erfasst
+1229|Messung
+1230|wie viele Menschen das Formular begonnen und abgeschlossen haben und wo sie abspringen
+1231|Von den Fragen <span class="gr">bis zur ersten Anfrage</span>
+1232|Wir besprechen, welche Anfragen heute kommen und was darin fehlt.
+1233|Entwurf der Fragen
+1234|Wir schreiben Schritte und Verzweigungen auf und legen sie Ihnen zur Freigabe vor.
+1235|Erstellung
+1236|Formular im Stil Ihrer Website, Testabsendungen.
+1237|Einbau
+1238|Wir binden es in die Website ein und richten Benachrichtigungen und Messung ein.
+1239|Feinabstimmung
+1240|Anhand der Zahlen passen wir die Fragen an, bei denen Menschen abspringen.
+1241|Schritte, Verzweigung, Anhänge, Bestätigung und Benachrichtigung per E-Mail
+1242|Mit Richtpreis
+1243|Preisberechnung nach Ihrer Preisliste vor dem Absenden
+1244|Anbindung an Ihr System
+1245|Erfassung der Anfrage in CRM, Tabelle oder Abrechnung
+1246|Überwachung, Anpassung von Fragen und Preisen
+1247|Preise verstehen sich zzgl. MwSt. Das Formular können wir in Ihre bestehende Website einbinden, eine neue Website brauchen Sie dafür nicht.
+1248|Wenn das Formular läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1249|Kampagnen, die Menschen direkt zum Formular führen.
+1250|Erinnerung an eine unbearbeitete Anfrage, Bitte um Bewertung nach dem Auftrag.
+1251|Wenn sich das Produkt genau zusammenstellen und kalkulieren lässt.
+1252|Wenn Sie noch keine Website haben oder die bestehende keine Anfragen bringt.
+1253|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Dopytový formulár na mieru">Schreiben Sie uns {{s0}}</button>
+1254|Schreckt ein längeres Formular Kunden nicht ab?
+1255|Abschreckend ist eine lange Seite voller Felder. Kurze Schritte mit Auswahl per Antippen schließen Menschen leichter ab, und durch die Messung sehen wir, wo sie gegebenenfalls abspringen.
+1256|Ich habe Bedenken, den Preis vorab zu zeigen.
+1257|Das müssen Sie nicht. Der Richtpreis ist optional und lässt sich als Spanne anzeigen, mit dem Hinweis, dass der Kunde das genaue Angebot nach der Besichtigung erhält.
+1258|Lässt sich das Formular in unsere bestehende Website einbinden?
+1259|Ja, in die meisten Websites und Onlineshops. Das prüfen wir am Anfang.
+1260|Wo kommen die Anfragen an?
+1261|In Ihrem E-Mail-Postfach und in der Anfragenübersicht. Wir können sie auch an ein System senden, das Sie bereits nutzen.
+1262|Zeigen Sie uns, welche Anfragen Sie heute bekommen. Wir schlagen Fragen vor, die darin nicht fehlen sollten, und nennen den Preis. Unverbindlich.
+1263|Onlineshop nach Maß für Ihr Sortiment — Adlify
+1264|Wir bauen und betreuen Onlineshops auf Shoptet, Upgates, Shopify und WooCommerce. Versand, Zahlungen, Messung, Produktfeed und Anbindung an Lager und Buchhaltung.
+1265|Leistungen / Websites und Onlineshops / <b>Onlineshop</b>
+1266|Ein Onlineshop, der verkauft. <span>Und Ihnen keine zusätzliche Arbeit macht.</span>
+1267|Wir bauen Ihnen einen Onlineshop auf einer Plattform, die zu Ihrem Sortiment passt, und verbinden ihn mit Lager, Buchhaltung und Werbung.
+1268|kovoinox.cz, Startseite
+1269|kovoinox.cz, Kategorie
+1270|kovoinox.cz, Produktdetail
+1271|Referenz · Plattform Upgates
+1272|<strong>Startseite.</strong> Die Banner führen direkt zu konkreten Sets. Darunter fünf Gründe, gerade hier zu kaufen: Lager, Auftragsfertigung, Mengenrabatte.
+1273|<strong>Kategorie.</strong> Über 6.000 Artikel, so gegliedert, dass der Kunde mit wenigen Klicks zum richtigen Teil gelangt.
+1274|<strong>Produktdetail.</strong> Verfügbarkeit, Preis ohne und mit MwSt. sowie Treuepunkte stehen direkt beim Kaufen-Button.
+1275|Beispiel 1: Startseite
+1276|Beispiel 2: Kategorie
+1277|Beispiel 3: Produktdetail
+1278|Was es Ihnen bringt
+1279|Mehr abgeschlossene Bestellungen
+1280|Warenkorb und Kasse ohne unnötige Schritte, klare Angaben zu Versand und Zahlung schon vor der Bestellung.
+1281|Anpassung des Warenkorbs und Messung, wo Menschen abspringen
+1282|Weniger Handarbeit
+1283|Bestellungen, Lager und Rechnungen werden von selbst übertragen. Sie kümmern sich nur um Ausnahmen.
+1284|Anbindung des Onlineshops an Lager und Buchhaltung
+1285|Werbung, die weiß, was sie verkauft
+1286|Die Produkte gelangen korrekt und mit aktuellem Preis zu Google und in die Preisvergleichsportale.
+1287|sauberer Produktfeed und korrekte Messung
+1288|Ein Onlineshop, der für den nächsten Markt bereit ist
+1289|Währung, Sprache, Versand und Zahlungen lassen sich ohne Umbau erweitern.
+1290|Plattform und Einrichtung, die mit Blick nach vorn gewählt wurden
+1291|Warum sich jetzt darum kümmern
+1292|Was ein Onlineshop kostet, <span class="gr">der „irgendwie funktioniert“</span>
+1293|Ein Kunde, der die Versandkosten nicht findet, <mark>geht</mark>. Bei einer von Hand übertragenen Bestellung passiert irgendwann <mark>ein Fehler</mark>.
+1294|Werbung mit fehlerhaftem Feed bietet Ware an, die Sie nicht haben. Einzeln sind das Kleinigkeiten. Zusammen entscheiden sie, ob sich die Werbung und die in den Onlineshop gesteckte Zeit für Sie auszahlen.
+1295|Beispiel: was mit einer Bestellung ohne Handarbeit geschieht
+1296|Bestellung Nr. 20412
+1297|Schiebetor, Set bis 400 kg · 1 Stk.
+1298|Erledigt
+1299|Bestellung eingegangen
+1300|Der Kunde hat mit Karte bezahlt und eine Bestätigung per E-Mail erhalten
+1301|Ware im Lager reserviert
+1302|Der Lagerbestand hat sich auch im Onlineshop verringert
+1303|Rechnung erstellt
+1304|An den Kunden gesendet und in der Buchhaltung erfasst
+1305|Versandetikett vorbereitet
+1306|Die Sendung ist angemeldet, es muss nur noch verpackt werden
+1307|Der Kunde hat die Sendungsnummer erhalten
+1308|Er verfolgt sie selbst und muss nicht anrufen
+1309|Handarbeit
+1310|0 Minuten
+1311|Was genau wir machen
+1312|Ein fertiger Onlineshop. <span class="gr">Kein Halbfertigprodukt.</span>
+1313|Entwurf von Struktur und Kategorien
+1314|danach, wie Menschen Ihre Produkte suchen
+1315|Design nach Maß für Ihre Marke
+1316|Startseite, Kategorie, Produktdetail, Warenkorb
+1317|Versanddienstleister, Abholstellen, Zahlung per Karte und Überweisung
+1318|Produktimport
+1319|aus einer Tabelle, vom Lieferanten oder aus dem alten Onlineshop
+1320|Google Analytics, Conversions, Feed für Google und Preisvergleichsportale
+1321|Einweisung
+1322|wie Sie ein Produkt hinzufügen, eine Bestellung abwickeln und die Zahlen ansehen
+1323|Wie es abläuft
+1324|Von der Beratung <span class="gr">bis zur ersten Bestellung</span>
+1325|1 Woche
+1326|Wir gehen Sortiment, Lager, Versand und das durch, was Ihnen heute Zeit nimmt.
+1327|Entwurf
+1328|Sie erhalten die Struktur, das Design der Hauptseiten und den genauen Umfang mit Preis.
+1329|Wir richten Plattform, Design, Versand und Zahlungen ein und laden die Produkte hoch.
+1330|Testbestellungen, Weiterleitungen von der alten Website, Messung.
+1331|Betreuung
+1332|Anpassungen, Neuerungen und Werbung je nachdem, was die Zahlen zeigen.
+1333|Auf welchen Plattformen
+1334|Wir wählen nach Ihnen aus. <span class="gr">Nicht nach uns.</span>
+1335|Wir arbeiten mit vier Plattformen. Jede eignet sich für etwas anderes, deshalb empfehlen wir Ihnen in der Beratung eine und sagen, warum.
+1337|Eine Mietplattform aus Tschechien, auf der in Tschechien und der Slowakei die meisten Onlineshops laufen. Hosting, Aktualisierungen und Sicherheit übernimmt sie für Sie, der Onlineshop lässt sich schnell starten und wird über fertige Erweiterungen ausgebaut.
+1338|Geeignet, wenn
+1339|Sie anfangen oder ein übliches Sortiment haben und verkaufen möchten, statt sich um Technik zu kümmern
+1340|Rechnen Sie damit, dass
+1341|eigene Anpassungen Grenzen haben, die die Plattform vorgibt
+1343|Eine Mietplattform, die für ein größeres Sortiment gebaut ist. Sie bewältigt Varianten, Großhandelspreislisten, mehrere Sprachen und Währungen sowie die Lageranbindung über eine Schnittstelle gut.
+1344|Sie Tausende Artikel haben, an Unternehmen und Endkunden oder in mehrere Länder verkaufen
+1345|die Einrichtung detaillierter ist und es sich lohnt, sie gleich am Anfang gründlich zu machen
+1347|Eine weltweit verbreitete Mietplattform mit einer großen Auswahl an Vorlagen und Apps. Stark beim Verkauf ins Ausland und bei der Anbindung an soziale Netzwerke.
+1348|Sie auch außerhalb Mitteleuropas verkaufen oder eine Marke aufbauen
+1349|lokale Versanddienstleister, Zahlungen und Buchhaltung über Apps gelöst werden und sich die Kasse nur eingeschränkt ändern lässt
+1351|Ein offener Onlineshop auf Basis von WordPress. Er läuft auf Ihrem Hosting, sodass sich fast alles anpassen lässt und Sie Inhalte und Onlineshop an einem Ort haben.
+1352|Sie volle Freiheit bei Anpassungen brauchen oder bereits eine Website auf WordPress haben

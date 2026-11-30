@@ -1,0 +1,360 @@
+1353|a tárhelyről, a frissítésekről és a mentésekről gondoskodni kell; ezt a karbantartás keretében át tudjuk vállalni
+1354|Ár
+1355|Új webáruház
+1356|Már működő webáruházhoz
+1357|10 munkaóra a webáruházán, igény szerint használja fel
+1358|Webáruház-karbantartás
+1359|Az árak áfa nélkül értendők. A platformdíjat, a domaint és a fizetési kaput közvetlenül a szolgáltatóknak fizeti.
+1360|Pontos árat kérek a webáruházunkra {{s0}}
+1361|Ha a webáruház működik, <span class="gr">ezután ennek van értelme</span>
+1362|Hirdetés webáruháznak
+1363|Az új webáruház látogatók nélkül nem ad el. A Google- és Meta-kampányokat kész mérésre indítjuk el.
+1364|Terjeszkedés további piacra
+1365|Otthon értékesít, és jól megy? Csehország, Szlovákia és Magyarország a legközelebbi lépés.
+1366|Konfigurátor, nagykereskedelmi árlisták, hűségprogram, egyedi összekapcsolások.
+1367|Emlékeztetők, értékelések, elhagyott kosár és riportok kézi munka nélkül.
+1368|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="E-shop">Írjon nekünk {{s0}}</button>
+1369|Melyik platformot válasszam?
+1370|A választéktól, a megrendelések mennyiségétől és attól függ, mit kell összekapcsolni. A konzultáción egyet ajánlunk Önnek, és megmondjuk, miért.
+1371|Régi webáruházunk van. Át lehet költöztetni?
+1372|Igen. Átvisszük a termékeket, a kategóriákat és a vevőket, és átirányításokat állítunk be, hogy ne veszítse el a keresőben elért helyezéseit.
+1373|Mit fizetünk a munkájukon kívül?
+1374|A platform havi díját, a domaint és a fizetési kapu díjait. Minden összeget előre leírunk.
+1375|Tudjuk majd magunk kezelni a webáruházat?
+1376|Igen. A szokásos teendőket betanítás után maga is elvégzi, a többit a karbantartás keretében át tudjuk vállalni.
+1377|Megnézzük a választékát és a jelenlegi állapotot, és megmondjuk, mit csinálnánk és mennyibe kerülne. Kötelezettség nélkül.
+1378|Webáruház terjeszkedése Csehországba, Szlovákiába és Magyarországra — Adlify
+1379|Felkészítjük webáruházát a következő piacra: piaci audit, fordítás, szállítás, fizetés, termékfeed és hirdetés a vevő nyelvén.
+1380|Szolgáltatások / Terjeszkedés új piacra / <b>Webáruház terjeszkedése</b>
+1381|Értékesítsen a határon túl is. <span>Fióktelep és&nbsp;vaktában próbálkozás nélkül.</span>
+1382|Felkészítjük webáruházát Csehországra, Szlovákiára vagy Magyarországra: fordítás, szállítás, fizetés és hirdetés. Piaci audittal kezdünk, hogy előre tudja, mi vár Önre és mennyibe fog kerülni.
+1383|Négy dolog, <span class="gr">amelyet az új piac hoz Önnek.</span>
+1384|További megrendelésforrás
+1385|Ugyanaz a választék és raktár, egy piaccal több vevő. Nem csak a hazai piacra támaszkodik.
+1386|kampányok és termékfeed a piac nyelvén
+1387|Előre tudja, mibe vág bele
+1388|A kereslet, a versenytársak, az árak, a szállítás és az indulási költségek le vannak írva, mielőtt az első eurót hirdetésre költené.
+1389|piaci audit az Ön választékára
+1390|Webáruház, amelyet a vevő megért
+1391|Szövegek, pénznem, szállítás és fizetés úgy, ahogyan az adott piacon szokás. Nem gépi fordítás.
+1392|a webáruház lokalizálása és a szövegek ellenőrzése
+1393|Látja, mennyibe kerül Önnek egy megrendelés otthon és mennyibe a határon túl, és ennek alapján dönt.
+1394|országonként elkülönített mérés
+1395|A választék, a raktár és a webáruház már megvan. A következő piacon csak az hiányzik, hogy ott <mark>megtalálják</mark> és <mark>megértsék</mark> Önt.
+1396|Miközben otthon ugyanazokért a vevőkért versenyez, a szomszédos piacon lehet hely a választékának. Az audit megmutatja, így van-e. Ha nem, ezt az audit áráért tudja meg, nem egy sikertelen indulás áráért.
+1397|Bemutató: Piaci audit: Magyarország
+1398|Piaci audit: Magyarország
+1399|Kertigép-webáruház
+1400|Kész
+1401|Áfa külföldi értékesítésnél, szerződési feltételek
+1402|A teljes indulás. <span class="gr">Nem csak fordítás.</span>
+1403|kereslet, versenytársak, árak, szállítás és költségbecslés
+1404|szövegek, kategóriák, e-mailek és szerződési feltételek a piac nyelvén
+1405|Pénznem, szállítás és fizetés
+1406|árak helyi pénznemben, az ott megszokott futárszolgálatok és fizetési módok
+1407|Termékfeed
+1408|a Google-nek és a helyi ár-összehasonlító oldalaknak
+1409|Hirdetési kampányok
+1410|Google és Meta a piac nyelvén, saját költségkerettel és méréssel
+1411|Kiértékelés az első hetek után
+1412|mi működik, mit kell módosítani, és érdemes-e növelni a költségkeretet
+1413|A konzultációtól <span class="gr">az első külföldi megrendelésig</span>
+1414|Átnézzük a választékot, az árréseket és azt, melyik piacot érdemes elsőként kipróbálni.
+1415|Számokat és javaslatot tartalmazó anyagot kap arról, érdemes-e elindulni, és hogyan.
+1416|A webáruház előkészítése
+1417|Fordítás, pénznem, szállítás, fizetés és termékfeed.
+1418|A hirdetés indítása
+1419|Kampányok a piac nyelvén, próbamegrendelések, mérés.
+1420|A kampányok és a költségkeret módosítása aszerint, amit a számok mutatnak.
+1421|Három piac, <span class="gr">amelyen segíteni tudunk.</span>
+1422|Minden piacnak mások a szokásai. A konzultáción megmondjuk, melyik a legközelebbi lépés az Ön választékának.
+1423|Szlovákiához képest nagyjából kétszer akkora piac, és olyan nyelv, amelyet a vevők megértenek. Szlovák webáruháznak a leggyakoribb első lépés.
+1424|Szlovákiában értékesít, és nagyobb piacot szeretne kis nyelvi akadállyal
+1425|koronában fizetnek, a vevők pedig saját ár-összehasonlító oldalakon és keresőn keresztül vásárolnak
+1426|Kisebb piac euróval. Cseh webáruháznak természetes bővítés, amelynél a webáruház nagy része átvehető.
+1427|Csehországban értékesít, és további piacot szeretne nagy átépítés nélkül
+1428|a szövegeket le kell fordítani szlovákra, a cseh nyelvű webáruház elriasztja a vevőket
+1429|Olyan piac, amelyre a szlovák és cseh webáruházak ritkábban lépnek be, éppen a nyelv miatt. A régiónkból érkező verseny ezért ott gyengébb.
+1430|szállítható választéka van, és olyan piacot szeretne, ahol még nincs ott mindenki
+1431|jó fordítás és magyar nyelvű ügyfélszolgálat nélkül nem megy
+1432|Az árak áfa nélkül értendők. A hirdetési költségkeretet közvetlenül a Google-nek és a Metának fizeti.
+1433|Ha az új piac működik, <span class="gr">ezután ennek van értelme</span>
+1434|Ha a jelenlegi platform nem kezel több nyelvet és pénznemet, segítünk az átállásban.
+1435|Összekapcsolás a raktárral és a könyveléssel több országra, egyedi funkciók.
+1436|Hirdetés a hazai piacon
+1437|Ami a határon túl beválik, gyakran otthon is segít.
+1438|Egyetlen áttekintés minden országról.
+1439|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Expanzia e-shopu">Írjon nekünk {{s0}}</button>
+1440|Kell az adott országban cégünknek vagy raktárunknak lennie?
+1441|Nem. A legtöbb webáruház a saját raktárából történő értékesítéssel kezd. Az adózási és jogi kötelezettségeket egyeztesse a könyvelőjével, az auditban leírjuk, mit kérdezzen tőle.
+1442|Ki fog válaszolni a vevőknek idegen nyelven?
+1443|Sablonokat készítünk a leggyakoribb válaszokhoz. Hogy az ügyfélszolgálatot hogyan oldjuk meg a továbbiakban, arról a megrendelések száma alapján állapodunk meg.
+1444|Mi van, ha az audit azt mutatja, hogy nem éri meg?
+1445|Akkor ezt megírjuk. Csak az auditot fizeti ki, és megtakarítja egy olyan indulás költségeit, amely nem térülne meg.
+1446|El lehet indulni csak egy piaccal?
+1447|Igen, és ezt is javasoljuk. A második piacot könnyebb hozzáadni, ha az első már működik.
+1448|Megnézzük a választékát, és megmondjuk, melyik piacot próbálnánk ki elsőként, és ez mivel járna. Kötelezettség nélkül.
+1449|Céges weboldal, amely vevőket hoz — Adlify
+1450|Weboldal olyan cégnek, amely megbízhatónak szeretne látszani és ajánlatkéréseket szeretne kapni. Áttekinthető kínálat, referenciák, több nyelv és mérés.
+1451|Szolgáltatások / Weboldalak és webáruházak / <b>Céges weboldal</b>
+1452|Weboldal, amely Ön helyett beszél, <span>akkor is, amikor éppen nem ér rá.</span>
+1453|Céges weboldal világos kínálattal, munkamintákkal és az ajánlatkéréshez vezető úttal. Olyan cégeknek, amelyeknek az egyoldalas névjegy nem elég: több szolgáltatás, több nyelv, toborzás vagy telephelyek.
+1454|Olyan cégnek látszik, amelyre lehet számítani
+1455|Áttekinthető kínálat, munkaminták és cégadatok. A vevő tudja, kivel van dolga.
+1456|az Ön márkájára épülő megjelenés és szövegek
+1457|A weboldal ajánlatkéréseket hoz
+1458|Minden oldalon világos, mit tegyen a látogató ezután: telefonáljon, írjon, kérjen ajánlatot.
+1459|ajánlatkérő űrlapok és felhívások a megfelelő helyeken
+1460|Külföldön is megszólítja a vevőket
+1461|Weboldal több nyelven, például szlovákul és németül, azonos szerkezettel.
+1462|kezdettől előkészített nyelvi változatok
+1463|Megtalálják a Google-ben
+1464|Minden szolgáltatásnak saját oldala van, így konkrét keresésnél is megtalálják.
+1465|keresésre írt szerkezet és szövegek
+1466|A vevő <mark>utánanéz Önnek az interneten</mark>, mielőtt felemelné a telefont. A régi weboldal beszél Ön helyett.
+1467|Az a weboldal, amely mobilon szétesik, vagy öt évvel ezelőtti hírek vannak rajta, egy jó céggel szemben is kételyt ébreszt. Az ajánlatkérés pedig közben a versenytársnál köt ki.
+1468|Bemutató: Miből áll a weboldal
+1469|Miből áll a weboldal
+1470|Példa szolgáltató cégre
+1471|Nyitóoldal
+1472|Mivel foglalkozik és kinek, egy mondatban
+1473|Mindegyik saját oldalon
+1474|Munkaminták
+1475|Fotók és rövid leírás a megbízásokról
+1476|A cégről
+1477|Kik Önök és hogyan dolgoznak
+1478|Kapcsolat és ajánlatkérés
+1479|Űrlap, telefon, térkép
+1480|Nyelvek
+1481|igény szerint
+1482|Kész weboldal. <span class="gr">A szövegektől a mérésig.</span>
+1483|Szerkezet és szövegek
+1484|Önnel együtt, egy rövid beszélgetés alapján
+1485|Megjelenés a márkára szabva
+1486|számítógépre és mobilra is
+1487|Szolgáltatásoldalak és munkaminták
+1488|az Ön által átadott anyagokból
+1489|Ajánlatkérő űrlapok
+1490|az ajánlatkérés e-mailben és az áttekintésben is megjelenik
+1491|Nyelvi változatok
+1492|ha szüksége van rájuk
+1493|Mérés és betanítás
+1494|hányan jelentkeztek, és hogyan módosíthatja a weboldalt
+1495|A konzultációtól <span class="gr">az indításig</span>
+1496|Mivel foglalkozik, kinek, és mit hozzon a weboldal.
+1497|Az oldalak és a tartalom terve jóváhagyásra.
+1498|Megjelenés
+1499|A nyitóoldal és egy aloldal terve.
+1500|2–3 hét
+1501|Minden oldal, űrlapok, nyelvek.
+1502|Domain, mérés, átirányítások a régi weboldalról.
+1503|Nyitóoldal, szolgáltatásoldalak, munkaminták, kapcsolat, mérés
+1504|Amikor elég egy oldal a kínálattal és az elérhetőséggel
+1505|Karbantartáson felüli módosítások
+1506|Az árak áfa nélkül értendők. A domaint és a tárhelyet közvetlenül a szolgáltatónak fizeti.
+1507|Ha a weboldal működik, <span class="gr">ezután ennek van értelme</span>
+1508|Hogy az új weboldalra azonnal érkezzenek látogatók.
+1509|Frissítések és módosítások gond nélkül.
+1510|Részletes ajánlatkérés lépésről lépésre.
+1511|Honnan érkeznek az ajánlatkérések.
+1512|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Firemný web">Írjon nekünk {{s0}}</button>
+1513|Régi weboldalunk van. Mi legyen vele?
+1514|Az értékes tartalmat átvisszük, a régi címeket pedig átirányítjuk, hogy ne veszítse el a keresőben elért helyezéseit.
+1515|Mire építik a weboldalt?
+1516|Attól függ, mire van szüksége: szeretné-e maga módosítani, hány nyelven készül, és mit kell tudnia. Ajánlunk megoldást, és elmagyarázzuk, miért.
+1517|Ki írja a szövegeket?
+1518|Mi, egy Önnel folytatott rövid beszélgetés után. Ön hagyja jóvá őket.
+1519|Tudjuk majd módosítani a weboldalt?
+1520|Igen, a szokásos teendőket betanítás után el tudja végezni. Vagy bízza ránk a karbantartás keretében.
+1521|Mondja el, mit hozzon a weboldal a cégének. Javaslatot teszünk a szerkezetre és az árra. Kötelezettség nélkül.
+1522|Google Ads: hirdetés a keresőben, a Shoppingban és a YouTube-on — Adlify
+1523|Google-kampányok szakembereknek, helyi cégeknek és webáruházaknak. Azokért fizet, akik éppen azt keresik, amit Ön kínál, és látja, mit hoztak.
+1524|Szolgáltatások / Hirdetés / <b>Google Ads</b>
+1525|Legyen ott, ahol éppen keresik. <span>És csak azokért fizessen, akik megérkeznek.</span>
+1526|Hirdetés a Google keresőben, a Shoppingban és a YouTube-on. Beállítjuk, kezeljük, és minden hónapban megmutatjuk, hány ajánlatkérést vagy megrendelést hozott és mennyiért.
+1527|Négy dolog, <span class="gr">amelyet ez hoz Önnek.</span>
+1528|Vevők, akik már keresnek
+1529|A hirdetés annak jelenik meg, aki éppen beírta, mire van szüksége. Nem kell meggyőznie arról, hogy akarja.
+1530|keresési kampányok az Ön szolgáltatásaira és termékeire
+1531|Tudja, mennyibe kerül egy ajánlatkérés
+1532|Nem a kattintások száma, hanem az, hányan telefonáltak, írtak vagy vásároltak, és milyen áron.
+1533|a hívások, az űrlapok és a megrendelések mérése
+1534|Hirdetés csak ott, ahol dolgozik
+1535|Város, járás vagy az egész ország. Nem fizet olyan helyekről érkező kattintásokért, ahová nem jár ki.
+1536|terület és időpont szerinti célzás
+1537|A költségkeret nem ég el feleslegesen
+1538|Az eredményt nem hozó kulcsszavakat és hirdetéseket leállítjuk. A pénz oda megy, ahol megtérül.
+1539|rendszeres kezelés és kiértékelés
+1540|Amíg Ön nincs ott a Google-ben, <mark>a versenytársa ott van</mark>. A vevő az elsőre kattint, aki választ ad neki.
+1541|A keresési hirdetés a legrövidebb út ahhoz, aki már eldöntötte, hogy vásárol. Rosszul beállítva viszont olyanokra is el tudja költeni a költségkeretet, akik egészen mást kerestek.
+1542|Bemutató: Havi kampányáttekintés
+1543|Havi kampányáttekintés
+1544|Kitalált példa arra, hogyan néz ki a riport
+1545|Hányan látták a hirdetést
+1546|És közülük hányan kattintottak
+1547|Hányan jelentkeztek
+1548|Hívások, űrlapok, megrendelések
+1549|Mennyibe került egy ajánlatkérés
+1550|Kampány és kulcsszó szerint
+1551|Mit állítottunk le
+1552|Eredmény nélküli kulcsszavak és hirdetések
+1553|Mit javaslunk ezután
+1554|Becsléssel arról, mit hoz
+1555|Itt látja
+1556|az ügyfélportálon
+1557|Teljes kampánykezelés. <span class="gr">Nem csak indítás.</span>
+1558|mit keresnek az emberek, mit csinálnak a versenytársak, mekkora költségkeretnek van értelme
+1559|Kampányok és hirdetések
+1560|keresés, Shopping, YouTube, aszerint, mit értékesít
+1561|hívások, űrlapok és megrendelések, hogy számok alapján lehessen dönteni
+1562|a hirdetések szövegeit indítás előtt látja és jóváhagyja
+1563|Folyamatos kezelés
+1564|az ajánlatok, a kulcsszavak és a hirdetések módosítása az eredmények alapján
+1565|Havi áttekintés
+1566|mennyit költöttünk el, mit hozott, és mit javaslunk ezután
+1567|A konzultációtól <span class="gr">az eredményig</span>
+1568|Mit értékesít, kinek, és mennyit engedhet meg magának egy vevőért.
+1569|Kampányok, költségkeret és az, hogy mit várhat tőle.
+1570|Fiók, mérés, hirdetések jóváhagyásra.
+1571|Az első hetekben adatokat gyűjtünk és hangolunk.
+1572|Módosítások és havi áttekintés.
+1573|Az árak áfa nélkül értendők. A hirdetési költségkeretet közvetlenül a Google-nek fizeti, a kezelés ára nem tartalmazza.
+1574|Ha a kampányok futnak, <span class="gr">ezután ennek van értelme</span>
+1575|Facebook és Instagram azoknak, akik még nem keresik Önt.
+1576|A hirdetés elhozza az embereket, a weboldalnak kell ajánlatkérést csinálnia belőlük.
+1577|Hogy az ajánlatkérés mindennel együtt érkezzen, amire szüksége van.
+1578|Ami otthon működik, azt a határon túl is ki lehet próbálni.
+1579|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Google Ads">Írjon nekünk {{s0}}</button>
+1580|Mekkora hirdetési költségkeretre van szükségem?
+1581|A szakterülettől és a területtől függ. A konzultáción megmondjuk, mekkora összegtől van értelme, és ha a költségkeret túl kicsi, azt is megmondjuk.
+1582|Az első ajánlatkérések általában az első hetekben érkeznek. A kampányt megbízhatóan csak az adatok összegyűlése után lehet értékelni, ezért az első hónapot tekintse felfutási időszaknak.
+1583|Kié a hirdetési fiók?
+1584|Az Öné. A fiókot az Ön nevére hozzuk létre, és a hozzáférés akkor is Önnél marad, ha az együttműködésünk véget ér.
+1585|Le kell kötnöm magam?
+1586|A feltételek az ajánlatban le vannak írva. Semmit sem ír alá vakon.
+1587|Mondja el, mit értékesít és hol. Megmondjuk, van-e értelme Önnek a Google-hirdetésnek, és mekkora költségkerettel. Kötelezettség nélkül.
+1588|Szolgáltatások — hirdetés, weboldalak, webáruházak és automatizálás | Adlify
+1589|Hirdetés a Google-ben és a Facebookon, weboldalak és webáruházak, terjeszkedés Csehországba és Magyarországra, automatizálás és egyedi alkalmazások. Minden egy szállítótól.
+1590|Hirdetés, weboldalak, webáruházak és&nbsp;automatizálás. <span>Egy szállítótól.</span>
+1591|Nem kell ügynökséget keresnie a hirdetéshez, programozót a weboldalhoz és&nbsp;egy harmadik valakit, aki mindezt összekapcsolja. Az egészet megcsináljuk, és&nbsp;felelünk azért, hogy együtt működjön.
+1592|Árak megtekintése {{s0}}
+1593|Szolgáltatási területek
+1594|5 szolgáltatás
+1595|3 szolgáltatás
+1596|6 szolgáltatás
+1597|Szakember vagy helyi cég vagyok
+1598|Weboldal szakembereknek · Helyi hirdetés · Ajánlatkérések mérése
+1599|Szolgáltatások megjelenítése {{s0}}
+1600|Webáruházam van
+1601|Hirdetés webáruháznak · Terjeszkedés új piacra · Módosítások és egyedi fejlesztés
+1602|Cégeknek, amelyek több ajánlatkérést vagy megrendelést szeretnének, és tudni akarják, mennyibe kerül egy.
+1603|Minden ügyfél a saját portálján látja a kampányait, a számait és a számláit. A képen mintaadatok láthatók.
+1604|Annak, akinek nincs weboldala, régi van, vagy szeretne online értékesíteni.
+1605|Webáruházaknak, amelyeknek otthon jól megy, és további piacot szeretnének.
+1606|Cégeknek, ahol ugyanazt írják át egyik helyről a másikra.
+1607|Kitöltés
+1608|Üveg
+1609|Sodronyok
+1610|Rudak
+1611|Rögzítés
+1612|Felülről
+1613|Oldalról
+1614|Egyedi 3D termékkonfigurátorok — Adlify
+1615|A vevő megadja a méreteket, kiválasztja a változatokat, és azonnal látja a 3D modellt, az anyagjegyzéket és az árat. Önhöz kész ajánlatkérés érkezik. Kilenc kipróbálható bemutató.
+1616|Szolgáltatások / Automatizálás és alkalmazások / <b>Termékkonfigurátor</b>
+1617|A vevő maga állítja össze a terméket. <span>Ön kész megrendelői adatokat kap.</span>
+1618|A vevő megadja a méreteket, kiválasztja a változatokat, és azonnal látja a 3D modellt, az anyagjegyzéket és az árat. Önhöz kész ajánlatkérés érkezik. Minden konfigurátort egyedileg építünk, az Ön termékei, szabályai és árai szerint.
+1619|A kerítés- és kapukonfigurátor bemutatójának megnyitása
+1620|A kerítés- és kapukonfigurátor bemutatója: 3D modell, alaprajz és a kerítéstípus kiválasztása
+1621|Kevesebb kérdés a megrendelés előtt
+1622|A vevőnek nem kell írnia vagy telefonálnia, hogy megtudja, megoldható-e és mennyibe kerül. Azonnal látja.
+1623|minden változtatásnál újraszámolt ár
+1624|Megrendelői adatok hibák nélkül
+1625|A méretek, az anyag és a kiegészítők egyetlen áttekintésben érkeznek. A konfigurátor nem enged át olyan kombinációt, amely nem gyártható le.
+1626|az Ön gyártása szerinti szabályok
+1627|Az egyedi termék is azonnal megvásárolható
+1628|A kész összeállítás egyenesen a kosárba kerül vagy kötelező érvényű ajánlatkérésként érkezik, nem egy e-mailbe, amelyre válaszolni kell.
+1629|összekapcsolás az Ön webáruházával
+1630|A vevő látja, mit vásárol
+1631|A 3D modell aszerint változik, amit a vevő kiválaszt, és forgatható. Kevesebb félreértés és reklamáció.
+1632|3D modell, alaprajz vagy vázlatrajz
+1633|Kilenc bemutató. <span class="gr">Próbálja ki őket.</span>
+1634|Különböző termékekhez, mindegyik 3D modellel, anyagjegyzékkel és árral. Új ablakban nyílnak meg, és semmit sem küldenek el.
+1635|A bemutatókban szereplő választék, árak és szabályok kitaláltak, és ajánlatkérést nem küldenek.
+1636|Minden konfigurátort egyedileg készítünk.
+1637|Az Ön termékei
+1638|Méretek, változatok és kiegészítők pontosan aszerint, amit gyárt.
+1639|Az Ön szabályai
+1640|Mi mivel kombinálható, és mi nem gyártható le.
+1641|Az Ön árai
+1642|Maga módosítja őket az adminisztrációs felületen.
+1643|Az Ön arculata és nyelvei
+1644|Színek, logó és nyelvek a weboldala szerint.
+1645|Minden bemutató egy helyen {{s0}}
+1646|Minden kézzel írt árajánlat olyan idő, amely <mark>nem termel</mark>. A vevő pedig közben <mark>vár</mark>.
+1647|Egyedi termékeknél az dönt, ki válaszol elsőként. A konfigurátor azonnal válaszol, este tízkor és hétvégén is, Önnek pedig csak a valóban komoly megrendelések maradnak.
+1648|Bemutató: Megrendelői adatok a konfigurátorból
+1649|Megrendelői adatok a konfigurátorból
+1650|Egyedi korlát · érkezett 21:47-kor
+1651|Hossz 3,4 m, magasság 1,0 m
+1652|Üveg, víztiszta
+1653|Oldalról, betonba
+1654|Alkatrészlista
+1655|Oszlopok, kapaszkodó, üvegtartók, rögzítőelemek
+1656|Az Ön árlistája szerint kiszámolva
+1657|a határidőt visszaigazolni
+1658|Konfigurátor <span class="gr">pontosan az Ön termékéhez.</span>
+1659|Kész
+1661|A termék elemzése
+1662|mi változtatható, mi zárja ki egymást, és hogyan számítódik az ár
+1663|A konfigurálás lépései
+1664|úgy, hogy műszaki ismeretek nélkül is boldoguljon velük a vevő
+1665|Árszámítás és anyagjegyzék
+1666|az Ön árlistája és gyártási szabályai szerint
+1667|3D modell, alaprajz vagy vázlatrajz
+1668|a vevő minden választásával változik
+1669|Adminisztrációs felület
+1670|a termékeket, az árakat és a szabályokat maga módosítja, programozó nélkül
+1671|Az Ön arculata, nyelvei és az összekapcsolás
+1672|a weboldala színeiben; az összeállítás a kosárba kerül, vagy ajánlatkérésként érkezik
+1673|A terméktől <span class="gr">a kész konfigurátorig</span>
+1674|Megmutatja a terméket, és azt, hogyan készít ma árajánlatot.
+1675|Specifikáció
+1676|Leírjuk a lehetőségeket, a szabályokat és az árszámítást, és jóváhagyásra átadjuk Önnek.
+1677|Kipróbálható konfigurátort kap egy termékkel.
+1678|Beépítjük az észrevételeit, további változatokat adunk hozzá.
+1679|Összekapcsoljuk a webáruházzal vagy a weboldallal, és felügyeljük az első megrendeléseket.
+1680|Három szint. <span class="gr">Aszerint, amire a terméknek szüksége van.</span>
+1681|A bemutatók 3D-ben készültek, de nem minden terméknek van erre szüksége. A legegyszerűbb szintet ajánljuk, amely a vevőnek elég a döntéshez.
+1682|Választás árral
+1683|A vevő lépésről lépésre választ a lehetőségek közül, az ár pedig folyamatosan újraszámolódik. Előnézet nélkül vagy a változatok fotóival.
+1684|Ehhez való
+1685|termékek, ahol elég kiválasztani a méretet, az anyagot és a kiegészítőket
+1686|a vevő nem látja az eredményt, csak a leírást és az árat
+1687|Vázlatrajzzal
+1688|A választáshoz vázlatrajz vagy alaprajz társul, amely a megadott méretek szerint változik.
+1689|korlátok, kerítések, kapuk, bútorok, minden, ahol a méretek és a forma számítanak
+1690|ki kell dolgozni a szabályokat, hogyan rajzolódik meg a termék
+1691|3D-ben
+1692|A vevő forgatja a terméket és minden oldalról megnézi, az anyagokat és a színeket közvetlenül a modellen látja.
+1693|termékek, amelyeknél a megjelenés dönt, és drágább megbízások
+1694|a modell a méretekből és a szabályokból áll össze; az összetettebb formákat kész alkatrészként készítjük elő
+1695|Konfigurátor árszámítással
+1696|Összekapcsolás a webáruház kosarával
+1697|Az összeállítás megrendelésként kerül a kosárba
+1698|3D modell vagy vázlatrajz
+1699|A termék összetettsége és az alkatrészek száma szerint
+1700|Felügyelet, árak módosítása és apró változtatások
+1701|Az árak áfa nélkül értendők. A pontos árat a termék elemzése után, még a munka megkezdése előtt határozzuk meg.
+1702|Ha a konfigurátor működik, <span class="gr">ezután ennek van értelme</span>
+1703|Hirdetés a konfigurátorra
+1704|Kampányok, amelyek egyenesen a termék összeállításához hozzák az embereket.
+1705|Összekapcsolás a raktárral és a gyártással
+1706|Az alkatrészlista kézi munka nélkül átkerül a raktárba és a megrendelésbe.
+1707|Szolgáltatásokhoz és megbízásokhoz, ahol az ár nem számítható ki azonnal.
+1708|Ha még nincs webáruháza, vagy a jelenlegi nem bírja el a konfigurátort.
+1709|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Konfigurátor produktov">Írjon nekünk {{s0}}</button>
+1710|Sok változatunk és kivételünk van. Megoldható ez egyáltalán?
+1711|Többnyire igen. Éppen sok változatnál takarít meg a konfigurátor a legtöbb időt. A ki nem számítható kivételeket ajánlatkérésként küldi el kézi árazásra.
+1712|Milyen webáruházzal fog működni?
+1713|A konfigurátor önálló alkalmazásként fut, és összekapcsoljuk az Upgates, a Shoptet, a Shopify és a WooCommerce platformmal is. Hogy a platform pontosan mit enged meg, azt az elején ellenőrizzük.

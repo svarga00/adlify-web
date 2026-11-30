@@ -1,0 +1,442 @@
+1714|Will we be able to change prices ourselves?
+1715|Yes. You edit products, prices and rules yourself in the administration. Prices can also be taken directly from the online shop.
+1716|We don't have 3D models. Is that a problem?
+1717|No. The model in the configurator is assembled from dimensions and rules, so ready-made 3D files are mostly not needed. For more complex shapes we prepare them.
+1718|Are the demos finished products that we can buy?
+1719|No. They show what we can build. The range, prices and rules in them are made up; we build your configurator around your products, price list and look.
+1720|We make something different from what is in the demos. Can it be done?
+1721|Yes. The demos are examples, not a list. The same approach can be used for most products that are made to measure.
+1722|Show us the product and the way you price it today. We'll say what kind of configurator would make sense and what it would cost. No obligation.
+1723|Online shop localisation: translation, currency, shipping, payments — Adlify
+1724|We prepare your online shop for customers in another country: copy in their language, prices in their currency, and the shipping and payments they are used to.
+1725|Services / Expansion into a new market / <b>Online shop localisation</b>
+1726|An online shop the customer understands. <span>In their language and currency.</span>
+1727|Translation is only the beginning. We prepare the copy, prices in the local currency, shipping, payments and emails so that a customer in another country buys without hesitating.
+1728|Copy that sounds natural
+1729|Not a machine translation. Product and category names the way people there really search for them.
+1730|a checked translation and local terms
+1731|Fewer abandoned baskets
+1732|The customer sees the price in their currency, their carrier and a payment method they know.
+1733|currency, shipping and payment settings for that market
+1734|Terms and emails in order
+1735|Order confirmation, invoice and terms and conditions in the customer's language.
+1736|a translation of every text the customer receives
+1737|Local search engines find you too
+1738|The language version has its own addresses and descriptions, so it shows up in the results.
+1739|the correct technical setup of language versions
+1740|Why do it <span class="gr">properly</span>
+1741|A customer who comes across <mark>a foreign language in the basket</mark> of an online shop doesn't finish the purchase.
+1742|Half a localisation is worse than none. A translated home page with untranslated emails, or shipping to only one country, looks untrustworthy.
+1743|Demo: Everything that gets translated
+1744|Everything that gets translated
+1745|The items forgotten more often are at the bottom
+1746|Products and categories
+1747|Names, descriptions, parameters
+1748|Basket and checkout
+1749|All steps and messages
+1750|Emails
+1751|Confirmation, dispatch, invoice
+1752|And the complaints procedure
+1753|Filters and search
+1754|So that people find what they are looking for
+1755|Test order
+1756|before launch
+1757|The whole online shop. <span class="gr">Not just the home page.</span>
+1758|Translation and checking of copy
+1759|products, categories, pages, emails
+1760|Currency and prices
+1761|pricing for that market, rounding
+1762|Shipping
+1763|carriers and pick-up points in that country
+1764|Payments
+1765|methods people there are used to
+1766|Technical setup
+1767|language versions, addresses, redirects
+1768|Test orders
+1769|the whole purchase from basket to email
+1770|From analysis <span class="gr">to the first order</span>
+1771|Platform, range, target market.
+1772|What the platform can handle and what needs adding.
+1773|1–3 weeks
+1774|Translation
+1775|Copy, checking, local terms.
+1776|Currency, shipping, payments, emails.
+1777|Test and launch
+1778|Test orders, then live.
+1779|Currency, shipping, payments, emails and technical setup for one country
+1780|Translation of copy
+1781|Depending on the number of products and the amount of copy
+1782|If you don't yet know whether the market is worth it
+1783|Prices are excl. VAT. Fees to carriers and payment gateways are paid directly to the providers.
+1784|Once the online shop is ready, <span class="gr">this makes sense next</span>
+1785|Advertising and a feed for the new market.
+1786|If you are still undecided about which market.
+1787|Warehouse and accounting for several countries.
+1788|Figures for each country separately.
+1789|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Lokalizácia e-shopu">Write to us {{s0}}</button>
+1790|Who translates the copy?
+1791|A translator who knows the language and the field, not just a machine. We consult you on technical terms.
+1792|Can our platform handle it?
+1793|Upgates and Shopify support several languages and currencies directly; with Shoptet and WooCommerce it depends on the setup. We check that first.
+1794|We have thousands of products. Can it be done?
+1795|Yes, in parts. We start with the range that has the best chance in the new market.
+1796|Who will answer customers?
+1797|We prepare templates of the most common replies. Further support we agree according to the number of orders.
+1798|Tell us which platform your online shop runs on and where you want to sell. We'll say what it involves. No obligation.
+1799|Tracking and reports: you know what comes back to you — Adlify
+1800|We set up tracking of calls, enquiries and orders and show you the results in the client portal in plain terms, without abbreviations.
+1801|Services / Advertising / <b>Tracking and reports</b>
+1802|You know what comes back to you. <span>And what only costs money.</span>
+1803|We set up tracking of calls, enquiries and orders and show you the results in plain terms. No spreadsheets full of abbreviations, just one answer: what worked and what didn't.
+1804|You decide based on figures
+1805|You see where every enquiry and order came from, not just how many people visited the website.
+1806|tracking of calls, forms and purchases
+1807|You know which advertising earns money
+1808|Campaigns that bring in customers get more. We switch off the rest.
+1809|linking advertising to results on the website
+1810|Results are at hand whenever you want
+1811|You don't wait for an email with an attachment. You open the portal and see the current state.
+1812|the client portal
+1813|Reports you understand
+1814|We write what happened, why and what we propose. In plain language.
+1815|a monthly overview with a recommendation
+1816|Without tracking <mark>you don't know</mark> whether advertising earns money or only spends it. And neither does the agency.
+1817|The number of clicks and visits says nothing about how many people got in touch. Until enquiries and orders are tracked, every budget decision is a guess.
+1818|Demo: Everything we track
+1819|Everything we track
+1820|Depending on what you have on the website
+1821|Phone calls from the website and ads
+1822|A tap on the number
+1823|Forms sent
+1824|Enquiries and quote requests
+1825|Orders and their value
+1826|For an online shop
+1827|Where the customer came from
+1828|Google, Meta, search, direct
+1829|Where people drop out
+1830|Basket, form, page
+1831|Cookie consent
+1832|handled correctly
+1833|Tracking that is accurate. <span class="gr">And an overview that makes sense.</span>
+1834|Check of the current state
+1835|what is tracked, what isn't and what is tracked wrongly
+1836|Tracking setup
+1837|Google Analytics, tags, conversions
+1838|so that the tracking is in order legally too
+1839|for online shops: Google Shopping and price comparison sites
+1840|Overview in the portal
+1841|campaign results in one place
+1842|Monthly report
+1843|what happened and what we propose
+1844|From check <span class="gr">to the first report</span>
+1845|What you need to know about your customers.
+1846|Check
+1847|We go through what is tracked today and how.
+1848|Tracking, cookie consent, feed.
+1849|Verification
+1850|Test enquiries and orders.
+1851|An overview in the portal and a monthly summary.
+1852|One-off setup for a website or online shop
+1853|Reports in the client portal
+1854|included in management
+1855|Part of campaign management
+1856|Changes to tracking
+1857|Once tracking is running, <span class="gr">this makes sense next</span>
+1858|Campaigns that can be managed by the figures.
+1859|Facebook and Instagram with the same tracking.
+1860|Changes to the basket where people drop out.
+1861|Reports that send themselves.
+1862|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Meranie a reporty">Write to us {{s0}}</button>
+1863|We have Google Analytics. Isn't that enough?
+1864|It is often installed but doesn't track the essentials: enquiries, calls and orders. We check it and tell you what is missing.
+1865|What about the cookie banner?
+1866|Without correctly configured consent, tracking is inaccurate and legally questionable. We set it up so that both are right.
+1867|Will I see the results myself too?
+1868|Yes, in the client portal at any time. You also keep your access to Google Analytics.
+1869|Do you set up tracking without advertising too?
+1870|Yes. It is also useful when you just want to know where customers come from.
+1871|We'll look at what is tracked on your website today and tell you what is missing. No obligation.
+1872|Meta Ads: advertising on Facebook and Instagram — Adlify
+1873|Advertising on Facebook and Instagram for companies that want to reach people in their area or sell through an online shop.
+1874|Services / Advertising / <b>Meta Ads</b>
+1875|Show yourself to people <span>who don't know about you yet.</span>
+1876|Advertising on Facebook and Instagram. It reaches people in your area or customers who looked at something of yours and didn't buy.
+1877|Heating engineer Nitra
+1878|A boiler before winter? We come within 24 hours and the quote is free.
+1880|Learn more
+1881|New people from your area
+1882|The ad is shown to people in your town or to those interested in what you do.
+1883|targeting by location and interests
+1884|A second chance at a customer
+1885|Anyone who looked at something of yours and left sees it again. Some come back and buy.
+1886|campaigns for visitors to your website
+1887|Advertising that shows your work
+1888|Photos and short videos of finished jobs sell a trade better than any text.
+1889|images and videos from your materials
+1890|You know what it brought
+1891|You see enquiries and orders from the advertising, not just the number of likes.
+1892|tracking linked to your website or online shop
+1893|Most people <mark>aren't looking for you</mark> today. They don't know they need you until they see you.
+1894|Google catches people who are already searching. Facebook and Instagram reach the others: neighbours planning a renovation, or customers who left their basket for later.
+1895|Demo: Ad for approval
+1896|Ad for approval
+1897|This is how you see it before launch
+1898|Image or video
+1899|From your photos, or we prepare one
+1900|Ad copy
+1901|Two to three versions to choose from
+1902|Who it is shown to
+1903|Area, age, interests
+1904|Where it leads
+1905|Page or form
+1906|Daily budget
+1907|You can change it at any time
+1908|It starts
+1909|only after your approval
+1910|From the first ad <span class="gr">to regular management.</span>
+1911|Campaign proposal
+1912|who to reach, with what and on what budget
+1913|Images and copy
+1914|from your materials, in several versions
+1915|a link to your website or online shop
+1916|you see every ad before launch
+1917|what doesn't work, we switch off; what works, we strengthen
+1918|what was spent and what it brought
+1919|Who you want to reach and what you want to offer them.
+1920|Campaigns, budget and the materials we need from you.
+1921|Preparation
+1922|Ads for approval, tracking.
+1923|We test several versions and keep the better ones.
+1924|New ads and a monthly overview.
+1925|Prices are excl. VAT. You pay the advertising budget directly to Meta; it is not included in the management price.
+1926|For people who are already looking for what you offer.
+1927|When that is where your audience is.
+1928|Advertising brings people in; the online shop has to be able to serve them.
+1929|One overview for all channels.
+1930|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Meta Ads">Write to us {{s0}}</button>
+1931|We don't have nice photos. Is that a problem?
+1932|Real photos from the job work better than perfect stock images. We advise you on what to photograph with a mobile.
+1933|Is Facebook or Google better?
+1934|They do different jobs. Google catches demand that already exists, Meta creates it. We say where to start at the consultation.
+1935|Will you manage our Facebook page too?
+1936|Profile management isn't part of advertising. If you need it, we agree it separately.
+1937|You do. The access stays with you even if we stop working together.
+1938|Tell us who you want to reach. We'll say whether advertising on Facebook and Instagram makes sense for you. No obligation.
+1939|Connecting an online shop to the warehouse, accounting and carriers — Adlify
+1940|Online shop, warehouse, accounting, carriers and CRM exchange data by themselves. An end to retyping orders and stock levels that don't match.
+1941|Services / Automation and apps / <b>System integration</b>
+1942|Systems that talk to each other. <span>So that you don't have to retype.</span>
+1943|We connect the online shop to the warehouse, accounting, carriers or CRM. An order is entered once and the other systems know about it immediately.
+1944|New order
+1945|sent
+1946|Warehouse
+1947|Stock reduced
+1948|received
+1949|Accounting
+1950|Carrier
+1951|Label ready
+1952|An order is entered only once
+1953|From the online shop it goes by itself to the warehouse, accounting and the carrier.
+1954|a connection through the systems' interfaces
+1955|The warehouse matches the online shop
+1956|You don't sell goods you no longer have, and you don't hide those that have just arrived.
+1957|continuous transfer of stock levels
+1958|Fewer retyping mistakes
+1959|A wrong address, a typo in the amount, a forgotten invoice. What isn't retyped doesn't go wrong.
+1960|a single source of data
+1961|Figures in one place
+1962|You see revenue, stock and orders together, not in three programs.
+1963|a shared overview
+1964|While you have ten orders a day, <mark>retyping is bearable</mark>. At fifty it tends to become a full-time job.
+1965|Every extra system means another place where the data has to be entered again. A connection is paid for once, manual work every day.
+1966|Demo: Order no. 20412
+1967|From payment to dispatch
+1968|Order received and paid
+1969|Goods reserved, stock reduced
+1970|Invoice issued and sent
+1971|Label ready to print
+1972|Customer
+1973|Got the tracking number
+1974|A connection <span class="gr">that lasts.</span>
+1975|Analysis of the systems
+1976|what you use and what their interfaces allow
+1977|Data flow design
+1978|what is sent, where and when
+1979|Development of the connection
+1980|on test data
+1981|Error handling
+1982|what happens when one system doesn't respond
+1983|alongside the manual process, until you have verified that it matches
+1984|Monitoring and maintenance
+1985|when something changes on the systems' side
+1986|From analysis <span class="gr">to live operation</span>
+1987|Which systems you have and what you retype between them.
+1988|We verify what the interfaces allow.
+1989|Brief and price
+1990|What gets connected and how.
+1991|Development and test
+1992|On test data.
+1993|With monitoring over the first days.
+1994|When the connection needs its own feature in the online shop
+1995|Monitoring, updates and fixes when things change
+1996|Prices are excl. VAT. Fees for access to interfaces are paid directly to the providers.
+1997|Once the systems work together, <span class="gr">this makes sense next</span>
+1998|Reminders, reviews and reports.
+1999|Features the platform doesn't have.
+2000|Several countries, one warehouse.
+2001|Your own tool on top of your data.
+2002|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Prepojenie systémov">Write to us {{s0}}</button>
+2003|Which systems can you connect?
+2004|Those that have an interface or at least export and import. We verify this before pricing.
+2005|What if our accounting program has no interface?
+2006|We look for another route, for example automatic export and import. If it can't be done, we say so straight away.
+2007|What if one system goes down?
+2008|The data isn't lost. The connection sends it again and alerts you.
+2009|Who owns the connection?
+2010|You do, once it is paid for, with a description of how it works.
+2011|Tell us which systems you use and what you retype between them. We'll say whether and how they can be connected. No obligation.
+2012|Local advertising for tradespeople and local businesses — Adlify
+2013|Google advertising and a Google profile for tradespeople and local businesses. You show up for people in your town exactly when they are looking for you.
+2014|Services / Advertising / <b>Local advertising</b>
+2015|Customers from your town. <span>Not clicks from the other end of the country.</span>
+2016|Advertising for tradespeople and local businesses. It is shown only to people in your area when they are looking for what you do, and leads straight to a phone call or an enquiry.
+2017|You show up in the right town
+2018|The advertising runs only where you really travel to. You don't pay for a click from a distant town.
+2019|targeting a town, a district or a radius in kilometres
+2020|The phone rings out of season too
+2021|When there is less work, you turn the advertising up. When you are full, you turn it down.
+2022|a budget that can be changed from week to week
+2023|You are on Google Maps
+2024|Anyone looking for a tradesperson “nearby” sees you with your rating, number and opening hours.
+2025|a well-maintained Google Business Profile
+2026|You know what one enquiry cost
+2027|How many people called and wrote and how much you paid for it.
+2028|tracking of calls and forms
+2029|When someone's boiler is leaking, <mark>they don't look on the second page of results</mark>. They call the first three.
+2030|Recommendations are the best advertising, but they don't come to order. Local advertising gives you a tap you can turn on when you need work.
+2031|Demo: A week of the campaign
+2032|A week of the campaign
+2033|A made-up example of an overview
+2034|Where the advertising ran
+2035|Nitra and the surrounding area up to 25 km
+2036|What people searched for
+2037|Boiler replacement, boiler servicing, heating engineer
+2038|Who got in touch
+2039|Calls and enquiries from the form
+2040|What we changed
+2041|Keywords without results switched off
+2042|Budget for next week
+2043|Depending on how much work you want
+2044|You change the budget
+2045|at any time
+2046|The advertising and everything around it. <span class="gr">So that the phone rings.</span>
+2047|Campaign proposal
+2048|for which services and in which area
+2049|Search ads
+2050|with a number that can be tapped
+2051|Google Business Profile
+2052|setting up or editing, photos, services
+2053|The page the ad leads to
+2054|if you have no website, we prepare a simple one
+2055|Tracking of calls and enquiries
+2056|so that you can see what the advertising brought
+2057|Regular management
+2058|changes according to season and workload
+2059|From consultation <span class="gr">to the first phone call</span>
+2060|What you do, where and how many jobs you can handle.
+2061|Services, area and budget.
+2062|Ads, Google profile, tracking.
+2063|First enquiries and tuning.
+2064|We turn it up and down to suit you.
+2065|Local advertising management
+2066|Search campaigns for one area
+2067|One-off setup
+2068|If you have nowhere to point the advertising
+2069|Prices are excl. VAT. You pay the advertising budget directly to Google.
+2070|Once the advertising is running, <span class="gr">this makes sense next</span>
+2071|Your own website that turns a visit into an enquiry.
+2072|An enquiry with dimensions, photos and a date.
+2073|Examples of work for people from your area.
+2074|Enquiry confirmation and a review request without manual work.
+2075|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Reklama v okolí">Write to us {{s0}}</button>
+2076|I don't have a website. Can it still be done?
+2077|Yes. The ad can lead to a simple page that we prepare, or straight to a phone call.
+2078|How much should I put into advertising?
+2079|It depends on the trade and the town. We tell you the amount from which it makes sense, and we prefer to start cautiously.
+2080|What if I have too much work?
+2081|We turn the advertising down or pause it. You don't pay for clicks you can't keep up with.
+2082|Do you also help with Google reviews?
+2083|Yes. We set up a simple way to ask a customer for a review after the job.
+2084|Tell us what you do and in which area. We'll say what the advertising would cost and what to expect from it. No obligation.
+2085|Website and online shop management: updates, changes, monitoring — Adlify
+2086|We look after your website or online shop: updates, backups, minor changes and checking that forms and orders work.
+2087|Services / Websites and online shops / <b>Website management</b>
+2088|A website you don't have to look after. <span>Someone who knows how looks after it.</span>
+2089|Updates, backups, minor changes and monitoring that the website is running and forms and orders are coming in. You just write what needs changing.
+2090|Updates
+2091|System and add-ons
+2092|done
+2093|Backup
+2094|Stored off the website
+2095|Form check
+2096|The test enquiry arrived
+2097|in order
+2098|Change on request
+2099|New photos in the examples of work
+2100|The website is always up to date
+2101|New photos, a price change, a new service. You write and it's there.
+2102|changes within monthly management
+2103|We find faults before the customer does
+2104|We check whether forms and orders are really coming in.
+2105|regular test submissions
+2106|Lower risk of an outage
+2107|A website that isn't updated is the most common reason someone attacks it.
+2108|updates and backups
+2109|One contact for everything
+2110|You don't have to find a programmer for every little thing.
+2111|requests through the client portal
+2112|You <mark>won't notice</mark> a broken form. You only notice that the enquiries have stopped coming.
+2113|A website isn't finished on the day it launches. Without maintenance it gradually ages, slows down and now and then something quietly breaks.
+2114|Demo: Monthly management
+2115|Monthly management
+2116|What was done during the month
+2117|Backups
+2118|Stored off the website
+2119|Form check
+2120|Test submissions
+2121|Changes on request
+2122|Copy, photos, prices
+2123|Summary
+2124|What we did and what we recommend
+2125|You submit requests
+2126|in the portal
+2127|Maintenance and changes. <span class="gr">In one monthly amount.</span>
+2128|of the system, template and add-ons
+2129|regular, stored off the website
+2130|Monitoring
+2131|whether the website is running and the forms work
+2132|Minor changes
+2133|copy, photos, prices, new subpages within the agreed scope
+2134|Help when something breaks
+2135|restoring from a backup and fixing
+2136|Monthly summary
+2137|what was done
+2138|From takeover <span class="gr">to regular management</span>
+2139|What website you have and what it needs.
+2140|Takeover
+2141|Access, first backup, check of the state.
+2142|depending on the state
+2143|Initial fixes
+2144|What needs putting in order straight away.
+2145|every month
+2146|Updates, backups, monitoring.
+2147|Changes
+2148|On request.
+2149|Updates, backups, monitoring, minor changes
+2150|One clearly defined change outside management
+2151|Once the website is in order, <span class="gr">this makes sense next</span>
+2152|New features the platform doesn't have.
+2153|How many people got in touch through the website.
+2154|More people to a website that works.
+2155|When the old website is no longer worth repairing.
+2156|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Správa webu">Write to us {{s0}}</button>

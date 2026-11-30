@@ -1,0 +1,380 @@
+2157|Someone else built our website. Will you take it over?
+2158|Yes. We look at it first and tell you what state it is in and what needs fixing.
+2159|What counts as a “minor change”?
+2160|A change of copy, photos or prices, or adding a simple subpage. Larger changes we price separately in advance.
+2161|Which platforms do you manage?
+2162|Shoptet, Upgates, Shopify, WooCommerce and WordPress websites. With others we take a look and tell you.
+2163|Can management be cancelled at any time?
+2164|The terms are in the quote. The access and backups stay with you.
+2165|Send us the website address. We'll say what state it is in and what management would involve. No obligation.
+2166|Advertising on TikTok and LinkedIn — Adlify
+2167|Advertising on TikTok for a younger audience and on LinkedIn for companies that sell to other companies.
+2168|Services / Advertising / <b>TikTok and LinkedIn</b>
+2169|When your customers aren't on Facebook. <span>But they are somewhere else.</span>
+2170|TikTok for a younger audience and short videos, LinkedIn for companies that sell to other companies. We recommend them only when your target group really is there.
+2171|An audience you can't reach elsewhere
+2172|Younger customers spend their time on TikTok, decision-makers in companies on LinkedIn.
+2173|choosing the channel according to who you sell to
+2174|You reach specific companies and job roles
+2175|On LinkedIn you can target by sector, company size and job title.
+2176|targeting the people who decide on the purchase
+2177|Advertising in the form people expect there
+2178|A short video for TikTok, a factual post for LinkedIn. The same ad doesn't work everywhere.
+2179|content prepared for that channel
+2180|Comparison with the other channels
+2181|You see side by side what a customer costs from Google, from Meta and from here.
+2182|shared tracking of all campaigns
+2183|When it makes <span class="gr">sense</span>
+2184|Not every company needs these channels. <mark>We tell you honestly</mark> whether yours does.
+2185|For most tradespeople and local businesses, Google and Meta are enough. TikTok and LinkedIn make sense with a younger audience, when recruiting people or when selling to companies.
+2186|Demo: Which channel when
+2187|Which channel when
+2188|A rough guide, not a rule
+2190|People who are already searching
+2192|People from the area and a reminder to those still deciding
+2194|Younger audience, short video
+2196|Selling to companies, recruitment
+2197|With one channel, not all at once
+2198|at the consultation
+2199|One extra channel. <span class="gr">Done properly.</span>
+2200|An assessment of whether it makes sense
+2201|based on your target group and budget
+2202|to whom, what and on what budget
+2203|Ad content
+2204|videos and posts from your materials
+2205|Management and tuning
+2206|based on results, not impressions
+2207|Channel comparison
+2208|in one overview
+2209|Who you sell to and where to reach them.
+2210|Channel, budget, materials.
+2211|1 month
+2212|Trial run
+2213|A smaller budget until we see figures.
+2214|based on the figures
+2215|Decision
+2216|Continue, adjust or stop.
+2217|Campaign management
+2218|from €249 / month
+2219|In the Pro package and above as an additional channel
+2220|Standalone campaign
+2221|Prices are excl. VAT. You pay the advertising budget directly to the platform.
+2222|Once it works, <span class="gr">this makes sense next</span>
+2223|The foundation for most companies.
+2224|Facebook and Instagram.
+2225|All channels in one overview.
+2226|A page worth sending advertising to.
+2227|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="TikTok a LinkedIn">Write to us {{s0}}</button>
+2228|Do I have to shoot videos?
+2229|On TikTok yes, but a mobile is enough. We advise you on what to film and prepare the edit.
+2230|Is LinkedIn expensive?
+2231|A click costs more there than elsewhere. It pays off when one customer means a large job.
+2232|Can we just try it out?
+2233|Yes. We propose a trial month with a smaller budget and then you decide based on the figures.
+2234|We tell you and recommend moving the budget to where it comes back.
+2235|Tell us who you sell to. We'll say whether TikTok or LinkedIn makes sense for you, or better not. No obligation.
+2236|Online shop changes and custom development — Adlify
+2237|Features your platform doesn't have: configurators, wholesale price lists, connections to the warehouse and accounting, custom add-ons and apps.
+2238|Services / Websites and online shops / <b>Changes and custom development</b>
+2239|When the platform isn't enough. <span>We program what you are missing.</span>
+2240|Changes to online shops and websites, custom features and connections between systems. From a minor change in the basket to a product configurator or a custom app.
+2241|A feature the competition doesn't have
+2242|A configurator, a price calculator or a made-to-measure order. The customer chooses for themselves and you get a finished brief.
+2243|development made exactly for your range
+2244|An end to retyping by hand
+2245|Online shop, warehouse, accounting and carriers send each other the data by themselves. Fewer mistakes, fewer hours at the computer.
+2246|connecting systems through their interfaces
+2247|You don't have to change platform
+2248|Mostly it is enough to add what is missing. We recommend moving elsewhere only when there is no other way.
+2249|knowing what each platform allows
+2250|You know what you get and for how much
+2251|You have the brief, scope and price in writing before we start. A change goes to the live online shop only after your approval.
+2252|a written brief and a test version
+2253|What you work around today with a spreadsheet and a phone call <mark>costs you time</mark> with every order.
+2254|One extra order can be handled by hand. With dozens a day it tends to become a full-time job. A change is paid for once, manual work every day.
+2255|Demo: Change brief
+2256|Change brief
+2257|Wholesale prices after login
+2258|Deployed
+2259|Brief written down
+2260|What should change and how it should work
+2261|Scope and price approved
+2262|Before work starts
+2263|Finished on the test version
+2264|Live online shop unchanged for now
+2265|Checked by you
+2266|Comments worked in
+2267|Deployed to the online shop
+2268|With instructions on how to use it
+2269|Changes to the live online shop
+2270|only after approval
+2271|From a minor change <span class="gr">to your own app.</span>
+2272|Changes to the look and the basket
+2273|template, product detail, checkout, copy and emails
+2274|Custom features
+2275|product configurator, price calculator, wholesale price lists, loyalty programme
+2276|System connections
+2277|warehouse, accounting, carriers, payments, CRM
+2278|Add-ons and apps
+2279|for your platform or as a standalone tool
+2280|Bulk data changes
+2281|product import, prices, categories, redirects
+2282|Handover and maintenance
+2283|instructions on how to use it and monitoring after deployment
+2284|From brief <span class="gr">to deployment</span>
+2285|You show us what you are missing or what you do by hand.
+2286|We write down what we will do, how it will work and what it costs.
+2287|Development
+2288|We work on a test version; the live online shop keeps running.
+2289|You try it out and we work in your comments.
+2290|by agreement
+2291|We launch, keep an eye on the first days and hand over the instructions.
+2292|What can be done on which platform. <span class="gr">And what can't.</span>
+2293|Each platform allows different changes. At the consultation we tell you what is possible on yours before we price anything.
+2294|An open interface for products, orders, customers and stock, and the option of custom template changes.
+2295|Works well
+2296|connections to the warehouse and accounting, wholesale price lists, custom elements in the template
+2297|the checkout and the core of the platform can't be modified
+2298|Changes to the look and custom scripts in the template, extensions through add-ons and the platform's interface.
+2299|template changes, custom elements on the page, connection through exports and the interface
+2300|access to the interface depends on the plan and the platform's terms; we check it first
+2301|Custom apps, theme changes and automation on top of orders and products.
+2302|custom apps, theme changes, connections to third-party tools
+2303|the checkout can only be changed to a limited extent and some features are tied to a higher plan
+2304|Open code on your own hosting. Almost anything can be changed, including the basket and checkout.
+2305|custom add-ons, changes to the basket and checkout, any connection
+2306|every change has to be maintained through updates; we can take that over as part of maintenance
+2307|Calculator, portal or internal tool
+2308|Prices are excl. VAT. Fees to the platform and third-party services are paid directly to the providers.
+2309|Once the change is running, <span class="gr">this makes sense next</span>
+2310|The customer puts the product together themselves and sees the price straight away.
+2311|More languages, currencies and warehouses need an online shop that is ready for them.
+2312|A better online shop is worth showing to more people.
+2313|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Úpravy a vývoj na mieru">Write to us {{s0}}</button>
+2314|I can't describe exactly what I need. Is that a problem?
+2315|No. It is enough to show us what you do by hand today or what you are missing. We write the brief and give it to you to approve.
+2316|What if it can't be done on our platform?
+2317|We tell you before work starts and propose another route: a standalone tool alongside the online shop or a move to another platform.
+2318|Will the change stop working after a platform update?
+2319|It can happen. That is why we offer maintenance, in which we check and fix changes after updates.
+2320|Who owns what you develop?
+2321|You do, once it is paid for. You also get instructions and access.
+2322|Show us what your online shop is missing or what you do by hand. We'll say whether it can be done, how and for how much. No obligation.
+2323|Website for tradespeople and local businesses — Adlify
+2324|A simple website that brings in enquiries: what you do, where, examples of work and a form through which the customer gets in touch. Including a Google profile and tracking.
+2325|Services / Websites and online shops / <b>Website for a tradesperson</b>
+2326|A website that brings you enquiries. <span>Not just a business card on the internet.</span>
+2327|For tradespeople and local businesses. On it the customer immediately sees what you do, where, and what your work looks like, and with one tap calls or sends an enquiry.
+2328|People from your area find you
+2329|When someone searches for your trade in your town, you show up, not just the competition.
+2330|a website written for your services and area, and a Google profile
+2331|The customer gets in touch by themselves
+2332|A number that can be tapped and a short form. The enquiry reaches you with what needs doing and where.
+2333|an enquiry form and a clear prompt on every page
+2334|You come across as trustworthy
+2335|Photos of real work, contact details and company details. The customer knows who they are dealing with before they call.
+2336|examples of your work and a clear look
+2337|You know where enquiries come from
+2338|You see how many people called and wrote and whether they came from Google, from advertising or from a recommendation.
+2339|Anyone who can't find you online <mark>calls someone else</mark>. Even if you would have done it better.
+2340|Recommendations work, but you can't add more of them when you happen to have no work. A website with an enquiry form works even when you are on site and not picking up the phone.
+2341|Demo: New enquiry from the website
+2342|Arrived by email while you were on a job
+2343|Boiler replacement, family house
+2344|Where
+2345|Nitra and the surrounding area
+2346|When
+2347|As soon as possible
+2348|2 attached
+2349|The customer's phone and email
+2350|call back
+2351|A finished website. <span class="gr">Without technical worries.</span>
+2352|A home page with a clear offer
+2353|what you do, where you operate and how to contact you
+2354|Service pages
+2355|each service separately, so that you are found for specific searches too
+2356|from the photos you send us; we advise on what to photograph and how
+2357|Enquiry form and a number to tap
+2358|the enquiry arrives at your email
+2359|setting up or editing, so that you are on the map
+2360|how many people got in touch and how to edit the website
+2361|From consultation <span class="gr">to the first enquiry</span>
+2362|We talk about what you do, where and what customers you want.
+2363|Materials
+2364|You send photos and a few sentences about your services. We write the copy.
+2365|Design and build
+2366|You get the website to look at and we work in your comments.
+2367|Domain, Google profile, tracking, test enquiry.
+2368|We take care of new photos, changes and updates for you.
+2369|Your offer, examples of work, contact details and an enquiry form on one page
+2370|Home page, service pages, examples of work, contact, Google profile and tracking
+2371|Prices are excl. VAT. You pay for the domain and hosting directly to the provider; we help you choose.
+2372|Google advertising only for your town and the surrounding area, when you need enquiries straight away.
+2373|The customer enters what they need step by step and you get the basis for a quote.
+2374|Enquiry confirmation, reminders and a review request without manual work.
+2375|Once a month, an overview of how many enquiries came in and from where.
+2376|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Web pre remeselníka">Write to us {{s0}}</button>
+2377|I don't have time to write copy. Is that a problem?
+2378|No. A short conversation and photos are enough for us; we write the copy and give it to you to approve.
+2379|I only have a Facebook page. Do I need a website too?
+2380|Facebook is found by those who already know you. Anyone looking for a tradesperson through Google is more likely to find a website and a Google profile.
+2381|Will I be able to edit the website myself?
+2382|Yes, after training you can handle routine things such as photos and copy. If you'd rather not, we do it as part of management.
+2383|The domain and hosting, together usually a few tens of euros a year. We write down the exact amount for you in advance.
+2384|We talk about what you do and what customers you want, and we propose a website with a price. No obligation.
+2385|Website brief — Adlify
+2386|The basis for the design of your new website.
+2387|Adlify, home page
+2388|Tell us about <span data-astro-cid-wqdzicrf="">your new website.</span>
+2389|Fill in this form <strong data-astro-cid-wqdzicrf="">once</strong> and we will prepare a design based on your ideas. The more detail, the more accurate the first design.
+2390|0% filled in
+2391|Adlify · Website brief
+2392|Tell us about <span class="grad-text" data-astro-cid-wqdzicrf="">your new website</span>
+2393|Fill in this form <strong data-astro-cid-wqdzicrf="">once</strong> and we will prepare a design exactly to your ideas. The more detail, the more accurate the first design.
+2394|Do not fill in<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" data-astro-cid-wqdzicrf="">
+2395|Who we contact with the design
+2396|First name and surname<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2398|Email<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2399|jan@company.com
+2400|Phone<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2401|Your position<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2402|Managing director, marketing…
+2403|What you do
+2404|Company / brand name<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2405|Company Ltd
+2406|Industry<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2407|Choose an industry…
+2408|HVAC / heat pumps
+2409|Construction / renovation
+2410|Car services
+2411|Wedding services
+2412|Online shop / sales
+2413|Solar / photovoltaics
+2414|Property
+2416|Food service / restaurant
+2417|Services (other)
+2418|Other…
+2419|Enter your industry
+2420|Current website<span class="opt" data-astro-cid-wqdzicrf="">if you have one</span>
+2421|www.yourwebsite.com / none
+2422|Registered office / area of operation<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2423|Bratislava / all of Slovakia
+2424|Company size<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2425|Sole trader / 1 person
+2426|Project and goals
+2427|What the website should achieve
+2428|Project type<span class="req" data-astro-cid-wqdzicrf="">*</span>
+2429|New website from scratch
+2430|Redesign of an existing one
+2432|Main goals of the website<span class="opt" data-astro-cid-wqdzicrf="">select all that apply</span>
+2433|Get enquiries
+2434|Sell online
+2435|Build the brand
+2436|Bookings
+2437|Inform
+2438|Another goal
+2439|What is the main action a visitor should take?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2440|E.g. “Call”, “Fill in the enquiry form”, “Buy a product”, “Book an appointment”.
+2441|Fill in the enquiry form
+2442|Preferred timing<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2443|Select…
+2444|Within 2 weeks
+2445|Within 1 month
+2446|Within 2–3 months
+2447|I have no fixed deadline
+2448|Indicative budget<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2449|Up to €500
+2450|I don't know yet
+2451|Target audience
+2452|Who we are building the website for
+2453|Who do you sell to / who is your customer?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2454|E.g. owners of family houses aged 35–55 who are sorting out their heating…
+2455|Website languages<span class="opt" data-astro-cid-wqdzicrf="">select all</span>
+2456|Markets / countries<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2458|Content and features
+2459|Everything the website needs
+2460|Expected sections / subpages<span class="opt" data-astro-cid-wqdzicrf="">select all</span>
+2461|Services / products
+2462|References
+2465|Another section
+2466|Features<span class="opt" data-astro-cid-wqdzicrf="">select all</span>
+2467|Contact form
+2468|Online shop / payments
+2470|Map
+2471|Gallery
+2473|Client area
+2474|Another feature
+2475|State of content (copy, photos)<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2476|I have copy and photos ready
+2477|I have some; something needs adding
+2478|I have nothing and need help
+2479|Materials<span class="opt" data-astro-cid-wqdzicrf="">tick what applies</span>
+2480|I have a logo
+2481|I have my own photos
+2482|I need copy written
+2483|Design and visuals
+2484|How the website should feel and look
+2485|Style<span class="opt" data-astro-cid-wqdzicrf="">select everything you like</span>
+2486|Modern / clean
+2487|Minimalist
+2488|Luxurious
+2489|Playful / bold
+2490|Corporate
+2491|Natural
+2492|Technological
+2494|Colour scheme
+2495|Start from a preset or set your own colours. You don't have to get it exactly right — it serves as a direction.
+2496|Warm energy
+2499|dark + green
+2500|Premium gold
+2501|black + gold
+2502|Natural
+2503|green + cream
+2504|Trustworthy blue
+2505|corporate
+2506|Primary
+2507|Secondary
+2508|Accent
+2509|Note on colours<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2510|E.g. I have company colours from the logo…
+2511|Typeface
+2512|Modern sans-serif
+2513|Classic serif
+2514|Technical mono
+2515|I'll leave it to you
+2516|Light or dark?
+2517|☀ Light
+2518|☾ Dark
+2519|Websites you like<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2520|Paste 1–3 links to websites whose style you like (competitors too).
+2522|And what don't you like?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2523|What we should avoid (colours, elements, style)…
+2524|Do you have a brand manual / design manual?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2525|Yes
+2526|No
+2527|Technical details
+2528|Domain, hosting, integrations
+2529|Domain<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2530|yourdomain.com
+2531|Domain status<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2532|I have one and it works
+2533|I have one, but it needs redirecting
+2534|I don't have one yet
+2535|I need help choosing
+2536|Hosting<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2537|I have my own hosting
+2538|I don't; please handle it for me
+2539|I don't know
+2540|Connections / integrations needed<span class="opt" data-astro-cid-wqdzicrf="">select all</span>
+2544|Maps / social networks
+2545|Another integration
+2546|Should the website be multilingual?<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2547|Anything else
+2548|Free space for your thoughts
+2549|Additional notes<span class="opt" data-astro-cid-wqdzicrf="">optional</span>
+2550|Anything important we didn't ask about — special requirements, your vision, concerns…
+2551|Send brief →
+2552|By sending, you agree to the processing of your data for the purpose of preparing the design. We do not share your data with third parties.
+2553|Thank you! We have your brief.
+2554|We have gone through your ideas and will prepare a first design. We will contact you by email as soon as the visuals are ready.
+2555|ADLIFY · <a href="https://adlify.eu" data-astro-cid-wqdzicrf="">adlify.eu</a>

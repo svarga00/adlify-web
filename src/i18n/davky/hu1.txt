@@ -1,0 +1,372 @@
+533|Űrlap fotókkal, három perc alatt kitöltve.
+534|Visszaigazolást kap
+535|Ön értesítést kap a telefonjára.
+536|Az ajánlatkérés megjelenik az áttekintésben
+537|Látja, melyik hirdetésből érkezett és mennyibe került.
+538|Szállító, akit ehhez fel kellett kutatnia
+539|egy
+540|Nem játsszuk a legjobbat. <span class="gr">Értünk ahhoz, amit csinálunk.</span>
+541|Nem ígérünk első helyeket, sem csodát egy hét alatt. Először azt szeretnénk megérteni, miből él a cége, és csak utána javaslunk valamit.
+542|Azt is megmondjuk, amit nem szeretne hallani
+543|Ha valami nem éri meg Önnek, megírjuk, mielőtt fizetne érte.
+544|Az árat előre tudja
+545|A terjedelem és az összeg az ajánlatban szerepel. Ami abban nincs, azt a hozzájárulása nélkül nem számlázzuk ki.
+546|Az eredményeket maga is megnézheti
+547|A számok az ügyfélportálon vannak, nem kell arra várnia, mit mutatunk meg mi.
+548|Legutóbbi <span class="gr">projektjeink</span>
+549|Összes projekt {{s0}}
+550|Kerítés- és kapukonfigurátor, bemutató
+552|A vevő megrajzolja a telket, kiválasztja a kerítés és a kapu típusát, és modellt, anyagjegyzéket és tájékoztató árat kap.
+553|3D modell
+554|Alaprajz
+555|Anyagjegyzék
+556|Vágási terv
+557|Bemutató megnyitása {{s0}}
+558|Belső rendszer
+559|Egyedi adminisztrációs rendszer
+560|Végigviszi a céget az ajánlatkéréstől a számláig: megrendelések, emberek, szerződések, iratok, szállás és órák.
+561|Emberek és iratok
+562|Számlázás
+563|Danubra, bemutató
+564|Weboldal egy szolgáltatáshoz, amely cégeknek intéz szállást kiküldött munkavállalók számára.
+565|Több nyelv
+566|Ajánlatkérő űrlap
+567|A danubra.netlify.app megnyitása {{s0}}
+568|Hogyan <span class="gr">kezdhet velünk</span>
+569|Az első lépés semmibe sem kerül, és semmire sem kötelezi.
+570|Konzultáció
+571|Megbeszéljük, mivel foglalkozik és mi hátráltatja.
+572|Javaslat árral
+573|Írásban megkapja, mit csinálunk meg, milyen sorrendben és mennyiért.
+574|néhány napon belül
+575|Munka
+576|Építünk, beállítunk, és folyamatosan megmutatjuk, hol tartunk.
+577|terjedelem szerint
+578|Indítás
+579|Együtt kipróbáljuk, és élesítjük.
+580|az Ön jóváhagyása után
+581|A számokat az ügyfélportálon látja, amikor csak szeretné.
+582|folyamatosan
+583|Nem tudja, <span class="gr">mivel kezdje?</span>
+584|Megnézzük a weboldalát vagy webáruházát, és megmondjuk, mit csinálnánk elsőként, és mennyibe kerülne. Kötelezettség nélkül.
+585|Kapcsolat — Adlify
+586|Írjon vagy telefonáljon. Az első konzultáció ingyenes, és semmire sem kötelezi.
+587|Írjon nekünk. <span>Az első konzultáció ingyenes.</span>
+588|Elég néhány mondat arról, mivel foglalkozik és mire van szüksége. Jelentkezünk, és megbeszélünk egy rövid beszélgetést.
+589|Üzenetet írok {{s0}}
+592|Telefon
+593|Írjon nekünk <span class="gr">közvetlenül innen</span>
+594|Elég néhány mondat. E-mailben válaszolunk vagy telefonálunk, attól függően, mit ad meg.
+595|Az első konzultáció ingyenes és kötelezettség nélküli.
+596|A javaslatot az árral együtt írásban kapja meg.
+597|Az adatokat csak a válaszadáshoz használjuk fel.
+598|Kérjük, adja meg a nevét, egy érvényes e-mail-címet és az üzenetet.
+599|Küldés…
+600|Köszönjük, az üzenetet elküldtük. A lehető leghamarabb jelentkezünk.
+601|Az üzenetet nem sikerült elküldeni. Próbálja meg újra, vagy írjon az info@adlify.eu címre.
+602|Vezetéknév és keresztnév
+603|Cég <em>nem kötelező</em>
+604|Telefon <em>nem kötelező</em>
+605|Miben segíthetünk
+606|Válasszon témát
+607|Weboldal vagy webáruház
+608|Automatizálás és alkalmazások
+609|Valami más
+610|Üzenet
+611|Üzenet küldése {{s0}}
+612|A küldéssel hozzájárul az adatok kezeléséhez az <a href="/ochrana-udajov">adatvédelmi tájékoztató</a> szerint.
+613|Hol talál minket <span class="gr">és kik vagyunk</span>
+614|Mikor ér el minket
+615|Hétfőtől péntekig, 8:00 – 18:00
+616|Iroda
+617|Cím
+619|Kérjük, a találkozót előre egyeztesse.
+620|Megnyitás a térképen {{s0}}
+621|Üzemeltető
+622|Cégnév
+624|Székhely
+629|SK2123321761 (nyilvántartásba vétel a 7a. § szerint)
+630|Bejegyzés
+631|Obchodný register Okresného súdu Trnava (a Nagyszombati Járásbíróság cégjegyzéke), oddiel Sro, vložka č. 64552/T
+632|Mi történik, <span class="gr">ha jelentkezik</span>
+633|Visszajelzünk
+634|E-mailben vagy telefonon, attól függően, mit adott meg.
+635|a lehető leghamarabb
+636|Rövid beszélgetés
+637|Megbeszéljük, mivel foglalkozik, mi hátráltatja, és mit szeretne elérni.
+638|Írásban megkapja, mit csinálnánk meg, milyen sorrendben és mennyiért.
+639|kötelezettség nélkül
+640|Rólunk — Adlify
+641|Ügynökség szakembereknek, helyi cégeknek és webáruházaknak. Weboldalak, webáruházak, hirdetés és automatizálás egy szállítótól.
+642|Nem játsszuk a legjobbat. <span>Értünk ahhoz, amit csinálunk.</span>
+643|Az Adlify weboldalakat, webáruházakat, hirdetést és automatizálást készít szakembereknek, helyi cégeknek és webáruházaknak. Mindent egy fedél alatt, hogy ne kelljen három szállítót keresnie, és abban bíznia, hogy megegyeznek egymással.
+644|Kiknek <span class="gr">dolgozunk</span>
+645|Szakemberek
+646|Fűtésszerelők, villanyszerelők, asztalosok, lakatosok. Ajánlatkérésekre van szüksége a környékről, nem a fióknak készült weboldalra.
+647|weboldal, Google-profil, helyi hirdetés
+648|Helyi cégek
+649|Szolgáltatók és üzletek, amelyek a saját városuk és környékük vevőiből élnek.
+650|céges weboldal, hirdetés, ajánlatkérések mérése
+651|Több megrendelést, kevesebb kézi munkát szeretne, vagy a határon túl is értékesítene.
+652|webáruház, hirdetés, terjeszkedés, egyedi módosítások
+653|Hogyan <span class="gr">dolgozunk</span>
+654|Hat dolog, amely minden megbízásnál érvényes, kicsinél és nagynál egyaránt.
+655|Az ajánlat előre le van írva
+656|Terjedelem, határidő és ár. Ami az ajánlatban nem szerepel, azt a hozzájárulása nélkül nem számlázzuk ki.
+657|Először próbaverzió
+658|A változtatásokat látja és jóváhagyja, mielőtt az éles weboldalra vagy webáruházba kerülnének.
+659|Érthetően beszélünk
+660|Nem kell ismernie a rövidítéseket. Elmagyarázzuk, mit csinálunk és miért.
+661|Az eredményeket maga látja
+662|Az ügyfélportálon megtalálja a számokat, a jóváhagyásra váró hirdetéseket és a számlákat is.
+663|Szólunk, ha nem éri meg
+664|Inkább lebeszéljük egy felesleges kiadásról, mint hogy kiszámlázzuk.
+665|Amit megépítünk, az Öné
+666|A hozzáférések, a fiókok és a tartalom is Önnél maradnak, akkor is, ha útjaink elválnak.
+667|Mivel <span class="gr">dolgozunk</span>
+668|Google Ads, Meta (Facebook és Instagram), Google Analytics, termékfeedek és ár-összehasonlító oldalak.
+669|Shoptet, Upgates, Shopify, WooCommerce és egyedi weboldalak.
+670|Automatizálás
+671|A webáruház összekapcsolása a raktárral és a könyveléssel, konfigurátorok, űrlapok és egyedi alkalmazások.
+672|Referenciák megtekintése {{s0}}
+673|Kezdjük <span class="gr">egy konzultációval.</span>
+674|Mondja el, mivel foglalkozik és mi hátráltatja. Megmondjuk, mit csinálnánk elsőként, és mennyibe kerülne. Kötelezettség nélkül.
+675|Általános szerződési feltételek — Adlify
+676|Általános szerződési feltételek marketingszolgáltatások nyújtásához.
+677|ÁLTALÁNOS SZERZŐDÉSI FELTÉTELEK
+678|[ Jogi dokumentum · Feltételek ]
+679|Ezek az általános szerződési feltételek a [názov firmy] és ügyfelei közötti szerződéses jogviszonyt szabályozzák.
+680|1. Általános rendelkezések
+681|Ezek az általános szerződési feltételek (a továbbiakban: <strong>„ÁSZF”</strong>) a <strong>[názov firmy]</strong> társaság, IČO: [IČO], DIČ: [DIČ], székhelye: [sídlo] (<strong>„szolgáltató”</strong>) és az ügyfél (<strong>„megrendelő”</strong>) közötti szerződéses jogviszonyt szabályozzák.
+682|A szerződés tárgya marketingszolgáltatások nyújtása az online hirdetés (Google Ads, Meta Ads), a SEO, az e-mail-marketing, az analitika és a kapcsolódó szolgáltatások területén.
+683|2. A szerződés megkötése
+684|A szolgáltató és a megrendelő közötti szerződés az árajánlat írásbeli visszaigazolásával vagy elektronikusan, a [e-mail] címről küldött e-mailben jön létre. A szerződés részét képezi ez az ÁSZF.
+685|3. Ár és fizetési feltételek
+686|A szolgáltatások árát egyedileg állapítjuk meg, és az árajánlatban vagy a szerződésben szerepel.
+687|A médiaköltségeket (Google Ads, Meta Ads stb.) a megrendelő közvetlenül a platformnak fizeti.
+688|Az első számla előre, a szolgáltatásnyújtás megkezdése előtt esedékes. A további számlákat havonta állítjuk ki, egyedi megállapodás szerinti fizetési határidővel.
+689|Fizetési késedelem esetén a szolgáltató jogosult a szolgáltatásnyújtást a kiegyenlítésig felfüggeszteni.
+690|Az ár nem tartalmazza a harmadik felek licencdíjait (e-mail-platformok, tárhely stb.), hacsak a felek másként nem állapodtak meg.
+691|4. A szolgáltató jogai és kötelezettségei
+692|A szolgáltatásokat szakmai gondossággal, a megállapodott terjedelemnek megfelelően nyújtani.
+693|A kampányok eredményeiről rendszeresen beszámolni (havonta vagy a megállapodott gyakorisággal).
+694|Védeni a megrendelő bizalmas információit (titoktartási megállapodást, NDA-t kérésre aláírunk).
+695|Garantálni a választott szolgáltatáscsomag szerinti válaszidőket.
+696|5. A megrendelő jogai és kötelezettségei
+697|Időben átadni a kampányok megvalósításához szükséges minden anyagot (hozzáférések, kreatívok, briefek).
+698|A számlákat a fizetési határidőn belül kiegyenlíteni.
+699|Az anyagokat a megállapodott határidőn belül jóváhagyni; késedelem esetén az ütemterv ennyi idővel eltolódik.
+700|Szavatolni az átadott adatok és tartalmak valódiságát.
+701|6. Garanciák és felelősség
+702|A szolgáltató <strong>nem garantál</strong> konkrét teljesítménymutatót (pl. megrendelések száma, ROAS, CPC), mivel ezek az eredmények számos, rajta kívül álló tényezőtől függnek (szezonalitás, piac, a termék ára, a weboldal minősége).
+703|A szolgáltató ugyanakkor garantálja:
+704|A kampányok és a mérés szakszerű beállítását.
+705|A rendszeres riportolást és kommunikációt.
+706|A performance marketing bevált gyakorlatainak alkalmazását.
+707|Ha a megrendelő elégedetlen a szolgáltatásokkal, jogosult 14 napon belül orvoslást kérni. Ha az orvoslás nem történik meg, a szerződést felmondási idő nélkül, a folyamatban lévő számlázási időszak végére felmondhatja.
+708|7. A szerződés időtartama és megszűnése
+709|A szerződés határozatlan időre vagy az árajánlatban meghatározott időre jön létre (pl. 6 vagy 12 hónap kedvezményes ár esetén).
+710|Határozatlan idejű szerződés esetén bármelyik fél jogosult a szerződést bármikor, indoklás nélkül felmondani - a felmondás a folyamatban lévő számlázási időszak (hónap) végén lép hatályba.
+711|Határozott idejű szerződés (6 vagy 12 hónap) esetén a kedvezményes ár a teljes időszak kitöltéséhez kötött. Ha a megrendelő idő előtt szünteti meg a szerződést, köteles megfizetni a kifizetett kedvezményes ár és a szokásos havi ár közötti különbözetet a szolgáltatások igénybevételének időszakára.
+712|Súlyos szerződésszegés (30 napot meghaladó fizetési késedelem, az NDA megsértése stb.) esetén azonnali hatállyal el lehet állni a szerződéstől.
+713|A szerződés megszűnése után a szolgáltató 7 munkanapon belül átadja a megrendelőnek a fiókjaihoz tartozó hozzáféréseket és a releváns adatokat.
+714|8. Szellemi tulajdon
+715|Az összes számla kiegyenlítése után az elkészített kreatívokhoz, szövegekhez és kampányadatokhoz fűződő jogok a megrendelőre szállnak át. A szolgáltató jogosult az elért eredményeket (anonimizálva vagy hozzájárulással) esettanulmányként felhasználni.
+716|9. Titoktartás
+717|Mindkét fél vállalja, hogy megőrzi az együttműködés során megszerzett bizalmas információk titkosságát. A titoktartás a szerződés megszűnése után is fennáll. Kérésre külön titoktartási megállapodást (NDA) írunk alá.
+718|10. Reklamációk
+719|A szolgáltatások minőségével kapcsolatos reklamációkat írásban, a [e-mail] e-mail-címen kell benyújtani a hiányosság észlelésétől számított 14 napon belül. A szolgáltató a reklamációra 7 munkanapon belül válaszol.
+720|11. Záró rendelkezések
+721|Az ezen ÁSZF által nem szabályozott viszonyokra a Szlovák Köztársaság Kereskedelmi Törvénykönyve (Obchodný zákonník, 513/1991 Zb.) és Polgári Törvénykönyve (Občiansky zákonník) irányadó.
+722|A vitákat elsősorban peren kívül rendezzük; ha ez nem sikerül, a Szlovák Köztársaság bíróságai illetékesek.
+723|A szolgáltató fenntartja az ÁSZF módosításának jogát. A változásokról legalább 30 nappal korábban tájékoztatja a megrendelőt.
+724|Általános rendelkezések
+725|A szerződés megkötése
+726|Ár és fizetési feltételek
+727|A szolgáltató jogai
+728|A megrendelő jogai
+729|Garanciák és felelősség
+730|Időtartam és megszűnés
+731|Szellemi tulajdon
+732|Titoktartás
+733|Reklamációk
+734|Záró rendelkezések
+735|Adatvédelem — Adlify
+736|Hogyan kezeljük az Ön személyes adatait. A GDPR-nak megfelelően.
+737|ADATVÉDELEM
+738|[ Jogi dokumentum · GDPR ]
+739|Személyes adatok védelme
+740|Hogyan kezeljük, védjük és használjuk fel az Ön személyes adatait a GDPR-nak és a szlovák jogszabályoknak megfelelően.
+741|1. Adatkezelő
+742|A GDPR (az EU 2016/679 rendelete) és a személyes adatok védelméről szóló 18/2018 Z. z. számú szlovák törvény értelmében az adatkezelő:
+745|Székhely: [sídlo]
+746|Elérhetőség: [e-mail]
+747|Tevékenységünk terjedelmére tekintettel nem vagyunk kötelesek adatvédelmi tisztviselőt (DPO) kijelölni. A személyes adatokkal kapcsolatos bármilyen kérdés esetén a megadott e-mail-címen vegye fel velünk a kapcsolatot.
+748|2. Milyen adatokat kezelünk
+749|A) A kapcsolatfelvételi űrlap adatai
+750|E-mail-cím
+751|Cégnév / weboldal (nem kötelező)
+752|Telefon (nem kötelező)
+753|Az üzenet tartalma
+754|<strong>Cél:</strong> az Ön kérésének feldolgozása és ügynökségünk részéről történő kapcsolatfelvétel.
+755|<strong>Jogalap:</strong> az Ön hozzájárulása (GDPR 6. cikk (1) bek. a) pont), illetve szerződéskötést megelőző jogviszony (6. cikk (1) bek. b) pont).
+756|<strong>Megőrzési idő:</strong> az utolsó kapcsolatfelvételtől számított 24 hónap, ha nem jön létre szerződés. Szerződéses jogviszony esetén annak időtartama + 10 év (törvényi megőrzési kötelezettség).
+757|B) A hírlevél-feliratkozás adatai
+758|Név (nem kötelező)
+759|<strong>Cél:</strong> marketing- és üzleti célú közlemények küldése.
+760|<strong>Jogalap:</strong> az Ön hozzájárulása (GDPR 6. cikk (1) bek. a) pont).
+761|<strong>Megőrzési idő:</strong> a hozzájárulás visszavonásáig (leiratkozás a minden e-mailben megtalálható hivatkozással).
+762|C) A szerződéses jogviszonyok adatai
+763|Számlázási adatok (cégnév, IČO, DIČ, cím)
+764|A kapcsolattartók neve
+765|A projekt keretében folytatott kommunikáció
+766|<strong>Cél:</strong> a szerződés teljesítése, számlázás, jogvédelem.
+767|<strong>Jogalap:</strong> a szerződés teljesítése (GDPR 6. cikk (1) bek. b) pont), jogi kötelezettség (6. cikk (1) bek. c) pont - adó- és számviteli törvények).
+768|<strong>Megőrzési idő:</strong> 10 év (a számviteli dokumentációra vonatkozó törvényi kötelezettség).
+769|D) Az analitikai eszközök adatai
+770|A weboldal felkeresésekor anonimizált viselkedési adatokat gyűjtünk (lásd a <a href="/cookies">Sütik</a> oldalt). Ezek az adatok nem azonosítanak konkrét személyt.
+771|3. Kinek adjuk át az adatokat (adatfeldolgozók)
+772|Az Ön adatai az alábbi adatfeldolgozóknak kerülhetnek átadásra (mindig megfelelő védelem mellett):
+773|<strong>Resend</strong> (USA, EU-s adatközpontok) - az űrlapokról érkező e-mailek küldése
+774|<strong>Netlify</strong> (USA) - a weboldal tárhelye
+775|<strong>Supabase</strong> (EU-s adatközpontok) - adatbázis
+776|<strong>Google</strong> (USA / EU) - Google Ads, Analytics, Tag Manager (ha hozzájárult a sütikhez)
+777|<strong>Meta</strong> (USA / EU) - Facebook- és Instagram-pixel (ha hozzájárult a sütikhez)
+778|Könyvelő és adótanácsadó a törvényi kötelezettségek terjedelmében
+779|Az USA-ba történő adattovábbításnál általános szerződési kikötéseket (SCCs) vagy a Privacy Shield Framework keretrendszert alkalmazzuk. Egyes szállítóink az EU-US Data Privacy Framework szerint tanúsítottak.
+780|4. Az Ön jogai
+781|Érintettként Önnek joga van:
+782|<strong>A hozzáféréshez</strong> — megtudni, milyen adatokat kezelünk Önről.
+783|<strong>A helyesbítéshez</strong> — kérni a pontatlan adatok kijavítását.
+784|<strong>A törléshez</strong> — (az elfeledtetéshez való jog) - ha már nincs jogszerű okunk az adatkezelésre.
+785|<strong>A korlátozáshoz</strong> — az adatkezelés ideiglenes felfüggesztése.
+786|<strong>Az adathordozhatósághoz</strong> — megkapni az adatait tagolt formátumban.
+787|<strong>Tiltakozni</strong> — a jogos érdeken alapuló adatkezelés ellen.
+788|<strong>Visszavonni a hozzájárulását</strong> — bármikor, mindenféle következmény nélkül.
+789|<strong>Panaszt tenni</strong> — a Szlovák Köztársaság adatvédelmi hatóságánál, az Úrad na ochranu osobných údajov SR hivatalnál (<a href="https://dataprotection.gov.sk" target="_blank" rel="noopener">dataprotection.gov.sk</a>).
+790|E jogok bármelyikének gyakorlásához vegye fel velünk a kapcsolatot. A választ 30 napon belül garantáljuk. <a href="mailto:info@adlify.eu">info@adlify.eu</a>
+791|5. Adatbiztonság
+792|Adatait megfelelő technikai és szervezési intézkedésekkel védjük:
+793|Titkosított kommunikáció (HTTPS/TLS) minden webes űrlapnál
+794|Titkosított adatbázisok (Supabase EU)
+795|Az adatokhoz csak a feltétlenül szükséges munkatársak férnek hozzá
+796|Rendszeres biztonsági mentések és biztonsági frissítések
+797|Kétlépcsős azonosítás az adminisztrációs fiókoknál
+798|6. Sütik és nyomon követés
+799|A sütikre vonatkozó szabályokat részletesen a külön <a href="/cookies">Sütik</a> oldalon ismertetjük.
+800|7. A tájékoztató módosításai
+801|Ezt a tájékoztatót frissíthetjük. A lényeges változásokról e-mailben (a regisztrált felhasználókat) vagy a weboldalon elhelyezett értesítéssel tájékoztatunk, legalább 30 nappal korábban.
+802|Milyen adatokat kezelünk
+803|Kinek adjuk át az adatokat
+804|Az Ön jogai
+805|Adatbiztonság
+806|A tájékoztató módosításai
+807|Referenciák — Adlify
+808|Weboldalak, webáruházak és alkalmazások, amelyeket mi építettünk, és amelyek élesben működnek.
+809|Legutóbbi projektek. <span>Nem minden, csak a friss.</span>
+810|Weboldalak, webáruházak, konfigurátorok és belső rendszerek az utóbbi időből. Amit meg lehet nyitni, azt maga is végigkattinthatja.
+811|A vevő megrajzolja a telket, kiválasztja a kerítés és a kapu típusát, és 3D modellt, anyagjegyzéket, vágási tervet és tájékoztató árat kap. A bemutatóban szereplő választék és árak kitaláltak.
+812|Végigviszi az ajánlatkéréstől a számláig azt a céget, amely szakembereket küld építkezésekre: megrendelések, emberek, szerződések, iratok, szállás és órák. A képen kitalált adatok láthatók.
+813|Megrendelések és ajánlatok
+814|Órák és számlázás
+815|Weboldal egy szolgáltatáshoz, amely cégeknek intéz szállást külföldre kiküldött munkavállalók számára.
+817|A Danubra belső rendszere
+818|Ugyanaz az alap, mint a Partner und Service esetében, a Danubra márkájához és munkamenetéhez igazítva. A képen kitalált adatok láthatók.
+819|Szállás
+820|Korlátkonfigurátor, bemutató
+821|3D konfigurátor, előkészületben
+822|Szakaszok és lépcsők, kitöltés, rögzítés, méretezett rajz és vágási terv, az alkatrészek webáruházi áraival.
+823|Lépcső
+824|Méretezett rajz
+825|Partner und Service, bemutató
+827|Weboldal egy cégnek, amely szakembereket köt össze németországi építkezésekkel.
+828|Szlovákul és németül
+829|A punds.eu megnyitása {{s0}}
+830|KOVOINOX, bemutató
+832|Webáruház az Upgates platformon, több ezer tétellel lakatosoknak és korlátgyártóknak.
+833|Upgates platform
+834|A kovoinox.cz megnyitása {{s0}}
+835|Adlify ügyfélportál, bemutató
+836|Adlify ügyfélportál
+837|Saját alkalmazás, amelyben az ügyfelek látják az eredményeket, jóváhagyják a hirdetéseket, és megtalálják a számláikat.
+838|Riportok
+839|Jóváhagyás
+840|Szeretne <span class="gr">Ön lenni a következő?</span>
+841|Mondja el, mire van szüksége. Megmondjuk, mit csinálnánk, mennyi ideig tartana és mennyibe kerülne. Kötelezettség nélkül.
+842|Egyedi alkalmazás: portál, kalkulátor, belső eszköz — Adlify
+843|Ügyfélportál, kalkulátor, rendelési rendszer vagy belső eszköz pontosan ahhoz igazítva, ahogyan Ön dolgozik. Amikor a táblázat már nem elég.
+844|Szolgáltatások / Automatizálás és alkalmazások / <b>Egyedi alkalmazás</b>
+845|Amikor a táblázat már nem elég. <span>Eszköz pontosan az Ön munkájához.</span>
+846|Ügyfélportál, kalkulátor, rendelési rendszer vagy belső eszköz. Ahhoz igazítva építjük meg, ahogyan Ön dolgozik, nem fordítva.
+847|Mennyibe kerül {{s0}}
+848|Négy dolog, <span class="gr">amely megváltozik.</span>
+849|Eszköz az Ön munkájához igazítva
+850|Nem kell egy kész programhoz alkalmazkodnia, amely száz dolgot tud, csak éppen az Önét nem.
+851|az Ön munkamenete szerinti fejlesztés
+852|Minden egy helyen
+853|Megrendelések, dokumentumok, határidők és emberek egyetlen áttekintésben öt táblázat helyett.
+854|egyetlen adatbázis fájlok helyett
+855|A vevők kiszolgálják magukat
+856|A megrendelés állapotát, a dokumentumokat vagy a számlákat megnézik a portálon, és nem kell telefonálniuk.
+857|hozzáférés az ügyfeleknek
+858|Önnel együtt növekszik
+859|A legszükségesebbel kezdünk, a további részek pedig akkor készülnek el, amikor szüksége lesz rájuk.
+860|fokozatos fejlesztés részenként
+861|Miért érdemes <span class="gr">most</span> foglalkozni vele
+862|Egy táblázatnál, amelybe <mark>hárman írnak egyszerre</mark>, csak idő kérdése, mikor írnak felül valamit.
+863|A kész programok sokat tudnak, de ritkán pontosan azt, ami Önnek kell. A saját eszköznek akkor van értelme, amikor a kézi kerülőutak többe kerülnek, mint a fejlesztése.
+864|Bemutató: Adlify ügyfélportál
+865|Bemutató
+866|Alkalmazás, amelyet magunknak és ügyfeleinknek építettünk
+867|Működik
+868|Kampányeredmények
+869|Aktuális számok, riportra várás nélkül
+870|Hirdetések jóváhagyása
+871|Az ügyfél indítás előtt látja és megerősíti
+872|Kérések
+873|Megbízás és állapot egy helyen
+874|Számlák és dokumentumok
+875|Bármikor letölthetők
+876|Üzenetek
+877|Közvetlen kommunikáció a megbízáshoz
+878|Készült
+879|nálunk
+880|Az ötlettől <span class="gr">az eszközig, amelyet használnak is.</span>
+881|A terjedelmet előre beleírjuk az ajánlatba. Ami abban nincs, azt a hozzájárulása nélkül nem számlázzuk ki.
+882|Elemzés
+883|hogyan dolgozik, és mit váltson ki az eszköz
+884|Képernyőtervek
+885|még a programozás megkezdése előtt látja
+886|Fejlesztés részenként
+887|először a legszükségesebb
+888|Hozzáférések és szerepkörök
+889|ki mit lát és mit módosíthat
+890|Adatok átvitele
+891|táblázatokból és régi rendszerekből
+892|Betanítás és karbantartás
+893|hogy az eszközt valóban használják
+894|Az elemzéstől <span class="gr">az első verzióig</span>
+895|Amit ma táblázattal vagy kézzel old meg.
+896|1–2 hét
+897|Elemzés és terv
+898|A képernyők és az első verzió terjedelme.
+899|Első verzió
+900|A legszükségesebb, kipróbálásra.
+901|Finomhangolás
+902|Aszerint, ahogyan használják.
+903|További részek
+904|Amikor az első már működik.
+905|Mennyibe kerül. <span class="gr">Meglepetések nélkül.</span>
+906|A pontos árat még a munka megkezdése előtt megkapja az ajánlatban. Ami abban nincs, azt a hozzájárulása nélkül nem számlázzuk ki.
+907|Portál, kalkulátor vagy belső eszköz az első verzióban
+908|Bővítések
+909|egyedi
+910|További részek a megállapodott terjedelem szerint
+911|Felügyelet, frissítések és apró javítások
+912|Az árak áfa nélkül értendők. A pontos árat az elemzés után, még a munka megkezdése előtt határozzuk meg.
+913|Pontos árat kérek {{s0}}
+914|Ha az alkalmazás működik, <span class="gr">ezután ennek van értelme</span>
+915|Ezek közül semmi sem kötelező. Akkor kerül sorra, amikor a számok ezt mutatják.
+916|Hogy adatokat cseréljen a webáruházzal és a könyveléssel.
+917|Emlékeztetők és riportok közvetlenül az alkalmazásból.
+918|A vevő maga állítja össze a terméket.

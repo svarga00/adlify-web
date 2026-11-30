@@ -1,0 +1,360 @@
+1353|Sie sich um Hosting, Aktualisierungen und Backups kümmern müssen; das können wir im Rahmen der Betreuung übernehmen
+1354|Preis
+1355|Neuer Onlineshop
+1356|Für einen Onlineshop, der bereits läuft
+1357|10 Arbeitsstunden an Ihrem Onlineshop, die Sie nach Bedarf abrufen
+1358|Betreuung des Onlineshops
+1359|Preise verstehen sich zzgl. MwSt. Plattformgebühr, Domain und Zahlungsgateway zahlen Sie direkt an die Anbieter.
+1360|Ich möchte einen genauen Preis für unseren Onlineshop {{s0}}
+1361|Wenn der Onlineshop läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1362|Werbung für den Onlineshop
+1363|Ein neuer Onlineshop ohne Besucher verkauft nicht. Google- und Meta-Kampagnen starten wir auf fertig eingerichteter Messung.
+1364|Expansion in einen weiteren Markt
+1365|Sie verkaufen im Heimatmarkt und es läuft gut? Tschechien, die Slowakei und Ungarn sind der nächste Schritt.
+1366|Konfigurator, Großhandelspreislisten, Treueprogramm, eigene Anbindungen.
+1367|Erinnerungen, Bewertungen, abgebrochener Warenkorb und Reports ohne Handarbeit.
+1368|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="E-shop">Schreiben Sie uns {{s0}}</button>
+1369|Welche Plattform soll ich wählen?
+1370|Das hängt vom Sortiment, vom Bestellvolumen und davon ab, was Sie anbinden müssen. In der Beratung empfehlen wir Ihnen eine und sagen, warum.
+1371|Wir haben einen alten Onlineshop. Lässt er sich übertragen?
+1372|Ja. Wir übertragen Produkte, Kategorien und Kunden und richten Weiterleitungen ein, damit Sie Ihre Positionen in der Suche nicht verlieren.
+1373|Was zahlen wir außer Ihrer Arbeit?
+1374|Die monatliche Plattformgebühr, die Domain und die Gebühren des Zahlungsgateways. Alle Beträge nennen wir Ihnen vorab schriftlich.
+1375|Können wir den Onlineshop selbst verwalten?
+1376|Ja. Das Übliche schaffen Sie nach einer Einweisung selbst, den Rest können wir im Rahmen der Betreuung übernehmen.
+1377|Wir sehen uns Ihr Sortiment und den aktuellen Stand an und sagen Ihnen, was wir tun würden und was es kosten würde. Unverbindlich.
+1378|Expansion des Onlineshops nach Tschechien, in die Slowakei und nach Ungarn — Adlify
+1379|Wir bereiten Ihren Onlineshop auf einen weiteren Markt vor: Marktanalyse, Übersetzung, Versand, Zahlungen, Produktfeed und Werbung in der Sprache des Kunden.
+1380|Leistungen / Expansion in einen neuen Markt / <b>Expansion des Onlineshops</b>
+1381|Verkaufen Sie auch über die Grenze. <span>Ohne Niederlassung und&nbsp;ohne Versuche ins Blaue.</span>
+1382|Wir bereiten Ihren Onlineshop auf Tschechien, die Slowakei oder Ungarn vor: Übersetzung, Versand, Zahlungen und Werbung. Wir beginnen mit einer Marktanalyse, damit Sie vorab wissen, was Sie erwartet und was es kosten wird.
+1383|Vier Dinge, <span class="gr">die Ihnen ein neuer Markt bringt.</span>
+1384|Eine weitere Quelle für Bestellungen
+1385|Dasselbe Sortiment und Lager, die Kunden eines Marktes mehr. Sie stützen sich nicht nur auf den Heimatmarkt.
+1386|Kampagnen und Produktfeed in der Sprache des Marktes
+1387|Sie wissen vorab, worauf Sie sich einlassen
+1388|Nachfrage, Wettbewerb, Preise, Versand und Startkosten liegen schriftlich vor, bevor Sie den ersten Euro für Werbung ausgeben.
+1389|Marktanalyse für Ihr Sortiment
+1390|Ein Onlineshop, den der Kunde versteht
+1391|Texte, Währung, Versand und Zahlungen so, wie es im jeweiligen Markt üblich ist. Keine maschinelle Übersetzung.
+1392|Lokalisierung des Onlineshops und Prüfung der Texte
+1393|Sie sehen, was Sie eine Bestellung im Heimatmarkt und was jenseits der Grenze kostet, und entscheiden danach.
+1394|nach Ländern getrennte Messung
+1395|Sortiment, Lager und Onlineshop haben Sie bereits. Im nächsten Markt fehlt Ihnen nur, dass man Sie dort <mark>findet</mark> und <mark>versteht</mark>.
+1396|Während Sie im Heimatmarkt um dieselben Kunden konkurrieren, kann im Nachbarmarkt Platz für Ihr Sortiment sein. Die Analyse zeigt, ob das so ist. Wenn nicht, erfahren Sie es zum Preis der Analyse und nicht zum Preis eines erfolglosen Starts.
+1397|Beispiel: Marktanalyse: Ungarn
+1398|Marktanalyse: Ungarn
+1399|Onlineshop für Gartentechnik
+1400|Fertig
+1401|Mehrwertsteuer beim Verkauf ins Ausland, Geschäftsbedingungen
+1402|Der gesamte Start. <span class="gr">Nicht nur die Übersetzung.</span>
+1403|Nachfrage, Wettbewerb, Preise, Versand und Kostenschätzung
+1404|Texte, Kategorien, E-Mails und Geschäftsbedingungen in der Sprache des Marktes
+1405|Währung, Versand und Zahlungen
+1406|Preise in Landeswährung, Versanddienstleister und Zahlungsarten, die man dort gewohnt ist
+1407|Produktfeed
+1408|für Google und lokale Preisvergleichsportale
+1409|Werbekampagnen
+1410|Google und Meta in der Sprache des Marktes, mit eigenem Budget und eigener Messung
+1411|Auswertung nach den ersten Wochen
+1412|was funktioniert, was anzupassen ist und ob das Budget erhöht werden soll
+1413|Von der Beratung <span class="gr">bis zur ersten Bestellung aus dem Ausland</span>
+1414|Wir gehen Sortiment und Margen durch und klären, welchen Markt Sie sinnvollerweise zuerst versuchen.
+1415|Sie erhalten eine Unterlage mit Zahlen und der Empfehlung, ob und wie Sie beginnen sollten.
+1416|Vorbereitung des Onlineshops
+1417|Übersetzung, Währung, Versand, Zahlungen und Produktfeed.
+1418|Start der Werbung
+1419|Kampagnen in der Sprache des Marktes, Testbestellungen, Messung.
+1420|Anpassung von Kampagnen und Budget je nachdem, was die Zahlen zeigen.
+1421|Drei Märkte, <span class="gr">in denen wir helfen können.</span>
+1422|Jeder Markt hat andere Gewohnheiten. In der Beratung sagen wir Ihnen, welcher für Ihr Sortiment der nächste Schritt ist.
+1423|Ein etwa doppelt so großer Markt wie die Slowakei und eine Sprache, die die Kunden verstehen. Für einen slowakischen Onlineshop der häufigste erste Schritt.
+1424|Sie in der Slowakei verkaufen und einen größeren Markt mit geringer Sprachbarriere möchten
+1425|in Kronen bezahlt wird und die Kunden über eigene Preisvergleichsportale und eine eigene Suchmaschine einkaufen
+1426|Ein kleinerer Markt mit dem Euro. Für einen tschechischen Onlineshop eine naheliegende Erweiterung, bei der sich ein großer Teil des Shops übernehmen lässt.
+1427|Sie in Tschechien verkaufen und einen weiteren Markt ohne großen Umbau möchten
+1428|die Texte ins Slowakische übersetzt werden müssen, da Tschechisch im Onlineshop Kunden abschreckt
+1429|Ein Markt, in den sich slowakische und tschechische Onlineshops seltener wagen, gerade wegen der Sprache. Der Wettbewerb aus unserer Region ist dort deshalb schwächer.
+1430|Sie ein Sortiment haben, das sich versenden lässt, und einen Markt möchten, in dem noch nicht jeder ist
+1431|es ohne gute Übersetzung und Kundenservice auf Ungarisch nicht geht
+1432|Preise verstehen sich zzgl. MwSt. Das Werbebudget zahlen Sie direkt an Google und Meta.
+1433|Wenn der neue Markt läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1434|Wenn die bestehende Plattform mehrere Sprachen und Währungen nicht bewältigt, helfen wir beim Wechsel.
+1435|Anbindung an Lager und Buchhaltung für mehrere Länder, eigene Funktionen.
+1436|Werbung im Heimatmarkt
+1437|Was sich jenseits der Grenze bewährt, hilft oft auch zu Hause.
+1438|Eine Übersicht für alle Länder.
+1439|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Expanzia e-shopu">Schreiben Sie uns {{s0}}</button>
+1440|Müssen wir im jeweiligen Land ein Unternehmen oder ein Lager haben?
+1441|Nein. Die meisten Onlineshops beginnen mit dem Verkauf aus dem eigenen Lager. Steuerliche und rechtliche Pflichten klären Sie bitte mit Ihrem Steuerberater; in der Analyse schreiben wir Ihnen auf, was Sie ihn fragen sollten.
+1442|Wer antwortet den Kunden in der Fremdsprache?
+1443|Wir bereiten Ihnen Vorlagen für die häufigsten Antworten vor. Wie der Kundenservice danach gelöst wird, vereinbaren wir je nach Anzahl der Bestellungen.
+1444|Was, wenn die Analyse zeigt, dass es sich nicht lohnt?
+1445|Dann schreiben wir Ihnen das. Sie zahlen nur die Analyse und sparen die Kosten für einen Start, der sich nicht auszahlen würde.
+1446|Kann man mit nur einem Markt beginnen?
+1447|Ja, und das empfehlen wir. Ein zweiter Markt lässt sich leichter ergänzen, wenn der erste läuft.
+1448|Wir sehen uns Ihr Sortiment an und sagen Ihnen, welchen Markt wir zuerst versuchen würden und was das bedeuten würde. Unverbindlich.
+1449|Eine Firmenwebsite, die Kunden bringt — Adlify
+1450|Eine Website für Unternehmen, die vertrauenswürdig auftreten und Anfragen erhalten möchten. Übersichtliches Angebot, Referenzen, mehrere Sprachen und Messung.
+1451|Leistungen / Websites und Onlineshops / <b>Firmenwebsite</b>
+1452|Eine Website, die für Sie spricht, <span>auch wenn Sie gerade nicht können.</span>
+1453|Eine Firmenwebsite mit klarem Angebot, Arbeitsbeispielen und einem Weg zur Anfrage. Für Unternehmen, denen eine einseitige Visitenkarte nicht reicht: mehrere Leistungen, mehrere Sprachen, Personalsuche oder Niederlassungen.
+1454|Sie wirken wie ein Unternehmen, auf das man zählen kann
+1455|Übersichtliches Angebot, Arbeitsbeispiele und Angaben zum Unternehmen. Der Kunde weiß, mit wem er es zu tun hat.
+1456|Design und Texte, die auf Ihrer Marke aufbauen
+1457|Die Website bringt Anfragen
+1458|Auf jeder Seite ist klar, was der Besucher als Nächstes tun soll: anrufen, schreiben, ein Angebot anfordern.
+1459|Anfrageformulare und Handlungsaufforderungen an den richtigen Stellen
+1460|Sie erreichen auch das Ausland
+1461|Eine Website in mehreren Sprachen, zum Beispiel auf Slowakisch und Deutsch, mit gleicher Struktur.
+1462|Sprachversionen, die von Anfang an vorbereitet sind
+1463|Man findet Sie über Google
+1464|Jede Leistung hat eine eigene Seite, sodass man Sie auch bei einer konkreten Suche findet.
+1465|Struktur und Texte, die für die Suche geschrieben sind
+1466|Der Kunde <mark>prüft Sie im Internet</mark>, bevor er zum Telefon greift. Eine alte Website spricht für Sie.
+1467|Eine Website, die auf dem Smartphone auseinanderfällt oder deren Neuigkeiten fünf Jahre alt sind, weckt Zweifel auch an einem guten Unternehmen. Und die Anfrage landet inzwischen beim Wettbewerb.
+1468|Beispiel: Woraus die Website besteht
+1469|Woraus die Website besteht
+1470|Beispiel für ein Dienstleistungsunternehmen
+1471|Startseite
+1472|Was Sie machen und für wen, in einem Satz
+1473|Jede auf einer eigenen Seite
+1474|Arbeitsbeispiele
+1475|Fotos und kurze Beschreibung der Aufträge
+1476|Über das Unternehmen
+1477|Wer Sie sind und wie Sie arbeiten
+1478|Kontakt und Anfrage
+1479|Formular, Telefon, Karte
+1480|Sprachen
+1481|nach Bedarf
+1482|Eine fertige Website. <span class="gr">Von den Texten bis zur Messung.</span>
+1483|Struktur und Texte
+1484|gemeinsam mit Ihnen, auf Grundlage eines kurzen Gesprächs
+1485|Design nach Maß für die Marke
+1486|für Computer und Smartphone
+1487|Leistungsseiten und Arbeitsbeispiele
+1488|aus den Unterlagen, die Sie liefern
+1489|Anfrageformulare
+1490|die Anfrage kommt per E-Mail und in die Übersicht
+1491|Sprachversionen
+1492|wenn Sie sie brauchen
+1493|Messung und Einweisung
+1494|wie viele Menschen sich gemeldet haben und wie Sie die Website bearbeiten
+1495|Von der Beratung <span class="gr">bis zum Start</span>
+1496|Was Sie machen, für wen und was die Website bringen soll.
+1497|Entwurf der Seiten und Inhalte zur Freigabe.
+1498|Design
+1499|Entwurf der Startseite und einer Unterseite.
+1500|2–3 Wochen
+1501|Alle Seiten, Formulare, Sprachen.
+1502|Domain, Messung, Weiterleitungen von der alten Website.
+1503|Startseite, Leistungsseiten, Arbeitsbeispiele, Kontakt, Messung
+1504|Wenn eine Seite mit Angebot und Kontakt genügt
+1505|Anpassungen über die Betreuung hinaus
+1506|Preise verstehen sich zzgl. MwSt. Domain und Hosting zahlen Sie direkt an den Anbieter.
+1507|Wenn die Website läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1508|Damit sofort Menschen auf die neue Website kommen.
+1509|Aktualisierungen und Anpassungen ohne Sorgen.
+1510|Detaillierte Anfrage Schritt für Schritt.
+1511|Woher die Anfragen kommen.
+1512|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Firemný web">Schreiben Sie uns {{s0}}</button>
+1513|Wir haben eine alte Website. Was passiert mit ihr?
+1514|Inhalte, die einen Wert haben, übertragen wir, und alte Adressen leiten wir weiter, damit Sie Ihre Positionen in der Suche nicht verlieren.
+1515|Worauf bauen Sie die Website?
+1516|Je nachdem, was Sie brauchen: ob Sie sie selbst bearbeiten möchten, wie viele Sprachen sie hat und was sie können soll. Wir geben eine Empfehlung und erklären, warum.
+1517|Wer schreibt die Texte?
+1518|Wir, nach einem kurzen Gespräch mit Ihnen. Sie geben sie frei.
+1519|Können wir die Website selbst bearbeiten?
+1520|Ja, das Übliche schaffen Sie nach einer Einweisung. Oder Sie überlassen es uns im Rahmen der Betreuung.
+1521|Sagen Sie uns, was die Website Ihrem Unternehmen bringen soll. Wir schlagen Struktur und Preis vor. Unverbindlich.
+1522|Google Ads: Werbung in der Suche, in Shopping und auf YouTube — Adlify
+1523|Google-Kampagnen für Handwerker, lokale Unternehmen und Onlineshops. Sie zahlen für Menschen, die gerade suchen, was Sie anbieten, und sehen, was sie Ihnen gebracht haben.
+1524|Leistungen / Werbung / <b>Google Ads</b>
+1525|Seien Sie dort, wo man Sie gerade sucht. <span>Und zahlen Sie nur für die, die kommen.</span>
+1526|Werbung in der Google-Suche, in Shopping und auf YouTube. Wir richten sie ein, betreuen sie und zeigen Ihnen jeden Monat, wie viele Anfragen oder Bestellungen sie gebracht hat und zu welchem Preis.
+1527|Vier Dinge, <span class="gr">die es Ihnen bringt.</span>
+1528|Kunden, die bereits suchen
+1529|Die Anzeige erscheint bei einem Menschen, der gerade eingegeben hat, was er braucht. Sie müssen ihn nicht überzeugen, dass er es will.
+1530|Suchkampagnen für Ihre Leistungen und Produkte
+1531|Sie wissen, was Sie eine Anfrage kostet
+1532|Nicht die Zahl der Klicks, sondern wie viele Menschen angerufen, geschrieben oder gekauft haben und zu welchem Preis.
+1533|Messung von Anrufen, Formularen und Bestellungen
+1534|Werbung nur dort, wo Sie tätig sind
+1535|Stadt, Landkreis oder das ganze Land. Sie zahlen nicht für Klicks aus Orten, in die Sie nicht fahren.
+1536|Ausrichtung nach Gebiet und Zeit
+1537|Das Budget wird nicht verbrannt
+1538|Keywords und Anzeigen, die keine Ergebnisse bringen, schalten wir ab. Das Geld fließt dorthin, wo es zurückkommt.
+1539|regelmäßige Betreuung und Auswertung
+1540|Solange Sie nicht bei Google sind, <mark>ist der Wettbewerb dort</mark>. Der Kunde klickt auf den Ersten, der ihm antwortet.
+1541|Suchwerbung ist der kürzeste Weg zu einem Menschen, der sich bereits zum Kauf entschieden hat. Schlecht eingerichtet kann sie das Budget jedoch für Menschen ausgeben, die etwas ganz anderes gesucht haben.
+1542|Beispiel: Monatsübersicht der Kampagne
+1543|Monatsübersicht der Kampagne
+1544|Erfundenes Beispiel, wie ein Report aussieht
+1545|Wie viele Menschen die Anzeige gesehen haben
+1546|Und wie viele davon geklickt haben
+1547|Wie viele sich gemeldet haben
+1548|Anrufe, Formulare, Bestellungen
+1549|Was eine Anfrage gekostet hat
+1550|Nach Kampagne und Keyword
+1551|Was wir abgeschaltet haben
+1552|Keywords und Anzeigen ohne Ergebnisse
+1553|Was wir als Nächstes vorschlagen
+1554|Mit einer Schätzung, was es bringt
+1555|Sie sehen es
+1556|im Kundenportal
+1557|Die gesamte Kampagnenbetreuung. <span class="gr">Nicht nur der Start.</span>
+1558|was Menschen suchen, was der Wettbewerb macht, welches Budget sinnvoll ist
+1559|Kampagnen und Anzeigen
+1560|Suche, Shopping, YouTube, je nachdem, was Sie verkaufen
+1561|Anrufe, Formulare und Bestellungen, damit sich nach Zahlen entscheiden lässt
+1562|die Anzeigentexte sehen und genehmigen Sie vor dem Start
+1563|Laufende Betreuung
+1564|Anpassung von Geboten, Keywords und Anzeigen nach den Ergebnissen
+1565|Monatsübersicht
+1566|was ausgegeben wurde, was es gebracht hat und was wir als Nächstes vorschlagen
+1567|Von der Beratung <span class="gr">bis zum Ergebnis</span>
+1568|Was Sie verkaufen, an wen und wie viel Sie sich für einen Kunden leisten können.
+1569|Kampagnen, Budget und was davon zu erwarten ist.
+1570|Konto, Messung, Anzeigen zur Freigabe.
+1571|In den ersten Wochen sammeln wir Daten und optimieren.
+1572|Anpassungen und Monatsübersicht.
+1573|Preise verstehen sich zzgl. MwSt. Das Werbebudget zahlen Sie direkt an Google, es ist nicht im Preis der Betreuung enthalten.
+1574|Wenn die Kampagnen laufen, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1575|Facebook und Instagram für Menschen, die Sie noch nicht suchen.
+1576|Die Werbung bringt Menschen, die Website muss aus ihnen eine Anfrage machen.
+1577|Damit die Anfrage mit allem ankommt, was Sie brauchen.
+1578|Was im Heimatmarkt funktioniert, lässt sich auch jenseits der Grenze versuchen.
+1579|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Google Ads">Schreiben Sie uns {{s0}}</button>
+1580|Welches Werbebudget brauche ich?
+1581|Das hängt von Branche und Gebiet ab. In der Beratung sagen wir Ihnen, ab welchem Betrag es sinnvoll ist, und wenn das Budget zu klein ist, sagen wir das auch.
+1582|Die ersten Anfragen kommen in der Regel in den ersten Wochen. Zuverlässig lässt sich eine Kampagne erst beurteilen, wenn Daten gesammelt sind, betrachten Sie den ersten Monat deshalb als Anlaufphase.
+1583|Wem gehört das Werbekonto?
+1584|Ihnen. Das Konto legen wir auf Ihren Namen an, und der Zugang bleibt bei Ihnen, auch wenn wir die Zusammenarbeit beenden.
+1585|Muss ich mich binden?
+1586|Die Bedingungen stehen im Angebot. Sie unterschreiben nichts blind.
+1587|Sagen Sie uns, was Sie verkaufen und wo. Wir sagen Ihnen, ob Google-Werbung für Sie sinnvoll ist und mit welchem Budget. Unverbindlich.
+1588|Leistungen — Werbung, Websites, Onlineshops und Automatisierungen | Adlify
+1589|Werbung auf Google und Facebook, Websites und Onlineshops, Expansion nach Tschechien und Ungarn, Automatisierungen und Anwendungen nach Maß. Alles aus einer Hand.
+1590|Werbung, Websites, Onlineshops und&nbsp;Automatisierungen. <span>Aus einer Hand.</span>
+1591|Sie müssen keine Agentur für die Werbung, keinen Programmierer für die Website und&nbsp;keinen Dritten suchen, der alles verbindet. Wir machen das Ganze und&nbsp;stehen dafür ein, dass es zusammen funktioniert.
+1592|Preise ansehen {{s0}}
+1593|Leistungsbereiche
+1594|5 Leistungen
+1595|3 Leistungen
+1596|6 Leistungen
+1597|Ich bin Handwerker oder ein lokales Unternehmen
+1598|Website für Handwerker · Lokale Werbung · Messung von Anfragen
+1599|Leistungen zeigen {{s0}}
+1600|Ich habe einen Onlineshop
+1601|Werbung für den Onlineshop · Expansion in einen neuen Markt · Anpassungen und Entwicklung nach Maß
+1602|Für Unternehmen, die mehr Anfragen oder Bestellungen möchten und wissen wollen, was eine davon kostet.
+1603|Jeder Kunde sieht seine Kampagnen, Zahlen und Rechnungen im eigenen Portal. Das Bild zeigt Beispieldaten.
+1604|Für alle, die keine Website haben, eine alte haben oder online verkaufen möchten.
+1605|Für Onlineshops, die im Heimatmarkt gut laufen und einen weiteren Markt möchten.
+1606|Für Unternehmen, in denen dasselbe von einer Stelle an die andere abgetippt wird.
+1607|Füllung
+1608|Glas
+1609|Seile
+1610|Stäbe
+1611|Verankerung
+1612|Von oben
+1613|Seitlich
+1614|3D-Produktkonfiguratoren nach Maß — Adlify
+1615|Der Kunde gibt die Maße ein, wählt Varianten und sieht sofort das 3D-Modell, die Stückliste und den Preis. Bei Ihnen kommt eine fertige Anfrage an. Neun Beispiele zum Ausprobieren.
+1616|Leistungen / Automatisierungen und Anwendungen / <b>Produktkonfigurator</b>
+1617|Der Kunde stellt sich das Produkt selbst zusammen. <span>Sie erhalten fertige Vorgaben.</span>
+1618|Der Kunde gibt die Maße ein, wählt Varianten und sieht sofort das 3D-Modell, die Stückliste und den Preis. Bei Ihnen kommt eine fertige Anfrage an. Jeden Konfigurator bauen wir nach Maß, nach Ihren Produkten, Regeln und Preisen.
+1619|Beispiel des Konfigurators für Zaun und Tor öffnen
+1620|Beispiel des Konfigurators für Zaun und Tor: 3D-Modell, Grundriss und Auswahl der Zaunart
+1621|Weniger Fragen vor der Bestellung
+1622|Der Kunde muss weder schreiben noch anrufen, um zu erfahren, ob es geht und was es kostet. Er sieht es sofort.
+1623|ein Preis, der bei jeder Änderung neu berechnet wird
+1624|Vorgaben ohne Fehler
+1625|Maße, Material und Zubehör kommen in einer Übersicht. Der Konfigurator lässt keine Kombination zu, die sich nicht fertigen lässt.
+1626|Regeln nach Ihrer Fertigung
+1627|Auch ein Produkt nach Maß lässt sich sofort kaufen
+1628|Die fertige Zusammenstellung geht direkt in den Warenkorb oder als verbindliche Anfrage ein, nicht in eine E-Mail, die beantwortet werden muss.
+1629|Anbindung an Ihren Onlineshop
+1630|Der Kunde sieht, was er kauft
+1631|Das 3D-Modell ändert sich mit jeder Auswahl und lässt sich drehen. Weniger Missverständnisse und Reklamationen.
+1632|3D-Modell, Grundriss oder Zeichnung
+1633|Neun Beispiele. <span class="gr">Probieren Sie sie aus.</span>
+1634|Für verschiedene Produkte, alle mit 3D-Modell, Stückliste und Preis. Sie öffnen sich in einem neuen Fenster, und es wird nichts daraus versendet.
+1635|Sortiment, Preise und Regeln in den Beispielen sind erfunden, und Anfragen werden daraus nicht versendet.
+1636|Jeden Konfigurator bauen wir nach Maß.
+1637|Ihre Produkte
+1638|Maße, Varianten und Zubehör genau nach dem, was Sie fertigen.
+1639|Ihre Regeln
+1640|Was sich womit kombinieren lässt und was sich nicht fertigen lässt.
+1641|Ihre Preise
+1642|Sie ändern sie selbst in der Verwaltung.
+1643|Ihr Erscheinungsbild und Ihre Sprachen
+1644|Farben, Logo und Sprachen nach Ihrer Website.
+1645|Alle Beispiele an einem Ort {{s0}}
+1646|Jedes von Hand geschriebene Angebot ist Zeit, in der <mark>nicht gefertigt wird</mark>. Und der Kunde <mark>wartet</mark> inzwischen.
+1647|Bei Produkten nach Maß entscheidet, wer zuerst antwortet. Der Konfigurator antwortet sofort, um zehn Uhr abends und am Wochenende, und Ihnen bleiben nur Bestellungen, die wirklich ernst gemeint sind.
+1648|Beispiel: Vorgaben aus dem Konfigurator
+1649|Vorgaben aus dem Konfigurator
+1650|Geländer nach Maß · eingegangen um 21:47 Uhr
+1651|Länge 3,4 m, Höhe 1,0 m
+1652|Glas, klar
+1653|Seitlich, in Beton
+1654|Teileliste
+1655|Pfosten, Handlauf, Glashalter, Anker
+1656|Nach Ihrer Preisliste berechnet
+1657|Termin bestätigen
+1658|Ein Konfigurator <span class="gr">genau für Ihr Produkt.</span>
+1659|Fertig
+1661|Analyse des Produkts
+1662|was sich ändern lässt, was sich gegenseitig ausschließt und wie der Preis berechnet wird
+1663|Konfigurationsschritte
+1664|so, dass ein Kunde ohne technische Kenntnisse sie schafft
+1665|Preisberechnung und Stückliste
+1666|nach Ihrer Preisliste und den Regeln Ihrer Fertigung
+1667|3D-Modell, Grundriss oder Zeichnung
+1668|ändert sich mit jeder Auswahl des Kunden
+1669|Verwaltung
+1670|Produkte, Preise und Regeln ändern Sie selbst, ohne Programmierer
+1671|Ihr Erscheinungsbild, Ihre Sprachen und die Anbindung
+1672|in den Farben Ihrer Website; die Zusammenstellung geht in den Warenkorb oder kommt als Anfrage
+1673|Vom Produkt <span class="gr">bis zum fertigen Konfigurator</span>
+1674|Sie zeigen uns das Produkt und wie Sie heute Angebote erstellen.
+1675|Vorgaben
+1676|Wir schreiben Optionen, Regeln und Preisberechnung auf und legen sie Ihnen zur Freigabe vor.
+1677|Sie erhalten einen Konfigurator zum Ausprobieren mit einem Produkt.
+1678|Wir arbeiten Ihre Anmerkungen ein und ergänzen weitere Varianten.
+1679|Wir binden ihn an Onlineshop oder Website an und begleiten die ersten Bestellungen.
+1680|Drei Stufen. <span class="gr">Je nachdem, was das Produkt braucht.</span>
+1681|Die Beispiele sind in 3D, aber nicht jedes Produkt braucht das. Wir empfehlen Ihnen die einfachste Stufe, die dem Kunden für die Entscheidung genügt.
+1682|Auswahl mit Preis
+1683|Der Kunde wählt Schritt für Schritt aus den Optionen, und der Preis wird laufend neu berechnet. Ohne Vorschau oder mit Fotos der Varianten.
+1684|Geeignet für
+1685|Produkte, bei denen es genügt, Maß, Material und Zubehör zu wählen
+1686|der Kunde das Ergebnis nicht sieht, nur Beschreibung und Preis
+1687|Mit Zeichnung
+1688|Zur Auswahl kommt eine Zeichnung oder ein Grundriss hinzu, der sich nach den eingegebenen Maßen ändert.
+1689|Geländer, Zäune, Tore, Möbel, alles, bei dem es auf Maße und Form ankommt
+1690|Regeln vorbereitet werden müssen, wie das Produkt gezeichnet wird
+1691|In 3D
+1692|Der Kunde dreht das Produkt und betrachtet es von allen Seiten, Materialien und Farben sieht er direkt am Modell.
+1693|Produkte, bei denen das Aussehen entscheidet, und teurere Aufträge
+1694|das Modell aus Maßen und Regeln zusammengesetzt wird; komplexere Formen bereiten wir als fertige Teile vor
+1695|Konfigurator mit Preisberechnung
+1696|Anbindung an den Warenkorb des Onlineshops
+1697|Die Zusammenstellung wird als Bestellung in den Warenkorb gelegt
+1698|3D-Modell oder Zeichnung
+1699|Je nach Komplexität des Produkts und Anzahl der Teile
+1700|Überwachung, Preisanpassungen und kleine Änderungen
+1701|Preise verstehen sich zzgl. MwSt. Den genauen Preis legen wir nach der Analyse des Produkts fest, noch bevor die Arbeit beginnt.
+1702|Wenn der Konfigurator läuft, <span class="gr">ist das der sinnvolle nächste Schritt</span>
+1703|Werbung für den Konfigurator
+1704|Kampagnen, die Menschen direkt zum Zusammenstellen des Produkts führen.
+1705|Anbindung an Lager und Fertigung
+1706|Die Teileliste wird ohne Handarbeit in Lager und Bestellungen übertragen.
+1707|Für Leistungen und Aufträge, bei denen sich der Preis nicht sofort berechnen lässt.
+1708|Wenn Sie noch keinen Onlineshop haben oder der bestehende den Konfigurator nicht trägt.
+1709|Ihre Frage war nicht dabei? <button type="button" class="lnk" data-open-contact="" data-plan-name="Konfigurátor produktov">Schreiben Sie uns {{s0}}</button>
+1710|Wir haben viele Varianten und Ausnahmen. Geht das überhaupt?
+1711|Meistens ja. Gerade bei vielen Varianten spart der Konfigurator am meisten Zeit. Ausnahmen, die sich nicht berechnen lassen, schickt er als Anfrage zur manuellen Kalkulation.
+1712|Mit welchem Onlineshop wird es funktionieren?
+1713|Der Konfigurator läuft als eigenständige Anwendung, und wir binden ihn an Upgates, Shoptet, Shopify und WooCommerce an. Was genau die Plattform zulässt, prüfen wir am Anfang.

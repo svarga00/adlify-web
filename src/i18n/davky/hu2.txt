@@ -1,0 +1,429 @@
+919|Belépési pont az új megrendelésekhez.
+920|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Aplikácia na mieru">Írjon nekünk {{s0}}</button>
+921|Nem olcsóbb kész programot venni?
+922|Gyakran igen, és ezt meg is mondjuk. A saját eszköz akkor éri meg, ha a kész megoldás a lényeget nem kezeli, vagy bonyolult kerülőutakra kényszeríti.
+923|Az első használható verziót a lehető leghamarabb szeretnénk elkészíteni, általában heteken belül. A pontos határidő az ajánlatban szerepel.
+924|Kié az alkalmazás?
+925|A kifizetés után az Öné, az adatokkal együtt.
+926|Mi van, ha valamit változtatni szeretnénk?
+927|Számolunk vele. A fejlesztés részenként halad, a változtatásokat előre beárazzuk.
+928|Mondja el, mit old meg ma táblázattal vagy kézzel. Megmondjuk, megéri-e erre saját eszközt építeni. Kötelezettség nélkül.
+929|Konzultációt egyeztetek {{s0}}
+930|Teljes árlista
+931|Piaci audit a webáruház terjeszkedése előtt — Adlify
+932|Mielőtt pénzt költene fordításra és hirdetésre: felmérjük a keresletet, a versenytársakat, az árakat és az új piacon való indulás költségeit, és megmondjuk, megéri-e.
+933|Szolgáltatások / Terjeszkedés új piacra / <b>Piaci audit</b>
+934|Először tudja meg, mi vár Önre. <span>Csak utána fizessen az indulásért.</span>
+935|Az új piacra lépés előtt megvizsgáljuk a választéka iránti keresletet, a versenytársakat, az árakat, a szállítást és az indulás költségeit. Olyan anyagot kap, amely javaslatot tesz: érdemes-e belevágni, vagy sem.
+936|Kereslet
+937|Mit és milyen gyakran keresnek az emberek
+938|felmérve
+939|Versenytársak
+940|Ki értékesít ott és mennyiért
+941|Szállítás és fizetés
+942|Futárszolgálatok, utánvét
+943|Javaslat
+944|Belevágni, vagy sem
+945|leírva
+946|Négy dolog, <span class="gr">amelyet az audit ad Önnek.</span>
+947|Válasz arra, megéri-e
+948|Nem megérzés, hanem megalapozott anyag: hányan keresik a választékát, és ma ki adja el nekik.
+949|keresési adatok és a versenytársak áttekintése alapján
+950|Költségbecslés előre
+951|A webáruház előkészítése, fordítás, hirdetési költségkeret. Tudja, mivel kell számolnia.
+952|az indulási költségek tételes bontása alapján
+953|Tudja, melyik piacot próbálja ki elsőként
+954|Ha több ország között bizonytalan, egymás mellé tesszük és összehasonlítjuk őket.
+955|a piacok összehasonlítása az Ön választékára
+956|Lista arról, mit kell előkészíteni
+957|Szállítás, fizetés, szerződési feltételek, kérdések a könyvelőnek.
+958|indulás előtti ellenőrzőlista
+959|Lefordítani a webáruházat és elindítani a hirdetést <mark>felmérés nélkül</mark> a legdrágább módja annak, hogy kiderüljön: ez a piac nem Önnek való.
+960|Az audit a töredékébe kerül annak, amibe az indulás. Ha azt mutatja, hogy nem éri meg, megtakarított. Ha azt, hogy megéri, pontosan tudja, mivel kezdjen.
+961|Bemutató: Az audit tartalma
+962|Az audit tartalma
+963|Mit talál az anyagban
+964|A választék iránti kereslet
+965|Versenytársak és árak
+966|Futárszolgálatok, utánvét, helyi szokások
+967|Mit kérdezzen a könyvelőtől
+968|Áfa külföldi értékesítésnél, feltételek
+969|Az indulási költségek becslése
+970|A webáruház előkészítése és a hirdetési költségkeret
+971|Eredmény
+972|Javaslat: belevágni, vagy sem
+973|Döntést megalapozó anyag. <span class="gr">Nem ötven oldal a fióknak.</span>
+974|mit keresnek az emberek az adott piacon és milyen gyakran
+975|ki értékesít hasonló választékot és milyen áron
+976|mi ott a szokás, és mennyibe kerül
+977|A webáruház felkészültsége
+978|mit tud az Ön platformja, és mit kell kiegészíteni
+979|Indulási költségek
+980|tételes bontás
+981|belevágni, várni vagy nem belevágni, és miért
+982|A kérdéstől <span class="gr">a válaszig</span>
+983|A választék, az árrések és a piac, amelyen gondolkodik.
+984|Gyors áttekintés arról, megér-e egy részletes felmérést.
+985|Felmérés
+986|Kereslet, versenytársak, árak, szállítás.
+987|a végén
+988|Az anyag
+989|Írásban kapja meg, forrásokkal.
+990|egy héten belül
+991|Beszélgetés
+992|Együtt átnézzük, és megválaszoljuk a kérdéseit.
+993|Kereslet, versenytársak, árak, szállítás, költségek és javaslat egy országra
+994|Az árak áfa nélkül értendők.
+995|Ha az audit igent mond, <span class="gr">ez következik</span>
+996|A teljes indulás az új piacon.
+997|Fordítás, pénznem, szállítás és fizetés.
+998|Kampányok az új piac nyelvén.
+999|Ha a platform nem kezel több országot.
+1000|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Audit trhu">Írjon nekünk {{s0}}</button>
+1001|Mely országokra készítenek auditot?
+1002|Csehországra, Szlovákiára és Magyarországra. Más piacoknál megmondjuk, mit tudunk megbízhatóan felmérni.
+1003|Jogi vagy adótanácsadás az audit?
+1004|Nem. Leírjuk, mit kérdezzen a könyvelőtől és a jogásztól, de az ő munkájukat nem helyettesítjük.
+1005|Mi van, ha az audit után úgy döntünk, hogy nem vágunk bele?
+1006|Akkor az audit betöltötte a célját. Semmi mást nem fizet.
+1007|Beszámítják az audit árát az indulás árába?
+1008|Erről az indulásra szóló ajánlatnál állapodunk meg.
+1009|Mondja el, mit értékesít és melyik piacon gondolkodik. Az alap áttekintést ingyen megkapja.
+1010|Folyamatok automatizálása: kevesebb kézi munka — Adlify
+1011|Ajánlatkérések, ajánlatok, emlékeztetők és riportok, amelyek maguktól elintéződnek. Automatizáljuk azt, amit ma kézzel ír át.
+1012|Szolgáltatások / Automatizálás és alkalmazások / <b>Folyamatok automatizálása</b>
+1013|Amit minden nap kézzel csinál, <span>az magától is futhat.</span>
+1014|Az ajánlatkérés visszaigazolása, árajánlat, emlékeztető a kifizetetlen számláról, értékelés kérése, heti riport. Automatizáljuk azt, ami ismétlődik, Önnek pedig az a munka marad, amelyet gép nem végez el.
+1015|Ajánlatkérés érkezett
+1016|A weboldal űrlapjáról
+1017|A vevő visszaigazolást kapott
+1018|E-mail a további teendőkkel
+1019|Rögzítve az áttekintésben
+1020|Fotókkal és elérhetőséggel
+1021|Emlékeztető
+1022|Ha reggelig nem válaszol
+1023|A vevő azonnal választ kap
+1024|A visszaigazolás és a további teendők egy percen belül megérkeznek hozzá, este és hétvégén is.
+1025|automatikus válaszok az ajánlatkérésre és a megrendelésre
+1026|Semmi sem vész el
+1027|Megválaszolatlan ajánlatkérés, kifizetetlen számla, értékelés nélküli megbízás. A rendszer emlékeztet rá.
+1028|emlékeztetők az Ön által megadott szabályok szerint
+1029|Vége az átírogatásnak
+1030|Az adatot egyszer kell megadni, és magától eljut mindenhová, ahová kell.
+1031|űrlapok, táblázatok és rendszerek összekapcsolása
+1032|Áttekintés táblázatok összerakása nélkül
+1033|A riport hétfő reggel magától megérkezik, az előző hét számaival.
+1034|automatikus riportok
+1035|Öt perc egy ajánlatkérésre nem sok. <mark>Napi húsznál</mark> ez majdnem két óra.
+1036|A kézi munka minden vevővel nő. Az automatizálást egyszer kell kifizetni, utána minden nap időt takarít meg, figyelmetlenségből eredő hibák nélkül.
+1037|Bemutató: Mit lehet automatizálni
+1038|Mit lehet automatizálni
+1039|A leggyakoribb esetek
+1040|Válasz az ajánlatkérésre
+1041|Visszaigazolás és további teendők
+1042|Árajánlat
+1043|Sablonból és a megadott adatokból
+1044|Emlékeztetők
+1045|Számlák, határidők, megválaszolatlan ajánlatkérések
+1046|Értékelés kérése
+1047|Néhány nappal a megbízás befejezése után
+1048|Hetente vagy havonta
+1049|Ezzel kezdünk
+1050|egyetlen dologgal
+1051|Egyetlen lépéstől <span class="gr">a teljes folyamatig.</span>
+1052|A folyamat elemzése
+1053|hogyan csinálja ma, és hol vész el az idő
+1054|Az automatizálás terve
+1055|mi megy magától, és hol marad ember
+1056|Beállítás és összekapcsolások
+1057|űrlapok, e-mailek, táblázatok, rendszerek
+1058|Sablonok
+1059|e-mailek és dokumentumok az Ön hangnemében
+1060|Próba valós eseteken
+1061|az éles indítás előtt
+1062|Útmutató és felügyelet
+1063|hogy tudja, mi történik, és hogyan változtathat rajta
+1064|Az elemzéstől <span class="gr">az indításig</span>
+1065|Ami ma a legtöbb idejét elveszi.
+1066|néhány nap
+1067|A folyamat lépésről lépésre és a terv.
+1068|Beállítás
+1069|Az első automatizálás.
+1070|Próba
+1071|Valós eseteken, Önnel együtt.
+1072|És további lépések, amikor az első már működik.
+1073|Egy körülhatárolt folyamat az indító eseménytől az eredményig
+1074|Amikor két rendszernek kell adatokat cserélnie
+1075|Felügyelet és apró módosítások
+1076|Az árak áfa nélkül értendők. A harmadik felek szolgáltatásainak díjait közvetlenül a szolgáltatóknak fizeti.
+1077|Ha az első automatizálás működik, <span class="gr">ezután ennek van értelme</span>
+1078|Webáruház, raktár, könyvelés.
+1079|Hogy az ajánlatkérés hiánytalanul érkezzen.
+1080|Amikor a táblázat már nem elég.
+1081|Árajánlat, amelyet a vevő maga készít el.
+1082|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Automatizácia procesov">Írjon nekünk {{s0}}</button>
+1083|Rendszert kell emiatt váltanunk?
+1084|Többnyire nem. Azt kapcsoljuk össze, amit már használ.
+1085|Mi van, ha az automatizálás elromlik?
+1086|Értesítést állítunk be arra az esetre, ha valami nem fut le, és a karbantartás keretében megjavítjuk.
+1087|Nem lesz ez személytelen?
+1088|Automatikusan az megy, ami rutin. A szövegeket az Ön hangnemében írjuk, a személyes válasz pedig Önnél marad.
+1089|Mivel kezdjük?
+1090|Egyetlen folyamattal, amely a leggyakrabban ismétlődik. Az eredményt hamar látja, és a továbbiakat már könnyebb hozzáadni.
+1091|Mondja el, mit csinál minden nap kézzel. Megmondjuk, ebből mi futhat magától, és mennyibe kerülne. Kötelezettség nélkül.
+1092|Egyedi belső CRM és árazás — Adlify
+1093|Vevők, ajánlatkérések, árajánlatok, megrendelések és számlák egy helyen. Belső rendszer ahhoz igazítva, ahogyan az Ön cége dolgozik.
+1094|Szolgáltatások / Automatizálás és alkalmazások / <b>Belső CRM és árazás</b>
+1095|Ajánlatkérések, ajánlatok és megrendelések <span>egy helyen. Nem öt táblázatban.</span>
+1096|Belső rendszer az Ön cégének: a vevők és az ajánlatkérések nyilvántartása, a saját árlistájából összeállított árajánlatok, a megrendelések állapota és a számlák. Ahhoz igazítva, ahogyan Ön dolgozik.
+1097|Fürdőszoba, 6 m², Győr
+1098|új
+1099|Az Ön árlistájából összeállítva
+1100|elküldve
+1101|Megrendelés
+1102|Határidő és emberek hozzárendelve
+1103|folyamatban
+1104|Számla
+1105|Az ajánlatból kiállítva
+1106|kifizetve
+1107|Árajánlat néhány perc alatt
+1108|Kiválasztja a tételeket az árlistából, a rendszer kiszámolja az összeget, és elkészíti az ajánlatot az Ön arculatával.
+1109|az Ön igényei szerint beállított árlista és sablonok
+1110|Egyetlen ajánlatkérés sem vész el
+1111|Minden ajánlatkérésnek van állapota és felelőse. Látja, mi vár válaszra.
+1112|az ajánlatkérések áttekintése emlékeztetőkkel
+1113|Tudja, min keres
+1114|Hány ajánlatot küldött, ezekből hány lett megrendelés, és mely munkák érik meg.
+1115|kimutatások az Ön adataiból
+1116|Az ajánlatból egyből számla
+1117|A jóváhagyott ajánlatból átírás nélkül megrendelés és számla lesz.
+1118|az ajánlatok, a megrendelések és a számlázás összekapcsolása
+1119|Mire Ön <mark>egy óra alatt</mark> összeállítja az ajánlatot a táblázatban, a versenytárs már elküldte a sajátját.
+1120|A kész CRM-rendszerek sokat tudnak, de a szakipari munkához és az egyedi gyártáshoz általában nem illenek. A funkciók felét nem használja, azt az egyet pedig, amelyre szüksége van, nem tudják.
+1121|Bemutató: 2026-118. sz. árajánlat
+1122|2026-118. sz. árajánlat
+1123|Fürdőszoba-felújítás, 6 m²
+1124|Tételek az árlistából
+1125|Csempe, padlóburkolat, zuhanykabin
+1126|Anyag és munka
+1127|A méretek alapján kiszámolva
+1128|Kedvezmény és áfa
+1129|Az Ön szabályai szerint
+1130|Elküldve a vevőnek
+1131|E-mailben, jóváhagyási hivatkozással
+1132|Jóváhagyva
+1133|Megrendelés és előlegszámla lesz belőle
+1134|Az ajánlatra fordított idő
+1135|néhány perc
+1136|A rendszer igazodik Önhöz. <span class="gr">Nem Ön a rendszerhez.</span>
+1137|hogyan tartja ma nyilván a vevőket, hogyan áraz és számláz
+1138|A vevők és az ajánlatkérések nyilvántartása
+1139|állapotokkal, megjegyzésekkel és előzményekkel
+1140|Árlista és árazás
+1141|tételek, méret szerinti számítások, kedvezmények
+1142|Árajánlatok
+1143|az Ön arculatával, online jóváhagyási lehetőséggel
+1144|Megrendelések és számlák
+1145|az ajánlatból átírás nélkül, a befizetések áttekintésével
+1146|hogy a rendszert mindenki használja, ne csak Ön
+1147|Az elemzéstől <span class="gr">az első, rendszerből küldött ajánlatig</span>
+1148|Megmutatja, hogyan dolgozik ma.
+1149|A megoldás terve
+1150|Mit fog tudni a rendszer, és hogyan fog kinézni.
+1151|Vevők, árlista és ajánlatok.
+1152|2–4 hét
+1153|Próbaüzem
+1154|Valós ajánlatkéréseken, a régi munkamenet mellett.
+1155|Megrendelések, számlák, kimutatások.
+1156|Egyedi belső rendszer
+1157|Nyilvántartás, árlista és árajánlatok az első verzióban
+1158|Megrendelések, számlázás, kimutatások, hozzáférések a csapatnak
+1159|Összekapcsolás a könyveléssel vagy a webáruházzal
+1160|Hogy az adatokat ne kelljen átírni
+1161|Felügyelet, frissítések és apró módosítások
+1162|Ha a rendszer működik, <span class="gr">ezután ennek van értelme</span>
+1163|A weboldalról érkező ajánlatkérések egyenesen a rendszerbe kerülnek.
+1164|Emlékeztetők, fizetési felszólítások és értékeléskérések.
+1165|Könyvelés, raktár, webáruház.
+1166|A vevő maga állítja össze az ajánlatot.
+1167|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Interné CRM a naceňovanie">Írjon nekünk {{s0}}</button>
+1168|Miben különbözik ez egy kész CRM-től?
+1169|A kész rendszer a saját munkamenetét próbálja Önre erőltetni. Ezt az Ön munkamenete szerint építjük meg, és pontosan azt fogja tudni, amire szüksége van, főként az árazást.
+1170|Át lehet vinni az adatokat a táblázatokból?
+1171|Igen. A vevőket, az árlistát és a régi ajánlatokat is be tudjuk importálni.
+1172|Kié a rendszer és az adatok?
+1173|Az Öné. Az adatokat bármikor exportálhatja.
+1174|Mutassa meg, hogyan tartja ma nyilván a vevőket és hogyan készít árajánlatot. Megoldást javaslunk és megmondjuk az árat. Kötelezettség nélkül.
+1175|Részletes, egyedi ajánlatkérő űrlap — Adlify
+1176|Űrlap, amely lépésről lépésre végigvezeti a vevőt, Önnek pedig olyan ajánlatkérést küld, amelyben minden benne van, ami az árajánlathoz kell. Akár azonnali tájékoztató árral.
+1177|Szolgáltatások / Automatizálás és alkalmazások / <b>Egyedi ajánlatkérő űrlap</b>
+1178|Ajánlatkérés, amelyből ajánlatot tud készíteni. <span>Három további telefonhívás nélkül.</span>
+1179|Az „Üzenete” mező helyett olyan űrlap, amely pontosan azt kérdezi meg a vevőtől, amit Önnek tudnia kell. Lépésről lépésre, fotókkal, és akár azonnali tájékoztató árral is.
+1180|Űrlapbemutató · 2. lépés a 4-ből
+1181|Mit szeretne elvégeztetni?
+1182|Csempe és padlóburkolat
+1183|Zuhanykabin
+1184|Kád
+1185|Villany
+1186|Víz és lefolyó
+1187|Tájékoztató ár
+1188|Ajánlatkérések, amelyekkel lehet dolgozni
+1189|A méretek, a helyszín, a határidő és a fotók egyszerre érkeznek. Nem kell utánakérdeznie annak, amit a vevő elfelejtett megírni.
+1190|az Ön munkája szerint összeállított kérdések
+1191|Többen töltik ki végig az űrlapot
+1192|Képernyőnként egy kérdés, választás egy érintéssel, mobilon ugyanolyan kényelmesen, mint számítógépen.
+1193|néhány másodperces lépések
+1194|Tudja, melyik ajánlatkérés komoly
+1195|Aki megadja a méreteket, a határidőt és fotókat is csatol, az komolyan gondolja. A többit rövid válasszal el tudja intézni.
+1196|részletes ajánlatkérés és előzetes tájékoztató ár
+1197|Az ajánlatkérés magától feldolgozódik
+1198|A vevő visszaigazolást kap, Ön értesítést, az ajánlatkérés pedig oda kerül, ahol dolgozik vele.
+1199|összekapcsolás az e-maillel, egy táblázattal vagy az Ön rendszerével
+1200|A „Jó napot, mennyibe kerülne egy tető?” üzenet egy <mark>telefonhívásába</mark> kerül, mire kiderül, miről van szó.
+1201|Minél kevesebbet ír a vevő, annál több időt tölt Ön kérdezősködéssel. Közben pedig egy részük ahhoz fordul, aki gyorsabban válaszolt.
+1202|Bemutató: 318. sz. ajánlatkérés
+1203|318. sz. ajánlatkérés
+1204|Fürdőszoba-felújítás · érkezett 19:22-kor
+1205|Új
+1206|Mit kell elvégezni
+1207|Méretek
+1208|6 m², belmagasság 2,6 m
+1209|Hol és mikor
+1210|Győr, két hónapon belül
+1211|Fotók
+1212|4 csatolva
+1213|A vevő küldés előtt látta
+1214|Az Ön teendője
+1215|ajánlatot küldeni
+1216|Űrlap <span class="gr">az Ön kérdéseire építve.</span>
+1217|Kitöltve
+1218|2 kiválasztva
+1220|A kérdések és sorrendjük
+1221|Önnel együtt összeírjuk, mit kell tudnia az árajánlathoz
+1222|Lépések elágazásokkal
+1223|a következő kérdés az előző választól függ, senki sem tölt ki feleslegeset
+1224|Fotók és mellékletek
+1225|a vevő közvetlenül a mobiljáról csatolja őket
+1226|ha kiszámítható, a vevő küldés előtt látja
+1227|Visszaigazolás és értesítés
+1228|e-mail a vevőnek és Önnek is, az ajánlatkérés rögzítve az áttekintésben
+1229|Mérés
+1230|hányan kezdték el az űrlapot, hányan fejezték be, és hol lépnek ki
+1231|A kérdésektől <span class="gr">az első ajánlatkérésig</span>
+1232|Megbeszéljük, milyen ajánlatkérések érkeznek ma, és mi hiányzik belőlük.
+1233|A kérdések terve
+1234|Leírjuk a lépéseket és az elágazásokat, és jóváhagyásra átadjuk Önnek.
+1235|Elkészítés
+1236|Űrlap a weboldala stílusában, próbaküldések.
+1237|Élesítés
+1238|Beillesztjük a weboldalba, beállítjuk az értesítéseket és a mérést.
+1239|Hangolás
+1240|A számok alapján módosítjuk azokat a kérdéseket, amelyeknél az emberek kilépnek.
+1241|Lépések, elágazások, mellékletek, visszaigazolás és értesítés e-mailben
+1242|Tájékoztató árral
+1243|Árszámítás az Ön árlistája szerint, még a küldés előtt
+1244|Összekapcsolás az Ön rendszerével
+1245|Az ajánlatkérés rögzítése CRM-ben, táblázatban vagy a számlázóban
+1246|Felügyelet, a kérdések és az árak módosítása
+1247|Az árak áfa nélkül értendők. Az űrlapot a jelenlegi weboldalába is be tudjuk illeszteni, új weboldalra nincs hozzá szükség.
+1248|Ha az űrlap működik, <span class="gr">ezután ennek van értelme</span>
+1249|Kampányok, amelyek egyenesen az űrlapra hozzák az embereket.
+1250|Emlékeztető a megválaszolatlan ajánlatkérésről, értékelés kérése a munka után.
+1251|Amikor a termék pontosan összeállítható és beárazható.
+1252|Ha még nincs weboldala, vagy a jelenlegi nem hoz ajánlatkéréseket.
+1253|Nem találta meg a kérdését? <button type="button" class="lnk" data-open-contact="" data-plan-name="Dopytový formulár na mieru">Írjon nekünk {{s0}}</button>
+1254|Nem riasztja el a vevőket a hosszabb űrlap?
+1255|A mezőkkel teli hosszú oldal riaszt el. Az egy érintéssel megválaszolható rövid lépéseket könnyebben végigviszik, a mérésből pedig látjuk, hol lépnek ki esetleg.
+1256|Tartok attól, hogy előre árat mutassak.
+1257|Nem kell. A tájékoztató ár választható, és sávként is megjeleníthető azzal a megjegyzéssel, hogy a pontos ajánlatot a helyszíni felmérés után kapja meg a vevő.
+1258|Beilleszthető az űrlap a jelenlegi weboldalunkba?
+1259|Igen, a legtöbb weboldalba és webáruházba. Ezt az elején ellenőrizzük.
+1260|Hová érkeznek az ajánlatkérések?
+1261|Az Ön e-mail-címére és az ajánlatkérések áttekintésébe. Abba a rendszerbe is tudjuk küldeni őket, amelyet már használ.
+1262|Mutassa meg, milyen ajánlatkérések érkeznek ma Önhöz. Javaslatot teszünk azokra a kérdésekre, amelyeknek nem szabadna hiányozniuk belőlük, és megmondjuk az árat. Kötelezettség nélkül.
+1263|Webáruház az Ön választékára szabva — Adlify
+1264|Webáruházakat építünk és kezelünk Shoptet, Upgates, Shopify és WooCommerce platformon. Szállítás, fizetés, mérés, termékfeed és összekapcsolás a raktárral és a könyveléssel.
+1265|Szolgáltatások / Weboldalak és webáruházak / <b>Webáruház</b>
+1266|Webáruház, amely elad. <span>És nem ad Önnek több munkát.</span>
+1267|Olyan platformon építjük meg a webáruházát, amely illik a választékához, és összekapcsoljuk a raktárral, a könyveléssel és a hirdetéssel.
+1268|kovoinox.cz, nyitóoldal
+1269|kovoinox.cz, kategória
+1270|kovoinox.cz, termékoldal
+1271|Referencia · Upgates platform
+1272|<strong>Nyitóoldal.</strong> A bannerek egyenesen konkrét összeállításokhoz vezetnek. Alattuk öt ok, amiért éppen itt érdemes vásárolni: raktárkészlet, egyedi gyártás, mennyiségi kedvezmények.
+1273|<strong>Kategória.</strong> Több mint 6 000 tétel úgy csoportosítva, hogy a vevő néhány kattintással eljusson a megfelelő alkatrészhez.
+1274|<strong>Termékoldal.</strong> Az elérhetőség, az áfa nélküli és az áfás ár, valamint a hűségpontok közvetlenül a Megveszem gomb mellett láthatók.
+1275|1. bemutató: Nyitóoldal
+1276|2. bemutató: Kategória
+1277|3. bemutató: Termékoldal
+1278|Mit hoz ez Önnek
+1279|Több befejezett megrendelés
+1280|Kosár és pénztár felesleges lépések nélkül, világos szállítás és fizetés még a megrendelés előtt.
+1281|a kosár átalakítása és annak mérése, hol lépnek ki a vevők
+1282|Kevesebb kézi munka
+1283|A megrendelések, a raktár és a számlák maguktól átíródnak. Ön csak a kivételekkel foglalkozik.
+1284|a webáruház összekapcsolása a raktárral és a könyveléssel
+1285|Hirdetés, amely tudja, mit árul
+1286|A termékek helyesen és aktuális árral kerülnek a Google-be és az ár-összehasonlító oldalakra.
+1287|tiszta termékfeed és helyes mérés
+1288|Webáruház, amely kész a következő piacra
+1289|A pénznem, a nyelv, a szállítás és a fizetés átépítés nélkül bővíthető.
+1290|előrelátással megválasztott platform és beállítás
+1291|Miért érdemes most foglalkozni vele
+1292|Mibe kerül egy webáruház, <span class="gr">amely „valahogy működik”</span>
+1293|A vevő, aki nem találja a szállítási díjat, <mark>távozik</mark>. A kézzel átírt megrendelésbe egyszer <mark>hiba csúszik</mark>.
+1294|A hibás feeddel futó hirdetés olyan árut kínál, amely nincs készleten. Egyenként ezek apróságok. Együtt azonban eldöntik, megtérül-e a hirdetés és a webáruházba fektetett idő.
+1295|Bemutató: mi történik a megrendeléssel kézi munka nélkül
+1296|20412. sz. megrendelés
+1297|Tolókapu, szett 400 kg-ig · 1 db
+1298|Teljesítve
+1299|Megrendelés fogadva
+1300|A vevő kártyával fizetett, e-mailben visszaigazolást kapott
+1301|Az áru lefoglalva a raktárban
+1302|A készlet a webáruházban is csökkent
+1303|Számla kiállítva
+1304|Elküldve a vevőnek és rögzítve a könyvelésben
+1305|A futárcímke elkészült
+1306|A csomag be van jelentve, csak be kell csomagolni
+1307|A vevő megkapta a csomagszámot
+1308|Maga követi, nem kell telefonálnia
+1309|Kézi munka
+1310|0 perc
+1311|Mit végzünk el pontosan
+1312|Kész webáruház. <span class="gr">Nem félkész termék.</span>
+1313|A szerkezet és a kategóriák terve
+1314|aszerint, ahogyan az emberek a termékeit keresik
+1315|Megjelenés az Ön márkájára szabva
+1316|nyitóoldal, kategória, termékoldal, kosár
+1317|futárszolgálatok, átvevőpontok, fizetés kártyával és átutalással
+1318|Termékimport
+1319|táblázatból, a beszállítótól vagy a régi webáruházból
+1320|Google Analytics, konverziók, feed a Google-nek és az ár-összehasonlító oldalaknak
+1321|Betanítás
+1322|hogyan vegyen fel terméket, hogyan intézzen megrendelést, és hogyan nézze meg a számokat
+1323|Hogyan zajlik
+1324|A konzultációtól <span class="gr">az első megrendelésig</span>
+1325|1 hét
+1326|Átnézzük a választékot, a raktárt, a szállítást és azt, ami ma az idejét viszi.
+1327|Terv
+1328|Megkapja a szerkezetet, a fő oldalak megjelenését és a pontos terjedelmet az árral.
+1329|Beállítjuk a platformot, a megjelenést, a szállítást, a fizetést, és feltöltjük a termékeket.
+1330|Próbamegrendelések, átirányítások a régi weboldalról, mérés.
+1331|Gondozás
+1332|Módosítások, újdonságok és hirdetés aszerint, amit a számok mutatnak.
+1333|Milyen platformokon
+1334|Ön szerint választunk. <span class="gr">Nem magunk szerint.</span>
+1335|Négy platformmal dolgozunk. Mindegyik másra jó, ezért a konzultáción egyet ajánlunk Önnek, és megmondjuk, miért.
+1337|Csehországból származó bérelhető platform, amelyen Szlovákiában és Csehországban a legtöbb webáruház működik. A tárhelyet, a frissítéseket és a biztonságot is megoldja Ön helyett, a webáruház gyorsan elindítható, és kész kiegészítőkkel bővíthető.
+1338|Akkor való Önnek, ha
+1339|most kezd, vagy szokásos választéka van, és értékesíteni szeretne, nem a technikával foglalkozni
+1340|Számoljon azzal, hogy
+1341|az egyedi módosításoknak határai vannak, amelyeket a platform szab meg
+1343|Nagyobb választékra tervezett bérelhető platform. Jól kezeli a változatokat, a nagykereskedelmi árlistákat, a több nyelvet és pénznemet, valamint a raktárral való összekapcsolást interfészen keresztül.
+1344|több ezer tétele van, cégeknek és végfelhasználóknak is értékesít, vagy több országba
+1345|a beállítás részletesebb, érdemes az elején alaposan elvégezni
+1347|Világszerte elterjedt bérelhető platform sablonok és alkalmazások nagy választékával. Erős a külföldi értékesítésben és a közösségi oldalakkal való összekapcsolásban.
+1348|Közép-Európán kívül is értékesít, vagy márkát épít
+1349|a helyi futárszolgálatokat, a fizetést és a könyvelést alkalmazásokkal lehet megoldani, a pénztár csak korlátozottan módosítható
+1351|Nyílt forráskódú, WordPressre épülő webáruház. Az Ön tárhelyén fut, így szinte bármi módosítható, a tartalom és a webáruház pedig egy helyen van.
+1352|teljes szabadságra van szüksége a módosításokban, vagy már van WordPress-alapú weboldala

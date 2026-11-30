@@ -1,0 +1,429 @@
+919|The entry point for new jobs.
+920|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Aplikácia na mieru">Write to us {{s0}}</button>
+921|Isn't it cheaper to buy an off-the-shelf program?
+922|Often it is, and we'll tell you so. Your own tool pays off when the off-the-shelf one doesn't handle the essentials or you have to work around it in complicated ways.
+923|We want a first usable version as soon as possible, usually within weeks. The exact date is in the quote.
+924|Who owns the app?
+925|You do, once it is paid for, including the data.
+926|What if we want to change something?
+927|We expect that. Development goes in parts and changes are priced in advance.
+928|Tell us what you handle today with a spreadsheet or by hand. We'll say whether your own tool is worth it. No obligation.
+929|Arrange a consultation {{s0}}
+930|Full price list
+931|Market audit before expanding your online shop — Adlify
+932|Before you spend money on translation and advertising: we find out the demand, competition, prices and launch costs in the new market and tell you whether it is worth it.
+933|Services / Expansion into a new market / <b>Market audit</b>
+934|First find out what to expect. <span>Only then pay for the launch.</span>
+935|Before you enter a new market we check the demand for your range, the competition, prices, shipping and launch costs. You get a document with a recommendation on whether to go or not.
+936|Demand
+937|What people search for and how often
+938|researched
+939|Competition
+940|Who sells there and at what price
+941|Shipping and payments
+942|Carriers, cash on delivery
+943|Recommendation
+944|Go or not
+945|in writing
+946|Four things <span class="gr">the audit gives you.</span>
+947|An answer on whether it is worth it
+948|Not a feeling but evidence: how many people search for your range and who sells it to them today.
+949|search data and an overview of the competition
+950|A cost estimate in advance
+951|Preparing the online shop, translation, advertising budget. You know what to plan for.
+952|a breakdown of launch costs
+953|You know which market to try first
+954|When you are undecided between countries, we compare them side by side.
+955|a comparison of markets for your range
+956|A list of what needs preparing
+957|Shipping, payments, terms and conditions, questions for your accountant.
+958|a checklist before launch
+959|Translating your online shop and starting ads <mark>without research</mark> is the most expensive way to find out the market isn't for you.
+960|The audit costs a fraction of the launch. If it shows it isn't worth it, you have saved money. If it shows it is, you know exactly where to start.
+961|Demo: Audit contents
+962|Audit contents
+963|What you find in the document
+964|Demand for the range
+965|Competition and prices
+966|Carriers, cash on delivery, local habits
+967|What to ask your accountant
+968|VAT on cross-border sales, terms
+969|Estimate of launch costs
+970|Preparing the online shop and the advertising budget
+971|Result
+972|Recommendation: go or not
+973|A basis for a decision. <span class="gr">Not fifty pages for the drawer.</span>
+974|what people in that market search for and how often
+975|who sells a similar range and at what prices
+976|what is customary there and what it costs
+977|Readiness of the online shop
+978|what your platform can handle and what needs adding
+979|Launch costs
+980|a breakdown item by item
+981|go, wait or don't go, and why
+982|From question <span class="gr">to answer</span>
+983|Your range, margins and the market you are considering.
+984|A quick look at whether it is worth detailed research.
+985|Research
+986|Demand, competition, prices, shipping.
+987|at the end
+988|Document
+989|You get it in writing, with sources.
+990|within a week
+991|Conversation
+992|We go through it together and answer your questions.
+993|Demand, competition, prices, shipping, costs and a recommendation for one country
+994|Prices are excl. VAT.
+995|If the audit says yes, <span class="gr">this comes next</span>
+996|The whole launch in a new market.
+997|Translation, currency, shipping and payments.
+998|Campaigns in the language of the new market.
+999|When the platform can't handle several countries.
+1000|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Audit trhu">Write to us {{s0}}</button>
+1001|Which countries do you audit?
+1002|Czechia, Slovakia and Hungary. For other markets we tell you what we can find out reliably.
+1003|Is the audit legal or tax advice?
+1004|No. We write down what to ask your accountant and lawyer, but we don't replace their work.
+1005|What if we decide not to go after the audit?
+1006|Then the audit has served its purpose. You pay nothing more.
+1007|Do you deduct the price of the audit from the launch?
+1008|We agree that in the launch quote.
+1009|Tell us what you sell and which market you are considering. You get the basic view for free.
+1010|Process automation: less manual work — Adlify
+1011|Enquiries, quotes, reminders and reports that take care of themselves. We automate what you retype by hand today.
+1012|Services / Automation and apps / <b>Process automation</b>
+1013|What you do by hand every day <span>can run by itself.</span>
+1014|Enquiry confirmation, a quote, a reminder for an unpaid invoice, a review request, a weekly report. We automate what repeats, and you are left with the work a machine can't do.
+1015|Enquiry received
+1016|From the form on the website
+1017|The customer got a confirmation
+1018|An email with the next steps
+1019|Recorded in the overview
+1020|With photos and contact details
+1021|Reminder
+1022|If you haven't replied by morning
+1023|The customer gets a reply straight away
+1024|The confirmation and next steps reach them within a minute, even in the evening and at the weekend.
+1025|automatic replies to enquiries and orders
+1026|Nothing gets lost
+1027|An unanswered enquiry, an unpaid invoice, a job without a review. The system reminds you.
+1028|reminders that follow rules you set
+1029|An end to retyping
+1030|A piece of data is entered once and gets everywhere it needs to go by itself.
+1031|connecting forms, spreadsheets and systems
+1032|An overview without assembling spreadsheets
+1033|The report arrives by itself on Monday morning, with last week's figures.
+1034|automatic reports
+1035|Five minutes per enquiry isn't much. <mark>At twenty a day</mark> it is almost two hours.
+1036|Manual work grows with every customer. Automation is paid for once and then saves time every day, without mistakes from inattention.
+1037|Demo: What can be automated
+1038|What can be automated
+1039|The most common cases
+1040|Reply to an enquiry
+1041|Confirmation and next steps
+1042|Quote
+1043|From a template and the data entered
+1044|Reminders
+1045|Invoices, deadlines, unanswered enquiries
+1046|Review request
+1047|A few days after the job is finished
+1048|Weekly or monthly
+1049|We start
+1050|with one thing
+1051|From one step <span class="gr">to the whole process.</span>
+1052|Process analysis
+1053|how you do it today and where time is lost
+1054|Automation design
+1055|what will run by itself and where a person stays
+1056|Setup and connections
+1057|forms, emails, spreadsheets, systems
+1058|Templates
+1059|emails and documents in your tone
+1060|A test on real cases
+1061|before going live
+1062|Instructions and monitoring
+1063|so you know what is happening and how to change it
+1064|From analysis <span class="gr">to launch</span>
+1065|What takes most of your time today.
+1066|a few days
+1067|The process step by step and a proposal.
+1068|Setup
+1069|The first automation.
+1070|Test
+1071|On real cases, with you.
+1072|And further steps once the first one is running.
+1073|One defined process from trigger to result
+1074|When two systems need to exchange data
+1075|Monitoring and minor changes
+1076|Prices are excl. VAT. Fees for third-party services are paid directly to the providers.
+1077|Once the first automation is running, <span class="gr">this makes sense next</span>
+1078|Online shop, warehouse, accounting.
+1079|So that the enquiry arrives complete.
+1080|When a spreadsheet is no longer enough.
+1081|A quote the customer puts together themselves.
+1082|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Automatizácia procesov">Write to us {{s0}}</button>
+1083|Do we have to change systems for this?
+1084|Mostly not. We connect what you already use.
+1085|What if the automation breaks?
+1086|We set up an alert for when something doesn't run, and we fix it as part of maintenance.
+1087|Won't it feel impersonal?
+1088|Only the routine goes automatically. We write the texts in your tone and the personal reply stays with you.
+1089|Where to start?
+1090|With one process that repeats most often. You see the result quickly and the next ones are easier to add.
+1091|Tell us what you do by hand every day. We'll say which parts can run by themselves and what it would cost. No obligation.
+1092|Custom internal CRM and pricing — Adlify
+1093|Customers, enquiries, quotes, jobs and invoices in one place. An internal system built around how your company works.
+1094|Services / Automation and apps / <b>Internal CRM and pricing</b>
+1095|Enquiries, quotes and jobs <span>in one place. Not in five spreadsheets.</span>
+1096|An internal system for your company: records of customers and enquiries, quotes put together from your price list, job status and invoices. Built around how you work.
+1097|Bathroom, 6 m², Nitra
+1098|new
+1099|Put together from your price list
+1100|sent
+1101|Job
+1102|Date and people assigned
+1103|in progress
+1104|Invoice
+1105|Issued from the quote
+1106|paid
+1107|A quote in a few minutes
+1108|You pick items from the price list, the system adds up the amount and creates a quote in your layout.
+1109|a price list and templates set up for you
+1110|No enquiry gets lost
+1111|Every enquiry has a status and a person handling it. You see what is waiting for a reply.
+1112|an overview of enquiries with reminders
+1113|You know what you make money on
+1114|How many quotes you sent, how many of them became jobs and which kinds of work pay off.
+1115|reports on your own data
+1116|From the quote straight to an invoice
+1117|An approved quote turns into a job and an invoice without retyping.
+1118|linking quotes, jobs and invoicing
+1119|While you spend <mark>an hour</mark> putting a quote together in a spreadsheet, the competition has already sent theirs.
+1120|Off-the-shelf CRM systems can do a lot, but they usually don't fit trades and made-to-order production. You won't use half the features, and the one you need isn't there.
+1121|Demo: Quote no. 2026-118
+1122|Quote no. 2026-118
+1123|Bathroom renovation, 6 m²
+1124|Items from the price list
+1125|Wall tiles, floor tiles, shower enclosure
+1126|Materials and labour
+1127|Calculated from the dimensions
+1128|Discount and VAT
+1129|According to your rules
+1130|Sent to the customer
+1131|By email, with a link for approval
+1132|Approved
+1133|Turns into a job and a deposit invoice
+1134|Time per quote
+1135|a few minutes
+1136|The system fits you. <span class="gr">Not you the system.</span>
+1137|how you record customers, price jobs and invoice today
+1138|Records of customers and enquiries
+1139|with statuses, notes and history
+1140|Price list and pricing
+1141|items, calculations by dimensions, discounts
+1142|Quotes
+1143|in your layout, with the option to approve online
+1144|Jobs and invoices
+1145|from the quote without retyping, with an overview of payments
+1146|so that everyone uses the system, not just you
+1147|From analysis <span class="gr">to the first quote from the system</span>
+1148|You show us how you work today.
+1149|Solution design
+1150|What the system will do and what it will look like.
+1151|Customers, price list and quotes.
+1152|2–4 weeks
+1153|Trial operation
+1154|On real enquiries, alongside the old process.
+1155|Jobs, invoices, reports.
+1156|Custom internal system
+1157|Records, a price list and quotes in the first version
+1158|Jobs, invoicing, reports, access for the team
+1159|Connection to accounting or an online shop
+1160|So that data isn't retyped
+1161|Monitoring, updates and minor changes
+1162|Once the system is running, <span class="gr">this makes sense next</span>
+1163|Enquiries from the website drop straight into the system.
+1164|Notifications, payment reminders and review requests.
+1165|Accounting, warehouse, online shop.
+1166|The customer puts the quote together themselves.
+1167|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Interné CRM a naceňovanie">Write to us {{s0}}</button>
+1168|How is this different from an off-the-shelf CRM?
+1169|An off-the-shelf system tries to impose its process on you. We build this one around yours, and it will do exactly what you need, pricing above all.
+1170|Can data be transferred from spreadsheets?
+1171|Yes. We can import customers, the price list and old quotes.
+1172|Who owns the system and the data?
+1173|You do. You can export the data at any time.
+1174|Show us how you record customers and prepare quotes today. We'll propose a solution and give you a price. No obligation.
+1175|Detailed custom enquiry form — Adlify
+1176|A form that takes the customer through step by step and sends you an enquiry with everything you need for a quote. With an indicative price straight away, too.
+1177|Services / Automation and apps / <b>Custom enquiry form</b>
+1178|An enquiry you can turn into a quote. <span>Without three extra phone calls.</span>
+1179|Instead of a “Your message” box, a form that asks the customer exactly what you need to know. Step by step, with photos and, if you like, an indicative price straight away.
+1180|Form demo · step 2 of 4
+1181|What do you need done?
+1182|Wall and floor tiles
+1183|Shower enclosure
+1184|Bath
+1185|Electrics
+1186|Water and waste
+1187|Indicative price
+1188|Enquiries you can work with
+1189|Dimensions, location, date and photos arrive together. You don't have to ask about what the customer forgot to write.
+1190|questions put together around your work
+1191|More people finish the form
+1192|One question per screen, selection by tapping, as comfortable on a mobile as on a computer.
+1193|steps that take a few seconds
+1194|You know which enquiry is serious
+1195|Someone who fills in the dimensions and the date and attaches photos means it. The rest you can handle with a short reply.
+1196|the detail of the enquiry and an indicative price up front
+1197|The enquiry processes itself
+1198|The customer gets a confirmation, you get a notification and the enquiry is recorded where you work with it.
+1199|a connection to email, a spreadsheet or your system
+1200|A message saying “Hello, how much would a roof cost?” costs you <mark>a phone call</mark> before you find out what it is about.
+1201|The less the customer writes, the more time you spend finding out. And in the meantime some people contact someone who answered them faster.
+1202|Demo: Enquiry no. 318
+1203|Enquiry no. 318
+1204|Bathroom renovation · arrived at 19:22
+1205|New
+1206|What needs doing
+1207|Dimensions
+1208|6 m², ceiling height 2.6 m
+1209|Where and when
+1210|Nitra, within two months
+1211|Photos
+1212|4 attached
+1213|The customer saw it before sending
+1214|Your work
+1215|send a quote
+1216|A form <span class="gr">built on your questions.</span>
+1217|Filled in
+1218|2 selected
+1220|Questions and their order
+1221|together with you we write down what you need to know for a quote
+1222|Steps with branching
+1223|the next question depends on the previous answer, so nobody fills in anything unnecessary
+1224|Photos and attachments
+1225|the customer attaches them straight from their mobile
+1226|if it can be calculated, the customer sees it before sending
+1227|Confirmation and notification
+1228|an email to the customer and to you, the enquiry recorded in the overview
+1229|Tracking
+1230|how many people started the form, finished it and where they drop out
+1231|From questions <span class="gr">to the first enquiry</span>
+1232|We talk about what enquiries come in today and what is missing from them.
+1233|Question design
+1234|We write down the steps and branching and give them to you to approve.
+1235|Build
+1236|A form in the style of your website, test submissions.
+1237|Deployment
+1238|We put it on the website and set up notifications and tracking.
+1239|Tuning
+1240|Based on the figures, we adjust the questions where people drop out.
+1241|Steps, branching, attachments, confirmation and notification by email
+1242|With an indicative price
+1243|Price calculation from your price list before sending
+1244|Connection to your system
+1245|Recording the enquiry in a CRM, spreadsheet or invoicing
+1246|Monitoring, changes to questions and prices
+1247|Prices are excl. VAT. We can put the form on your current website; you don't need a new website for it.
+1248|Once the form is running, <span class="gr">this makes sense next</span>
+1249|Campaigns that bring people straight to the form.
+1250|A reminder for an unanswered enquiry, a review request after the job.
+1251|When the product can be put together and priced exactly.
+1252|If you don't have a website yet or the current one doesn't bring in enquiries.
+1253|Didn't find your question? <button type="button" class="lnk" data-open-contact="" data-plan-name="Dopytový formulár na mieru">Write to us {{s0}}</button>
+1254|Won't a longer form put customers off?
+1255|What puts people off is a long page full of fields. Short steps with selection by tapping are easier to finish, and tracking shows us where people drop out, if they do.
+1256|I'm worried about showing the price up front.
+1257|You don't have to. The indicative price is optional and can be shown as a range with a note that the exact quote follows a site visit.
+1258|Can the form be put on our current website?
+1259|Yes, on most websites and online shops. We check this at the start.
+1260|Where do the enquiries go?
+1261|To your email and to the enquiry overview. We can also send them to a system you already use.
+1262|Show us what enquiries you get today. We'll propose the questions that shouldn't be missing from them and give you a price. No obligation.
+1263|An online shop made to fit your range — Adlify
+1264|We build and manage online shops on Shoptet, Upgates, Shopify and WooCommerce. Shipping, payments, tracking, product feed and connections to your warehouse and accounting.
+1265|Services / Websites and online shops / <b>Online shop</b>
+1266|An online shop that sells. <span>And doesn't add to your workload.</span>
+1267|We build you an online shop on a platform that suits your range and connect it to your warehouse, accounting and advertising.
+1268|kovoinox.cz, home page
+1269|kovoinox.cz, category
+1270|kovoinox.cz, product detail
+1271|Reference · Upgates platform
+1272|<strong>Home page.</strong> Banners lead straight to specific kits. Below them, five reasons to buy here: stock, made-to-order production, volume discounts.
+1273|<strong>Category.</strong> Over 6,000 items arranged so that the customer reaches the right part in a few clicks.
+1274|<strong>Product detail.</strong> Availability, the price excl. and incl. VAT and loyalty points are right next to the Buy button.
+1275|Demo 1: Home page
+1276|Demo 2: Category
+1277|Demo 3: Product detail
+1278|What you get out of it
+1279|More completed orders
+1280|A basket and checkout without unnecessary steps, with shipping and payment clear before ordering.
+1281|changes to the basket and tracking of where people drop out
+1282|Less manual work
+1283|Orders, stock and invoices are transferred by themselves. You only deal with exceptions.
+1284|connecting the online shop to the warehouse and accounting
+1285|Advertising that knows what it sells
+1286|Products get to Google and price comparison sites correctly and with the current price.
+1287|a clean product feed and correct tracking
+1288|An online shop ready for the next market
+1289|Currency, language, shipping and payments can be extended without rebuilding.
+1290|a platform and setup chosen with the future in mind
+1291|Why deal with it now
+1292|What an online shop <span class="gr">that “sort of works”</span> costs you
+1293|A customer who can't find the shipping price <mark>leaves</mark>. An order retyped by hand will one day <mark>contain a mistake</mark>.
+1294|Advertising with a faulty feed offers goods you don't have. Individually these are small things. Together they decide whether the advertising and the time you put into the online shop pay off.
+1295|Demo: what happens to an order without manual work
+1296|Order no. 20412
+1297|Sliding gate, kit up to 400 kg · 1 pc
+1298|Completed
+1299|Order received
+1300|The customer paid by card and got a confirmation by email
+1301|Goods reserved in the warehouse
+1302|The stock level went down in the online shop too
+1303|Invoice issued
+1304|Sent to the customer and recorded in accounting
+1305|Carrier label ready
+1306|The shipment is registered; it just needs packing
+1307|The customer got the tracking number
+1308|They track it themselves and don't have to call
+1309|Manual work
+1310|0 minutes
+1311|What exactly we do
+1312|A finished online shop. <span class="gr">Not a half-finished one.</span>
+1313|Structure and category design
+1314|based on how people search for your products
+1315|A look made for your brand
+1316|home page, category, product detail, basket
+1317|carriers, pick-up points, payment by card and bank transfer
+1318|Product import
+1319|from a spreadsheet, from a supplier or from the old online shop
+1320|Google Analytics, conversions, a feed for Google and price comparison sites
+1321|Training
+1322|how to add a product, process an order and look at the figures
+1323|How it works
+1324|From consultation <span class="gr">to the first order</span>
+1325|1 week
+1326|We go through your range, warehouse, shipping and what takes your time today.
+1327|Proposal
+1328|You get the structure, the look of the main pages and the exact scope with a price.
+1329|We set up the platform, design, shipping and payments and upload the products.
+1330|Test orders, redirects from the old website, tracking.
+1331|Care
+1332|Changes, new features and advertising based on what the figures show.
+1333|Which platforms
+1334|We choose to suit you. <span class="gr">Not ourselves.</span>
+1335|We work with four platforms. Each is good at something different, so at the consultation we recommend one and say why.
+1337|A hosted platform from Czechia that runs more online shops in our region than any other. It takes care of hosting, updates and security for you, the online shop can be launched quickly and it is extended through ready-made add-ons.
+1338|It suits you when
+1339|you are starting out or have an ordinary range and want to sell, not deal with technology
+1340|Bear in mind that
+1341|custom changes have limits set by the platform
+1343|A hosted platform built for a larger range. It handles variants, wholesale price lists, several languages and currencies and a warehouse connection through an interface well.
+1344|you have thousands of items, sell to both companies and end customers, or sell to several countries
+1345|the setup is more detailed, so it pays to do it properly at the start
+1347|A hosted platform used worldwide, with a large choice of templates and apps. Strong in selling abroad and in connecting with social networks.
+1348|you also sell outside Central Europe or are building a brand
+1349|local carriers, payments and accounting are handled through apps, and the checkout can only be changed to a limited extent
+1351|An open online shop built on WordPress. It runs on your own hosting, so almost anything can be changed and you have content and shop in one place.
+1352|you need complete freedom to make changes or already have a website on WordPress
