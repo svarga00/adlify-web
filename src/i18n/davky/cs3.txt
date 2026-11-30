@@ -1,0 +1,360 @@
+1353|o hosting, aktualizace a zálohy je třeba se starat; umíme to převzít v rámci správy
+1354|Cena
+1355|Nový e-shop
+1356|Pro e-shop, který už běží
+1357|10 hodin práce na vašem e-shopu, čerpáte podle potřeby
+1358|Správa e-shopu
+1359|Ceny jsou bez DPH. Poplatek platformě, doménu a platební bránu platíte přímo poskytovatelům.
+1360|Chci přesnou cenu pro náš e-shop {{s0}}
+1361|Když e-shop běží, <span class="gr">tohle dává smysl dál</span>
+1362|Reklama pro e-shop
+1363|Nový e-shop bez návštěvnosti neprodává. Google a Meta kampaně spustíme na hotovém měření.
+1364|Expanze na další trh
+1365|Prodáváte doma a daří se? Česko, Slovensko a Maďarsko jsou nejbližší krok.
+1366|Konfigurátor, velkoobchodní ceníky, věrnostní program, vlastní propojení.
+1367|Upomínky, hodnocení, opuštěný košík a reporty bez ruční práce.
+1368|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="E-shop">Napište nám {{s0}}</button>
+1369|Kterou platformu si mám vybrat?
+1370|Záleží na sortimentu, objemu objednávek a na tom, co potřebujete propojit. Při konzultaci vám doporučíme jednu a řekneme proč.
+1371|Máme starý e-shop. Dá se přenést?
+1372|Ano. Přeneseme produkty, kategorie a zákazníky a nastavíme přesměrování, abyste nepřišli o pozice ve vyhledávání.
+1373|Co platíme kromě vaší práce?
+1374|Měsíční poplatek platformě, doménu a poplatky platební brány. Všechny částky vám napíšeme předem.
+1375|Budeme si umět e-shop spravovat sami?
+1376|Ano. Běžné věci zvládnete po zaškolení sami, zbytek umíme převzít v rámci správy.
+1377|Podíváme se na váš sortiment a současný stav a řekneme vám, co bychom udělali a kolik by to stálo. Nezávazně.
+1378|Expanze e-shopu do Česka, na Slovensko a do Maďarska — Adlify
+1379|Připravíme váš e-shop na další trh: audit trhu, překlad, doprava, platby, produktový feed a reklama v jazyce zákazníka.
+1380|Služby / Expanze na nový trh / <b>Expanze e-shopu</b>
+1381|Prodávejte i za hranicemi. <span>Bez pobočky a&nbsp;bez zkoušení naslepo.</span>
+1382|Váš e-shop připravíme na Česko, Slovensko nebo Maďarsko: překlad, doprava, platby a reklama. Začínáme auditem trhu, abyste předem věděli, co vás čeká a kolik to bude stát.
+1383|Čtyři věci, <span class="gr">které vám nový trh přinese.</span>
+1384|Další zdroj objednávek
+1385|Stejný sortiment a sklad, o jeden trh více zákazníků. Nestojíte jen na domácím trhu.
+1386|kampaních a produktovém feedu v jazyce trhu
+1387|Víte předem, do čeho jdete
+1388|Poptávka, konkurence, ceny, doprava a náklady na start sepsané dřív, než utratíte první euro za reklamu.
+1389|auditu trhu pro váš sortiment
+1390|E-shop, kterému zákazník rozumí
+1391|Texty, měna, doprava a platby tak, jak je na daném trhu zvykem. Ne strojový překlad.
+1392|lokalizaci e-shopu a kontrole textů
+1393|Vidíte, kolik vás stojí objednávka doma a kolik za hranicemi, a podle toho rozhodujete.
+1394|měření odděleném podle země
+1395|Sortiment, sklad i e-shop už máte. Na dalším trhu vám chybí jen to, aby vás tam <mark>našli</mark> a <mark>rozuměli</mark> vám.
+1396|Zatímco doma soutěžíte o stejné zákazníky, na sousedním trhu může být pro váš sortiment místo. Audit ukáže, jestli to tak je. Když ne, zjistíte to za cenu auditu, ne za cenu neúspěšného startu.
+1397|Ukázka: Audit trhu: Maďarsko
+1398|Audit trhu: Maďarsko
+1399|E-shop se zahradní technikou
+1400|Hotový
+1401|DPH při prodeji do zahraničí, obchodní podmínky
+1402|Celý start. <span class="gr">Ne jen překlad.</span>
+1403|poptávka, konkurence, ceny, doprava a odhad nákladů
+1404|texty, kategorie, e-maily a obchodní podmínky v jazyce trhu
+1405|Měna, doprava a platby
+1406|ceny v místní měně, dopravci a platební metody, na které jsou tam zvyklí
+1407|Produktový feed
+1408|pro Google a místní srovnávače cen
+1409|Reklamní kampaně
+1410|Google a Meta v jazyce trhu, s vlastním rozpočtem a měřením
+1411|Vyhodnocení po prvních týdnech
+1412|co funguje, co upravit a jestli přidat rozpočet
+1413|Od konzultace <span class="gr">po první objednávku ze zahraničí</span>
+1414|Projdeme sortiment, marže a to, který trh dává smysl zkusit první.
+1415|Dostanete podklad s čísly a doporučením, jestli a jak začít.
+1416|Příprava e-shopu
+1417|Překlad, měna, doprava, platby a produktový feed.
+1418|Spuštění reklamy
+1419|Kampaně v jazyce trhu, zkušební objednávky, měření.
+1420|Úpravy kampaní a rozpočtu podle toho, co ukážou čísla.
+1421|Tři trhy, <span class="gr">na kterých umíme pomoci.</span>
+1422|Každý trh má jiné zvyklosti. Při konzultaci vám řekneme, který je pro váš sortiment nejbližší krok.
+1423|Zhruba dvojnásobný trh oproti Slovensku a jazyk, kterému zákazníci rozumějí. Pro slovenský e-shop nejčastější první krok.
+1424|prodáváte na Slovensku a chcete větší trh s malou jazykovou bariérou
+1425|platí se v korunách a zákazníci nakupují přes vlastní srovnávače a vyhledávač
+1426|Menší trh s eurem. Pro český e-shop přirozené rozšíření, při kterém se velká část e-shopu dá převzít.
+1427|prodáváte v Česku a chcete další trh bez velkého předělávání
+1428|texty je třeba přeložit do slovenštiny, čeština v e-shopu zákazníky odrazuje
+1429|Trh, na který se slovenské a české e-shopy pouštějí méně, právě kvůli jazyku. Konkurence z našeho regionu je tam proto slabší.
+1430|máte sortiment, který se dá poslat, a chcete trh, kde ještě není každý
+1431|bez dobrého překladu a zákaznické podpory v maďarštině to nejde
+1432|Ceny jsou bez DPH. Rozpočet na reklamu platíte přímo Googlu a Metě.
+1433|Když nový trh běží, <span class="gr">tohle dává smysl dál</span>
+1434|Pokud současná platforma více jazyků a měn nezvládá, pomůžeme s přechodem.
+1435|Propojení se skladem a účetnictvím pro více zemí, vlastní funkce.
+1436|Reklama na domácím trhu
+1437|Co se osvědčí za hranicemi, často pomůže i doma.
+1438|Jeden přehled za všechny země.
+1439|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Expanzia e-shopu">Napište nám {{s0}}</button>
+1440|Musíme mít v dané zemi firmu nebo sklad?
+1441|Ne. Většina e-shopů začíná prodejem ze svého skladu. Daňové a právní povinnosti si potvrďte s účetním, v auditu vám napíšeme, na co se ho zeptat.
+1442|Kdo bude odpovídat zákazníkům v cizím jazyce?
+1443|Připravíme vám šablony nejčastějších odpovědí. Jak řešit podporu dál, domluvíme podle počtu objednávek.
+1444|Co když audit ukáže, že se to nevyplatí?
+1445|Pak vám to napíšeme. Zaplatíte jen audit a ušetříte náklady na start, který by se nevrátil.
+1446|Dá se začít jen s jedním trhem?
+1447|Ano, a doporučujeme to. Druhý trh se přidává snáz, když první běží.
+1448|Podíváme se na váš sortiment a řekneme vám, který trh bychom zkusili první a co by to obnášelo. Nezávazně.
+1449|Firemní web, který přivádí zákazníky — Adlify
+1450|Web pro firmu, která chce působit důvěryhodně a dostávat poptávky. Přehledná nabídka, reference, více jazyků a měření.
+1451|Služby / Weby a e-shopy / <b>Firemní web</b>
+1452|Web, který mluví za vás, <span>i když právě nemůžete.</span>
+1453|Firemní web s jasnou nabídkou, ukázkami práce a cestou k poptávce. Pro firmy, kterým jednostránková vizitka nestačí: více služeb, více jazyků, nábor nebo pobočky.
+1454|Působíte jako firma, se kterou se dá počítat
+1455|Přehledná nabídka, ukázky práce a údaje o firmě. Zákazník ví, s kým má tu čest.
+1456|vzhledu a textech postavených na vaší značce
+1457|Web přivádí poptávky
+1458|Na každé stránce je jasné, co má návštěvník udělat dál: zavolat, napsat, vyžádat si nabídku.
+1459|poptávkových formulářích a výzvách na správných místech
+1460|Oslovíte i zahraničí
+1461|Web ve více jazycích, například česky a německy, se stejnou strukturou.
+1462|jazykových verzích připravených od začátku
+1463|Najdou vás přes Google
+1464|Každá služba má vlastní stránku, takže vás najdou i při konkrétním hledání.
+1465|struktuře a textech psaných pro vyhledávání
+1466|Zákazník si vás <mark>prověří na internetu</mark> dřív, než zvedne telefon. Starý web mluví za vás.
+1467|Web, který se na mobilu rozpadá nebo má aktuality staré pět let, vzbudí pochybnost i o dobré firmě. A poptávka mezitím skončí u konkurence.
+1468|Ukázka: Z čeho se web skládá
+1469|Z čeho se web skládá
+1470|Příklad pro firmu se službami
+1471|Úvod
+1472|Co děláte a pro koho, jednou větou
+1473|Každá na vlastní stránce
+1474|Ukázky práce
+1475|Fotky a krátký popis zakázek
+1476|O firmě
+1477|Kdo jste a jak pracujete
+1478|Kontakt a poptávka
+1479|Formulář, telefon, mapa
+1480|Jazyky
+1481|podle potřeby
+1482|Hotový web. <span class="gr">Od textů po měření.</span>
+1483|Struktura a texty
+1484|společně s vámi, na základě krátkého rozhovoru
+1485|Vzhled na míru značce
+1486|pro počítač i mobil
+1487|Stránky služeb a ukázky práce
+1488|z podkladů, které dodáte
+1489|Poptávkové formuláře
+1490|poptávka přijde na e-mail a do přehledu
+1491|Jazykové verze
+1492|pokud je potřebujete
+1493|Měření a zaškolení
+1494|kolik lidí se ozvalo a jak si web upravovat
+1495|Od konzultace <span class="gr">po spuštění</span>
+1496|Co děláte, pro koho a co má web přinést.
+1497|Návrh stránek a obsahu ke schválení.
+1498|Vzhled
+1499|Návrh úvodu a jedné podstránky.
+1500|2–3 týdny
+1501|Všechny stránky, formuláře, jazyky.
+1502|Doména, měření, přesměrování ze starého webu.
+1503|Úvod, stránky služeb, ukázky práce, kontakt, měření
+1504|Když stačí jedna stránka s nabídkou a kontaktem
+1505|Úpravy nad rámec správy
+1506|Ceny jsou bez DPH. Doménu a hosting platíte přímo poskytovateli.
+1507|Když web běží, <span class="gr">tohle dává smysl dál</span>
+1508|Aby na nový web přišli lidé hned.
+1509|Aktualizace a úpravy bez starostí.
+1510|Podrobná poptávka krok za krokem.
+1511|Odkud poptávky chodí.
+1512|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Firemný web">Napište nám {{s0}}</button>
+1513|Máme starý web. Co s ním?
+1514|Obsah, který má hodnotu, přeneseme a staré adresy přesměrujeme, abyste nepřišli o pozice ve vyhledávání.
+1515|Na čem web postavíte?
+1516|Podle toho, co potřebujete: jestli ho chcete upravovat sami, kolik má jazyků a co má umět. Doporučíme a vysvětlíme proč.
+1517|Kdo napíše texty?
+1518|My, po krátkém rozhovoru s vámi. Vy je schválíte.
+1519|Budeme si web umět upravovat?
+1520|Ano, běžné věci po zaškolení zvládnete. Nebo to nechte na nás v rámci správy.
+1521|Řekněte nám, co má web vaší firmě přinést. Navrhneme strukturu a cenu. Nezávazně.
+1522|Google Ads: reklama ve vyhledávání, Nákupech a na YouTube — Adlify
+1523|Kampaně v Googlu pro řemeslníky, místní firmy a e-shopy. Platíte za lidi, kteří právě hledají to, co nabízíte, a vidíte, co vám přinesli.
+1524|Služby / Reklama / <b>Google Ads</b>
+1525|Buďte tam, kde vás právě hledají. <span>A plaťte jen za ty, kdo přijdou.</span>
+1526|Reklama ve vyhledávání Google, v Nákupech a na YouTube. Nastavíme ji, spravujeme a každý měsíc vám ukážeme, kolik poptávek nebo objednávek přinesla a za kolik.
+1527|Čtyři věci, <span class="gr">které vám to přinese.</span>
+1528|Zákazníci, kteří už hledají
+1529|Reklama se ukáže člověku, který právě zadal, co potřebuje. Nepřesvědčujete ho, že to chce.
+1530|kampaních ve vyhledávání na vaše služby a produkty
+1531|Víte, kolik vás stojí jedna poptávka
+1532|Ne počet kliknutí, ale kolik lidí zavolalo, napsalo nebo nakoupilo a za jakou cenu.
+1533|měření hovorů, formulářů a objednávek
+1534|Reklama jen tam, kde působíte
+1535|Město, okres nebo celá země. Neplatíte za kliknutí z míst, kam nejezdíte.
+1536|zacílení podle oblasti a času
+1537|Rozpočet se nepropaluje
+1538|Slova a reklamy, které nenosí výsledky, vypínáme. Peníze jdou tam, kde se vracejí.
+1539|pravidelné správě a vyhodnocování
+1540|Dokud vy na Googlu nejste, <mark>je tam konkurence</mark>. Zákazník klikne na prvního, kdo mu odpoví.
+1541|Reklama ve vyhledávání je nejkratší cesta k člověku, který se už rozhodl koupit. Špatně nastavená ale umí utratit rozpočet za lidi, kteří hledali něco úplně jiného.
+1542|Ukázka: Měsíční přehled kampaně
+1543|Měsíční přehled kampaně
+1544|Vymyšlený příklad, jak vypadá report
+1545|Kolik lidí reklamu vidělo
+1546|A kolik z nich kliklo
+1547|Kolik se jich ozvalo
+1548|Hovory, formuláře, objednávky
+1549|Kolik stála jedna poptávka
+1550|Podle kampaně a klíčového slova
+1551|Co jsme vypnuli
+1552|Slova a reklamy bez výsledků
+1553|Co navrhujeme dál
+1554|S odhadem, co to přinese
+1555|Vidíte to
+1556|v klientském portálu
+1557|Celá správa kampaní. <span class="gr">Ne jen spuštění.</span>
+1558|co lidé hledají, co dělá konkurence, jaký rozpočet dává smysl
+1559|Kampaně a reklamy
+1560|vyhledávání, Nákupy, YouTube, podle toho, co prodáváte
+1561|hovory, formuláře a objednávky, aby se dalo rozhodovat podle čísel
+1562|texty reklam vidíte a schválíte před spuštěním
+1563|Průběžná správa
+1564|úpravy nabídek, slov a reklam podle výsledků
+1565|Měsíční přehled
+1566|co se utratilo, co to přineslo a co navrhujeme dál
+1567|Od konzultace <span class="gr">po výsledek</span>
+1568|Co prodáváte, komu a kolik si můžete dovolit zaplatit za zákazníka.
+1569|Kampaně, rozpočet a co od toho čekat.
+1570|Účet, měření, reklamy ke schválení.
+1571|První týdny sbíráme data a ladíme.
+1572|Úpravy a měsíční přehled.
+1573|Ceny jsou bez DPH. Rozpočet na reklamu platíte přímo Googlu, není v ceně správy.
+1574|Když kampaně běží, <span class="gr">tohle dává smysl dál</span>
+1575|Facebook a Instagram pro lidi, kteří vás ještě nehledají.
+1576|Reklama přivede lidi, web z nich musí udělat poptávku.
+1577|Aby poptávka přišla se vším, co potřebujete.
+1578|Co funguje doma, se dá zkusit i za hranicemi.
+1579|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Google Ads">Napište nám {{s0}}</button>
+1580|Jaký rozpočet na reklamu potřebuji?
+1581|Záleží na oboru a oblasti. Při konzultaci vám řekneme, od jaké částky to má smysl, a když je rozpočet příliš malý, řekneme to také.
+1582|První poptávky obvykle přicházejí v prvních týdnech. Spolehlivě se dá kampaň hodnotit až po nasbírání dat, proto první měsíc berte jako rozjezd.
+1583|Komu patří reklamní účet?
+1584|Vám. Účet zakládáme na vás a přístup vám zůstává, i kdybychom spolu skončili.
+1585|Musím se k něčemu zavázat?
+1586|Podmínky jsou napsané v nabídce. Nic nepodepisujete naslepo.
+1587|Řekněte nám, co prodáváte a kde. Řekneme, jestli má reklama na Googlu pro vás smysl a s jakým rozpočtem. Nezávazně.
+1588|Služby — reklama, weby, e-shopy a automatizace | Adlify
+1589|Reklama na Googlu a Facebooku, weby a e-shopy, expanze na Slovensko a do Maďarska, automatizace a aplikace na míru. Všechno od jednoho dodavatele.
+1590|Reklama, weby, e‑shopy a&nbsp;automatizace. <span>Od jednoho dodavatele.</span>
+1591|Nemusíte shánět agenturu na reklamu, programátora na web a&nbsp;někoho třetího, kdo to propojí. Uděláme to celé a&nbsp;ručíme za to, že to dohromady funguje.
+1592|Prohlédnout ceník {{s0}}
+1593|Oblasti služeb
+1594|5 služeb
+1595|3 služby
+1596|6 služeb
+1597|Jsem řemeslník nebo místní firma
+1598|Web pro řemeslníka · Reklama v okolí · Měření poptávek
+1599|Ukázat služby {{s0}}
+1600|Mám e-shop
+1601|Reklama pro e-shop · Expanze na nový trh · Úpravy a vývoj na míru
+1602|Pro firmy, které chtějí víc poptávek nebo objednávek a vědět, kolik je jedna stojí.
+1603|Každý klient vidí své kampaně, čísla a faktury ve vlastním portálu. Na obrázku jsou ukázková data.
+1604|Pro toho, kdo web nemá, má starý, nebo chce začít prodávat online.
+1605|Pro e-shopy, kterým se doma daří a chtějí další trh.
+1606|Pro firmy, kde se totéž přepisuje z jednoho místa na druhé.
+1607|Výplň
+1608|Sklo
+1609|Lanka
+1610|Tyče
+1611|Kotvení
+1612|Shora
+1613|Z boku
+1614|3D konfigurátory produktů na míru — Adlify
+1615|Zákazník zadá rozměry, vybere varianty a hned vidí 3D model, soupis materiálu a cenu. Vám přijde hotová poptávka. Devět ukázek k vyzkoušení.
+1616|Služby / Automatizace a aplikace / <b>Konfigurátor produktů</b>
+1617|Zákazník si výrobek poskládá sám. <span>Vy dostanete hotové zadání.</span>
+1618|Zákazník zadá rozměry, vybere varianty a hned vidí 3D model, soupis materiálu a cenu. Vám přijde hotová poptávka. Každý konfigurátor stavíme na míru, podle vašich výrobků, pravidel a cen.
+1619|Otevřít ukázku konfigurátoru plotu a brány
+1620|Ukázka konfigurátoru plotu a brány: 3D model, půdorys a výběr typu plotu
+1621|Méně otázek před objednávkou
+1622|Zákazník nemusí psát ani volat, aby zjistil, jestli to jde a kolik to stojí. Vidí to hned.
+1623|ceně, která se počítá při každé změně
+1624|Zadání bez chyb
+1625|Rozměry, materiál a doplňky přijdou v jednom přehledu. Konfigurátor nepustí kombinaci, která se nedá vyrobit.
+1626|pravidlech podle vaší výroby
+1627|I výrobek na míru se dá koupit hned
+1628|Hotová sestava jde rovnou do košíku nebo jako závazná poptávka, ne do e-mailu, na který je třeba odpovídat.
+1629|napojení na váš e-shop
+1630|Zákazník vidí, co kupuje
+1631|3D model se mění podle toho, co si vybere, a dá se otáčet. Méně nedorozumění a reklamací.
+1632|3D modelu, půdorysu nebo nákresu
+1633|Devět ukázek. <span class="gr">Vyzkoušejte si je.</span>
+1634|Pro různé výrobky, všechny s 3D modelem, soupisem materiálu a cenou. Otevřou se v novém okně a nic se z nich neodesílá.
+1635|Sortiment, ceny a pravidla jsou v ukázkách vymyšlené a poptávky se z nich neodesílají.
+1636|Každý konfigurátor děláme na míru.
+1637|Vaše výrobky
+1638|Rozměry, varianty a doplňky přesně podle toho, co vyrábíte.
+1639|Vaše pravidla
+1640|Co se s čím dá kombinovat a co se vyrobit nedá.
+1641|Vaše ceny
+1642|Upravujete si je sami v administraci.
+1643|Váš vzhled a jazyky
+1644|Barvy, logo a jazyky podle vašeho webu.
+1645|Všechny ukázky na jednom místě {{s0}}
+1646|Každá cenová nabídka psaná ručně je čas, který <mark>nevyrábí</mark>. A zákazník mezitím <mark>čeká</mark>.
+1647|U výrobků na míru rozhoduje, kdo odpoví první. Konfigurátor odpoví hned, v deset večer i o víkendu, a vám zůstanou jen objednávky, které jsou opravdu vážné.
+1648|Ukázka: Zadání z konfigurátoru
+1649|Zadání z konfigurátoru
+1650|Zábradlí na míru · přišlo ve 21:47
+1651|Délka 3,4 m, výška 1,0 m
+1652|Sklo, čiré
+1653|Z boku, do betonu
+1654|Seznam dílů
+1655|Sloupky, madlo, držáky skla, kotvy
+1656|Vypočítaná podle vašeho ceníku
+1657|potvrdit termín
+1658|Konfigurátor <span class="gr">přesně na váš výrobek.</span>
+1659|Hotovo
+1661|Rozbor výrobku
+1662|co se dá měnit, co se navzájem vylučuje a jak se počítá cena
+1663|Kroky konfigurace
+1664|tak, aby je zvládl zákazník bez technických znalostí
+1665|Výpočet ceny a soupis materiálu
+1666|podle vašeho ceníku a pravidel vaší výroby
+1667|3D model, půdorys nebo nákres
+1668|mění se s každým výběrem zákazníka
+1669|Administrace
+1670|výrobky, ceny a pravidla si upravujete sami, bez programátora
+1671|Váš vzhled, jazyky a napojení
+1672|v barvách vašeho webu; sestava jde do košíku nebo přijde jako poptávka
+1673|Od výrobku <span class="gr">po hotový konfigurátor</span>
+1674|Ukážete nám výrobek a jak dnes děláte cenové nabídky.
+1675|Zadání
+1676|Sepíšeme možnosti, pravidla a výpočet ceny a dáme vám je odsouhlasit.
+1677|Dostanete konfigurátor na vyzkoušení s jedním výrobkem.
+1678|Zapracujeme připomínky, přidáme další varianty.
+1679|Napojíme ho na e-shop nebo web a dohlédneme na první objednávky.
+1680|Tři úrovně. <span class="gr">Podle toho, co výrobek potřebuje.</span>
+1681|Ukázky jsou ve 3D, ale ne každý výrobek to potřebuje. Doporučíme vám nejjednodušší úroveň, která zákazníkovi stačí k rozhodnutí.
+1682|Výběr s cenou
+1683|Zákazník vybírá z možností krok za krokem a cena se průběžně přepočítává. Bez náhledu nebo s fotkami variant.
+1684|Hodí se na
+1685|výrobky, kde stačí vybrat rozměr, materiál a doplňky
+1686|zákazník výsledek nevidí, jen popis a cenu
+1687|S nákresem
+1688|K výběru přibude nákres nebo půdorys, který se mění podle zadaných rozměrů.
+1689|zábradlí, ploty, brány, nábytek, všechno, kde záleží na rozměrech a tvaru
+1690|je třeba připravit pravidla, jak se výrobek kreslí
+1691|Ve 3D
+1692|Zákazník si výrobek otáčí a prohlíží ze všech stran, materiály a barvy vidí přímo na modelu.
+1693|výrobky, u kterých rozhoduje vzhled, a dražší zakázky
+1694|model se skládá z rozměrů a pravidel; složitější tvary připravíme jako hotové díly
+1695|Konfigurátor s výpočtem ceny
+1696|Napojení na košík e-shopu
+1697|Sestava se vloží do košíku jako objednávka
+1698|3D model nebo nákres
+1699|Podle složitosti výrobku a počtu dílů
+1700|Dohled, úpravy cen a drobné změny
+1701|Ceny jsou bez DPH. Přesnou cenu určíme po rozboru výrobku, ještě před zahájením práce.
+1702|Když konfigurátor běží, <span class="gr">tohle dává smysl dál</span>
+1703|Reklama na konfigurátor
+1704|Kampaně, které lidi přivedou rovnou ke skládání výrobku.
+1705|Propojení se skladem a výrobou
+1706|Seznam dílů se přepíše do skladu a objednávky bez ruční práce.
+1707|Pro služby a zakázky, kde se cena nedá spočítat hned.
+1708|Pokud e-shop ještě nemáte nebo ten současný konfigurátor neunese.
+1709|Nenašli jste svou otázku? <button type="button" class="lnk" data-open-contact="" data-plan-name="Konfigurátor produktov">Napište nám {{s0}}</button>
+1710|Máme hodně variant a výjimek. Dá se to vůbec?
+1711|Většinou ano. Právě při mnoha variantách konfigurátor ušetří nejvíc času. Výjimky, které se nedají spočítat, pošle jako poptávku k ručnímu nacenění.
+1712|Na jakém e-shopu to bude fungovat?
+1713|Konfigurátor běží jako samostatná aplikace a napojíme ho na Upgates, Shoptet, Shopify i WooCommerce. Co přesně platforma dovolí, ověříme na začátku.
