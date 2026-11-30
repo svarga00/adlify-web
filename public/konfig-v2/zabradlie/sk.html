@@ -1,0 +1,2192 @@
+<!DOCTYPE html>
+<html lang="sk" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Konfigurátor zábradlia · Adlify</title>
+<style>
+@font-face{font-family:"Figtree";font-style:normal;font-display:swap;font-weight:300 900;src:url(../figtree-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Figtree";font-style:normal;font-display:swap;font-weight:300 900;src:url(../figtree-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* Layout: bílá hlavička s logem jako na e-shopu, 3D náhled, pod ním karty kroků s ikonami, cena stále dole. */
+:root{
+  --bg:#F5F4F1; --surface:#ffffff; --ink:#1c1f24; --muted:#6B6B6B; --line:#e2dfd8; --tint:#EEEBE4;
+  --brand:#0A0A0A; --brand-deep:#0A0A0A; --brand-ink:#ffffff; --cta:#F16434; --cta-ink:#ffffff;
+  --warn:#a85a00; --ok:#2c6e3f; --stage-a:#faf9f7; --stage-b:#dedbd4;
+  --display:"Figtree","Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --body:"Figtree","Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#11151c; --surface:#1a202b; --ink:#e8ecf3; --muted:#9aa5ba; --line:#2b3445; --tint:#24304a;
+    --brand:#7fa8e6; --brand-deep:#182c4c; --brand-ink:#0d1626; --cta:#F16434; --cta-ink:#ffffff;
+    --warn:#e2a04a; --ok:#6fc089; --stage-a:#39424f; --stage-b:#1d232d;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#11151c; --surface:#1a202b; --ink:#e8ecf3; --muted:#9aa5ba; --line:#2b3445; --tint:#24304a;
+  --brand:#7fa8e6; --brand-deep:#182c4c; --brand-ink:#0d1626; --cta:#F16434; --cta-ink:#ffffff;
+  --warn:#e2a04a; --ok:#6fc089; --stage-a:#39424f; --stage-b:#1d232d;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.4}
+svg.ic{width:20px;height:20px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.app{display:flex;flex-direction:column;height:100%}
+/* hlavička zůstává bílá v obou režimech, aby na ní sedělo modré logo */
+.top{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:#ffffff;color:#0A0A0A;border-bottom:3px solid #0A0A0A}
+.brandbox{display:flex;align-items:center;gap:12px;min-width:0}
+.logo{height:22px;width:auto;max-width:46vw;display:block}
+.tag{font-size:12px;font-weight:500;color:#0A0A0A;background:#EEEBE4;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.units{display:flex;background:#EEEBE4;border-radius:999px;padding:3px}
+.extras{display:flex;flex-direction:column;gap:8px}
+.sharebtns{display:flex;flex-wrap:wrap;gap:8px}
+.sharebtns .ghost{flex:1 1 auto;min-height:42px;padding:8px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--brand);font:600 13.5px var(--body);cursor:pointer;transition:background .12s}
+.sharebtns .ghost:hover{background:rgba(10,10,10,.1)}
+#printSheet{display:none}
+@media print{
+  body>*:not(#printSheet){display:none!important}
+  #printSheet{display:block;padding:8mm;font:13px/1.45 Figtree,Arial,sans-serif;color:#15181d}
+  #printSheet img.plogo{height:34px}
+  #printSheet h1{font-size:20px;margin:10px 0 2px}
+  #printSheet .pmeta{color:#555;margin-bottom:10px}
+  #printSheet img.pview{width:100%;border:1px solid #ccc;margin:6px 0 12px}
+  #printSheet table{width:100%;border-collapse:collapse}
+  #printSheet td,#printSheet th{padding:6px 4px;border-bottom:1px solid #ddd;text-align:left}
+  #printSheet td.r,#printSheet th.r{text-align:right;white-space:nowrap}
+  #printSheet .ptot{font-size:17px;font-weight:700;text-align:right;margin-top:10px}
+  #printSheet .pnote{color:#666;font-size:11px;margin-top:10px}
+}
+.cut .cutrow{padding-left:12px;border-left:2px solid var(--line);font-size:13px;color:var(--ink);font-variant-numeric:tabular-nums}
+.ex{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer}
+.ex input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--brand);flex:0 0 auto}
+.ex b{display:block;font:600 13.5px var(--body);color:var(--ink)}
+.ex small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.ex .pr{margin-left:auto;white-space:nowrap;font:600 13px var(--body);color:var(--ink)}
+.ex a{color:var(--brand);font-size:12px}
+.hbody a{color:var(--brand);font-weight:600}
+.htabs{display:none;gap:2px;flex:1 1 auto;justify-content:center;min-width:0}
+.htabs button{padding:8px 12px;border:0;border-radius:999px;background:transparent;color:#0A0A0A;font:500 13px var(--body);cursor:pointer;white-space:nowrap;transition:background .12s}
+.htabs button:hover{background:#EEEBE4}
+.htabs button[aria-selected="true"]{background:#0A0A0A;color:#fff}
+.htabs.in{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:6px}
+.htabs.in button{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.htabs.in button[aria-selected="true"]{background:#0A0A0A;color:#fff;border-color:#0A0A0A}
+.hbtn{display:inline-flex;align-items:center;gap:6px;margin-left:auto;padding:7px 12px;border:1px solid #c9d5ea;border-radius:999px;background:#fff;color:#0A0A0A;font:500 13px var(--body);cursor:pointer}
+.hbtn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
+.hmodal{width:min(94vw,620px)}
+.hbody{font-size:14px;line-height:1.55;color:var(--ink)}
+.hbody h3{margin:4px 0 8px;font:600 16px var(--body)}
+.hbody ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px}
+.hbody p{margin:10px 0 0;color:var(--muted);font-size:13px}
+@media (min-width:1360px){.htabs{display:flex}.hbtn{display:none}}
+@media (max-width:420px){.hbtn span{display:none}.hbtn{padding:7px}}
+.units button{min-width:42px;min-height:32px;border:0;border-radius:999px;background:transparent;color:#0A0A0A;font:500 13px var(--body);cursor:pointer}
+.units button[aria-pressed="true"]{background:#0A0A0A;color:#fff;font-weight:600}
+.main{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.vc-a{position:absolute;width:24px;height:24px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 1px 4px rgba(20,40,80,.18);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.vc-a svg{width:14px;height:14px;fill:none;stroke:var(--brand);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.vc-a:hover{background:var(--brand)}.vc-a:hover svg{stroke:#fff}
+.vcube{position:absolute;right:44px;top:92px;width:58px;height:58px;perspective:420px;z-index:3;user-select:none}
+.vc-in{position:absolute;inset:0;transform-style:preserve-3d}
+.vc-f{position:absolute;inset:0;margin:0;padding:0;border:1.5px solid var(--brand);border-radius:4px;background:rgba(255,255,255,.93);color:var(--brand);font:600 10px var(--body);cursor:pointer;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.vc-f:hover,.vc-f[aria-pressed="true"]{background:var(--brand);color:#fff}
+.vc-c{position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;padding:0;border:1.5px solid var(--brand);border-radius:50%;background:#fff;cursor:pointer}
+.vc-c:hover,.vc-c[aria-pressed="true"]{background:#f5821f;border-color:#f5821f}
+.stage{position:relative;flex:0 0 38%;min-height:220px;background:radial-gradient(120% 95% at 50% 25%,var(--stage-a),var(--stage-b));border-bottom:1px solid var(--line)}
+.stage.paper{background:#ffffff}
+.stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#dims{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#dims line{stroke:#15181d;stroke-width:.8}
+#dims text{font:500 11px var(--body);fill:#1c1f24;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.hint{position:absolute;left:12px;bottom:52px;font-size:11px;color:var(--muted);pointer-events:none}
+.chips{position:absolute;display:flex;gap:2px;padding:3px;background:var(--surface);border:1px solid var(--line);border-radius:999px;box-shadow:0 2px 8px rgba(16,24,40,.08)}
+.chips.views{left:10px;top:10px}
+.chips.modes{right:10px;bottom:8px}
+.chips button{display:flex;align-items:center;gap:6px;min-height:34px;padding:4px 11px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:500 12.5px var(--body);cursor:pointer}
+.chips button svg.ic{width:18px;height:18px}
+.chips button[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink);font-weight:600}
+.chips button[hidden]{display:none}
+#dims text.sm{font-size:10px;fill:#15181d}
+#dims line.ms{stroke:#f5821f;stroke-width:2}
+#dims circle.ms{fill:#fff;stroke:#f5821f;stroke-width:2}
+#dims text.ms{font-size:12px;font-weight:600;fill:#b4560a}
+.stage.measuring canvas{cursor:crosshair}
+.chips .sep{width:1px;background:var(--line);margin:5px 3px}
+@media (max-width:560px){.tag{display:none}.chips.views button span{display:none}.chips.views button{padding:4px 9px}}
+.segpop{position:absolute;left:8px;right:8px;bottom:54px;z-index:3;max-width:460px;margin:0 auto;display:flex;flex-direction:column;gap:8px;padding:10px 12px;background:var(--surface);border:1px solid var(--brand);border-radius:14px;box-shadow:0 10px 30px rgba(16,24,40,.22)}
+.segpop[hidden]{display:none}
+.hovtip{position:absolute;z-index:2;pointer-events:none;padding:5px 11px;border-radius:12px;background:#1c1f24;color:#fff;font-size:12px;line-height:1.35;white-space:pre;text-align:center;transform:translate(-50%,-125%)}
+.pbanner{position:absolute;z-index:3;left:50%;bottom:58px;transform:translateX(-50%);max-width:min(92%,460px);padding:9px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 22px rgba(20,40,80,.16);font-size:13px;color:var(--ink);text-align:center;pointer-events:none}
+.pbanner b{display:block;font-weight:600}
+.pbanner small{color:var(--muted);font-size:12px}
+.pbanner[hidden]{display:none}
+.hovtip[hidden]{display:none}
+.rmodal{position:fixed;z-index:40;left:50%;top:50%;transform:translate(-50%,-50%);width:min(94vw,1000px);max-height:92vh;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 70px rgba(0,0,0,.45)}
+.rmodal[hidden]{display:none}
+.rmodal img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+#renderBack{z-index:39}
+.sp-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px}
+.sp-head .iconbtn{width:30px;height:30px}
+.sp-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px;align-items:end}
+.sp-row2{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.stepper{display:flex;align-items:center;justify-content:space-between;min-height:42px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.stepper button{display:inline-flex;align-items:center;justify-content:center;width:38px;height:40px;border:0;background:transparent;color:var(--brand);cursor:pointer}
+.stepper output{font:600 15px var(--body);font-variant-numeric:tabular-nums}
+.sp-info{font-size:12.5px;color:var(--muted)}
+.sp-opp{display:flex;flex-direction:column;gap:6px;padding-top:8px;border-top:1px solid var(--line)}
+.sp-sub{font-size:12.5px;font-weight:600;color:var(--brand)}
+.segpop{max-height:calc(100% - 110px);overflow:auto}
+.sp-info.warn{color:var(--warn);font-weight:500}
+.side{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.panel{flex:1 1 auto;min-height:0;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:12px}
+.group,.box.card{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.group h2{margin:0;font-weight:600;font-size:15px;color:var(--ink);display:flex;align-items:center;gap:8px}
+.group h2 + h2{margin-top:6px}
+.hic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;background:var(--tint);color:var(--brand);flex:0 0 auto}
+.hic svg.ic{width:18px;height:18px}
+.group h2 output{margin-left:auto;font-weight:600;color:var(--brand);font-variant-numeric:tabular-nums}
+.tip{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;border:0;background:transparent;color:var(--muted);cursor:pointer;padding:0}
+.tip[aria-expanded="true"]{color:var(--brand);background:var(--tint)}
+.tipbox{margin:0;padding:9px 12px;border-radius:10px;background:var(--tint);font-size:12.5px;color:var(--ink)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:500 14px var(--body);cursor:pointer}
+.seg button[aria-pressed="true"],.btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink);font-weight:600}
+.seg.tiles button{flex:1 1 0;min-width:74px;flex-direction:column;gap:6px;min-height:76px;padding:10px 6px;border-radius:12px;font-size:12.5px;line-height:1.2;text-align:center}
+.seg.tiles button svg.ic{width:26px;height:26px;color:var(--brand)}
+.seg.tiles button[aria-pressed="true"]{background:var(--tint);border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand);color:var(--ink)}
+.btn{flex:0 0 auto}
+.btn.small{min-height:36px;padding:4px 12px;font-size:13px}
+.btn.small svg.ic,.iconbtn svg.ic{width:17px;height:17px}
+.btn.wide{flex:1 1 auto;border-style:dashed;color:var(--brand)}
+.iconbtn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;padding:0}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,svg:focus-visible{outline:2px solid var(--cta);outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--brand);height:32px;margin:0}
+.note{margin:0;font-size:12.5px;color:var(--muted)}
+.planwrap{position:relative}
+#plan{display:block;width:100%;height:260px;touch-action:none;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+#plan .grid{stroke:var(--line);stroke-width:1}
+#plan .ln{stroke:var(--brand);stroke-width:4;stroke-linecap:round;fill:none}
+#plan .ln.st{stroke-dasharray:2 7}
+#plan .tick{stroke:var(--brand);stroke-width:1.5}
+#plan .sideln{stroke:var(--cta);stroke-width:2;stroke-dasharray:4 4;fill:none;opacity:.85}
+#plan .pt{fill:var(--surface);stroke:var(--brand);stroke-width:3}
+#plan .pt.first{fill:var(--brand)}
+#plan .pt.last{stroke:var(--cta)}
+#plan text{font:500 11px var(--body);fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+.pzoom{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:4px}
+.pzoom .iconbtn{box-shadow:0 2px 6px rgba(16,24,40,.1)}
+.tools{display:flex;flex-wrap:wrap;gap:6px}
+.backdrop{position:fixed;inset:0;background:rgba(16,24,40,.5);z-index:29}
+.backdrop[hidden]{display:none}
+.group.modal{position:fixed;inset:10px;z-index:30;overflow:auto;box-shadow:0 24px 70px rgba(0,0,0,.4)}
+.group.modal .planwrap{flex:1 1 auto;min-height:260px;display:flex;flex-direction:column}
+.group.modal #plan{flex:1 1 auto;height:auto;min-height:260px}
+.group.modal #pzMax{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+@media (min-width:900px){.group.modal{inset:5vh 12vw}}
+.pedit{position:absolute;z-index:2;display:flex;gap:6px;align-items:flex-end;padding:8px;background:var(--surface);border:1px solid var(--brand);border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,.2)}
+.pedit[hidden]{display:none}
+.pedit .f{width:92px}
+.pedit .btn{min-height:42px}
+#plan .ln.sel{stroke:var(--cta)}
+#plan text.t2{fill:var(--muted);cursor:default}
+#plan .ang{fill:none;stroke:#1f8a4c;stroke-width:1.5;pointer-events:none}
+#plan .ang.off{stroke:#d9731a}
+#plan text.angt{fill:#1f8a4c;font-weight:600;font-size:10px;cursor:default;pointer-events:none}
+#plan text.angt.off{fill:#d9731a}
+.sumrow{display:flex;flex-wrap:wrap;gap:6px}
+.sumrow span{font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--tint);font-variant-numeric:tabular-nums}
+.sumrow b{font-weight:600}
+#plan text{cursor:pointer}
+.seglist{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card{padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.card + .card{border-top:1px solid var(--line)}
+.card .head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:600}
+.card .num{display:inline-flex;align-items:center;gap:8px}
+.card .num b{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--brand);color:var(--brand-ink);font-size:12px;font-weight:600}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fields.three{grid-template-columns:1fr 1fr 1fr}
+.f{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);min-width:0}
+.f>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.numw{display:flex;align-items:stretch;min-height:42px;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.numw:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(10,10,10,.14)}
+.f .numw input{flex:1 1 auto;width:auto;min-width:0;min-height:40px;padding:6px 2px;border:0;border-radius:0;background:transparent;text-align:center;outline:none;font-weight:600}
+.numw button{flex:0 0 34px;display:flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;color:var(--brand);cursor:pointer;transition:background .12s}
+.numw button:hover{background:rgba(10,10,10,.1)}
+.numw button:active{background:rgba(10,10,10,.2)}
+.numw button svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.fields.three .numw button{flex-basis:28px}
+.f input,.f select{width:100%;min-height:42px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:500 15px var(--body);font-variant-numeric:tabular-nums}
+.info{font-size:12.5px;color:var(--muted)}
+.chk{display:flex;align-items:center;gap:10px;min-height:38px;font-size:13.5px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--brand);margin:0}
+#plan .ln2{stroke:var(--brand);stroke-width:2.5;stroke-linecap:round;opacity:.55}
+.rules{list-style:none;margin:0;padding:0}
+.rules li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;font-size:13.5px;border-top:1px solid var(--line)}
+.rules li:first-child{border-top:0;padding-top:0}
+.pill{flex:0 0 auto;min-width:68px;text-align:center;font-size:11.5px;font-weight:600;padding:2px 6px;border-radius:999px;border:1px solid currentColor}
+.pill.ok{color:var(--ok)} .pill.warn{color:var(--warn)}
+details.box.card{padding:0;gap:0}
+summary{display:flex;align-items:center;gap:8px;padding:14px;font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(-135deg)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+td{padding:7px 14px;border-top:1px solid var(--line);vertical-align:top}
+td:nth-child(2),td:nth-child(3){text-align:right;white-space:nowrap}
+td:nth-child(2){color:var(--muted)}
+td small{display:block;color:var(--muted);font-size:11.5px}
+.cut{padding:0 14px 14px;font-size:13.5px;display:flex;flex-direction:column;gap:6px}
+.bar{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(16,24,40,.06)}
+.price{display:flex;flex-direction:column;min-width:0}
+.price span{font-size:11.5px;color:var(--muted)}
+.price strong{font-weight:700;font-size:24px;line-height:1.1;font-variant-numeric:tabular-nums}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border:0;border-radius:999px;background:var(--cta);color:var(--cta-ink);font:600 15px var(--body);cursor:pointer;white-space:nowrap}
+#copyBox{display:none;width:100%;min-height:150px;font:12.5px/1.4 ui-monospace,Menlo,Consolas,monospace;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
+@media (min-width:900px){
+  .main{flex-direction:row}
+  .stage{flex:1 1 auto;border-bottom:0;border-right:1px solid var(--line)}
+  .side{flex:0 0 450px}
+  #plan{height:290px}
+  .logo{height:26px}
+}
+
+/* Adlify demo skin */
+.top{border-bottom:1px solid rgba(0,0,0,.09)!important;color:#0A0A0A!important;min-height:60px}
+.logo{height:28px!important}
+.tag{background:#F5F4F1!important;color:#6B6B6B!important;border:1px solid rgba(0,0,0,.09)}
+a.allL{font-size:12px;font-weight:500;color:#6B6B6B;background:#F5F4F1;border:1px solid rgba(0,0,0,.09);border-radius:999px;padding:4px 10px;white-space:nowrap;text-decoration:none}
+.brandbox .tag{display:none}
+.lgs{display:flex;gap:2px;background:#F5F4F1;border-radius:999px;padding:3px;flex:0 0 auto}
+.lgs a{color:#6B6B6B;border-radius:999px;font-size:12.5px;font-weight:600;padding:6px 9px;text-decoration:none;line-height:1}
+.lgs a[aria-current=true]{background:#0A0A0A;color:#fff}
+a.acta{display:none;align-items:center;gap:8px;background:#0A0A0A;color:#fff;border-radius:999px;padding:0 16px;min-height:38px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+@media(min-width:1500px){a.acta{display:inline-flex}}
+.demo{flex:0 0 auto;display:flex;align-items:center;gap:8px;justify-content:center;padding:5px 12px;font-size:12.5px;line-height:1.3;color:#3a3a3a;background:linear-gradient(100deg,rgba(241,100,52,.13),rgba(244,127,63,.10),rgba(232,93,156,.13))}
+.demo b{flex:0 0 auto;background:linear-gradient(100deg,#F16434,#F47F3F,#E85D9C);color:#fff;font-size:10.5px;letter-spacing:.7px;text-transform:uppercase;border-radius:999px;padding:1px 9px;font-weight:700}
+@media(max-width:700px){.demo{justify-content:flex-start;align-items:flex-start;font-size:12px}.top{flex-wrap:wrap;row-gap:8px}a.allL{display:none}}
+@media print{.demo{display:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top">
+    <div class="brandbox"><a href="https://adlify.eu" aria-label="Adlify"><img class="logo" src="../logo.webp" alt="Adlify"></a><span class="tag">Konfigurátor zábradlia</span><a class="allL" href="../?lang=sk">‹ Všetky ukážky</a></div>
+    <nav class="htabs" id="htabs" aria-label="Pomocník"><button type="button" data-help="start">Ako začať</button><button type="button" data-help="plan">Pôdorys a úseky</button><button type="button" data-help="schody">Schody</button><button type="button" data-help="rozmery">Rozmery a výplň</button><button type="button" data-help="vykres">Výkres a meranie</button><button type="button" data-help="montaz">Montáž</button><button type="button" data-help="udrzba">Údržba</button><button type="button" data-help="cena">Súpis a cena</button></nav>
+    <button type="button" class="hbtn" id="helpBtn" aria-label="Pomocník" title="Pomocník"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.5-1.2 1-1.2 1.9 M12 17h.01"/></svg><span>Pomocník</span></button>
+    <div class="lgs" id="lgs"><a aria-current='true' href='/zabradlie/sk'>SK</a><a href='/zabradlie/cs'>CS</a><a href='/zabradlie/en'>EN</a><a href='/zabradlie/de'>DE</a></div>
+    <a class="acta" href="https://adlify.eu/kontakt">Chcem takýto pre svoju firmu</a>
+    <div class="units" data-k="unit" role="group" aria-label="Jednotky">
+      <button type="button" data-v="mm">mm</button>
+      <button type="button" data-v="cm">cm</button>
+      <button type="button" data-v="m">m</button>
+    </div>
+  </div>
+  <div class="demo"><b>Demo</b><span>Ukážka od Adlify. Každý konfigurátor robíme na mieru podľa požiadaviek klienta.</span></div>
+  <div class="main">
+    <div class="stage" id="stage">
+      <canvas id="c" aria-label="3D náhľad zábradlia"></canvas>
+      <svg id="dims" aria-hidden="true"></svg>
+      <div class="chips views" id="views" role="group" aria-label="Pohľad">
+        <button type="button" data-view="iso" data-ic="cube" title="3D pohľad"><span>3D</span></button>
+        <i class="sep"></i>
+        <button type="button" id="drawView" aria-pressed="false" data-ic="pencil" title="Výkres s kótami"><span>Výkres</span></button>
+        <button type="button" id="dimBtn" aria-pressed="true" data-ic="spacing" title="Kóty rozostupov stĺpikov vo výkrese" hidden><span>Rozostupy</span></button>
+        <button type="button" id="measBtn" aria-pressed="false" data-ic="ruler" title="Meranie: ťuknite na dva body v modeli"><span>Merať</span></button>
+        <button type="button" id="shadowBtn" aria-pressed="false" data-ic="sun" title="Zapnúť alebo vypnúť tiene"><span>Tiene</span></button>
+        <button type="button" id="renderBtn" data-ic="camera" title="Uložiť výkres ako obrázok" hidden><span>Uložiť výkres</span></button>
+      </div>
+      <div class="vcube" id="vcube" role="group" aria-label="Smer pohľadu">
+        <div class="vc-in" id="vcIn">
+          <button type="button" class="vc-f" data-view="front" style="transform:translateZ(29px)" title="Pohľad spredu">Spredu</button>
+          <button type="button" class="vc-f" data-view="back" style="transform:rotateY(180deg) translateZ(29px)" title="Pohľad zozadu">Zozadu</button>
+          <button type="button" class="vc-f" data-view="side" style="transform:rotateY(90deg) translateZ(29px)" title="Pohľad sprava">Sprava</button>
+          <button type="button" class="vc-f" data-view="left" style="transform:rotateY(-90deg) translateZ(29px)" title="Pohľad zľava">Zľava</button>
+          <button type="button" class="vc-f" data-view="top" style="transform:rotateX(90deg) translateZ(29px)" title="Pohľad zhora">Zhora</button>
+          <button type="button" class="vc-c" data-view="iso1" style="transform:translate3d(29px,-29px,29px)" title="Izometria sprava spredu" aria-label="Izometria sprava spredu"></button>
+          <button type="button" class="vc-c" data-view="iso2" style="transform:translate3d(-29px,-29px,29px)" title="Izometria zľava spredu" aria-label="Izometria zľava spredu"></button>
+          <button type="button" class="vc-c" data-view="iso3" style="transform:translate3d(29px,-29px,-29px)" title="Izometria sprava zozadu" aria-label="Izometria sprava zozadu"></button>
+          <button type="button" class="vc-c" data-view="iso4" style="transform:translate3d(-29px,-29px,-29px)" title="Izometria zľava zozadu" aria-label="Izometria zľava zozadu"></button>
+        </div>
+        <button type="button" class="vc-a" data-turn="left" style="left:-30px;top:17px" title="Otočiť pohľad doľava" aria-label="Otočiť pohľad doľava"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="vc-a" data-turn="right" style="right:-30px;top:17px" title="Otočiť pohľad doprava" aria-label="Otočiť pohľad doprava"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        <button type="button" class="vc-a" data-turn="up" style="left:17px;top:-30px" title="Pohľad zhora" aria-label="Pohľad zhora"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></button>
+        <button type="button" class="vc-a" data-turn="down" style="left:17px;bottom:-30px" title="Pohľad z boku" aria-label="Pohľad z boku"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button>
+      </div>
+      <div class="hovtip" id="hovTip" hidden></div>
+      <div class="pbanner" id="partBar" hidden role="status"></div>
+      <div class="segpop" id="segPop" hidden>
+        <div class="sp-head"><b id="spTitle"></b><button type="button" class="iconbtn" id="spClose" data-ic="close" aria-label="Zavrieť úpravu úseku"></button></div>
+        <div class="sp-row">
+          <label class="f"><span id="spL1">Dĺžka</span><input id="spLen" type="text" inputmode="decimal" autocomplete="off"></label>
+          <label class="f" id="spRiseW"><span id="spL2">Prevýšenie</span><input id="spRise" type="text" inputmode="decimal" autocomplete="off"></label>
+          <div class="f"><span>Stĺpiky v úseku</span>
+            <div class="stepper"><button type="button" id="spMinus" data-ic="minus" aria-label="Ubrať stĺpik"></button><output id="spPosts"></output><button type="button" id="spPlus" data-ic="plus" aria-label="Pridať stĺpik"></button></div>
+          </div>
+        </div>
+        <div class="sp-info" id="spInfo"></div>
+        <div class="sp-opp" id="spOpp">
+          <div class="sp-sub">Protiľahlá strana</div>
+          <div class="sp-row">
+            <label class="f" id="spOLenW"><span id="spOL">Dĺžka</span><input id="spOLen" type="text" inputmode="decimal" autocomplete="off"></label>
+            <div class="f"><span>Stĺpiky oproti</span>
+              <div class="stepper"><button type="button" id="spOMinus" data-ic="minus" aria-label="Ubrať stĺpik oproti"></button><output id="spOPosts"></output><button type="button" id="spOPlus" data-ic="plus" aria-label="Pridať stĺpik oproti"></button></div>
+            </div>
+          </div>
+          <div class="sp-info" id="spOInfo"></div>
+        </div>
+        <div class="sp-row2">
+          <label class="chk"><input type="checkbox" id="spBoth">Zábradlie aj oproti</label>
+          <button type="button" class="btn small" id="spAuto">Vrátiť automaticky</button>
+        </div>
+      </div>
+      <div class="hint" id="hint">Ťuknutím na úsek ho upravíte</div>
+      <div class="chips modes" data-k="mode" role="group" aria-label="Jeden prst">
+        <button type="button" data-v="rot" data-ic="rotate"><span>Otáčať</span></button>
+        <button type="button" data-v="pan" data-ic="move"><span>Posúvať</span></button>
+      </div>
+    </div>
+    <div class="side">
+      <div class="panel">
+        <div class="backdrop" id="planBack" hidden></div>
+        <div class="group" id="planGroup">
+          <h2><span class="hic" data-ic="plan"></span>Pôdorys<button type="button" class="tip" data-tip="Nakreslite zábradlie zhora. Body potiahnete prstom, prázdne miesto posúva výkres, dvoma prstami alebo tlačidlami plus a mínus priblížite a oddialite. Smer sa chytá po 45° a dĺžka po 50 mm. Oranžová čiarkovaná čiara ukazuje stranu, po ktorej sa chodí."></button><output id="totalLen"></output></h2>
+          <div class="planwrap">
+            <svg id="plan" tabindex="0" aria-label="Pôdorys zábradlia, body sa dajú ťahať"></svg>
+            <div class="pedit" id="planEdit" hidden>
+              <label class="f"><span id="peL1">Dĺžka</span><input id="peLen" type="text" inputmode="decimal" autocomplete="off"></label>
+              <label class="f" id="peRiseW"><span id="peL2">Prevýšenie</span><input id="peRise" type="text" inputmode="decimal" autocomplete="off"></label>
+              <button type="button" class="btn small" id="peOk">Hotovo</button>
+            </div>
+            <div class="pzoom">
+              <button type="button" class="iconbtn" id="pzMax" data-ic="expand" aria-label="Otvoriť pôdorys vo veľkom okne" title="Veľké okno"></button>
+              <button type="button" class="iconbtn" id="pzIn" data-ic="plus" aria-label="Priblížiť pôdorys"></button>
+              <button type="button" class="iconbtn" id="pzOut" data-ic="minus" aria-label="Oddialiť pôdorys"></button>
+              <button type="button" class="iconbtn" id="pzFit" data-ic="fit" aria-label="Zobraziť celý pôdorys"></button>
+            </div>
+          </div>
+          <div class="tools">
+            <button type="button" class="btn small" id="drawBtn" aria-pressed="false" data-ic="pencil">Kresliť ťuknutím</button>
+            <button type="button" class="btn small" id="undoBtn" data-ic="undo">Odobrať posledný</button>
+            <button type="button" class="btn small" id="resetBtn" data-ic="rotate">Začať odznova</button>
+          </div>
+          <div class="sumrow" id="planSum"></div>
+          <p class="note" id="planNote"></p>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="route"></span>Úseky<button type="button" class="tip" data-tip="Každá rovná časť zábradlia je jeden úsek. Pri schodoch zadajte pôdorysnú dĺžku (vodorovne) a prevýšenie (o koľko schody stúpnu alebo klesnú). Smer hovorí, kam úsek zatáča voči predchádzajúcemu."></button></h2>
+          <div class="seglist" id="segList"></div>
+          <button type="button" class="btn wide" id="addBtn" data-ic="plus">Pridať úsek</button>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="sides"></span>Pochôdzna strana<button type="button" class="tip" data-tip="Strana zábradlia, kde je podlaha alebo schody. Berie sa v smere, ktorým ste zábradlie kreslili. Podľa nej sa kreslí podklad a otáčajú úchytky výplne."></button></h2>
+          <div class="seg" data-k="side">
+            <button type="button" data-v="-1">Vľavo v smere kreslenia</button>
+            <button type="button" data-v="1">Vpravo</button>
+          </div>
+          <h2><span class="hic" data-ic="layers"></span>Povrch podlahy</h2>
+          <div class="seg" data-k="floor">
+            <button type="button" data-v="dlazba">Dlažba</button>
+            <button type="button" data-v="drevo">Drevo</button>
+            <button type="button" data-v="beton">Betón</button>
+          </div>
+          <label class="f"><span id="WinLabel">Šírka schodov a podesty</span><input id="Win" type="text" inputmode="decimal" autocomplete="off"></label>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="flag"></span>Začiatok zábradlia<button type="button" class="tip" data-tip="Voľný koniec dostane koncovku madla a koncový stĺpik. K stene sa madlo dotiahne a zasunie do bočného kotvenia ø 50 mm."></button></h2>
+          <div class="seg tiles" data-k="endA">
+            <button type="button" data-v="free" data-ic="endfree"><span>Voľný koniec</span></button>
+            <button type="button" data-v="wall" data-ic="endwall"><span>K stene</span></button>
+          </div>
+          <h2><span class="hic" data-ic="flag"></span>Koniec zábradlia</h2>
+          <div class="seg tiles" data-k="endB">
+            <button type="button" data-v="free" data-ic="endfree"><span>Voľný koniec</span></button>
+            <button type="button" data-v="wall" data-ic="endwall"><span>K stene</span></button>
+          </div>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="height"></span><label for="Hin">Výška zábradlia</label><button type="button" class="tip" data-tip="Meria sa od podlahy po hornú hranu madla, na schodoch od hrany stupňa. Bežne 1000 mm, nižšie len pre malú hĺbku pádu. Overte podľa STN 74 3305."></button></h2>
+          <div class="fields">
+            <label class="f"><span id="HinLabel">Výška</span><input id="Hin" type="text" inputmode="decimal" autocomplete="off"></label>
+            <div class="seg" data-k="H" style="align-self:end">
+              <button type="button" data-v="0.9">900</button>
+              <button type="button" data-v="1">1000</button>
+              <button type="button" data-v="1.1">1100</button>
+            </div>
+          </div>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="rods"></span>Výplň<button type="button" class="tip" data-tip="Tyče v úchytkách idú vedľa stĺpika v držiakoch. Tyče prechádzajúce idú cez otvory priamo v stĺpiku. Sklo držia svorky na stĺpikoch. Bez výplne ostane len madlo a stĺpiky."></button></h2>
+          <div class="seg tiles" data-k="infill">
+            <button type="button" data-v="H" data-ic="rods"><span>Tyče v úchytkách</span></button>
+            <button type="button" data-v="D" data-ic="through"><span>Tyče prechádzajúce</span></button>
+            <button type="button" data-v="X" data-ic="none"><span>Bez výplne</span></button>
+          </div>
+          <p class="note" style="margin:8px 0 0">Sklenenú výplň riešime na dopyt. Napíšte nám a pripravíme ju na mieru.</p>
+          <label class="f" id="BinW"><span id="BinLabel">Prvá tyč od podlahy (os)</span><input id="Bin" type="text" inputmode="decimal" autocomplete="off"></label>
+          <div id="rowsGroup">
+            <h2><span class="hic" data-ic="rows"></span><label for="rows">Počet radov</label><output id="rowsOut"></output></h2>
+            <input type="range" id="rows" min="4" max="6" step="1" value="5">
+          </div>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="anchortop"></span>Kotvenie stĺpikov<button type="button" class="tip" data-tip="Vrchné kotvenie stojí pätkou zhora na podlahe alebo stupni. Bočné kotvenie sa skrutkuje z boku do čela dosky alebo schodiska a nezaberá pochôdznu plochu."></button></h2>
+          <div class="seg tiles" data-k="anchor">
+            <button type="button" data-v="top" data-ic="anchortop"><span>Vrchné</span></button>
+            <button type="button" data-v="side" data-ic="anchorside"><span>Bočné</span></button>
+          </div>
+          <div id="fillW">
+            <h2><span class="hic" data-ic="sides"></span>Smer výplne<button type="button" class="tip" data-tip="Pri bočnom kotvení môžu úchytky tyčí smerovať dnu, teda k podlahe a na rovnakú stranu ako kotva, alebo von od podlahy. Mení sa tým poloha tyčí voči stĺpiku."></button></h2>
+            <div class="seg" data-k="fill">
+              <button type="button" data-v="in">Dnu, k podlahe</button>
+              <button type="button" data-v="out">Von</button>
+            </div>
+          </div>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="layers"></span>Povrchová úprava<button type="button" class="tip" data-tip="Povrch stĺpikov, madla a výplne. Čierne vyhotovenie sa oceňuje individuálne."></button></h2>
+          <div class="seg tiles" data-k="finish">
+            <button type="button" data-v="brus" data-ic="tube"><span>Brúsená nerez</span></button>
+            <button type="button" data-v="cerna" data-ic="layers"><span>Čierna matná</span></button>
+          </div>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="rail"></span>Madlo</h2>
+          <div class="seg tiles" data-k="rail">
+            <button type="button" data-v="steel" data-ic="tube"><span>Nerez ø 42,4</span></button>
+            <button type="button" data-v="wood" data-ic="wood"><span>Drevo buk ø 42</span></button>
+          </div>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="ruler"></span>Predajná dĺžka tyčí<button type="button" class="tip" data-tip="Dĺžka, v ktorej sa madlo a tyče predávajú. Podľa nej sa počíta, koľko kusov kúpiť, ako ich narezať a koľko ostane odpadu."></button></h2>
+          <div class="seg" data-k="stock">
+            <button type="button" data-v="0">Automaticky</button>
+            <button type="button" data-v="3">3 m</button>
+            <button type="button" data-v="6">6 m</button>
+          </div>
+        </div>
+        <div class="group">
+          <h2><span class="hic" data-ic="shield"></span>Kontrola pravidiel</h2>
+          <ul class="rules" id="rules"></ul>
+        </div>
+        <details class="box card" open>
+          <summary><span class="hic" data-ic="cut"></span>Rezný plán a odpad</summary>
+          <div class="cut" id="cut"></div>
+        </details>
+        <details class="box card" open>
+          <summary><span class="hic" data-ic="shield"></span>Odporúčame k montáži</summary>
+          <div class="extras" id="extras"></div>
+          <p class="note">Zaškrtnuté položky sa pridajú do súpisu a do ceny. Návod nájdete v pomocníkovi v záložke Montáž.</p>
+        </details>
+        <details class="box card">
+          <summary><span class="hic" data-ic="list"></span>Súpis materiálu (<span id="bomCount"></span>)</summary>
+          <table><tbody id="bom"></tbody></table>
+        </details>
+        <p class="note">Toto je ukážka. Ceny a pravidlá sú orientačné, položky s hviezdičkou majú ukážkovú cenu. Váš konfigurátor postavíme na vaše diely, ceny a pravidlá.</p>
+        <div class="group">
+          <h2><span class="hic" data-ic="copy"></span>Zdieľať kalkuláciu<button type="button" class="tip" data-tip="Odkaz otvorí tento konfigurátor s rovnakým zadaním. E-mail a PDF obsahujú len súhrn po skupinách a cenu, bez názvov a kódov tovaru."></button></h2>
+          <div class="sharebtns">
+            <button type="button" class="ghost" id="shLink"><span id="shLinkL">Skopírovať odkaz</span></button>
+            <button type="button" class="ghost" id="shMail"><span>Poslať e-mailom</span></button>
+            <button type="button" class="ghost" id="shPdf"><span>Tlač a PDF</span></button>
+          </div>
+          <p class="note" id="shMsg" role="status"></p>
+        </div>
+        <textarea id="copyBox" readonly aria-label="Text dopytu"></textarea>
+      </div>
+      <div class="bar">
+        <div class="price"><span>Orientačná cena s DPH</span><strong id="total"></strong><span id="perM"></span></div>
+        <button type="button" class="cta" id="copy" data-ic="copy"><span id="copyLbl">Skopírovať dopyt</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="printSheet"></div>
+<div class="backdrop" id="helpBack" hidden style="z-index:39"></div>
+<div class="rmodal hmodal" id="helpModal" hidden role="dialog" aria-label="Pomocník">
+  <div class="sp-head"><b>Pomocník</b><button type="button" class="iconbtn" id="helpClose" data-ic="close" aria-label="Zavrieť"></button></div>
+  <div class="htabs in" id="helpTabs" role="tablist"><button type="button" role="tab" data-help="start">Ako začať</button><button type="button" role="tab" data-help="plan">Pôdorys a úseky</button><button type="button" role="tab" data-help="schody">Schody</button><button type="button" role="tab" data-help="rozmery">Rozmery a výplň</button><button type="button" role="tab" data-help="vykres">Výkres a meranie</button><button type="button" role="tab" data-help="montaz">Montáž</button><button type="button" role="tab" data-help="udrzba">Údržba</button><button type="button" role="tab" data-help="cena">Súpis a cena</button></div>
+  <div class="hbody" id="helpBody"></div>
+</div>
+<div class="backdrop" id="renderBack" hidden></div>
+<div class="rmodal" id="renderModal" hidden role="dialog" aria-label="Vyrenderovaný obrázok">
+  <div class="sp-head"><b id="renderTitle">Render zábradlia</b><button type="button" class="iconbtn" id="renderClose" data-ic="close" aria-label="Zavrieť"></button></div>
+  <img id="renderImg" alt="Vyrenderovaný náhľad zábradlia">
+  <div class="tools"><button type="button" class="cta" id="renderSave" data-ic="download"><span>Uložiť obrázok</span></button></div>
+  <p class="note" id="renderMsg" role="status"></p>
+  <p class="note">Obrázok vychádza z práve nastaveného pohľadu, takže si model najprv natočte a priblížte.</p>
+</div>
+<script src="../three.min.js"></script>
+<script>
+(function(){
+"use strict";
+function defSegs(){return [{len:3,turn:0,rise:0},{len:2,turn:90,rise:0},{len:1.8,turn:0,rise:-1.02}];}
+var S={unit:"mm",segs:defSegs(),side:1,walk:1,endA:"wall",endB:"free",H:1,infill:"H",rows:5,anchor:"top",rail:"steel",stock:0,mode:"rot",draw:false,shadow:true,dimPosts:true,B:0.16,fill:"in",floor:"beton",finish:"brus"};
+var KERF=0.003,MAXSEG=60;
+/* ceny sloupků s DPH z ceníku, 27. 11. 2026 */
+var PRICE={
+ "ZB-VHS4-1":1013.38,"ZB-VHS4-2":1063.59,"ZB-VHS5-1":1049.68,"ZB-VHS5-2":1105.82,"ZB-VHS6-1":1138.49,"ZB-VHS6-2":1208.43,
+ "ZB-VHU4-1":1262.03,"ZB-VHU5-1":1367.66,
+ "ZB-VDS4-1":922.99,"ZB-VDS5-1":968.36,"ZB-VDB4-1":862.37,"ZB-VDB4-2":1127.72,"ZB-VDB5-1":885.12,
+ "ZB-VSS-1":1539.48,"ZB-VSL-1":1253.08,"ZB-VSR-1":1253.08,"ZB-VSU-1":1688.07,
+ "ZB-VX-1":821.95,"ZB-VX-2":814.94,
+ "ZB-BHZ4-1":1108.24,"ZB-BHZ4-2":1197.30,"ZB-BHZ5-1":1171.76,"ZB-BHZ5-2":1260.82,"ZB-BHZ6-2":1324.35,
+ "ZB-BDS4-1":1044.11,"ZB-BDS5-1":1089.61,
+ "ZB-BSS-1":1572.52,"ZB-BSL-1":1352.18,"ZB-BSR-1":1352.18,
+ "ZB-BX-1":944.04,"ZB-BX-2":927.10
+};
+var PART={elbow:["ZB-4501","Spojka rohová na rúrku ø 42,4",202.07],jointRail:["ZB-4506","Spojka s kĺbom na rúrku ø 42,4",216.23],joinRail:["ZB-4516","Spojka nadpájacia na rúrku ø 42,4",65.34],cap:["ZB-4620","Ukončenie na rúrku ø 42,4",35.94],joinRod:["ZB-1612","Spoj priamy ø 12, L = 55 mm",24.08],elbowRod:["ZB-1670","Spoj oblúkový ø 12",40.66],wall:["ZB-4590","Kotvenie bočné na madlo ø 42,4",92.44],jointRod:["ZB-1605","Spoj s kĺbom ø 12 (0–100°)",94.14]};
+var EST={railSteel:430,railWood:297,rod:96,elbow:219,jointRail:289,jointRod:89,cap:69,rosette:129,capRod:19,joinRail:149,joinRod:49,glass:2900,anchorTop:29,anchorSide:45,screwRail:6,glue:189};
+/* doporučené k montáži: ukázkové položky (cena s DPH ke dni 28. 11. 2026) */
+var EXTRA=[
+ {k:"tap",code:"SZ-Co5-M6",name:"Strojný závitník M6, DIN 371, HSSCo5",why:"Na závity M6 pre skrutky madla.",price:291.85,url:"#"},
+ {k:"punch",code:"KVN-2070",name:"Automatická jamkovačka 5 mm",why:"Označenie stredu diery, vrták potom neujde.",price:75.02,url:"#"},
+ {k:"lube",code:"EVB16",name:"Mazací a ochranný sprej, 400 ml",why:"Mazanie pri vŕtaní a rezaní závitov do nerezu.",price:272.01,url:"#"},
+ {k:"fleece",code:"EHR32",name:"Brúsne rúno P320",why:"Začistenie a zjednotenie brúsenia po montáži.",price:58.44,url:"#"},
+ {k:"clean",code:"E3638/400",name:"Sprej na nerez, 400 ml",why:"Prvé vyčistenie po montáži a pravidelná údržba.",price:138.06,url:"#"}
+];
+(function(k){function r(v){return Math.round(v*k*100)/100;}Object.keys(PRICE).forEach(function(c){PRICE[c]=r(PRICE[c]);});Object.keys(PART).forEach(function(c){PART[c][2]=r(PART[c][2]);});Object.keys(EST).forEach(function(c){EST[c]=r(EST[c]);});EXTRA.forEach(function(x){x.price=r(x.price);});})(0.04);
+var EXSEL={};
+var INFILL={H:"tyče ø 12 v úchytkách",D:"tyče ø 12 prechádzajúce stĺpikom",S:"bezpečnostné sklo VSG 8,76",X:"bez výplne"};
+var fmt=new Intl.NumberFormat("sk-SK",{maximumFractionDigits:0});
+var fmt1=new Intl.NumberFormat("sk-SK",{maximumFractionDigits:1});
+var fmt2=new Intl.NumberFormat("sk-SK",{minimumFractionDigits:2,maximumFractionDigits:2});
+var fmt3=new Intl.NumberFormat("sk-SK",{maximumFractionDigits:3});
+function money(v){return (v<50&&Math.abs(v-Math.round(v))>0.004?fmt2:fmt).format(v)+" €";}
+function $(id){return document.getElementById(id);}
+function el(tag,txt,cls){var e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e;}
+function clamp(v,a,b){return Math.min(b,Math.max(a,v));}
+
+var ICONS={
+ plan:"M3 3h18v18H3z M3 9h18 M3 15h18 M9 3v18 M15 3v18",
+ route:"M5 19a2 2 0 1 0 0-.01 M19 5a2 2 0 1 0 0-.01 M7 19h5V5h5",
+ sides:"M8 7l-4 5 4 5 M16 7l4 5-4 5 M4 12h16",
+ flag:"M5 21V4 M5 4h12l-2.5 4 2.5 4H5",
+ height:"M12 3v18 M8 7l4-4 4 4 M8 17l4 4 4-4",
+ rods:"M5 3v18 M19 3v18 M5 8h14 M5 12h14 M5 16h14",
+ through:"M6 3v18 M18 3v18 M2 9h20 M2 15h20",
+ glass:"M4 3v18 M20 3v18 M7 6h10v12H7z M10 9l-1.5 1.5 M13 9l-4 4",
+ none:"M5 3v18 M19 3v18 M3 5h18",
+ rows:"M4 7h16 M4 12h16 M4 17h16",
+ anchortop:"M12 3v14 M8 17h8 M4 21h16",
+ anchorside:"M8 3v17 M8 13h4 M8 18h4 M12 10h9v11h-9z",
+ rail:"M3 7h18 M7 7v13 M17 7v13",
+ tube:"M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16 M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8",
+ wood:"M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16 M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10 M12 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3",
+ ruler:"M3 15L15 3l6 6L9 21z M8 10l2 2 M11 7l2 2 M5 13l2 2",
+ shield:"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M9 12l2 2 4-4",
+ cut:"M6 4a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5 M6 15a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5 M8.2 8.2L20 19 M8.2 15.8L20 5",
+ list:"M9 6h11 M9 12h11 M9 18h11 M4.5 6h.01 M4.5 12h.01 M4.5 18h.01",
+ cube:"M12 3l8 4.5v9L12 21l-8-4.5v-9z M12 12l8-4.5 M12 12v9 M12 12L4 7.5",
+ front:"M4 5h16v14H4z M4 10h16 M9 10v9 M15 10v9",
+ sideview:"M4 19h16 M4 19l12-12h4v12",
+ layers:"M12 4l8 4-8 4-8-4z M4 12l8 4 8-4 M4 16l8 4 8-4",
+ pencil:"M4 20l4-1L19 8l-3-3L5 16z M14 7l3 3",
+ rotate:"M20 12a8 8 0 1 1-2.3-5.6 M20 4v4h-4",
+ move:"M12 3v18 M3 12h18 M9 6l3-3 3 3 M9 18l3 3 3-3 M6 9l-3 3 3 3 M18 9l3 3-3 3",
+ undo:"M8 6l-4 4 4 4 M4 10h10a5 5 0 0 1 0 10h-3",
+ plus:"M12 5v14 M5 12h14",
+ minus:"M5 12h14",
+ fit:"M4 9V4h5 M20 9V4h-5 M4 15v5h5 M20 15v5h-5",
+ trash:"M5 7h14 M9 7V4h6v3 M7 7l1 13h8l1-13",
+ copy:"M9 9h11v11H9z M5 15V4h11",
+ info:"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18 M12 11v6 M12 7.5v.01",
+ spacing:"M4 5v14 M20 5v14 M4 12h16 M7 9l-3 3 3 3 M17 9l3 3-3 3",
+ ruler:"M3 17L17 3l4 4L7 21z M7.5 12.5l2 2 M10.5 9.5l2 2 M13.5 6.5l2 2",
+ download:"M12 4v11 M7 11l5 5 5-5 M5 20h14",
+ camera:"M4 8h3l2-3h6l2 3h3v11H4z M12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7",
+ close:"M6 6l12 12 M18 6L6 18",
+ expand:"M4 10V4h6 M20 14v6h-6 M4 4l7 7 M20 20l-7-7",
+ sun:"M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8 M12 2v2 M12 20v2 M2 12h2 M20 12h2 M5 5l1.5 1.5 M17.5 17.5L19 19 M5 19l1.5-1.5 M17.5 6.5L19 5",
+ endfree:"M3 9h13 M16 6v6 M7 9v11",
+ endwall:"M3 9h14 M17 3v18 M21 3v18 M7 9v11"
+};
+function icon(n){
+  var sv2=document.createElementNS("http://www.w3.org/2000/svg","svg");sv2.setAttribute("viewBox","0 0 24 24");sv2.setAttribute("class","ic");sv2.setAttribute("aria-hidden","true");
+  var p=document.createElementNS("http://www.w3.org/2000/svg","path");p.setAttribute("d",ICONS[n]||"");sv2.appendChild(p);return sv2;
+}
+function initIcons(){
+  document.querySelectorAll("[data-ic]").forEach(function(e){e.insertBefore(icon(e.getAttribute("data-ic")),e.firstChild);});
+  document.querySelectorAll(".tip").forEach(function(b){
+    b.appendChild(icon("info"));b.setAttribute("aria-label","Vysvetlivka");b.setAttribute("aria-expanded","false");b.title=b.getAttribute("data-tip");
+    b.addEventListener("click",function(){
+      var h=b.closest("h2"),nx=h.nextElementSibling;
+      if(nx&&nx.classList.contains("tipbox")){nx.parentNode.removeChild(nx);b.setAttribute("aria-expanded","false");}
+      else{h.parentNode.insertBefore(el("p",b.getAttribute("data-tip"),"tipbox"),h.nextSibling);b.setAttribute("aria-expanded","true");}
+    });
+  });
+}
+
+/* ---------- jednotky ---------- */
+function toU(m){return S.unit==="mm"?fmt.format(m*1000):S.unit==="cm"?fmt1.format(m*100):fmt3.format(m);}
+function withU(m){return toU(m)+" "+S.unit;}
+function fromU(str){
+  var v=parseFloat(String(str).replace(/\s/g,"").replace(",","."));
+  if(!isFinite(v))return null;
+  return S.unit==="mm"?v/1000:S.unit==="cm"?v/100:v;
+}
+
+/* ---------- geometrie ---------- */
+function maxSp(){return S.infill==="S"?1.0:1.2;}
+function pitch(sg,s){return sg.p.y+sg.rise*s/sg.len;}
+function level(sg,s){
+  if(!sg.nR)return sg.p.y;
+  if(sg.rise>0)return sg.p.y+Math.min(sg.nR,Math.floor(s/sg.g+1e-6))*sg.h;
+  return sg.q.y+Math.min(sg.nR,Math.floor((sg.len-s)/sg.g+1e-6))*(-sg.h);
+}
+function geo(R){
+  R=R||mainRun();
+  var a=0,V=[R.origin||{x:0,z:0,y:0}],segs=[],ms=maxSp(),eff=[],tight=false,autoL=0;
+  /* vnější zatáčka u schodů: část ramene u rohu se sama změní na podestu, aby se ramena neprolínala */
+  R.segs.forEach(function(s,i){
+    var nx=R.segs[i+1],W=S.walk,ca=i>0&&s.rise&&s.turn*R.side>5?W:0,cb=nx&&s.rise&&nx.turn*R.side>5?W:0;
+    if((ca||cb)&&s.len-ca-cb<0.5){ca=0;cb=0;tight=true;}
+    if(ca){eff.push({len:ca,turn:s.turn,rise:0,src:i,auto:true});autoL++;}
+    eff.push({len:s.len-ca-cb,turn:ca?0:s.turn,rise:s.rise,src:i,mOv:s.mOv,steps:s.steps});
+    if(cb){eff.push({len:cb,turn:0,rise:0,src:i,auto:true});autoL++;}
+  });
+  eff.forEach(function(s,i){
+    a+=s.turn*Math.PI/180;
+    var u=[Math.cos(a),Math.sin(a)],p=V[i],q={x:p.x+u[0]*s.len,z:p.z+u[1]*s.len,y:p.y+s.rise};
+    V.push(q);
+    var m=Math.max(1,Math.ceil(s.len/ms-1e-9)),nR=s.rise?(s.steps?clamp(Math.round(s.steps),1,80):Math.max(1,Math.round(Math.abs(s.rise)/0.17))):0;
+    segs.push({i:i,p:p,q:q,u:u,n:[-u[1]*R.side,u[0]*R.side],len:s.len,rise:s.rise,len3:Math.hypot(s.len,s.rise),m:m,sp:s.len/m,nR:nR,g:nR?s.len/nR:0,h:nR?s.rise/nR:0,turn:i?s.turn:0,src:s.src,auto:!!s.auto,mOv:s.mOv});
+  });
+  var posts=[],last=segs.length-1,BR=0.1;
+  function brk(i){return i>0&&i<=last&&Math.abs(segs[i].rise/segs[i].len-segs[i-1].rise/segs[i-1].len)>0.02;}
+  function nd(sg){return {n:sg.n,u:sg.u,t:[sg.u[0]*sg.len/sg.len3,sg.rise/sg.len3,sg.u[1]*sg.len/sg.len3]};}
+  function addPost(sg,si,s,role,ang){
+    posts.push({x:sg.p.x+sg.u[0]*s,z:sg.p.z+sg.u[1]*s,by:level(sg,s),py:pitch(sg,s),role:role,ang:ang||0,stairs:!!sg.nR,nd:[nd(sg)],si:si,sIn:s,so:si,sOut:s});
+  }
+  segs.forEach(function(sg,si){
+    sg.brk=brk(si);
+    var prev=segs[si-1],next=segs[si+1],j;
+    if(sg.nR){
+      /* na schodech stojí sloupek vždy uprostřed stupně */
+      var cs=[],k;for(k=0;k<sg.nR;k++)cs.push((k+0.5)*sg.g);
+      var cA=si>0&&prev.nR&&Math.abs(sg.turn)>5,cB=si<last&&next.nR&&Math.abs(next.turn)>5;
+      var lo=si===0?cs[0]:cA?0:-(prev.nR?prev.g/2:BR),hi=si===last?cs[sg.nR-1]:cB?sg.len:sg.len+(next.nR?next.g/2:BR),pos=[];
+      if(cA){var pc=posts[posts.length-1];pc.nd.push(nd(sg));pc.so=si;pc.sOut=0;}
+      for(var N=sg.mOv?clamp(sg.mOv,1,sg.nR+1):Math.max(1,Math.ceil((hi-lo)/ms-1e-9));N<60;N++){
+        var set={};
+        if(si===0)set[0]=1;
+        if(si===last)set[sg.nR-1]=1;
+        for(j=1;j<N;j++)set[clamp(Math.round((lo+j*(hi-lo)/N)/sg.g-0.5),0,sg.nR-1)]=1;
+        pos=Object.keys(set).map(Number).sort(function(x,y){return x-y;}).map(function(q){return cs[q];});
+        var chain=[lo].concat(pos,[hi]),fine=true;
+        for(j=1;j<chain.length;j++)if(chain[j]-chain[j-1]>ms+0.03)fine=false;
+        if(fine||sg.mOv)break;
+      }
+      sg.m=N;sg.sp=0;var ch2=[lo].concat(pos,[hi]);for(j=1;j<ch2.length;j++)sg.sp=Math.max(sg.sp,ch2[j]-ch2[j-1]);
+      pos.forEach(function(sp,pi){addPost(sg,si,sp,si===0&&pi===0?"start":si===last&&pi===pos.length-1?"end":"mid");});
+      if(cB)addPost(sg,si,sg.len,"corner",Math.abs(next.turn));
+      return;
+    }
+    /* na rovině: u lomu ke schodům jeden sloupek 100 mm od hrany */
+    var a=sg.brk?BR:0,b=brk(si+1)?BR:0;
+    if(sg.len<a+b+0.1){a=a?sg.len/2:0;b=b?sg.len/2:0;}
+    var span=sg.len-a-b,m=span<0.05?0:sg.mOv?clamp(sg.mOv,1,Math.max(1,Math.floor(span/0.25))):Math.max(1,Math.ceil(span/ms-1e-9));
+    sg.m=m;sg.sp=m?span/m:0;
+    for(j=0;j<=m;j++){
+      if(si>0&&j===0&&a===0&&!prev.nR){var pp=posts[posts.length-1];pp.nd.push(nd(sg));pp.so=si;pp.sOut=0;pp.tw=sg.turn*R.side;continue;}
+      var s=a+j*(m?span/m:0),role="mid",ang=0;
+      if(si===0&&j===0)role="start";
+      else if(j===m){
+        if(si===last)role="end";
+        else if(b===0&&!next.nR){ang=Math.abs(next.turn);if(ang>5)role="corner";}
+      }
+      addPost(sg,si,s,role,ang);
+    }
+  });
+  var offs=[],cum=0,maxGap=0,pv=null;
+  segs.forEach(function(sg){offs.push(cum);cum+=sg.len;});
+  posts.forEach(function(p){var d=offs[p.si]+p.sIn;if(pv!=null)maxGap=Math.max(maxGap,d-pv);pv=d;});
+  var total=0,total3=0,stairs=false;
+  segs.forEach(function(s){total+=s.len;total3+=s.len3;if(s.nR)stairs=true;});
+  return {run:R,V:V,segs:segs,posts:posts,maxGap:maxGap,tight:tight,autoL:autoL,total:total,total3:total3,stairs:stairs,e:S.anchor==="side"?0.071:0.09};
+}
+function segUsr(g,q){var u=g.run.segs[q.src];return u&&u.usr!=null?u.usr:q.src;}
+function mainRun(){return {segs:S.segs,side:S.side,endA:S.endA,endB:S.endB};}
+/* druhá strana: souvislé skupiny úseků označené "obe strany", odsazené o šířku schodů */
+function runs(){
+  var out=[mainRun()],P=pointsOf(),n=S.segs.length,i=0,ys=[0];
+  S.segs.forEach(function(q){ys.push(ys[ys.length-1]+q.rise);});
+  function nrm(u){return [-u[1]*S.side,u[0]*S.side];}
+  while(i<n){
+    if(!S.segs[i].both){i++;continue;}
+    var j=i;while(j<n&&S.segs[j].both)j++;
+    var dirs=[],k;
+    for(k=i;k<j;k++){var dx=P[k+1].x-P[k].x,dz=P[k+1].z-P[k].z,l=Math.hypot(dx,dz)||1;dirs.push([dx/l,dz/l]);}
+    var Q=[];
+    for(k=0;k<=j-i;k++){
+      var a=k>0?nrm(dirs[k-1]):null,b=k<j-i?nrm(dirs[k]):null,nx,nz;
+      if(a&&b){var f=1/(1+Math.max(-0.6,a[0]*b[0]+a[1]*b[1]));nx=(a[0]+b[0])*f;nz=(a[1]+b[1])*f;}else{var o=a||b;nx=o[0];nz=o[1];}
+      Q.push({x:P[i+k].x+nx*S.walk,z:P[i+k].z+nz*S.walk});
+    }
+    /* u rohu, kde podlaha pokračuje do sousedního úseku, protější strana začíná až za šířkou podlahy */
+    var tA=(i>0&&S.segs[i].turn*S.side>5)?S.walk:0,tB=(j<n&&S.segs[j].turn*S.side>5)?S.walk:0,i0=i,L=Q.length-1;
+    Q[0]={x:Q[0].x+dirs[0][0]*tA,z:Q[0].z+dirs[0][1]*tA};
+    Q[L]={x:Q[L].x-dirs[L-1][0]*tB,z:Q[L].z-dirs[L-1][1]*tB};
+    function along(a2,b2,d){return (b2.x-a2.x)*d[0]+(b2.z-a2.z)*d[1];}
+    if(Q.length>=2&&along(Q[0],Q[1],dirs[0])<0.3){Q.shift();dirs.shift();i0++;}
+    if(Q.length>=2&&along(Q[Q.length-2],Q[Q.length-1],dirs[dirs.length-1])<0.3){Q.pop();dirs.pop();}
+    if(Q.length>=2){
+      var sg=[],prev=0;
+      for(k=0;k<Q.length-1;k++){
+        var ex=Q[k+1].x-Q[k].x,ez=Q[k+1].z-Q[k].z,hd=Math.atan2(ez,ex)*180/Math.PI,t=k?hd-prev:hd;
+        while(t>180)t-=360;while(t<=-180)t+=360;
+        var us=S.segs[i0+k];
+        sg.push({len:(us.oLen&&!us.rise)?us.oLen:Math.max(0.2,Math.hypot(ex,ez)),turn:t,rise:us.rise,mOv:us.oM,steps:us.steps,usr:i0+k});prev=hd;
+      }
+      out.push({segs:sg,side:-S.side,endA:"free",endB:"free",origin:{x:Q[0].x,z:Q[0].z,y:ys[i0]}});
+    }
+    i=j;
+  }
+  return out;
+}
+var BSTD={4:0.192,5:0.16,6:0.137};
+function rowYs(){
+  /* první řada B od podlahy, horní řada 180 mm pod vrchem madla, zbytek rovnoměrně */
+  var topRow=Math.max(S.B+0.06*(S.rows-1),S.H-0.18),p=S.rows>1?(topRow-S.B)/(S.rows-1):0,a=[];
+  for(var j=0;j<S.rows;j++)a.push(S.B+j*p);
+  return a;
+}
+function segName(i){var q=S.segs[i];return q&&q.name?q.name:"Úsek "+(i+1);}
+function pointsOf(){var a=0,x=0,z=0,P=[{x:0,z:0}];S.segs.forEach(function(q){a+=q.turn*Math.PI/180;x+=Math.cos(a)*q.len;z+=Math.sin(a)*q.len;P.push({x:x,z:z});});return P;}
+function segsFromPoints(P){
+  var out=[],prev=0;
+  for(var i=0;i<P.length-1;i++){
+    var dx=P[i+1].x-P[i].x,dz=P[i+1].z-P[i].z,hd=Math.atan2(dz,dx)*180/Math.PI,t=hd-prev;
+    while(t>180)t-=360;while(t<=-180)t+=360;
+    var keep={};if(S.segs[i])for(var kk2 in S.segs[i])keep[kk2]=S.segs[i][kk2];
+    keep.len=Math.round(Math.hypot(dx,dz)*1000)/1000;keep.turn=Math.round(t*10)/10;if(keep.rise==null)keep.rise=0;
+    out.push(keep);
+    prev=hd;
+  }
+  return out;
+}
+
+/* ---------- soupis, ceny, řezný plán ---------- */
+function postCode(p){
+  var v=S.anchor==="top",k=S.rows,b,mid,role=p.role,est=false,right=Math.abs(p.ang-90)<2,top=p.stairs?"2":"1";
+  if(S.infill==="H"){mid=(v?"VHS":"BHZ")+k;b=v&&role==="corner"&&right?"VHU"+k:mid;}
+  else if(S.infill==="D"){mid=(v?"VDS":"BDS")+k;b=v&&(role==="start"||role==="end")?"VDB"+k:mid;}
+  else if(S.infill==="S"){mid=v?"VSS":"BSS";b=role==="start"?(v?"VSL":"BSL"):role==="end"?(v?"VSR":"BSR"):(v&&role==="corner"&&right?"VSU":mid);}
+  else{mid=v?"VX":"BX";b=mid;}
+  if(role==="corner"&&b===mid&&S.infill!=="X")est=true;
+  var code="ZB-"+b+"-"+top,alt=top==="1"?"2":"1",price=PRICE[code];
+  if(!price){est=true;price=PRICE["ZB-"+b+"-"+alt]||PRICE["ZB-"+mid+"-"+top]||PRICE["ZB-"+mid+"-"+alt]||1100;}
+  var word={start:S.infill==="S"?"ľavý":"koncový",end:S.infill==="S"?"pravý":"koncový",corner:right?"rohový 90°":"rohový "+fmt1.format(p.ang)+"°",mid:"priechodný"}[role];
+  var type={H:k+"-radový",D:k+"-dierový",S:"pre sklo",X:"bez výplne"}[S.infill];
+  var outw=!v&&S.infill==="H"&&S.fill==="out";if(outw)est=true;
+  return {code:code,price:price,est:est,name:"Stĺpik "+(v?"vrchné":"bočné")+" kotvenie, "+type+", "+word+(top==="2"?", nastaviteľný vrch":", pevný vrch")+(outw?", úchytky von":"")};
+}
+/* prodejní délka: ručně 3 nebo 6 m, jinak automaticky. 3 m stačí, dokud se žádný kus nemusí napojovat, jinak 6 m. */
+function stockFor(pieces){
+  if(S.stock)return S.stock;
+  var mx=0;pieces.forEach(function(p){mx=Math.max(mx,p);});
+  return mx>3+1e-9?6:3;
+}
+function pack(pieces){
+  var ST=stockFor(pieces),joints=0,parts=[],need=0,longest=0;
+  pieces.forEach(function(p){
+    need+=p;longest=Math.max(longest,p);
+    while(p>ST+1e-9){parts.push(ST);p-=ST;joints++;}
+    if(p>0.001)parts.push(p);
+  });
+  parts.sort(function(a,b){return b-a;});
+  var bins=[];
+  parts.forEach(function(p){
+    for(var i=0;i<bins.length;i++)if(bins[i].used+p+KERF<=ST+1e-9){bins[i].used+=p+KERF;bins[i].cuts.push(p);return;}
+    bins.push({used:p,cuts:[p]});
+  });
+  /* stejné tyče sloučit do jednoho řádku rozpisu */
+  var rows=[],idx={};
+  bins.forEach(function(bn){
+    var rest=Math.max(0,ST-bn.used),k=bn.cuts.map(function(c){return Math.round(c*1000);}).join("+");
+    if(idx[k]==null){idx[k]=rows.length;rows.push({n:0,cuts:bn.cuts,rest:rest});}
+    rows[idx[k]].n++;
+  });
+  var bought=bins.length*ST;
+  return {bars:bins.length,joints:joints,need:need,waste:bought-need,pct:bought?100*(bought-need)/bought:0,stock:ST,rows:rows,longest:longest,auto:!S.stock};
+}
+function slopeDeg(q){return fmt1.format(Math.atan2(Math.abs(q.rise),q.len)*180/Math.PI);}
+/* rozpis řezů pro kartu i pro výkres: co koupit, jak nařezat, co zbude */
+function cutLines(c){
+  var out=[];
+  function one(label,p){
+    out.push({h:label+": "+p.bars+" × tyč "+p.stock+" m",t:", potreba "+withU(p.need)+", zvyšky spolu "+withU(p.waste)+" ("+fmt.format(p.pct)+" %)"});
+    p.rows.forEach(function(r){
+      out.push({t:r.n+" × tyč "+p.stock+" m: "+r.cuts.map(function(x){return toU(x);}).join(" + ")+" "+S.unit+(r.rest>0.02?", zvyšok "+withU(r.rest):", bez zvyšku")});
+    });
+    if(p.auto&&p.stock===6)out.push({note:1,t:"Zvolená tyč 6 m: najdlhší kus má "+withU(p.longest)+" a z tyče 3 m by sa musel nadpájať."});
+    if(p.joints)out.push({note:1,t:"Nadpojenie "+p.joints+"×: kus je dlhší než tyč "+p.stock+" m, spojky a lepidlo sú v súpise."});
+  }
+  c.G.segs.forEach(function(q){
+    if(!q.nR)return;
+    out.push({h:"Sklon schodiska, "+segName(q.src),t:": "+slopeDeg(q)+"° ("+q.nR+" stupňov, "+fmt.format(Math.abs(q.h)*1000)+" × "+fmt.format(q.g*1000)+" mm)"});
+  });
+  one("Madlo",c.rail);
+  if(c.rods)one("Tyče ø 12",c.rods);
+  out.push({note:1,t:"Počíta sa rez 3 mm. Zvyšky sa skladajú do spoločných tyčí."});
+  return out;
+}
+function endExt(v){return v==="wall"?0.15:0.06;}
+function calc(){
+  var Gs=runs().map(geo),G=Gs[0],it=[],v=S.anchor==="top";
+  function add(name,code,qty,unit,price,est){it.push({name:name,code:code,qty:qty,unit:unit,sum:qty*price,est:!!est});}
+  var groups={},order=[],railP=[],rodP=[],bends=0,bendsX=0,breaks=0,walls=0,ends=0,rodEnds=0,nPosts=0,area=0,panels=0,skew=0,len3=0,sp=0;
+  Gs.forEach(function(g){
+    var last=g.segs.length-1;
+    g.posts.forEach(function(p){var c=postCode(p),k=c.code+c.name;if(!groups[k]){groups[k]={c:c,n:0};order.push(k);}groups[k].n++;});
+    g.segs.forEach(function(q,i){
+      railP.push(q.len3+(i===0?endExt(g.run.endA):0)+(i===last?endExt(g.run.endB):0));
+      for(var r=0;r<S.rows;r++)rodP.push(q.len3+0.03);
+      if(i){if(q.brk)breaks++;else if(Math.abs(q.turn)>5){if(Math.abs(Math.abs(q.turn)-90)<2)bends++;else bendsX++;}}
+    });
+    [g.run.endA,g.run.endB].forEach(function(e){if(e==="wall")walls++;else ends++;});
+    rodEnds+=2*S.rows;
+    for(var bi=0;bi<g.posts.length-1;bi++){
+      var A=g.posts[bi],B=g.posts[bi+1],hl=B.sIn-A.sOut;
+      for(var kk=A.so;kk<B.si;kk++)hl+=g.segs[kk].len;
+      area+=Math.max(0,hl-0.1)*(S.H-0.27);panels++;
+      if(g.segs[A.so].nR||g.segs[B.si].nR)skew++;
+    }
+    nPosts+=g.posts.length;len3+=g.total3;sp=Math.max(sp,g.maxGap);
+  });
+  order.forEach(function(k){var gr=groups[k];add(gr.c.name,gr.c.code,gr.n,"ks",gr.c.price,gr.c.est);});
+  var rail=pack(railP);
+  add((S.rail==="steel"?"Madlo rúrka nerez ø 42,4 × 2":"Madlo buk ø 42")+", tyč "+rail.stock+" m","",rail.bars,"ks",(S.rail==="steel"?EST.railSteel:EST.railWood)*rail.stock,true);
+  function part(k,n,note){var P=PART[k];if(n>0)add(P[1]+(note?", "+note:""),P[0],n,"ks",P[2],false);}
+  part("elbow",bends,"roh 90°");
+  part("jointRail",breaks+bendsX,"lom alebo iný uhol");
+  part("joinRail",rail.joints,"");
+  part("cap",ends,"koniec madla");
+  part("wall",walls,"koniec pri stene");
+  var rods=null;
+  if(S.infill==="H"||S.infill==="D"){
+    rods=pack(rodP);
+    add("Rúrka nerez ø 12 × 1,5, tyč "+rods.stock+" m","",rods.bars,"ks",EST.rod*rods.stock,true);
+    add("Ukončenie na rúrku ø 12 (51017-240-12)","",rodEnds,"ks",EST.capRod,true);
+    part("joinRod",rods.joints,"");
+    part("elbowRod",bends*S.rows,"roh 90°");
+    part("jointRod",(breaks+bendsX)*S.rows,"lom alebo iný uhol");
+  }else if(S.infill==="S"){
+    add("Sklo VSG 8,76 číre na mieru, "+panels+" tabúľ"+(skew?" ("+skew+" šikmých)":""),"",area,"m²",EST.glass,true);
+  }
+  /* spojovací materiál: odhad, dokud nejsou zadané skutečné položky z e-shopu */
+  add(S.rail==="steel"?"Skrutka M6×16 s polguľatou hlavou (ISO 7380), nerez, 2 ks na stĺpik":"Skrutka do dreva nerez do dreveného madla, 2 ks na stĺpik","",nPosts*2,"ks",EST.screwRail,true);
+  EXTRA.forEach(function(x){if(EXSEL[x.k])add(x.name,x.code,1,"ks",x.price,false);});
+  var glued=bends+bendsX+breaks+rail.joints+ends+walls+(rods?rods.joints+rodEnds+(bends+bendsX+breaks)*S.rows:0);
+  if(glued>0)add("Lepidlo na nerezové spojky a ukončenia, 1 ks na 20 spojov ("+glued+" spojov)","",Math.ceil(glued/20),"ks",EST.glue,true);
+  if(S.finish==="cerna")add("Povrchová úprava čierna matná, cena na dopyt","",1,"ks",0,true);
+  if(v)add("Kotva do betónu M8","",nPosts*4,"ks",EST.anchorTop,true);
+  else add("Chemická kotva M10","",nPosts*2,"ks",EST.anchorSide,true);
+  var total=0;it.forEach(function(i){total+=i.sum;});
+  var ys=rowYs();
+  return {G:G,Gs:Gs,nPosts:nPosts,len3:len3,items:it,total:Math.round(total/10)*10,rail:rail,rods:rods,sp:sp,gap:(ys[1]-ys[0])-0.012};
+}
+function qty(i){return (i.unit==="ks"?fmt.format(i.qty):fmt2.format(i.qty))+" "+i.unit;}
+function rules(c){
+  var r=[],G=c.G;
+  var wide=c.sp>maxSp()+0.03;
+  r.push({ok:!wide,t:"Najväčší rozostup stĺpikov "+withU(c.sp)+", odporúčané najviac "+withU(maxSp())+(S.infill==="S"?" pre sklo":"")+". Stĺpikov spolu "+c.nPosts+"."+(wide?" Väčší rozostup neodporúčame, zábradlie stráca tuhosť.":"")});
+  if(c.Gs.length>1)r.push({ok:true,t:"Zábradlie je na oboch stranách pri "+S.segs.filter(function(q){return q.both;}).length+" úsekoch. Druhá strana je odsadená o šírku schodov a podesty."});
+  G.segs.forEach(function(s){
+    if(!s.nR)return;
+    var h=Math.abs(s.h),two=2*h+s.g,deg=Math.atan2(Math.abs(s.rise),s.len)*180/Math.PI;
+    var good=h<=0.18&&s.g>=0.25&&two>=0.6&&two<=0.65;
+    r.push({ok:good,t:segName(s.src)+": "+s.nR+" stupňov, výška "+fmt.format(h*1000)+" mm, šírka "+fmt.format(s.g*1000)+" mm, sklon "+fmt1.format(deg)+"°."+(good?"":" Mimo bežného rozmedzia (výška do 180 mm, šírka od 250 mm, 2v + š = 600 až 650 mm).")});
+  });
+  if(G.segs.some(function(x){return x.brk;}))r.push({ok:true,t:"Lom medzi schodmi a podestou: madlo aj výplň sa spájajú kĺbovou spojkou, stĺpik stojí na podeste 100 mm od hrany. Na schodoch stoja stĺpiky vždy v strede stupňa."});
+  if(G.autoL)r.push({ok:true,t:"Pri vonkajšej zákrute schodiska sa časť ramena pri rohu sama zmenila na podestu ("+G.autoL+"×, dĺžka "+withU(S.walk)+"), aby sa ramená neprelínali."});
+  if(G.tight)r.push({ok:false,t:"Rameno schodiska pri vonkajšej zákrute je kratšie než podesta. Predĺžte ho alebo zmenšite šírku schodov, inak sa ramená v náhľade prelínajú."});
+  var adj=G.posts.filter(function(p){return p.stairs;}).length;
+  r.push({ok:true,t:"Vrch stĺpika sa volí sám: na rovine pevný ("+(G.posts.length-adj)+" ks)"+(adj?", na schodisku nastaviteľný podľa sklonu ("+adj+" ks).":".")});
+  if(S.infill==="H"||S.infill==="D"){
+    var g=Math.round(c.gap*1000);
+    r.push({ok:g<=160,t:"Svetlá medzera medzi tyčami "+g+" mm."+(g>160?" Odporúčame pridať rad alebo znížiť zábradlie.":"")});
+  }
+  if(S.infill==="X")r.push({ok:false,t:"Bez výplne zábradlie nechráni proti prepadnutiu. Hodí sa len ako madlo."});
+  if(G.posts.some(function(p){return p.role==="corner"&&Math.abs(p.ang-90)>=2;}))r.push({ok:false,t:"Rohový stĺpik je v ponuke len pre 90°. Iný uhol sa rieši dvoma stĺpikmi alebo kĺbom, cena je odhad."});
+  if(S.segs.some(function(s){return s.len<0.4;}))r.push({ok:false,t:"Niektorý úsek je kratší než 400 mm, overte, či sa tam zmestia stĺpiky s výplňou."});
+  if(S.H<0.95)r.push({ok:false,t:"Výška pod 1000 mm býva prípustná len pre malú hĺbku pádu. Overte podľa STN 74 3305."});
+  if(c.items.some(function(i){return i.est&&i.code;}))r.push({ok:false,t:"Niektorý stĺpik v tejto kombinácii nebol vo výpise e-shopu, cena je odvodená z najbližšieho variantu."});
+  return r;
+}
+
+/* ---------- půdorys (SVG) ---------- */
+var NS="http://www.w3.org/2000/svg",PT={k:60,tx:40,ty:40},drag=-1,drawMode=false,planAuto=true,peIdx=-1,sel=-1;
+function sv(tag,attrs,cls){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(cls)e.setAttribute("class",cls);return e;}
+function drawPlan(G){
+  var svg=$("plan"),w=svg.clientWidth||340,h=svg.clientHeight||250,pad=38;
+  if(planAuto&&drag<0){
+    var x0=1e9,x1=-1e9,z0=1e9,z1=-1e9;
+    G.V.forEach(function(v){x0=Math.min(x0,v.x);x1=Math.max(x1,v.x);z0=Math.min(z0,v.z);z1=Math.max(z1,v.z);});
+    var mg=drawMode?1:0;x0-=mg;x1+=mg;z0-=mg;z1+=mg;
+    var bw=Math.max(x1-x0,0.5),bh=Math.max(z1-z0,0.5),k=Math.min((w-44-2*pad)/bw,(h-2*pad)/bh,160);
+    PT={k:k,tx:(w-44)/2-(x0+x1)/2*k,ty:h/2-(z0+z1)/2*k};
+  }
+  function X(x){return PT.tx+x*PT.k;}function Z(z){return PT.ty+z*PT.k;}
+  while(svg.firstChild)svg.removeChild(svg.firstChild);
+  var step=PT.k>110?0.5:PT.k>22?1:5,i,gx0=Math.floor(-PT.tx/PT.k/step)*step,gz0=Math.floor(-PT.ty/PT.k/step)*step;
+  for(i=gx0;X(i)<w;i+=step)svg.appendChild(sv("line",{x1:X(i),y1:0,x2:X(i),y2:h},"grid"));
+  for(i=gz0;Z(i)<h;i+=step)svg.appendChild(sv("line",{x1:0,y1:Z(i),x2:w,y2:Z(i)},"grid"));
+  G.segs.forEach(function(s){
+    var ax=X(s.p.x),az=Z(s.p.z),bx=X(s.q.x),bz=Z(s.q.z);
+    svg.appendChild(sv("line",{x1:ax+s.n[0]*9,y1:az+s.n[1]*9,x2:bx+s.n[0]*9,y2:bz+s.n[1]*9},"sideln"));
+    svg.appendChild(sv("line",{x1:ax,y1:az,x2:bx,y2:bz},"ln"+(s.nR?" st":"")+((s.src===peIdx||s.src===sel)?" sel":"")));
+    if(s.nR)for(var j=1;j<s.nR;j++){
+      var tx=ax+(bx-ax)*j/s.nR,tz=az+(bz-az)*j/s.nR;
+      svg.appendChild(sv("line",{x1:tx,y1:tz,x2:tx+s.n[0]*18,y2:tz+s.n[1]*18},"tick"));
+    }
+    var t=sv("text",{x:(ax+bx)/2-s.n[0]*16,y:(az+bz)/2-s.n[1]*16+4,"text-anchor":"middle"});
+    t.textContent=(!s.auto&&S.segs[s.src]&&S.segs[s.src].name?S.segs[s.src].name+" · ":"")+toU(s.len)+(s.nR?(s.rise>0?" ↑":" ↓"):"");svg.appendChild(t);
+  });
+  runs().slice(1).forEach(function(R){geo(R).segs.forEach(function(q){
+    var ax=X(q.p.x),az=Z(q.p.z),bx=X(q.q.x),bz=Z(q.q.z);
+    svg.appendChild(sv("line",{x1:ax,y1:az,x2:bx,y2:bz},"ln2"));
+    if(Math.hypot(bx-ax,bz-az)>34){var t2=sv("text",{x:(ax+bx)/2-q.n[0]*14,y:(az+bz)/2-q.n[1]*14+4,"text-anchor":"middle"},"t2");t2.textContent=toU(q.len)+(q.nR?(q.rise>0?" ↑":" ↓"):"");svg.appendChild(t2);}
+  });});
+  var UP=pointsOf();
+  /* úhel v každém lomu: čtvereček = pravý úhel, oblouček = jiný; oranžově, když není násobek 45° */
+  UP.forEach(function(v,idx){
+    if(idx===0||idx>=UP.length-1)return;
+    var a=UP[idx-1],b=UP[idx+1],ux=a.x-v.x,uz=a.z-v.z,wx=b.x-v.x,wz=b.z-v.z,ul=Math.hypot(ux,uz),wl=Math.hypot(wx,wz);
+    if(ul<1e-6||wl<1e-6)return;ux/=ul;uz/=ul;wx/=wl;wz/=wl;
+    var deg=Math.acos(clamp(ux*wx+uz*wz,-1,1))*180/Math.PI,rd=Math.round(deg*10)/10;
+    if(rd>179.4)return;
+    var std=Math.abs(rd/45-Math.round(rd/45))<0.005,cls=std?"":" off",cx=X(v.x),cy=Z(v.z),r=Math.min(13,ul*PT.k*0.4,wl*PT.k*0.4);
+    if(r<5)return;
+    if(Math.abs(rd-90)<0.05)svg.appendChild(sv("path",{d:"M"+(cx+ux*r)+" "+(cy+uz*r)+"L"+(cx+(ux+wx)*r)+" "+(cy+(uz+wz)*r)+"L"+(cx+wx*r)+" "+(cy+wz*r)},"ang"));
+    else svg.appendChild(sv("path",{d:"M"+(cx+ux*r)+" "+(cy+uz*r)+"A"+r+" "+r+" 0 0 "+((ux*wz-uz*wx)>0?1:0)+" "+(cx+wx*r)+" "+(cy+wz*r)},"ang"+cls));
+    var bx=ux+wx,bz=uz+wz,bl=Math.hypot(bx,bz)||1,at=sv("text",{x:cx+bx/bl*(r+15),y:cy+bz/bl*(r+15)+4,"text-anchor":"middle"},"angt"+cls);
+    at.textContent=(rd===Math.round(rd)?rd:String(rd).replace(".",","))+"°";svg.appendChild(at);
+  });
+  UP.forEach(function(v,idx){
+    svg.appendChild(sv("circle",{cx:X(v.x),cy:Z(v.z),r:8},"pt"+(idx===0?" first":idx===UP.length-1?" last":"")));
+  });
+}
+function planWorld(e){var r=$("plan").getBoundingClientRect();return {x:(e.clientX-r.left-PT.tx)/PT.k,z:(e.clientY-r.top-PT.ty)/PT.k,px:e.clientX-r.left,py:e.clientY-r.top};}
+function snapRel(prev,pt){
+  var dx=pt.x-prev.x,dz=pt.z-prev.z,ang=Math.atan2(dz,dx)*180/Math.PI,near=Math.round(ang/45)*45;
+  if(Math.abs(ang-near)<12)ang=near;
+  var len=Math.max(0.2,Math.round(Math.hypot(dx,dz)/0.05)*0.05),a=ang*Math.PI/180;
+  return {x:prev.x+len*Math.cos(a),z:prev.z+len*Math.sin(a)};
+}
+var PARTS={},closeEdit=function(){},hov=-1,hovGroup=null,lastCv=null,lastPng=false,dlCap=null;
+function zoomPlan(f,cx,cy){
+  var k2=clamp(PT.k*f,5,500);PT.tx=cx-(cx-PT.tx)*k2/PT.k;PT.ty=cy-(cy-PT.ty)*k2/PT.k;PT.k=k2;planAuto=false;
+}
+function initPlan(){
+  var svg=$("plan"),pp={},pd=0;
+  function cnt(){return Object.keys(pp).length;}
+  svg.addEventListener("pointerdown",function(e){
+    var w=planWorld(e);
+    pp[e.pointerId]={x:e.clientX,y:e.clientY,sx:e.clientX,sy:e.clientY};
+    try{svg.setPointerCapture(e.pointerId);}catch(_){}
+    e.preventDefault();
+    if(peIdx>=0)closeEdit();
+    if(cnt()>1){if(drag>=0){drag=-1;update();}pd=0;return;}
+    var P=pointsOf(),best=-1,bd=24;
+    P.forEach(function(p,i){var d=Math.hypot(PT.tx+p.x*PT.k-w.px,PT.ty+p.z*PT.k-w.py);if(d<bd){bd=d;best=i;}});
+    drag=best;
+  });
+  svg.addEventListener("pointermove",function(e){
+    var q=pp[e.pointerId];if(!q)return;
+    var dx=e.clientX-q.x,dy=e.clientY-q.y;q.x=e.clientX;q.y=e.clientY;
+    if(cnt()>=2){
+      var ids=Object.keys(pp),a=pp[ids[0]],b=pp[ids[1]],r=svg.getBoundingClientRect(),d=Math.hypot(a.x-b.x,a.y-b.y);
+      PT.tx+=dx/2;PT.ty+=dy/2;planAuto=false;
+      if(pd)zoomPlan(d/pd,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);
+      pd=d;drawPlan(geo());return;
+    }
+    if(drag>=0){
+      var w=planWorld(e),P=pointsOf(),np=drag>0?snapRel(P[drag-1],w):snapRel(P[1],w);
+      if(drag<P.length-1&&Math.hypot(P[drag+1].x-np.x,P[drag+1].z-np.z)<0.2)return;
+      P[drag]=np;
+      var ox=P[0].x,oz=P[0].z;P.forEach(function(p){p.x-=ox;p.z-=oz;});
+      if(drag===0){PT.tx+=ox*PT.k;PT.ty+=oz*PT.k;}
+      S.segs=segsFromPoints(P);update(true);return;
+    }
+    if(!drawMode){PT.tx+=dx;PT.ty+=dy;planAuto=false;drawPlan(geo());}
+  });
+  function up(e){
+    var q=pp[e.pointerId];if(!q)return;
+    var n=cnt(),moved=Math.hypot(e.clientX-q.sx,e.clientY-q.sy);
+    delete pp[e.pointerId];pd=0;
+    if(drag>=0){drag=-1;update();return;}
+    if(n===1&&drawMode&&moved<8&&e.type==="pointerup"&&S.segs.length<MAXSEG){
+      var P=pointsOf();P.push(snapRel(P[P.length-1],planWorld(e)));
+      S.segs=segsFromPoints(P);update();
+    }else if(n===1&&!drawMode&&moved<8&&e.type==="pointerup"){
+      /* klepnutí na úsek otevře úpravu rozměru přímo v půdorysu */
+      var w=planWorld(e),U=pointsOf(),hit=-1,hd=18,i;
+      for(i=0;i<U.length-1;i++){
+        var ax=PT.tx+U[i].x*PT.k,ay=PT.ty+U[i].z*PT.k,bx=PT.tx+U[i+1].x*PT.k,by=PT.ty+U[i+1].z*PT.k;
+        var vx=bx-ax,vy=by-ay,t=clamp(((w.px-ax)*vx+(w.py-ay)*vy)/(vx*vx+vy*vy||1),0,1),d=Math.hypot(w.px-ax-vx*t,w.py-ay-vy*t);
+        if(d<hd){hd=d;hit=i;}
+      }
+      if(hit>=0)openEdit(hit,w.px,w.py);
+      else{
+        var oh=-1;hd=18;
+        runs().slice(1).map(geo).forEach(function(g2){g2.segs.forEach(function(q){
+          var ax=PT.tx+q.p.x*PT.k,ay=PT.ty+q.p.z*PT.k,bx=PT.tx+q.q.x*PT.k,by=PT.ty+q.q.z*PT.k,vx=bx-ax,vy=by-ay;
+          var t=clamp(((w.px-ax)*vx+(w.py-ay)*vy)/(vx*vx+vy*vy||1),0,1),d=Math.hypot(w.px-ax-vx*t,w.py-ay-vy*t);
+          if(d<hd){hd=d;oh=segUsr(g2,q);}
+        });});
+        if(oh>=0){sel=oh;update();}
+      }
+    }
+  }
+  function openEdit(i,px,py){
+    var q=S.segs[i],box=$("planEdit");peIdx=i;
+    $("peL1").textContent=(q.rise?"Pôdorysne":"Dĺžka")+" ("+S.unit+")";$("peLen").value=toU(q.len);
+    $("peRiseW").style.display=q.rise?"":"none";$("peL2").textContent="Prevýšenie ("+S.unit+")";$("peRise").value=toU(Math.abs(q.rise));
+    box.hidden=false;
+    var W=svg.clientWidth||340,H=svg.clientHeight||250,bw=box.offsetWidth||220,bh=box.offsetHeight||64;
+    box.style.left=clamp(px-bw/2,6,Math.max(6,W-bw-6))+"px";box.style.top=clamp(py+16,6,Math.max(6,H-bh-6))+"px";
+    drawPlan(geo());
+    try{$("peLen").focus();$("peLen").select();}catch(_){}
+  }
+  function applyEdit(){
+    var q=S.segs[peIdx];if(!q)return;
+    var v=fromU($("peLen").value);if(v!=null)q.len=clamp(v,0.2,100);
+    if(q.rise){var r2=fromU($("peRise").value);if(r2!=null)q.rise=clamp(Math.abs(r2),0.1,10)*(q.rise>0?1:-1);}
+    update();
+  }
+  closeEdit=function(){$("planEdit").hidden=true;peIdx=-1;drawPlan(geo());};
+  ["peLen","peRise"].forEach(function(id){
+    $(id).addEventListener("change",applyEdit);
+    $(id).addEventListener("keydown",function(e){if(e.key==="Enter"){applyEdit();closeEdit();}});
+  });
+  $("peOk").addEventListener("click",function(){applyEdit();closeEdit();});
+  svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
+  svg.addEventListener("wheel",function(e){e.preventDefault();var r=svg.getBoundingClientRect();zoomPlan(e.deltaY>0?0.87:1.15,e.clientX-r.left,e.clientY-r.top);drawPlan(geo());},{passive:false});
+  function ctr(f){zoomPlan(f,(svg.clientWidth||340)/2,(svg.clientHeight||250)/2);drawPlan(geo());}
+  $("pzIn").addEventListener("click",function(){ctr(1.35);});
+  $("pzOut").addEventListener("click",function(){ctr(1/1.35);});
+  $("pzFit").addEventListener("click",function(){planAuto=true;drawPlan(geo());});
+  function setModal(on){
+    $("planGroup").classList.toggle("modal",on);$("planBack").hidden=!on;
+    $("pzMax").setAttribute("aria-label",on?"Zavrieť veľké okno":"Otvoriť pôdorys vo veľkom okne");$("pzMax").title=on?"Zavrieť":"Veľké okno";
+    if(peIdx>=0)closeEdit();
+    planAuto=true;drawPlan(geo());setTimeout(function(){drawPlan(geo());},60);
+  }
+  $("pzMax").addEventListener("click",function(){setModal(!$("planGroup").classList.contains("modal"));});
+  $("planBack").addEventListener("click",function(){setModal(false);});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&$("planGroup").classList.contains("modal"))setModal(false);});
+}
+
+/* ---------- číselná pole: tlačítka minus a plus u každého čísla ---------- */
+function enhNum(i){
+  if(i.dataset.enh||i.type!=="text")return;i.dataset.enh="1";
+  var lab=i.closest("label");if(lab&&i.id)lab.htmlFor=i.id;
+  var w=document.createElement("div");w.className="numw";i.parentNode.insertBefore(w,i);
+  function mk(dir,aria,path){
+    var b=document.createElement("button");b.type="button";b.tabIndex=-1;b.setAttribute("aria-label",aria);b.title=aria;
+    b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path+'"/></svg>';
+    b.addEventListener("click",function(e){
+      e.preventDefault();
+      var st=i.dataset.step?parseFloat(i.dataset.step):(S.unit==="mm"?10:S.unit==="cm"?1:0.01);
+      var v=parseFloat(String(i.value).replace(/[\s\u00a0]/g,"").replace(",","."));if(!isFinite(v))return;
+      v=Math.round((v+dir*st)/st)*st;
+      i.value=(st<1?v.toFixed(2):String(Math.round(v))).replace(".",",");
+      i.dispatchEvent(new Event("change",{bubbles:true}));
+    });
+    return b;
+  }
+  w.appendChild(mk(-1,"Ubrať","M6 12h12"));w.appendChild(i);w.appendChild(mk(1,"Pridať","M6 12h12 M12 6v12"));
+}
+function enhAll(){document.querySelectorAll('input[inputmode]:not([data-enh])').forEach(enhNum);}
+if(window.MutationObserver)new MutationObserver(enhAll).observe(document.body,{childList:true,subtree:true});
+enhAll();
+
+/* ---------- seznam úseků ---------- */
+function field(label,node){var l=el("label",null,"f");l.appendChild(el("span",label));l.appendChild(node);return l;}
+function numInput(id,val){var i=el("input");i.type="text";i.inputMode="decimal";i.autocomplete="off";i.id=id;i.value=val;return i;}
+function selectEl(id,opts,val){var s=el("select");s.id=id;opts.forEach(function(o){var op=el("option",o[1]);op.value=o[0];if(o[0]===val)op.selected=true;s.appendChild(op);});return s;}
+function renderSegs(G){
+  var box=$("segList");box.textContent="";
+  S.segs.forEach(function(s,i){
+    var card=el("div",null,"card"),head=el("div",null,"head");
+    var nm=el("span",null,"num");nm.appendChild(el("b",String(i+1)));nm.appendChild(document.createTextNode(s.name||(s.rise?(s.rise>0?"Schody nahor":"Schody nadol"):"Rovný úsek")));head.appendChild(nm);
+    if(S.segs.length>1){var del=el("button",null,"iconbtn");del.type="button";del.setAttribute("aria-label","Zmazať úsek "+(i+1));del.title="Zmazať úsek";del.appendChild(icon("trash"));del.addEventListener("click",function(){S.segs.splice(i,1);if(i===0&&S.segs[0])S.segs[0].turn=0;update();});head.appendChild(del);}
+    card.appendChild(head);
+    var nmI=el("input");nmI.type="text";nmI.id="seg"+i+"name";nmI.autocomplete="off";nmI.maxLength=40;nmI.value=s.name||"";nmI.placeholder="napr. Terasa, Schody do záhrady";
+    nmI.addEventListener("change",function(){var v=this.value.trim();if(v)s.name=v;else delete s.name;update();});
+    card.appendChild(field("Názov úseku",nmI));
+    var f=el("div",null,"fields");
+    var type=s.rise===0?"flat":s.rise>0?"up":"down";
+    var tSel=selectEl("seg"+i+"type",[["flat","Rovina"],["up","Schody nahor"],["down","Schody nadol"]],type);
+    tSel.addEventListener("change",function(){
+      var v=this.value,r=Math.abs(s.rise)||Math.round(s.len/0.29)*0.17||0.17;
+      s.rise=v==="flat"?0:v==="up"?r:-r;if(v==="flat")delete s.steps;update();
+    });
+    f.appendChild(field("Typ",tSel));
+    var len=numInput("seg"+i+"len",toU(s.len));
+    len.addEventListener("change",function(){var v=fromU(this.value);if(v!=null)s.len=clamp(v,0.2,100);update();});
+    f.appendChild(field((s.rise?"Pôdorysná dĺžka":"Dĺžka")+" ("+S.unit+")",len));
+    if(s.rise){
+      var rise=numInput("seg"+i+"rise",toU(Math.abs(s.rise)));
+      rise.addEventListener("change",function(){var v=fromU(this.value);if(v!=null)s.rise=clamp(Math.abs(v),0.1,10)*(s.rise>0?1:-1);update();});
+      f.appendChild(field("Prevýšenie ("+S.unit+")",rise));
+    }
+    if(i>0){
+      var known=s.turn===0?"0":s.turn===90?"90":s.turn===-90?"-90":"c";
+      var dSel=selectEl("seg"+i+"dir",[["0","Rovno"],["90","Vpravo 90°"],["-90","Vľavo 90°"],["c","Vlastný uhol"]],known);
+      dSel.addEventListener("change",function(){s.turn=this.value==="c"?45:Number(this.value);update();});
+      f.appendChild(field("Smer",dSel));
+      if(known==="c"){
+        var ang=numInput("seg"+i+"ang",fmt1.format(s.turn));
+        ang.addEventListener("change",function(){var v=parseFloat(this.value.replace(",","."));if(isFinite(v))s.turn=clamp(v,-170,170);update();});
+        ang.dataset.step="5";
+        f.appendChild(field("Uhol (°, + vpravo)",ang));
+      }
+    }
+    card.appendChild(f);
+    if(s.rise){
+      /* schody podle vlastních stupňů: počet, výška a hloubka stupně přepočítají délku i převýšení */
+      var sgS=G.segs.filter(function(q){return q.src===i&&q.nR;})[0],nS=sgS?sgS.nR:Math.max(1,Math.round(Math.abs(s.rise)/0.17));
+      var hS=Math.abs(s.rise)/nS,gS=s.len/nS,sign=s.rise>0?1:-1,f2=el("div",null,"fields three");
+      var cI=numInput("seg"+i+"steps",String(nS)),hI=numInput("seg"+i+"sh",toU(hS)),gI=numInput("seg"+i+"sg",toU(gS));
+      cI.inputMode="numeric";
+      cI.addEventListener("change",function(){var v=parseInt(this.value,10);if(v>0){v=clamp(v,1,80);s.steps=v;s.rise=sign*v*hS;s.len=clamp(v*gS,0.2,100);}update();});
+      hI.addEventListener("change",function(){var v=fromU(this.value);if(v!=null){s.steps=nS;s.rise=sign*nS*clamp(v,0.05,0.4);}update();});
+      gI.addEventListener("change",function(){var v=fromU(this.value);if(v!=null){s.steps=nS;s.len=clamp(nS*clamp(v,0.1,1),0.2,100);}update();});
+      cI.dataset.step="1";
+      f2.appendChild(field("Počet stupňov",cI));f2.appendChild(field("Výška ("+S.unit+")",hI));f2.appendChild(field("Hĺbka ("+S.unit+")",gI));
+      card.appendChild(el("div","Schody po stupňoch: počet, výška a hĺbka jedného stupňa","info"));
+      card.appendChild(f2);
+    }
+    var bl=el("label",null,"chk"),cb=el("input");cb.type="checkbox";cb.id="seg"+i+"both";cb.checked=!!s.both;
+    cb.addEventListener("change",function(){s.both=this.checked;update();});
+    bl.appendChild(cb);bl.appendChild(document.createTextNode("Zábradlie aj na protiľahlej strane"));card.appendChild(bl);
+    var sg=G.segs.filter(function(q){return q.src===i&&q.nR;})[0]||{nR:0};
+    if(sg.nR)card.appendChild(el("div",sg.nR+" stupňov po "+fmt.format(Math.abs(sg.h)*1000)+" mm, šikmá dĺžka "+withU(sg.len3),"info"));
+    box.appendChild(card);
+  });
+  $("addBtn").disabled=S.segs.length>=MAXSEG;
+}
+
+/* ---------- vykreslení panelu ---------- */
+function renderUI(light){
+  var c=calc(),G=c.G;
+  $("totalLen").textContent=withU(c.len3);
+  var ps=$("planSum");ps.textContent="";
+  function chip(lbl,val){var sp=el("span",lbl+" ");sp.appendChild(el("b",val));ps.appendChild(sp);}
+  var opp=0,flat=0,stair=0;
+  c.Gs.forEach(function(g,gi){if(gi)opp+=g.total3;g.segs.forEach(function(q){if(q.nR)stair+=q.len3;else flat+=q.len3;});});
+  chip("Hlavná strana",withU(G.total3));
+  if(c.Gs.length>1)chip("Protiľahlá strana",withU(opp));
+  chip("Rovina",withU(flat));
+  if(stair>0)chip("Schody (šikmo)",withU(stair));
+  chip("Spolu",withU(c.len3));
+  drawPlan(G);
+  if(!light)renderSegs(G);
+  $("HinLabel").textContent="Výška ("+S.unit+")";
+  if(document.activeElement!==$("Hin"))$("Hin").value=toU(S.H);
+  $("BinLabel").textContent="Prvá tyč od podlahy, os ("+S.unit+"). Štandard 4 rady 192, 5 radov 160, 6 radov 137 mm";
+  $("BinW").style.display=(S.infill==="H"||S.infill==="D")?"":"none";
+  if(document.activeElement!==$("Bin"))$("Bin").value=toU(S.B);
+  $("fillW").style.display=(S.anchor==="side"&&S.infill==="H")?"":"none";
+  $("WinLabel").textContent="Šírka schodov a podesty ("+S.unit+")";
+  if(document.activeElement!==$("Win"))$("Win").value=toU(S.walk);
+  $("rowsOut").textContent=S.rows;
+  $("rowsGroup").style.display=(S.infill==="H"||S.infill==="D")?"":"none";
+  $("rows").max=S.infill==="D"?5:6;$("rows").value=S.rows;
+  $("total").textContent=money(c.total);
+  $("perM").textContent=fmt.format(c.total/c.len3)+" € za meter";
+  var ul=$("rules");ul.textContent="";
+  rules(c).forEach(function(r){var li=el("li");li.appendChild(el("span",r.ok?"V poriadku":"Pozor","pill "+(r.ok?"ok":"warn")));li.appendChild(el("span",r.t));ul.appendChild(li);});
+  var cut=$("cut");cut.textContent="";
+  cutLines(c).forEach(function(L){
+    if(L.h){var d=el("div");d.appendChild(el("b",L.h));d.appendChild(document.createTextNode(L.t));cut.appendChild(d);}
+    else cut.appendChild(el("div",L.t,L.note?"note":"cutrow"));
+  });
+  $("bomCount").textContent=c.items.length;
+  var tb=$("bom");tb.textContent="";
+  c.items.forEach(function(i){
+    var tr=el("tr"),td=el("td",i.name+(i.est?" *":""));
+    if(i.code)td.appendChild(el("small",i.code));
+    tr.appendChild(td);tr.appendChild(el("td",qty(i)));tr.appendChild(el("td",money(i.sum)));tb.appendChild(tr);
+  });
+  document.querySelectorAll("[data-k]").forEach(function(seg){
+    var key=seg.getAttribute("data-k");
+    seg.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",String(String(S[key])===b.getAttribute("data-v")));});
+  });
+  $("drawBtn").setAttribute("aria-pressed",String(drawMode));
+  refreshPop(c);
+  $("planNote").textContent=drawMode?"Ťuknutím do pôdorysu pridáte ďalší bod na koniec. Dvoma prstami alebo tlačidlami plus a mínus si výkres oddialite.":"Ťuknutím na úsek upravíte jeho rozmer priamo tu. Body potiahnite, prázdne miesto posúva pôdorys.";
+}
+function refreshPop(c){
+  var box=$("segPop");
+  if(sel<0||sel>=S.segs.length){sel=-1;box.hidden=true;return;}
+  var q=S.segs[sel],G=c.G,sg=G.segs.filter(function(x){return x.src===sel&&!x.auto;})[0];
+  var np=G.posts.filter(function(p){return G.segs[p.si].src===sel;}).length,ms=maxSp();
+  box.hidden=false;
+  $("spTitle").textContent=segName(sel)+" · "+(q.rise?(q.rise>0?"schody nahor":"schody nadol"):"rovný");
+  $("spL1").textContent=(q.rise?"Pôdorysne":"Dĺžka")+" ("+S.unit+")";
+  if(document.activeElement!==$("spLen"))$("spLen").value=toU(q.len);
+  $("spRiseW").style.display=q.rise?"":"none";$("spL2").textContent="Prevýšenie ("+S.unit+")";
+  if(document.activeElement!==$("spRise"))$("spRise").value=toU(Math.abs(q.rise));
+  $("spPosts").textContent=np;$("spBoth").checked=!!q.both;
+  $("spAuto").style.display=(q.mOv||q.oM||q.oLen)?"":"none";
+  var og=null,osg=null;
+  c.Gs.slice(1).forEach(function(g2){g2.segs.forEach(function(x){if(!x.auto&&segUsr(g2,x)===sel){og=g2;osg=x;}});});
+  $("spOpp").style.display=(q.both&&osg)?"":"none";
+  if(q.both&&osg){
+    var onp=og.posts.filter(function(p){return segUsr(og,og.segs[p.si])===sel;}).length,ow=osg.sp>ms+0.03;
+    $("spOLenW").style.display=q.rise?"none":"";$("spOL").textContent="Dĺžka ("+S.unit+")";
+    if(document.activeElement!==$("spOLen"))$("spOLen").value=toU(og.run.segs[osg.src].len);
+    $("spOPosts").textContent=onp;
+    var oi=$("spOInfo");oi.className="sp-info"+(ow?" warn":"");
+    oi.textContent="Rozostup "+withU(osg.sp)+((q.oM||q.oLen)?" (ručne)":" (automaticky)")+(ow?". Neodporúčame, najviac "+withU(ms)+".":".");
+  }
+  var info=$("spInfo"),wide=sg&&sg.sp>ms+0.03;
+  info.className="sp-info"+(wide?" warn":"");
+  info.textContent=sg?("Rozostup stĺpikov "+withU(sg.sp)+(q.mOv?" (ručne)":" (automaticky)")+(wide?". Neodporúčame, odporúčaný rozostup je najviac "+withU(ms)+".":".")):"";
+}
+function initPop(){
+  function seg(){return S.segs[sel];}
+  function spans(d){
+    var G=geo(),sg=G.segs.filter(function(x){return x.src===sel&&!x.auto;})[0];if(!sg||!seg())return;
+    seg().mOv=clamp((sg.m||1)+d,1,60);update();
+  }
+  $("spPlus").addEventListener("click",function(){spans(1);});
+  $("spMinus").addEventListener("click",function(){spans(-1);});
+  $("spAuto").addEventListener("click",function(){if(seg()){delete seg().mOv;delete seg().oM;delete seg().oLen;update();}});
+  function ospans(d){
+    var q=seg(),m0=1;if(!q)return;
+    runs().slice(1).map(geo).forEach(function(g2){g2.segs.forEach(function(x){if(!x.auto&&segUsr(g2,x)===sel)m0=x.m||1;});});
+    q.oM=clamp(m0+d,1,60);update();
+  }
+  $("spOPlus").addEventListener("click",function(){ospans(1);});
+  $("spOMinus").addEventListener("click",function(){ospans(-1);});
+  $("spOLen").addEventListener("change",function(){var v=fromU(this.value);if(seg()&&v!=null)seg().oLen=clamp(v,0.2,100);this.blur();update();});
+  $("spBoth").addEventListener("change",function(){if(seg()){seg().both=this.checked;update();}});
+  $("spLen").addEventListener("change",function(){var v=fromU(this.value);if(seg()&&v!=null)seg().len=clamp(v,0.2,100);this.blur();update();});
+  $("spRise").addEventListener("change",function(){var v=fromU(this.value),q=seg();if(q&&v!=null)q.rise=clamp(Math.abs(v),0.1,10)*(q.rise>0?1:-1);this.blur();update();});
+  $("spClose").addEventListener("click",function(){sel=-1;update();});
+}
+function summary(){
+  var c=calc(),t=[];
+  t.push("Dopyt na zábradlie (ukážka konfigurátora)");
+  S.segs.forEach(function(s,i){
+    t.push(segName(i)+": "+withU(s.len)+(i&&s.turn?", "+(s.turn>0?"vpravo ":"vľavo ")+fmt1.format(Math.abs(s.turn))+"°":"")+(s.rise?", schody "+(s.rise>0?"nahoru":"nadol")+", prevýšenie "+withU(Math.abs(s.rise)):"")+(s.both?", zábradlie na oboch stranách":"")+(s.mOv?", počet stĺpikov zadaný ručne":""));
+  });
+  t.push("Spolu "+withU(c.len3)+", výška "+withU(S.H)+", výplň: "+INFILL[S.infill]+((S.infill==="H"||S.infill==="D")?", "+S.rows+" radov":""));
+  t.push("Kotvenie: "+(S.anchor==="top"?"vrchné":"bočné")+", madlo "+(S.rail==="steel"?"nerez ø 42,4":"buk ø 42"));
+  t.push("Začiatok: "+(S.endA==="wall"?"k stene":"voľný")+", koniec: "+(S.endB==="wall"?"k stene":"voľný"));
+  t.push("");
+  c.items.forEach(function(i){t.push("- "+(i.code?i.code+" ":"")+i.name+": "+qty(i));});
+  t.push("");
+  t.push("Orientačná cena s DPH: "+money(c.total));
+  return t.join("\n");
+}
+
+/* ---------- 3D ---------- */
+var canvas=$("c"),stage=$("stage");
+var ok=!!window.THREE,renderer,scene,camera,group,sun,dirty=true;
+var th=-0.75,ph=1.12,zoom=1,target,center,pan,panK=0.01,aspect=1,fitR=3,M={},MR,MD,persp,ortho,lastG,lastGs=[],Yax,view="iso",FLOOR=null,camT=null;
+if(ok){try{renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true});}catch(e){ok=false;}}
+if(ok){
+  Yax=new THREE.Vector3(0,1,0);target=new THREE.Vector3();center=new THREE.Vector3();pan=new THREE.Vector3();
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;
+  
+  scene=new THREE.Scene();
+  camera=persp=new THREE.PerspectiveCamera(32,1,0.05,400);ortho=new THREE.OrthographicCamera(-1,1,1,-1,0.1,4000);
+  var ec=document.createElement("canvas");ec.width=1024;ec.height=512;
+  (function(g,w,h){
+    var gr=g.createLinearGradient(0,0,0,h);
+    gr.addColorStop(0,"#ffffff");gr.addColorStop(0.45,"#dfe4ea");gr.addColorStop(0.5,"#b4bbc5");gr.addColorStop(1,"#9aa1ab");
+    g.fillStyle=gr;g.fillRect(0,0,w,h);
+    g.fillStyle="#ffffff";[[60,40,230,150],[420,20,150,190],[700,60,260,120]].forEach(function(r){g.fillRect(r[0],r[1],r[2],r[3]);});
+    g.fillStyle="#596270";[[310,90,70,130],[610,110,50,110]].forEach(function(r){g.fillRect(r[0],r[1],r[2],r[3]);});
+  })(ec.getContext("2d"),1024,512);
+  var et;
+  try{
+    var eg2=ec.getContext("2d");
+    eg2.fillStyle="#b9bec6";eg2.fillRect(0,300,1024,212);                 /* světlá podlaha místo černé */
+    var gh=eg2.createLinearGradient(0,236,0,300);gh.addColorStop(0,"rgba(180,187,197,0)");gh.addColorStop(1,"#b9bec6");eg2.fillStyle=gh;eg2.fillRect(0,236,1024,64);
+    var id=eg2.getImageData(0,0,1024,512).data,fl=new Float32Array(1024*512*4),q,lum,x2,y2;
+    for(q=0;q<1024*512;q++){
+      var r0=Math.pow(id[q*4]/255,2.2),g0=Math.pow(id[q*4+1]/255,2.2),b0=Math.pow(id[q*4+2]/255,2.2),bo=(id[q*4]>250&&id[q*4+1]>250&&id[q*4+2]>250)?2.4:0.8;
+      y2=511-Math.floor(q/1024);x2=q%1024;
+      var o=(y2*1024+x2)*4;fl[o]=r0*bo;fl[o+1]=g0*bo;fl[o+2]=b0*bo;fl[o+3]=1;
+    }
+    /* slunce */
+    for(y2=0;y2<512;y2++)for(x2=0;x2<1024;x2++){var dd=Math.hypot(x2-780,(511-y2)-70);if(dd<16){var o2=(y2*1024+x2)*4,kk=28*(1-dd/16);fl[o2]+=kk;fl[o2+1]+=kk*0.95;fl[o2+2]+=kk*0.85;}}
+    et=new THREE.DataTexture(fl,1024,512,THREE.RGBAFormat,THREE.FloatType);et.encoding=THREE.LinearEncoding;et.magFilter=et.minFilter=THREE.LinearFilter;et.needsUpdate=true;
+    et.mapping=THREE.EquirectangularReflectionMapping;
+  }catch(_e){et=new THREE.CanvasTexture(ec);et.mapping=THREE.EquirectangularReflectionMapping;et.encoding=THREE.sRGBEncoding;}
+  scene.environment=new THREE.PMREMGenerator(renderer).fromEquirectangular(et).texture;
+  scene.add(new THREE.HemisphereLight(0xffffff,0x8d95a3,0.3));
+  sun=new THREE.DirectionalLight(0xfff4e2,1.35);sun.shadow.radius=4;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-0.0012;sun.shadow.normalBias=0.05;
+  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  scene.add(sun);scene.add(sun.target);
+  group=new THREE.Group();scene.add(group);
+  M.steel=new THREE.MeshStandardMaterial({color:0xc6cbd1,metalness:1,roughness:0.3});
+  M.wood=new THREE.MeshStandardMaterial({color:0xb07a45,metalness:0,roughness:0.55,envMapIntensity:0.6});
+  M.glass=new THREE.MeshPhysicalMaterial({color:0xbfe1e4,metalness:0,roughness:0.03,transparent:true,opacity:0.25,side:THREE.DoubleSide,depthWrite:false,envMapIntensity:1.4});
+  M.slab=new THREE.MeshStandardMaterial({color:0xd4d9e2,roughness:0.9,metalness:0,envMapIntensity:0.4,side:THREE.DoubleSide});
+  M.wall=new THREE.MeshStandardMaterial({color:0xeef1f5,roughness:0.95,metalness:0,envMapIntensity:0.4});
+  M.shadow=new THREE.ShadowMaterial({opacity:0.24});
+  /* broušený nerez K320: brus po obvodu trubky. Jemné rýhy (0,1 mm) + širší pásy lesku, v drsnosti i v reliéfu,
+     aby se odlesk roztáhl podél trubky jako na skutečném broušeném povrchu. Souřadnice v jsou v metrech. */
+  var bc=document.createElement("canvas");bc.width=64;bc.height=1024;var bg2=bc.getContext("2d"),band=0,bx;
+  for(bx=0;bx<1024;bx++){
+    if(bx%24===0)band=(Math.random()-0.5)*26;
+    var bv=clamp(Math.round(206+band+(Math.random()-0.5)*44),120,255);bg2.fillStyle="rgb("+bv+","+bv+","+bv+")";bg2.fillRect(0,bx,64,1);
+  }
+  for(bx=0;bx<1400;bx++){var dv=Math.random()<0.5?255:95;bg2.fillStyle="rgba("+dv+","+dv+","+dv+","+(0.1+Math.random()*0.3)+")";bg2.fillRect(Math.random()*64,Math.random()*1024,8+Math.random()*40,1);}
+  var brushed=new THREE.CanvasTexture(bc);brushed.wrapS=brushed.wrapT=THREE.RepeatWrapping;brushed.repeat.set(1,9);
+  brushed.anisotropy=renderer.capabilities.getMaxAnisotropy();
+  M.steel.roughnessMap=brushed;M.steel.bumpMap=brushed;M.steel.bumpScale=0.00004;
+  M.steel.roughness=0.4;M.steel.color.set(0xc4c8cc);M.steel.envMapIntensity=1.05;
+  M.steel.userData.br=brushed;M.steel.userData.fin="brus";
+  M.steel2=M.steel.clone();M.steel2.side=THREE.DoubleSide;
+  /* povrchy podlahy: textura se promítá podle polohy ve světě, takže navazuje přes desky i schody */
+  function ctex(draw){var c=document.createElement("canvas");c.width=c.height=512;draw(c.getContext("2d"),512);var t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.encoding=THREE.sRGBEncoding;t.anisotropy=renderer.capabilities.getMaxAnisotropy();return t;}
+  function speck(g,n,a){for(var i=0;i<n;i++){g.fillStyle="rgba("+(Math.random()<0.5?"255,255,255":"40,40,40")+","+(Math.random()*a)+")";g.fillRect(Math.random()*512,Math.random()*512,1+Math.random()*3,1+Math.random()*3);}}
+  FLOOR={
+    beton:{tile:1.6,rough:0.95,tex:ctex(function(g){g.fillStyle="#c2c4c6";g.fillRect(0,0,512,512);for(var i=0;i<14000;i++){g.fillStyle="rgba("+(Math.random()<0.5?"255,255,255":"60,60,60")+","+(Math.random()*0.035)+")";g.fillRect(Math.random()*512,Math.random()*512,1.2,1.2);}})},
+    dlazba:{tile:1.2,rough:0.62,tex:ctex(function(g){for(var a=0;a<2;a++)for(var b=0;b<2;b++){var v=186+Math.floor(Math.random()*14);g.fillStyle="rgb("+v+","+(v-5)+","+(v-14)+")";g.fillRect(a*256,b*256,256,256);}speck(g,5000,0.06);g.strokeStyle="#8c877e";g.lineWidth=4;for(var k=0;k<=2;k++){g.beginPath();g.moveTo(k*256,0);g.lineTo(k*256,512);g.stroke();g.beginPath();g.moveTo(0,k*256);g.lineTo(512,k*256);g.stroke();}})},
+    drevo:{tile:1.12,rough:0.7,tex:ctex(function(g){for(var r=0;r<8;r++){var h=24+Math.random()*8,l=38+Math.random()*10;g.fillStyle="hsl("+h+",42%,"+l+"%)";g.fillRect(0,r*64,512,64);for(var i=0;i<70;i++){g.strokeStyle="rgba(60,35,15,"+(0.05+Math.random()*0.1)+")";g.lineWidth=0.6+Math.random();var y=r*64+Math.random()*64;g.beginPath();g.moveTo(0,y);g.bezierCurveTo(170,y+Math.random()*5-2.5,340,y+Math.random()*5-2.5,512,y);g.stroke();}g.fillStyle="rgba(30,18,8,.85)";g.fillRect(0,r*64,512,3);}})}
+  };
+  M.slab.color.set(0xffffff);M.slab.map=FLOOR.dlazba.tex;M.slab.envMapIntensity=0.3;
+  M.slab.userData.uTile={value:1/FLOOR.dlazba.tile};
+  M.slab.onBeforeCompile=function(sh){
+    sh.uniforms.uTile=M.slab.userData.uTile;
+    sh.vertexShader=sh.vertexShader.replace("#include <common>","#include <common>\nvarying vec3 vWP;varying vec3 vWN;").replace("#include <begin_vertex>","#include <begin_vertex>\nvWP=(modelMatrix*vec4(transformed,1.0)).xyz;vWN=normalize(mat3(modelMatrix)*objectNormal);");
+    sh.fragmentShader=sh.fragmentShader.replace("#include <common>","#include <common>\nvarying vec3 vWP;varying vec3 vWN;uniform float uTile;").replace("#include <map_fragment>","vec3 wan=abs(vWN);vec2 tuv=wan.y>0.5?vWP.xz:(wan.x>wan.z?vWP.zy:vWP.xy);vec4 texelColor=mapTexelToLinear(wan.y>0.5?texture2D(map,tuv*uTile):texture2D(map,vec2(0.5),9.0));diffuseColor*=texelColor;");
+  };
+  MR=M;
+  var po={polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1};
+  MD={steel:new THREE.MeshBasicMaterial({color:0xffffff}),steel2:new THREE.MeshBasicMaterial({color:0xdfe3e8,side:THREE.DoubleSide}),wood:new THREE.MeshBasicMaterial({color:0xf1e6d2}),
+      /* obrys dílů ve výkresu: zadní stěny posunuté po normále o tloušťku čáry */
+      out:new THREE.ShaderMaterial({uniforms:{w:{value:0.002}},side:THREE.BackSide,
+        vertexShader:"uniform float w;void main(){vec4 wp=modelMatrix*vec4(position,1.0);vec3 wn=normalize(mat3(modelMatrix)*normal);wp.xyz+=wn*w;gl_Position=projectionMatrix*viewMatrix*wp;}",
+        fragmentShader:"void main(){gl_FragColor=vec4(0.08,0.09,0.11,1.0);}"}),
+      glass:new THREE.MeshBasicMaterial({color:0x8fc3d6,transparent:true,opacity:0.28,side:THREE.DoubleSide,depthWrite:false}),
+      slab:new THREE.MeshBasicMaterial(Object.assign({color:0xffffff,side:THREE.DoubleSide},po)),wall:new THREE.MeshBasicMaterial(Object.assign({color:0xf3f5f8},po)),
+      line:new THREE.LineBasicMaterial({color:0x26303b}),hl:new THREE.MeshBasicMaterial({color:0xf5821f}),hov:new THREE.MeshBasicMaterial({color:0xf5821f,transparent:true,opacity:0.6}),hovFill:new THREE.MeshBasicMaterial({color:0xf5821f,transparent:true,opacity:0.1,side:THREE.DoubleSide,depthWrite:false})};
+  for(var mk in MD)MD[mk].toneMapped=false;
+}
+function V3(x,y,z){return new THREE.Vector3(x,y,z);}
+function put(geo,mat,x,y,z,cast,recv){var m=new THREE.Mesh(geo,mat);if(mat!==M.slab&&mat!==M.wall)m.userData.part=curPart;m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=(mat===M.slab||mat===M.wall);if(S.draw&&(mat===M.slab||mat===M.wall))m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),MD.line));group.add(m);return m;}
+var curPart=null;
+function PN(k,extra){var P=PART[k];return {n:P[1]+(extra||""),c:P[0]};}
+function bar(r,a,b,mat,segs,r2){
+  var d=new THREE.Vector3().subVectors(b,a),len=d.length();if(len<1e-5)return null;
+  var cg=new THREE.CylinderGeometry(r2==null?r:r2,r,len,segs||14),cu=cg.attributes.uv,ci;
+  for(ci=0;ci<cu.count;ci++)cu.setY(ci,cu.getY(ci)*len);
+  var m=new THREE.Mesh(cg,mat);
+  m.position.copy(a).addScaledVector(d,0.5);m.quaternion.setFromUnitVectors(Yax,d.normalize());m.castShadow=true;m.userData.part=curPart;group.add(m);return m;
+}
+var capGeo=null;
+// ukonceni na trubku o 42,4 (model 50310-240G): priruba o 42,4 x 3,2 mm + vrchlik R 61,3, celkem 7 mm pred koncem trubky
+function endCap(pt,dir){
+  if(!capGeo){
+    var pr=[new THREE.Vector2(0.0001,0),new THREE.Vector2(0.0206,0),new THREE.Vector2(0.0212,0.0006),new THREE.Vector2(0.0212,0.0032)],k,R=0.06132;
+    for(k=1;k<=10;k++){var rr=0.0212*(1-k/10);pr.push(new THREE.Vector2(Math.max(rr,0.0001),0.0032+(Math.sqrt(R*R-rr*rr)-Math.sqrt(R*R-0.0212*0.0212))));}
+    capGeo=new THREE.LatheGeometry(pr,40);
+  }
+  var m=new THREE.Mesh(capGeo,M.steel);m.position.copy(pt);m.quaternion.setFromUnitVectors(Yax,dir.clone().normalize());m.castShadow=true;m.userData.part=curPart;group.add(m);return m;
+}
+function tube(P,r,mat,n){
+  var Q=[P[0]],i;
+  for(i=1;i<P.length;i++)if(P[i].distanceTo(Q[Q.length-1])>1e-4)Q.push(P[i]);
+  var D=[];for(i=0;i<Q.length-1;i++)D.push(new THREE.Vector3().subVectors(Q[i+1],Q[i]).normalize());
+  D.forEach(function(d,i){
+    var up=Math.abs(d.y)>0.99?V3(1,0,0):V3(0,1,0),N=up.cross(d).normalize(),B=d.clone().cross(N);
+    var mA=i>0?D[i-1].clone().add(d).normalize():d,mB=i<D.length-1?d.clone().add(D[i+1]).normalize():d;
+    if(d.dot(mA)<0.3)mA=d;if(d.dot(mB)<0.3)mB=d;
+    var pos=[],nor=[],idx=[],uvs=[],k,segL=Q[i].distanceTo(Q[i+1]);
+    for(k=0;k<n;k++){
+      var a=k/n*Math.PI*2,rad=N.clone().multiplyScalar(Math.cos(a)).addScaledVector(B,Math.sin(a)),c=rad.clone().multiplyScalar(r);
+      [[Q[i],mA],[Q[i+1],mB]].forEach(function(e){
+        var t=-c.dot(e[1])/d.dot(e[1]),p=e[0].clone().add(c).addScaledVector(d,t);
+        pos.push(p.x,p.y,p.z);nor.push(rad.x,rad.y,rad.z);uvs.push(k/n,e[0]===Q[i]?0:segL);
+      });
+      var k2=(k+1)%n;idx.push(2*k,2*k2,2*k+1,2*k2,2*k2+1,2*k+1);
+    }
+    var g=new THREE.BufferGeometry();
+    g.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));g.setAttribute("normal",new THREE.Float32BufferAttribute(nor,3));g.setAttribute("uv",new THREE.Float32BufferAttribute(uvs,2));g.setIndex(idx);
+    var tm=new THREE.Mesh(g,mat);tm.castShadow=true;tm.userData.part=curPart;group.add(tm);
+  });
+}
+function boxAlong(sg,s0,s1,l0,l1,y0,y1,mat,recv){
+  var sm=(s0+s1)/2,lm=(l0+l1)/2;
+  var m=put(new THREE.BoxGeometry(Math.abs(s1-s0),Math.abs(y1-y0),Math.abs(l1-l0)),mat,sg.p.x+sg.u[0]*sm+sg.n[0]*lm,(y0+y1)/2,sg.p.z+sg.u[1]*sm+sg.n[1]*lm,true,recv);
+  m.rotation.y=-Math.atan2(sg.u[1],sg.u[0]);return m;
+}
+function buildFloor(G,both){
+  curPart=null;
+  /* podklad jako jeden masiv: všechno jde dolů na společnou základnu */
+  var top=S.anchor==="top",lo=top?-0.09:0.071,last=G.segs.length-1,W=S.walk,yMin=0;
+  G.V.forEach(function(v){yMin=Math.min(yMin,v.y);});
+  var base=yMin-0.15,HI=W+(both?(top?0.09:-0.071):0);
+  G.segs.forEach(function(sg,i){
+    function ext(turn,end){
+      if(end)return S[end]==="wall"?0.25:0.12;
+      return turn*S.side<-5?W:Math.abs(turn)<=5?0:-lo;
+    }
+    var e0=i===0?ext(0,"endA"):ext(sg.turn),e1=i===last?ext(0,"endB"):ext(G.segs[i+1].turn);
+    if(!sg.nR){boxAlong(sg,-e0,sg.len+e1,lo,HI,base,sg.p.y,M.slab,true);return;}
+    if(i<last&&G.segs[i+1].turn*S.side<-5)boxAlong(sg,sg.len,sg.len+W,lo,HI,base,sg.q.y,M.slab,true);
+    if(i===0)boxAlong(sg,-e0,0,lo,HI,base,level(sg,0.001),M.slab,true);
+    if(i===last)boxAlong(sg,sg.len,sg.len+e1,lo,HI,base,level(sg,sg.len-0.001),M.slab,true);
+    var sh=new THREE.Shape(),k;sh.moveTo(0,base);
+    for(k=0;k<sg.nR;k++){var lv=level(sg,(k+0.5)*sg.g);sh.lineTo(k*sg.g,lv);sh.lineTo((k+1)*sg.g,lv);}
+    sh.lineTo(sg.len,base);
+    var g=new THREE.ExtrudeGeometry(sh,{depth:HI-lo,bevelEnabled:false}),m=new THREE.Mesh(g,M.slab);
+    m.matrixAutoUpdate=false;m.castShadow=true;m.receiveShadow=true;
+    m.matrix.makeBasis(V3(sg.u[0],0,sg.u[1]),V3(0,1,0),V3(sg.n[0],0,sg.n[1])).setPosition(sg.p.x+sg.n[0]*lo,0,sg.p.z+sg.n[1]*lo);
+    if(S.draw)m.add(new THREE.LineSegments(new THREE.EdgesGeometry(g),MD.line));
+    group.add(m);
+  });
+  if(S.shadow&&!S.draw){
+    var gp=new THREE.Mesh(new THREE.PlaneGeometry(800,800),MR.shadow);gp.rotation.x=-Math.PI/2;gp.position.set(0,base+0.002,0);gp.receiveShadow=true;group.add(gp);
+  }
+}
+function cradleArm(C,d,l,len){
+  /* polovina vaničky pod madlem: plech R 23,6 mm, šířka 25 mm, ve středu rohu seříznutý pod 45° */
+  var R=0.0236,n=10,half=0.56,pos=[],idx=[],k;
+  for(k=0;k<=n;k++){
+    var th=-half+2*half*k/n,w=R*Math.sin(th),h=-R*Math.cos(th);
+    pos.push(C.x+d.x*(-w)+l.x*w,C.y+h,C.z+d.z*(-w)+l.z*w, C.x+d.x*len+l.x*w,C.y+h,C.z+d.z*len+l.z*w);
+    if(k<n)idx.push(2*k,2*k+1,2*k+2,2*k+1,2*k+3,2*k+2);
+  }
+  var g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));g.setIndex(idx);g.computeVertexNormals();
+  var m=new THREE.Mesh(g,M.steel2);m.castShadow=true;m.userData.part=curPart;group.add(m);return m;
+}
+function rodCap(pt,dir){
+  /* ukončení trubky o 12 (51017-240-12): krytka o 16 x 15 mm nasazená na konec */
+  bar(0.008,pt.clone().addScaledVector(dir,-0.012),pt.clone().addScaledVector(dir,0.0022),M.steel,20);
+  bar(0.008,pt.clone().addScaledVector(dir,0.0022),pt.clone().addScaledVector(dir,0.003),M.steel,20,0.0072);
+}
+function buildRail(G){
+  curPart=null;
+  var H=S.H,side=S.anchor==="side",fs=(side&&S.fill==="out")?-1:1,railC=H-0.0212,ys=rowYs(),railMat=S.rail==="wood"?M.wood:M.steel,last=G.segs.length-1;
+  G.posts.forEach(function(p){
+    var x=p.x,z=p.z,u=p.nd[0].u,base=side?p.by-0.18:p.by,rc=p.py+railC;
+    var tg=V3(0,0,0);p.nd.forEach(function(d){tg.x+=d.t[0];tg.y+=d.t[1];tg.z+=d.t[2];});tg.normalize();
+    /* z modelu držáku: zátka 22,5 mm je zasunutá v trubce, sedlo 83 mm a osa kloubu 70 mm nad koncem trubky */
+    var cosT=Math.max(0.5,Math.sqrt(1-tg.y*tg.y)),useModel=!!PARTS.holderJoint;
+    var top=useModel?rc-0.0342/cosT-0.07:rc-0.0212-0.083;
+    var pcd=postCode(p);curPart={n:pcd.name,c:pcd.est?"":pcd.code};
+    bar(0.0212,V3(x,base,z),V3(x,top,z),M.steel,28);
+    var dn=V3(0,-1,0).addScaledVector(tg,tg.y).normalize(),sdv=new THREE.Vector3().crossVectors(tg,dn),rp=V3(x,rc,z),sb=rp.clone().addScaledVector(dn,0.0238);
+    if(useModel){
+      var hx=V3(tg.x,0,tg.z);if(hx.lengthSq()<1e-8)hx.set(u[0],0,u[1]);hx.normalize();
+      var hg=new THREE.Group();hg.matrixAutoUpdate=false;
+      hg.matrix.makeBasis(hx,V3(0,1,0),new THREE.Vector3().crossVectors(hx,V3(0,1,0))).scale(V3(0.001,0.001,0.001)).setPosition(x,top-0.0125,z);
+      var pv=new THREE.Group();pv.position.set(0,82.5,0);pv.rotation.z=Math.atan2(tg.y,Math.sqrt(tg.x*tg.x+tg.z*tg.z));
+      /* rohový sloupek 90° na rovině: místo rovné vaničky rohová (dvě ramena se zkosem v rohu) */
+      var cr=null;
+      if(p.nd.length===2){
+        var t0=p.nd[0].t,t1=p.nd[1].t;
+        if(Math.abs(t0[1])<1e-3&&Math.abs(t1[1])<1e-3&&Math.abs(t0[0]*t1[0]+t0[2]*t1[2])<0.03)cr=[V3(-t0[0],0,-t0[2]).normalize(),V3(t1[0],0,t1[2]).normalize()];
+      }
+      PARTS.holderJoint.forEach(function(pt){
+        if(pt.saddle&&cr)return;
+        var hm=new THREE.Mesh(pt.g,M.steel);hm.castShadow=true;hm.userData.part={n:"Držiak madla"+(p.stairs?" nastaviteľný":"")+" (súčasť stĺpika)",c:""};
+        if(pt.saddle){hm.position.set(0,-82.5,0);pv.add(hm);}else hg.add(hm);
+      });
+      hg.add(pv);group.add(hg);
+      if(cr){
+        var cc=V3(x,rc,z);curPart={n:"Rohová vanička 90° pod madlo (súčasť stĺpika)",c:""};
+        cradleArm(cc,cr[0],cr[1].clone().negate(),0.0315);cradleArm(cc,cr[1],cr[0].clone().negate(),0.0315);
+        bar(0.008,V3(x,top+0.066,z),V3(x,rc-0.0234,z),M.steel,16);
+      }
+    }else{
+      bar(0.0212,V3(x,top,z),V3(x,top+0.0025,z),M.steel,28);
+      bar(0.0212,V3(x,top+0.0025,z),V3(x,top+0.0102,z),M.steel,28,0.009);
+      if(p.stairs){
+        var J=V3(x,top+0.07,z);
+        bar(0.007,V3(x,top+0.0102,z),J,M.steel,12);
+        bar(0.0085,J.clone().addScaledVector(sdv,-0.009),J.clone().addScaledVector(sdv,0.009),M.steel,14);
+        bar(0.007,J,sb,M.steel,12);
+      }else bar(0.007,V3(x,top+0.0102,z),sb,M.steel,12);
+      var spos=[],sidx=[],nA=6,ha=0.56,k2;
+      for(k2=0;k2<=nA;k2++){
+        var an=-ha+2*ha*k2/nA,rv=dn.clone().multiplyScalar(Math.cos(an)).addScaledVector(sdv,Math.sin(an)).multiplyScalar(0.0238);
+        [-0.032,0.032].forEach(function(sx2){var q2=rp.clone().addScaledVector(tg,sx2).add(rv);spos.push(q2.x,q2.y,q2.z);});
+        if(k2){var o2=2*(k2-1);sidx.push(o2,o2+1,o2+2,o2+1,o2+3,o2+2);}
+      }
+      var sg2=new THREE.BufferGeometry();sg2.setAttribute("position",new THREE.Float32BufferAttribute(spos,3));sg2.setIndex(sidx);sg2.computeVertexNormals();
+      var sm=new THREE.Mesh(sg2,M.steel2);sm.castShadow=true;group.add(sm);
+    }
+    curPart=side?{n:"Úchyt na bočné kotvenie stĺpika",c:""}:{n:"Kryt príruby ø 105 mm",c:""};
+    if(!side){
+      bar(0.0525,V3(x,p.by,z),V3(x,p.by+0.021,z),M.steel,40);
+      bar(0.0525,V3(x,p.by+0.021,z),V3(x,p.by+0.025,z),M.steel,40,0.0485);
+    }else{
+      var sx=0,sz=0;p.nd.forEach(function(d){sx+=d.n[0];sz+=d.n[1];});
+      var l=Math.hypot(sx,sz)||1,dot=p.nd.length>1?p.nd[0].n[0]*p.nd[1].n[0]+p.nd[0].n[1]*p.nd[1].n[1]:1;
+      var dist=G.e*Math.min(2.2,Math.sqrt(2/(1+Math.max(-0.6,dot))));sx/=l;sz/=l;
+      /* roh, kde podlaha pokračuje za sloupek: kotva jde kolmo do čela první desky, ne šikmo */
+      if(p.nd.length>1&&p.tw<-5){sx=p.nd[0].n[0];sz=p.nd[0].n[1];dist=G.e;}
+      [-0.07,-0.14].forEach(function(dy){
+        var y=p.by+dy;
+        bar(0.01,V3(x+sx*0.02,y,z+sz*0.02),V3(x+sx*(dist-0.006),y,z+sz*(dist-0.006)),M.steel,18);
+      });
+      bar(0.05,V3(x+sx*(dist-0.006),p.by-0.105,z+sz*(dist-0.006)),V3(x+sx*dist,p.by-0.105,z+sz*dist),M.steel,36);
+      bar(0.0212,V3(x,base-0.004,z),V3(x,base,z),M.steel,28,0.0212);
+      bar(0.019,V3(x,base-0.007,z),V3(x,base-0.004,z),M.steel,28,0.0212);
+    }
+    curPart={n:"Držiak tyče ø 12 (súčasť stĺpika)",c:""};
+    if(S.infill==="H")ys.forEach(function(yy){p.nd.forEach(function(d){
+      var y=p.py+yy;
+      bar(0.011,V3(x+fs*d.n[0]*0.0205,y,z+fs*d.n[1]*0.0205),V3(x+fs*d.n[0]*0.0512,y,z+fs*d.n[1]*0.0512),M.steel,18);
+    });});
+  });
+  function dir3(sg){return V3(sg.u[0]*sg.len,sg.rise,sg.u[1]*sg.len).normalize();}
+  // madlo
+  var railPts=[];
+  G.segs.forEach(function(sg,i){
+    var a=V3(sg.p.x,sg.p.y+railC,sg.p.z),b=V3(sg.q.x,sg.q.y+railC,sg.q.z),d=dir3(sg);
+    if(i===0){
+      a.addScaledVector(d,-endExt(G.run.endA));
+      curPart=G.run.endA==="wall"?PN("wall"):PN("cap");
+      if(G.run.endA==="wall")bar(0.02475,a,a.clone().addScaledVector(d,0.03),M.steel,36);else endCap(a,d.clone().negate());
+    }
+    if(i===last){
+      b.addScaledVector(d,endExt(G.run.endB));
+      curPart=G.run.endB==="wall"?PN("wall"):PN("cap");
+      if(G.run.endB==="wall")bar(0.02475,b.clone().addScaledVector(d,-0.03),b,M.steel,36);else endCap(b,d);
+    }
+    if(i===0)railPts.push(a);
+    railPts.push(b);
+  });
+  curPart={n:S.rail==="steel"?"Madlo, rúrka nerez ø 42,4 × 2 mm":"Madlo buk ø 42 mm",c:""};
+  tube(railPts,0.0212,railMat,28);
+  /* rohová spojka 56260-320-42 v pravoúhlých rozích madla na rovině: roh os v [0,30,0], ramena 30 mm ve směru -y a -z */
+  if(PARTS.elbow90)G.segs.forEach(function(sg,i){
+    if(!i||sg.brk||Math.abs(Math.abs(sg.turn)-90)>2)return;
+    var d0=dir3(G.segs[i-1]),d1=dir3(sg);if(Math.abs(d0.y)>1e-3||Math.abs(d1.y)>1e-3)return;
+    var ez=d1.clone().negate(),ex=new THREE.Vector3().crossVectors(d0,ez),eg=new THREE.Group();eg.matrixAutoUpdate=false;
+    eg.matrix.makeBasis(ex,d0,ez).scale(V3(0.00101,0.00101,0.00101)).setPosition(sg.p.x,sg.p.y+railC,sg.p.z);
+    PARTS.elbow90.forEach(function(pt){var em=new THREE.Mesh(pt.g,M.steel);em.position.set(0,-30,0);em.castShadow=true;em.userData.part=PN("elbow");eg.add(em);});
+    group.add(eg);
+  });
+  function knuckle(pt,sgA,sgB,r,L){
+    /* kloubová spojka: kulové tělo, osazení na obou stranách a čep se šroubem (ZB-4506 madlo, ZB-1605 výplň) */
+    var d1=dir3(sgA),d2=dir3(sgB),n=V3(sgB.n[0],0,sgB.n[1]);
+    put(new THREE.SphereGeometry(r*1.03,18,14),M.steel,pt.x,pt.y,pt.z);
+    bar(r*1.05,pt.clone().addScaledVector(d1,-L),pt.clone().addScaledVector(d1,-L+r*0.3),M.steel,24);
+    bar(r*1.05,pt.clone().addScaledVector(d2,L-r*0.3),pt.clone().addScaledVector(d2,L),M.steel,24);
+    bar(r*0.36,pt.clone().addScaledVector(n,-r*1.1),pt.clone().addScaledVector(n,r*1.1),M.steel,12);
+  }
+  curPart=PN("jointRail");
+  /* nastavitelná spojka madla 5625X (ZB-4506): dvě poloviny kolem čepu M8, osa čepu 26,8 mm od konce každé trubky */
+  function railJoint(pt,d1,d2){
+    var ax=new THREE.Vector3().crossVectors(d1,d2);if(ax.lengthSq()<1e-6)return false;ax.normalize();
+    [[d1,function(nm){return !/Teil1/.test(nm);}],[d2,function(nm){return /Teil1/.test(nm);}]].forEach(function(h){
+      var gq=new THREE.Group();gq.matrixAutoUpdate=false;
+      gq.matrix.makeBasis(ax,h[0],new THREE.Vector3().crossVectors(ax,h[0])).scale(V3(0.001012,0.001012,0.001012)).setPosition(pt.x,pt.y,pt.z);
+      PARTS.jointRail.forEach(function(q){if(!h[1](q.name))return;var jm=new THREE.Mesh(q.g,M.steel);jm.position.set(0,-26.8,0);jm.castShadow=true;jm.userData.part=PN("jointRail");gq.add(jm);});
+      group.add(gq);
+    });
+    return true;
+  }
+  G.segs.forEach(function(sg,i){
+    if(!sg.brk)return;
+    var jp=V3(sg.p.x,sg.p.y+railC,sg.p.z);
+    if(!(PARTS.jointRail&&S.rail==="steel"&&railJoint(jp,dir3(G.segs[i-1]),dir3(sg))))knuckle(jp,G.segs[i-1],sg,0.0212,0.027);
+  });
+  curPart=PN("elbow");
+  /* rohová spojka ZB-4501: ramena 65 mm, viditelné spáry na obou stranách rohu */
+  G.segs.forEach(function(sg,i){
+    if(!i||sg.brk||Math.abs(sg.turn)<=5)return;
+    var pt=V3(sg.p.x,sg.p.y+railC,sg.p.z),d1=dir3(G.segs[i-1]),d2=dir3(sg);
+    if(Math.abs(Math.abs(sg.turn)-90)>2&&PARTS.jointRail&&S.rail==="steel"&&railJoint(pt,d1,d2))return;
+    bar(0.0219,pt.clone().addScaledVector(d1,-0.066),pt.clone().addScaledVector(d1,-0.063),M.steel,28);
+    bar(0.0219,pt.clone().addScaledVector(d2,0.063),pt.clone().addScaledVector(d2,0.066),M.steel,28);
+  });
+  curPart=null;
+  // náznak stěny u ukončení
+  [["endA",G.segs[0],0,-1],["endB",G.segs[last],G.segs[last].len,1]].forEach(function(w){
+    if(G.run[w[0]]!=="wall")return;
+    var sg=w[1],s=w[2]+w[3]*0.2,y=w[0]==="endA"?sg.p.y:sg.q.y,slope=sg.rise/sg.len*0.15*w[3];
+    var yb=0;G.V.forEach(function(v){yb=Math.min(yb,v.y);});
+    boxAlong(sg,s-0.05,s+0.05,-0.35,0.55,yb-0.15,y+S.H+0.35+slope,M.wall,true);
+  });
+  // výplň
+  if(S.infill==="H"||S.infill==="D"){
+    var off=S.infill==="H"?0.041:0,r=0.006;
+    var vs=G.V.map(function(v,i){
+      var a=i>0?G.segs[i-1].n:null,b=i<G.segs.length?G.segs[i].n:null,nx,nz;
+      if(a&&b){var dot=a[0]*b[0]+a[1]*b[1],f=1/(1+Math.max(-0.6,dot));nx=(a[0]+b[0])*f;nz=(a[1]+b[1])*f;}
+      else{var o=a||b;nx=o[0];nz=o[1];}
+      return {x:v.x+nx*off*fs,z:v.z+nz*off*fs,y:v.y};
+    });
+    ys.forEach(function(yy){
+      var rp=[];
+      G.segs.forEach(function(sg,i){
+        var a=V3(vs[i].x,vs[i].y+yy,vs[i].z),b=V3(vs[i+1].x,vs[i+1].y+yy,vs[i+1].z),d=dir3(sg);
+        curPart={n:"Ukončenie na rúrku ø 12",c:"51017-240-12"};
+        if(i===0){a.addScaledVector(d,-0.035);rp.push(a);rodCap(a,d.clone().negate());}
+        if(i===last){b.addScaledVector(d,0.035);rodCap(b,d);}
+        rp.push(b);
+      });
+      curPart={n:"Výplň, rúrka nerez ø 12 × 1,5 mm",c:""};
+      tube(rp,r,M.steel,10);
+      curPart=PN("jointRod");
+      G.segs.forEach(function(sg,i){if(sg.brk)knuckle(V3(vs[i].x,vs[i].y+yy,vs[i].z),G.segs[i-1],sg,0.0075,0.016);});
+    });
+  }else if(S.infill==="S"){
+    for(var bi=0;bi<G.posts.length-1;bi++){
+      var A=G.posts[bi],B=G.posts[bi+1],pl=[[A.so,A.sOut+0.05]],k;
+      for(k=A.so;k<B.si;k++)pl.push([k,G.segs[k].len]);
+      pl.push([B.si,B.sIn-0.05]);
+      var pos=[],idx=[];
+      pl.forEach(function(q,qi){
+        var sg=G.segs[q[0]],x=sg.p.x+sg.u[0]*q[1],z=sg.p.z+sg.u[1]*q[1],y=pitch(sg,q[1]);
+        pos.push(x,y+0.1,z,x,y+H-0.17,z);
+        if(qi){var o=2*(qi-1);idx.push(o,o+2,o+3,o,o+3,o+1);}
+      });
+      var g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));g.setIndex(idx);g.computeVertexNormals();
+      group.add(new THREE.Mesh(g,M.glass));
+      [pl[0],pl[pl.length-1]].forEach(function(q,e){
+        var sg=G.segs[q[0]],sc=q[1]+(e?0.005:-0.005),ang=-Math.atan2(sg.u[1],sg.u[0]);
+        [0.28,H-0.35].forEach(function(dy){var c=put(new THREE.BoxGeometry(0.05,0.062,0.03),M.steel,sg.p.x+sg.u[0]*sc,pitch(sg,sc)+dy,sg.p.z+sg.u[1]*sc);c.rotation.y=ang;});
+      });
+    }
+  }
+}
+function build(){
+  if(!ok)return;
+  group.traverse(function(o){if(o.geometry&&!o.geometry.userData.shared)o.geometry.dispose();});
+  while(group.children.length)group.remove(group.children[0]);
+  M=S.draw?MD:MR;
+  /* povrchová úprava kovu: broušená nerez nebo černá matná */
+  if(MR.steel.userData.fin!==S.finish){
+    [MR.steel,MR.steel2].forEach(function(m){
+      var blk=S.finish==="cerna";
+      m.color.set(blk?0x121315:0xc4c8cc);m.metalness=blk?0.25:1;m.roughness=blk?0.55:0.4;m.envMapIntensity=blk?0.6:1.05;
+      m.roughnessMap=blk?null:MR.steel.userData.br;m.bumpMap=blk?null:MR.steel.userData.br;m.needsUpdate=true;
+    });
+    MR.steel.userData.fin=S.finish;
+  }
+  if(FLOOR&&FLOOR[S.floor]){MR.slab.map=FLOOR[S.floor].tex;MR.slab.roughness=FLOOR[S.floor].rough;MR.slab.userData.uTile.value=1/FLOOR[S.floor].tile;}
+  var RS=runs(),G=geo(RS[0]);lastG=G;
+  buildFloor(G,RS.length>1);buildRail(G);
+  lastGs=[G];
+  for(var ri=1;ri<RS.length;ri++){var G2=geo(RS[ri]);lastGs.push(G2);buildRail(G2);}
+  if(S.draw){
+    var outl=[];
+    group.traverse(function(o){if(o.isMesh&&(o.material===MD.steel||o.material===MD.wood)&&o.geometry.attributes.normal)outl.push(o);});
+    outl.forEach(function(o){var om=new THREE.Mesh(o.geometry,MD.out);om.raycast=function(){};om.castShadow=false;o.add(om);});
+  }
+  if(hov>=S.segs.length)hov=-1;
+  showHover();
+  if(sel>=0&&!S.draw)lastGs.forEach(function(g2){g2.segs.forEach(function(q){
+    if(segUsr(g2,q)!==sel)return;
+    var hb=bar(0.016,V3(q.p.x,q.p.y+0.02,q.p.z),V3(q.q.x,q.q.y+0.02,q.q.z),MD.hl,12);if(hb)hb.castShadow=false;
+  });});
+  var b=new THREE.Box3();
+  G.V.forEach(function(v){b.expandByPoint(V3(v.x,v.y-0.15,v.z));b.expandByPoint(V3(v.x,v.y+S.H,v.z));});
+  b.getCenter(center);
+  var sz=new THREE.Vector3();b.getSize(sz);fitR=0.5*sz.length()+0.5;
+  sun.position.set(center.x+fitR*0.8+2,center.y+fitR*1.6+4,center.z+fitR*0.9+3);sun.target.position.copy(center);
+  sun.castShadow=S.shadow&&!S.draw;
+  var sd2=fitR+2,sc=sun.shadow.camera;sc.left=-sd2;sc.right=sd2;sc.top=sd2;sc.bottom=-sd2;sc.near=0.5;sc.far=fitR*5+40;sc.updateProjectionMatrix();
+  dirty=true;
+}
+function showHover(){
+  if(!ok)return;
+  if(!hovGroup){hovGroup=new THREE.Group();scene.add(hovGroup);}
+  while(hovGroup.children.length){var o=hovGroup.children[0];o.geometry.dispose();hovGroup.remove(o);}
+  canvas.style.cursor=hov>=0?"pointer":"grab";
+  if(hov>=0&&hov!==sel&&lastG&&!S.draw)lastGs.forEach(function(g2){g2.segs.forEach(function(q){
+    if(segUsr(g2,q)!==hov)return;
+    var a=V3(q.p.x,q.p.y+0.02,q.p.z),b=V3(q.q.x,q.q.y+0.02,q.q.z),d=new THREE.Vector3().subVectors(b,a),len=d.length();
+    var m=new THREE.Mesh(new THREE.CylinderGeometry(0.02,0.02,len,12),MD.hov);
+    m.position.copy(a).addScaledVector(d,0.5);m.quaternion.setFromUnitVectors(Yax,d.normalize());hovGroup.add(m);
+    /* jemné podsvícení celého pole zábradlí */
+    var pos=[q.p.x,q.p.y,q.p.z,q.q.x,q.q.y,q.q.z,q.q.x,q.q.y+S.H,q.q.z,q.p.x,q.p.y+S.H,q.p.z],g=new THREE.BufferGeometry();
+    g.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));g.setIndex([0,1,2,0,2,3]);
+    hovGroup.add(new THREE.Mesh(g,MD.hovFill));
+  });});
+  dirty=true;
+}
+function placeCamera(){
+  var r,hgt=stage.clientHeight||300;
+  if(S.draw){
+    var hh=fitR*zoom*(aspect<1?1/aspect:1)*0.9;
+    ortho.left=-hh*aspect;ortho.right=hh*aspect;ortho.top=hh;ortho.bottom=-hh;ortho.updateProjectionMatrix();
+    r=fitR*4+60;panK=2*hh/hgt;if(MD&&MD.out)MD.out.uniforms.w.value=panK*0.75;
+  }else{
+    var vf=persp.fov*Math.PI/360,hf=Math.atan(Math.tan(vf)*aspect);
+    r=fitR/Math.sin(Math.min(vf,hf))*0.95*zoom;panK=2*r*Math.tan(vf)/hgt;
+  }
+  target.copy(center).add(pan);
+  camera.position.set(target.x+r*Math.sin(ph)*Math.sin(th),target.y+r*Math.cos(ph),target.z+r*Math.sin(ph)*Math.cos(th));
+  camera.lookAt(target);camera.updateMatrixWorld();
+  var vc=$("vcIn");if(vc)vc.style.transform="rotateX("+(-(Math.PI/2-ph)*180/Math.PI).toFixed(2)+"deg) rotateY("+(-th*180/Math.PI).toFixed(2)+"deg)";
+}
+function curH(){return panK*(stage.clientHeight||300)/2;}
+function doPan(dx,dy){
+  var k=panK;
+  pan.addScaledVector(new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld,0),-dx*k).addScaledVector(new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld,1),dy*k);
+}
+var VIEWS={iso:[-0.75,1.12],front:[0,Math.PI/2],side:[Math.PI/2,Math.PI/2],top:[0,0.02],back:[Math.PI,Math.PI/2],left:[-Math.PI/2,Math.PI/2],iso1:[Math.PI/4,0.9553],iso2:[-Math.PI/4,0.9553],iso3:[3*Math.PI/4,0.9553],iso4:[-3*Math.PI/4,0.9553]};
+function setView(v){
+  view=v;markView();
+  var d=VIEWS[v][0]-th;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;
+  camT={th:th+d,ph:VIEWS[v][1],zoom:1};dirty=true;
+}
+function markView(){document.querySelectorAll("#views button[data-view],#vcube button[data-view]").forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-view")===view));});}
+function renderImage(){
+  if(!ok)return;
+  var W=1800,H=1200,F=96,keep={sh:S.shadow,sel:sel,hov:hov,pr:renderer.getPixelRatio()};
+  if(camT){th=camT.th;ph=camT.ph;zoom=camT.zoom;pan.set(0,0,0);camT=null;}
+  S.shadow=!S.draw;sel=-1;hov=-1;build();
+  renderer.setPixelRatio(1);renderer.setSize(W,H,false);aspect=W/H;persp.aspect=aspect;persp.updateProjectionMatrix();
+  placeCamera();renderer.render(scene,camera);
+  var PW=S.draw?680:0,cv=document.createElement("canvas");cv.width=W+PW;cv.height=H+F;
+  var g=cv.getContext("2d");
+  if(S.draw){g.fillStyle="#ffffff";g.fillRect(0,0,W,H);}
+  else{var gr=g.createRadialGradient(W/2,H*0.3,50,W/2,H*0.5,W*0.8);gr.addColorStop(0,"#f7f9fd");gr.addColorStop(1,"#cfd7e6");g.fillStyle=gr;g.fillRect(0,0,W,H);}
+  g.drawImage(renderer.domElement,0,0,W,H);
+  if(S.draw){g.save();drawDims(g,W,H,2);g.restore();}
+  var cM=calc();
+  if(PW){
+    /* pravý sloupec výkresu: rozpis řezů a soupis materiálu */
+    g.fillStyle="#ffffff";g.fillRect(W,0,PW,H);g.fillStyle="#15181d";g.fillRect(W,0,1.5,H);
+    var px=W+34,pr2=W+PW-34,py=58,maxW=PW-68;
+    function fit(t,w){if(g.measureText(t).width<=w)return t;while(t.length>4&&g.measureText(t+"…").width>w)t=t.slice(0,-1);return t+"…";}
+    function wrap(t,w){var ws=t.split(" "),ln="",o=[];ws.forEach(function(x){var n=ln?ln+" "+x:x;if(g.measureText(n).width>w&&ln){o.push(ln);ln=x;}else ln=n;});if(ln)o.push(ln);return o;}
+    g.textBaseline="alphabetic";g.textAlign="left";
+    g.fillStyle="#0A0A0A";g.font="700 28px Figtree, Arial, sans-serif";g.fillText("Rezný plán",px,py);py+=14;
+    cutLines(cM).forEach(function(L){
+      if(py>H*0.5)return;
+      if(L.h){py+=30;g.fillStyle="#15181d";g.font="700 20px Figtree, Arial, sans-serif";g.fillText(L.h,px,py);py+=24;g.font="400 17px Figtree, Arial, sans-serif";g.fillStyle="#4a5260";g.fillText(fit(L.t.replace(/^, /,""),maxW),px,py);}
+      else{g.font=(L.note?"400 16px":"500 18px")+" Figtree, Arial, sans-serif";g.fillStyle=L.note?"#6a7280":"#15181d";wrap(L.t,maxW-(L.note?0:16)).forEach(function(w2){py+=25;g.fillText(w2,px+(L.note?0:16),py);});}
+    });
+    py+=54;g.fillStyle="#0A0A0A";g.font="700 28px Figtree, Arial, sans-serif";g.fillText("Súpis materiálu",px,py);py+=12;
+    var rowH=Math.min(27,Math.max(19,(H-30-py)/Math.max(1,cM.items.length))),fs=Math.round(rowH*0.66);
+    cM.items.forEach(function(it){
+      py+=rowH;if(py>H-14)return;
+      g.font="600 "+fs+"px Figtree, Arial, sans-serif";g.fillStyle="#15181d";g.textAlign="right";var q=qty(it);g.fillText(q,pr2,py);
+      g.textAlign="left";g.font="400 "+fs+"px Figtree, Arial, sans-serif";g.fillText(fit(it.name+(it.code?"  ["+it.code+"]":""),maxW-g.measureText(q).width-26),px,py);
+    });
+    g.textAlign="left";
+  }
+  var W0=W;W=W+PW;
+  g.fillStyle="#ffffff";g.fillRect(0,H,W,F);g.fillStyle="#0A0A0A";g.fillRect(0,H,W,4);
+  var lg=document.querySelector(".logo"),lx=40;
+  try{if(lg&&lg.complete&&lg.naturalWidth){var lh=40,lw=lh*lg.naturalWidth/lg.naturalHeight;g.drawImage(lg,lx,H+28,lw,lh);lx+=lw+30;}}catch(_){}
+  var c=calc();
+  g.fillStyle="#1c1f24";g.font="500 26px Figtree, Arial, sans-serif";g.textBaseline="middle";
+  if(lx===40){g.font="700 34px Figtree, Arial, sans-serif";g.fillStyle="#0A0A0A";g.fillText("Adlify",40,H+50);lx=150;g.fillStyle="#1c1f24";g.font="500 26px Figtree, Arial, sans-serif";}
+  g.textAlign="left";
+  g.fillText((S.draw?"Výkres zábradlia, rozmery v "+S.unit+"  ·  ":"Zábradlie ")+withU(c.len3)+"  ·  výška "+withU(S.H)+"  ·  "+INFILL[S.infill],lx,H+50);
+  g.textAlign="right";g.font="700 30px Figtree, Arial, sans-serif";g.fillText("orientačne "+money(c.total),W-40,H+50);
+  var asPng=S.draw,url="";try{url=asPng?cv.toDataURL("image/png"):cv.toDataURL("image/jpeg",0.92);}catch(_){}
+  lastCv=cv;lastPng=asPng;$("renderMsg").textContent="";$("renderTitle").textContent=asPng?"Výkres zábradlia":"Render zábradlia";
+  S.shadow=keep.sh;sel=keep.sel;hov=keep.hov;renderer.setPixelRatio(keep.pr);resize();build();
+  if(!url)return;
+  $("renderImg").src=url;$("renderModal").hidden=false;$("renderBack").hidden=false;
+}
+function closeRender(){$("renderModal").hidden=true;$("renderBack").hidden=true;}
+function resize(){
+  if(!ok)return;
+  var w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;
+  renderer.setSize(w,h,false);aspect=w/h;persp.aspect=aspect;persp.updateProjectionMatrix();dirty=true;
+}
+var NSV="http://www.w3.org/2000/svg";
+function drawDims(ctx,w,h,sc){
+  /* kóty výkresu: do SVG nad náhledem, nebo do plátna při ukládání obrázku */
+  var svg=$("dims");
+  if(!ctx)while(svg.firstChild)svg.removeChild(svg.firstChild);
+  if(!S.draw||!lastG)return;
+  sc=sc||1;if(!ctx){w=stage.clientWidth;h=stage.clientHeight;}
+  var G=lastG;
+  if(ctx){ctx.strokeStyle="#15181d";ctx.lineWidth=sc*0.8;ctx.textBaseline="alphabetic";ctx.textAlign="center";}
+  function pr(x,y,z){var v=V3(x,y,z).project(camera);return [(v.x+1)/2*w,(1-v.y)/2*h];}
+  function ln(a,b){
+    if(ctx){ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();return;}
+    var l=document.createElementNS(NSV,"line");l.setAttribute("x1",a[0]);l.setAttribute("y1",a[1]);l.setAttribute("x2",b[0]);l.setAttribute("y2",b[1]);svg.appendChild(l);
+  }
+  function txt(x,y,label,small){
+    if(ctx){
+      ctx.font="500 "+((small?10:11)*sc)+"px Figtree, Arial, sans-serif";ctx.lineWidth=3*sc;ctx.strokeStyle="#ffffff";ctx.strokeText(label,x,y);
+      ctx.fillStyle="#15181d";ctx.fillText(label,x,y);ctx.strokeStyle="#15181d";ctx.lineWidth=sc*0.8;return;
+    }
+    var t=document.createElementNS(NSV,"text");t.setAttribute("x",x);t.setAttribute("y",y);t.setAttribute("text-anchor","middle");if(small)t.setAttribute("class","sm");t.textContent=label;svg.appendChild(t);
+  }
+  function dim(a,b,label,off,small,keep){
+    var dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy);if(L<(keep?12:small?26:42)*sc)return;
+    off*=sc;
+    var nx=-dy/L,ny=dx/L;
+    if(Math.abs(ny)>0.3){if(ny<0){nx=-nx;ny=-ny;}}else if(nx>0){nx=-nx;ny=-ny;}
+    if(small&&!keep){off=Math.abs(off);nx=-nx;ny=-ny;}
+    var a2=[a[0]+nx*off,a[1]+ny*off],b2=[b[0]+nx*off,b[1]+ny*off],e1=4*sc,e2=5*sc,tk=3*sc;
+    ln([a[0]+nx*e1,a[1]+ny*e1],[a2[0]+nx*e2,a2[1]+ny*e2]);ln([b[0]+nx*e1,b[1]+ny*e1],[b2[0]+nx*e2,b2[1]+ny*e2]);ln(a2,b2);
+    [a2,b2].forEach(function(p){ln([p[0]-tk,p[1]+tk],[p[0]+tk,p[1]-tk]);});
+    txt((a2[0]+b2[0])/2+nx*13*sc,(a2[1]+b2[1])/2+ny*13*sc+4*sc,label,small);
+  }
+  G.segs.forEach(function(sg){
+    var base=Math.min(sg.p.y,sg.q.y)-0.15;
+    dim(pr(sg.p.x,base,sg.p.z),pr(sg.q.x,base,sg.q.z),toU(sg.len),22);
+    if(sg.nR){
+      var top=sg.rise>0?sg.q:sg.p,lowY=Math.min(sg.p.y,sg.q.y);
+      dim(pr(top.x,lowY,top.z),pr(top.x,lowY+Math.abs(sg.rise),top.z),toU(Math.abs(sg.rise)),-22);
+    }
+  });
+  G.segs.forEach(function(sg){
+    if(!sg.nR)return;
+    var lo=sg.rise>0?sg.p:sg.q,hi=sg.rise>0?sg.q:sg.p,yL=lo.y+S.H+0.0;
+    var A=pr(lo.x,yL,lo.z),Bq=pr(hi.x,hi.y+S.H,hi.z),Hq=pr(hi.x,yL,hi.z);
+    var vx=Bq[0]-A[0],vy=Bq[1]-A[1],hx=Hq[0]-A[0],hy=Hq[1]-A[1],Lv=Math.hypot(vx,vy),Lh=Math.hypot(hx,hy);
+    if(Lv<60*sc||Lh<40*sc||Math.abs(vx*hy-vy*hx)/(Lv*Lh)<0.12)return;
+    var R=Math.min(70*sc,Lh*0.45),a0=Math.atan2(hy,hx),a1=Math.atan2(vy,vx),da=a1-a0;while(da>Math.PI)da-=2*Math.PI;while(da<-Math.PI)da+=2*Math.PI;
+    ln(A,[A[0]+hx/Lh*(R+14*sc),A[1]+hy/Lh*(R+14*sc)]);
+    var prev=null,k;for(k=0;k<=10;k++){var aa=a0+da*k/10,pt=[A[0]+Math.cos(aa)*R,A[1]+Math.sin(aa)*R];if(prev)ln(prev,pt);prev=pt;}
+    var am=a0+da/2;txt(A[0]+Math.cos(am)*(R+26*sc),A[1]+Math.sin(am)*(R+26*sc)+4*sc,slopeDeg(sg)+"°");
+  });
+  var v0=G.V[0];dim(pr(v0.x,v0.y,v0.z),pr(v0.x,v0.y+S.H,v0.z),toU(S.H),30);
+  if(!S.dimPosts)return;
+  /* rozteče sloupků: řetězová kóta nad madlem, každá strana na vlastním řádku */
+  lastGs.forEach(function(g2,gi){
+    for(var pi=0;pi<g2.posts.length-1;pi++){
+      var A=g2.posts[pi],B=g2.posts[pi+1],d2=Math.hypot(B.x-A.x,B.z-A.z);
+      if(A.so!==B.si){d2=B.sIn-A.sOut;for(var kk=A.so;kk<B.si;kk++)d2+=g2.segs[kk].len;}
+      dim(pr(A.x,A.py+S.H,A.z),pr(B.x,B.py+S.H,B.z),toU(d2),16+gi*20,true);
+    }
+  });
+  /* rozteč výplně: svislá řetězová kóta u prvního sloupku */
+  var p0=G.posts[0],cuts=null;
+  if(p0&&(S.infill==="H"||S.infill==="D")){var ys=rowYs();cuts=[[0,ys[0]],[ys[0],ys[1]],[ys[ys.length-1],S.H]];}
+  else if(p0&&S.infill==="S")cuts=[[0,0.1],[0.1,S.H-0.17],[S.H-0.17,S.H]];
+  if(cuts)cuts.forEach(function(c2){dim(pr(p0.x,p0.py+c2[0],p0.z),pr(p0.x,p0.py+c2[1],p0.z),toU(c2[1]-c2[0]),58,true,true);});
+}
+var meas={on:false,pts:[]};
+/* měření: dva body, přichytávání na osy sloupků, konce úseků, madlo a řady výplně */
+function measSnap(mx,my,w,h){
+  var best=null,bd=14,ys=(S.infill==="H"||S.infill==="D")?rowYs():[];
+  function tryP(x,y,z){var v=V3(x,y,z).project(camera),d=Math.hypot((v.x+1)/2*w-mx,(1-v.y)/2*h-my);if(d<bd){bd=d;best=V3(x,y,z);}}
+  lastGs.forEach(function(g2){
+    g2.V.forEach(function(v){tryP(v.x,v.y,v.z);tryP(v.x,v.y+S.H,v.z);});
+    g2.posts.forEach(function(p){tryP(p.x,p.py,p.z);tryP(p.x,p.py+S.H,p.z);ys.forEach(function(yy){tryP(p.x,p.py+yy,p.z);});});
+  });
+  return best;
+}
+function measClick(e){
+  var r=canvas.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top,pt=measSnap(mx,my,r.width,r.height);
+  if(!pt){
+    var rc=new THREE.Raycaster(),nd=new THREE.Vector2(mx/r.width*2-1,-my/r.height*2+1);rc.setFromCamera(nd,camera);
+    var hits=rc.intersectObjects(group.children,true).filter(function(h){return h.object.isMesh&&h.object.material!==MR.shadow&&h.object.material!==MD.hl&&h.object.material!==MD.out;});
+    if(hits.length)pt=hits[0].point.clone();
+    else if(S.draw)pt=V3(nd.x,nd.y,0).unproject(camera);
+  }
+  if(!pt)return;
+  if(meas.pts.length>=2)meas.pts=[];
+  meas.pts.push(pt);dirty=true;
+}
+function drawMeasure(){
+  if(!meas.on||!meas.pts.length)return;
+  var svg=$("dims"),w=stage.clientWidth,h=stage.clientHeight;
+  function el(tag,at){var e=document.createElementNS(NSV,tag);for(var k in at)e.setAttribute(k,at[k]);e.setAttribute("class","ms");svg.appendChild(e);return e;}
+  var sp=meas.pts.map(function(p){var v=p.clone().project(camera);return [(v.x+1)/2*w,(1-v.y)/2*h];});
+  if(sp.length===2){
+    el("line",{x1:sp[0][0],y1:sp[0][1],x2:sp[1][0],y2:sp[1][1]});
+    var d=new THREE.Vector3().subVectors(meas.pts[1],meas.pts[0]),len=d.length(),lab;
+    if(S.draw){
+      /* ve výkresu se měří v rovině pohledu: celková, vodorovná a svislá vzdálenost na papíře */
+      var vd=new THREE.Vector3();camera.getWorldDirection(vd);var dep=d.dot(vd),flat=d.clone().addScaledVector(vd,-dep);
+      var up=V3(0,1,0).applyQuaternion(camera.quaternion),dv=Math.abs(flat.dot(up)),dh=Math.sqrt(Math.max(0,flat.lengthSq()-dv*dv));
+      lab=toU(flat.length())+" "+S.unit+(dh>0.0005&&dv>0.0005?"  (vodorovne "+toU(dh)+", zvislo "+toU(dv)+")":"");
+    }else lab=toU(len)+" "+S.unit+(Math.abs(d.y)>0.0005&&Math.abs(Math.abs(d.y)-len)>0.0005?"  (výška "+toU(Math.abs(d.y))+")":"");
+    var t=el("text",{x:(sp[0][0]+sp[1][0])/2,y:(sp[0][1]+sp[1][1])/2-10,"text-anchor":"middle"});t.textContent=lab;
+  }
+  sp.forEach(function(q){el("circle",{cx:q[0],cy:q[1],r:4.5});});
+}
+function loop(){
+  if(camT){
+    var k=0.2;th+=(camT.th-th)*k;ph+=(camT.ph-ph)*k;zoom+=(camT.zoom-zoom)*k;pan.multiplyScalar(1-k);
+    if(Math.abs(camT.th-th)<0.002&&Math.abs(camT.ph-ph)<0.002&&Math.abs(camT.zoom-zoom)<0.002&&pan.lengthSq()<1e-6){th=camT.th;ph=camT.ph;zoom=camT.zoom;pan.set(0,0,0);camT=null;}
+    dirty=true;
+  }
+  if(dirty){dirty=false;placeCamera();renderer.render(scene,camera);drawDims();drawMeasure();}
+  requestAnimationFrame(loop);
+}
+if(ok){
+  var pts={},pinch=0;
+  canvas.addEventListener("pointerdown",function(e){camT=null;pts[e.pointerId]={x:e.clientX,y:e.clientY,sx:e.clientX,sy:e.clientY,solo:Object.keys(pts).length===0,b:e.button,sh:e.shiftKey};try{canvas.setPointerCapture(e.pointerId);}catch(_){}});
+  canvas.addEventListener("contextmenu",function(e){e.preventDefault();});
+  canvas.addEventListener("pointermove",function(e){
+    var p=pts[e.pointerId];if(!p)return;
+    var ids=Object.keys(pts),dx=e.clientX-p.x,dy=e.clientY-p.y;
+    if(ids.length===1){
+      if(S.mode==="pan"||p.b===2||p.b===1||p.sh)doPan(dx,dy);
+      else{th-=dx*0.008;ph=clamp(ph-dy*0.006,0.02,Math.PI/2);if(view){view="";markView();}}
+      p.x=e.clientX;p.y=e.clientY;
+    }else if(ids.length===2){
+      p.x=e.clientX;p.y=e.clientY;
+      doPan(dx/2,dy/2);
+      var a=pts[ids[0]],b=pts[ids[1]],dist=Math.hypot(a.x-b.x,a.y-b.y);
+      if(pinch)zoom=clamp(zoom*pinch/dist,0.08,2.5);
+      pinch=dist;
+    }
+    dirty=true;
+  });
+  /* který úsek je pod ukazatelem: nejdřív paprsek do modelu, mezi tyčemi nejbližší zábradlí na obrazovce */
+  function pickSeg(e){
+    var r=canvas.getBoundingClientRect(),rc=new THREE.Raycaster();
+    rc.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),camera);
+    var hits=rc.intersectObjects(group.children,true).filter(function(h){return h.object.isMesh&&h.object.material!==MR.shadow&&h.object.material!==MD.hl;});
+    if(!hits.length){
+      var mx=e.clientX-r.left,my=e.clientY-r.top,near=-1,nd2=46;
+      lastGs.forEach(function(g2){g2.segs.forEach(function(q){
+        var A=V3(q.p.x,q.p.y+S.H/2,q.p.z).project(camera),B=V3(q.q.x,q.q.y+S.H/2,q.q.z).project(camera);
+        var ax=(A.x+1)/2*r.width,ay=(1-A.y)/2*r.height,bx=(B.x+1)/2*r.width,by=(1-B.y)/2*r.height;
+        var wx=bx-ax,wy=by-ay,tt=clamp(((mx-ax)*wx+(my-ay)*wy)/(wx*wx+wy*wy||1),0,1),dd=Math.hypot(mx-ax-wx*tt,my-ay-wy*tt)-S.H*0.25*r.height/(2*curH());
+        if(dd<nd2){nd2=dd;near=segUsr(g2,q);}
+      });});
+      return near;
+    }
+    var pt=hits[0].point,best=-1,bd=1e9;
+    lastGs.forEach(function(g2){g2.segs.forEach(function(q){
+      var vx=q.q.x-q.p.x,vz=q.q.z-q.p.z,t=clamp(((pt.x-q.p.x)*vx+(pt.z-q.p.z)*vz)/(vx*vx+vz*vz||1),0,1),d=Math.hypot(pt.x-q.p.x-vx*t,pt.z-q.p.z-vz*t);
+      if(d<bd-1e-6){bd=d;best=segUsr(g2,q);}
+    });});
+    return best;
+  }
+  /* který díl je pod ukazatelem: název a kód pro bublinu v modelu */
+  function pickPart(e){
+    var r=canvas.getBoundingClientRect(),rc=new THREE.Raycaster();
+    rc.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),camera);
+    var hits=rc.intersectObjects(group.children,true),i,o;
+    for(i=0;i<hits.length;i++){o=hits[i].object;if(!o.isMesh||o.material===MR.shadow||o.material===MD.hl||o.material===MD.hov||o.material===MD.hovFill)continue;return o.userData.part||null;}
+    return null;
+  }
+  var pbT=0;
+  function showPart(pt,segI){
+    var b=$("partBar");clearTimeout(pbT);
+    if(!pt){b.hidden=true;return;}
+    b.textContent="";var t=document.createElement("b");t.textContent=pt.n;b.appendChild(t);
+    var sm=document.createElement("small");sm.textContent=(pt.c?"Kód "+pt.c+" · ":"")+(segI>=0?segName(segI):"");b.appendChild(sm);
+    b.hidden=false;pbT=setTimeout(function(){b.hidden=true;},6000);
+  }
+  var hovBusy=false;
+  canvas.addEventListener("pointermove",function(e){
+    if(e.pointerType!=="mouse"||Object.keys(pts).length||hovBusy||meas.on)return;
+    hovBusy=true;
+    requestAnimationFrame(function(){
+      hovBusy=false;
+      var h=pickSeg(e),tip=$("hovTip");
+      if(h!==hov){hov=h;showHover();}
+      if(h>=0){var r=canvas.getBoundingClientRect();tip.hidden=false;tip.style.left=(e.clientX-r.left)+"px";tip.style.top=(e.clientY-r.top)+"px";var hp=pickPart(e);tip.textContent=(hp?hp.n+(hp.c?" · "+hp.c:"")+"\n":"")+segName(h)+(h===sel?" · vybrané":" · ťuknutím upravíte");}
+      else tip.hidden=true;
+    });
+  });
+  canvas.addEventListener("pointerleave",function(){if(hov>=0){hov=-1;showHover();}$("hovTip").hidden=true;});
+  var upc=function(e){
+    var p=pts[e.pointerId];delete pts[e.pointerId];pinch=0;
+    if(!p||e.type!=="pointerup"||!p.solo||Object.keys(pts).length||p.b!==0||Math.hypot(e.clientX-p.sx,e.clientY-p.sy)>6)return;
+    if(meas.on){measClick(e);return;}
+    var hit=pickSeg(e),tp=pickPart(e);if(hit!==sel){sel=hit;update();}
+    showPart(tp,hit);
+  };
+  canvas.addEventListener("pointerup",upc);canvas.addEventListener("pointercancel",upc);
+  canvas.addEventListener("wheel",function(e){e.preventDefault();camT=null;zoom=clamp(zoom*(e.deltaY>0?1.08:0.93),0.08,2.5);dirty=true;},{passive:false});
+  if(window.ResizeObserver)new ResizeObserver(resize).observe(stage);else window.addEventListener("resize",resize);
+  $("views").addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    if(b.id==="renderBtn"){renderImage();return;}
+    if(b.id==="dimBtn"){S.dimPosts=!S.dimPosts;b.setAttribute("aria-pressed",String(S.dimPosts));dirty=true;return;}
+    if(b.id==="measBtn"){
+      meas.on=!meas.on;meas.pts=[];b.setAttribute("aria-pressed",String(meas.on));stage.classList.toggle("measuring",meas.on);
+      if(meas.on){hov=-1;showHover();$("hovTip").hidden=true;}
+      $("hint").textContent=meas.on?"Meranie: ťuknite na prvý a druhý bod. Body sa prichytávajú na stĺpiky, konce úsekov, madlo a rady výplne.":"Ťuknutím na úsek ho upravíte";
+      dirty=true;return;
+    }
+    if(b.id==="shadowBtn"){S.shadow=!S.shadow;b.setAttribute("aria-pressed",String(S.shadow));build();return;}
+    if(b.id==="drawView"){
+      S.draw=!S.draw;camera=S.draw?ortho:persp;stage.classList.toggle("paper",S.draw);b.setAttribute("aria-pressed",String(S.draw));
+      $("hint").style.display=S.draw?"none":"";$("dimBtn").hidden=!S.draw;
+      $("renderBtn").hidden=!S.draw;
+      if(S.draw&&(view==="iso"||view===""))setView("front");
+      build();
+    }else setView(b.getAttribute("data-view"));
+  });
+  markView();resize();
+}else{
+  $("hint").textContent="3D náhľad sa v tomto prehliadači nepodarilo spustiť, výpočet funguje ďalej.";
+  $("views").style.display="none";
+}
+
+/* ---------- ovládání ---------- */
+function update(light){
+  if(S.infill==="D"&&S.rows>5){S.rows=5;S.B=BSTD[5];}
+  renderUI(light);build();
+}
+var NUM={side:1,H:1,stock:1};
+document.querySelectorAll("[data-k]").forEach(function(seg){
+  seg.addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    var key=seg.getAttribute("data-k"),v=b.getAttribute("data-v");
+    S[key]=NUM[key]?Number(v):v;if(key==="mode")renderUI(true);else update();
+  });
+});
+$("Hin").addEventListener("change",function(){var v=fromU(this.value);if(v!=null)S.H=clamp(v,0.8,1.3);this.blur();update();});
+$("Bin").addEventListener("change",function(){var v=fromU(this.value);if(v!=null)S.B=clamp(v,0.1,0.4);this.blur();update();});
+$("Win").addEventListener("change",function(){var v=fromU(this.value);if(v!=null)S.walk=clamp(v,0.5,5);this.blur();update();});
+$("rows").addEventListener("input",function(){S.rows=Number(this.value);S.B=BSTD[S.rows]||S.B;update(true);});
+$("addBtn").addEventListener("click",function(){if(S.segs.length<MAXSEG){S.segs.push({len:1.5,turn:0,rise:0});update();}});
+$("undoBtn").addEventListener("click",function(){if(S.segs.length>1){S.segs.pop();update();}});
+$("resetBtn").addEventListener("click",function(){S.segs=[{len:2,turn:0,rise:0}];planAuto=true;update();});
+$("drawBtn").addEventListener("click",function(){drawMode=!drawMode;planAuto=true;renderUI(true);});
+/* ---------- sdílení: odkaz se zadáním, e-mail a tisk do PDF ---------- */
+var SHARE_KEYS=["unit","segs","side","walk","endA","endB","H","infill","rows","anchor","rail","stock","B","fill","floor","finish"];
+function shareLink(){
+  var o={};SHARE_KEYS.forEach(function(k){o[k]=S[k];});
+  var b=btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+  return location.href.split("#")[0]+"#k="+b;
+}
+/* souhrn po skupinách: bez názvů a kódů zboží z e-shopu */
+function shareRows(c){
+  var G=[["Stĺpiky",/^Stĺpik /],["Madlo",/^Madlo/],["Výplň",/^Rúrka nerez ø 12|^Sklo/],["Spojky a ukončenia",/^Spojka|^Spoj |^Ukončenie|^Kotvenie bočné na madlo/],["Kotvenie a spojovací materiál",/^Kotva|^Chemická|^Skrutka|^Lepidlo/]],rows=[],rest={n:"Príslušenstvo a ostatné",q:0,s:0};
+  G.forEach(function(g){var r={n:g[0],q:0,s:0};c.items.forEach(function(i){if(!i._g&&g[1].test(i.name)){i._g=1;r.q+=i.unit==="ks"?i.qty:1;r.s+=i.sum;}});if(r.q)rows.push(r);});
+  c.items.forEach(function(i){if(!i._g){rest.q+=i.unit==="ks"?i.qty:1;rest.s+=i.sum;}});if(rest.q)rows.push(rest);
+  return rows;
+}
+function shareText(){
+  var c=calc(),t=["Kalkulácia zábradlia (ukážka Adlify)","","Dĺžka zábradlia "+withU(c.len3)+", výška "+withU(S.H)+", "+INFILL[S.infill]+", kotvenie "+(S.anchor==="top"?"vrchné":"bočné")+".",""];
+  shareRows(c).forEach(function(r){t.push("- "+r.n+": "+fmt.format(r.q)+" ks, "+money(Math.round(r.s)));});
+  t.push("","Orientačná cena s DPH: "+money(c.total),"","Zadanie si môžete otvoriť a upraviť tu:",shareLink());
+  return t.join("\n");
+}
+$("shLink").addEventListener("click",function(){
+  var u=shareLink(),m=$("shMsg");
+  function ok2(){$("shLinkL").textContent="Odkaz skopírovaný";setTimeout(function(){$("shLinkL").textContent="Skopírovať odkaz";},1800);}
+  try{navigator.clipboard.writeText(u).then(ok2,function(){m.textContent=u;});}catch(e){m.textContent=u;}
+});
+$("shMail").addEventListener("click",function(){
+  var href="mailto:?subject="+encodeURIComponent("Kalkulácia zábradlia (ukážka Adlify)")+"&body="+encodeURIComponent(shareText());
+  var a=document.createElement("a");a.href=href;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
+});
+$("shPdf").addEventListener("click",function(){
+  var c=calc(),ps=$("printSheet"),img="";
+  try{placeCamera();renderer.render(scene,camera);img=canvas.toDataURL("image/png");}catch(_){}
+  ps.textContent="";
+  function add(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;ps.appendChild(e);return e;}
+  var lg=add("img","plogo");lg.src="../logo.webp";lg.alt="Adlify";
+  add("h1",null,"Kalkulácia zábradlia");
+  add("div","pmeta",new Date().toLocaleDateString("sk-SK")+"  ·  dĺžka "+withU(c.len3)+"  ·  výška "+withU(S.H)+"  ·  "+INFILL[S.infill]+"  ·  kotvenie "+(S.anchor==="top"?"vrchné":"bočné"));
+  if(img){var pv=add("img","pview");pv.src=img;pv.alt="Náhľad zábradlia";}
+  var tb=add("table"),hr=document.createElement("tr");[["Skupina",""],["Počet","r"],["Cena s DPH","r"]].forEach(function(h){var th=document.createElement("th");th.textContent=h[0];th.className=h[1];hr.appendChild(th);});tb.appendChild(hr);
+  shareRows(c).forEach(function(r){var tr=document.createElement("tr");[[r.n,""],[fmt.format(r.q)+" ks","r"],[money(Math.round(r.s)),"r"]].forEach(function(x){var td=document.createElement("td");td.textContent=x[0];td.className=x[1];tr.appendChild(td);});tb.appendChild(tr);});
+  add("div","ptot","Orientačná cena s DPH: "+money(c.total));
+  add("div","pnote","Cena je orientačná. Záväznú ponuku pripravíme po odoslaní dopytu. Zadanie: "+shareLink());
+  setTimeout(function(){try{window.print();}catch(e){$("shMsg").textContent="Tlač sa tu nespustila. Otvorte konfigurátor priamo v prehliadači.";}},250);
+});
+$("copy").addEventListener("click",function(){
+  var txt=summary(),btn=this,box=$("copyBox");
+  box.value=txt;box.style.display="block";box.scrollIntoView({block:"nearest"});
+  function done(){$("copyLbl").textContent="Skopírované";setTimeout(function(){$("copyLbl").textContent="Skopírovať dopyt";},1800);}
+  try{navigator.clipboard.writeText(txt).then(done,function(){box.select();});}catch(e){box.select();}
+});
+(function(){
+  var m=/[#&]k=([A-Za-z0-9_-]+)/.exec(location.hash||"");if(!m)return;
+  try{
+    var o=JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g,"+").replace(/_/g,"/")))));
+    SHARE_KEYS.forEach(function(k){if(o[k]!=null)S[k]=o[k];});
+    if(!Array.isArray(S.segs)||!S.segs.length)S.segs=defSegs();
+  }catch(_){}
+})();
+initIcons();
+initPlan();
+initPop();
+$("shadowBtn").setAttribute("aria-pressed",String(S.shadow));
+function partGeo(m){
+  var g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(m.p,3));
+  if(m.n)g.setAttribute("normal",new THREE.Float32BufferAttribute(m.n,3));
+  g.setIndex(m.i);if(!m.n)g.computeVertexNormals();g.userData.shared=true;
+  return {g:g,name:m.name,saddle:/1800/.test(m.name)};
+}
+if(ok&&window.fetch)[["holderJoint","parts/holder-joint.json"],["elbow90","parts/elbow90.json"],["jointRail","parts/joint-rail.json"]].forEach(function(e){
+  fetch(e[1]).then(function(r){return r.ok?r.json():null;}).then(function(d){if(!d)return;PARTS[e[0]]=d.map(partGeo);build();}).catch(function(){});
+});
+try{if(window.claude&&window.claude.use)window.claude.use("downloads").then(function(d){dlCap=d;},function(){});}catch(_){}
+$("renderSave").addEventListener("click",function(){
+  var msg=$("renderMsg"),name=lastPng?"zabradlie-vykres.png":"zabradlie.jpg",fallback="Uloženie sa tu nespustilo. Podržte prst na obrázku, na počítači použite pravé tlačidlo.";
+  if(!lastCv)return;
+  lastCv.toBlob(function(blob){
+    if(!blob){msg.textContent="Obrázok sa nepodarilo pripraviť.";return;}
+    if(dlCap){
+      dlCap.save({filename:name,data:blob}).then(function(){msg.textContent="Súbor "+name+" bol odovzdaný na uloženie.";},
+        function(err){msg.textContent=err&&err.code==="declined"?"Uloženie ste zrušili.":fallback;});
+    }else{
+      try{var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();document.body.removeChild(a);msg.textContent="Ak sa sťahovanie nespustilo, podržte prst na obrázku alebo použite pravé tlačidlo.";}
+      catch(e){msg.textContent=fallback;}
+    }
+  },lastPng?"image/png":"image/jpeg",0.92);
+});
+$("vcube").addEventListener("click",function(e){
+  var b=e.target.closest("button[data-view]"),t=e.target.closest("button[data-turn]");
+  if(b){setView(b.getAttribute("data-view"));return;}
+  if(!t)return;
+  /* šipky: otočení o 90° kolem svislé osy, nahoru = shora, dolů = zpět na boční pohled */
+  var ring=["front","side","back","left"],cur=camT?camT.th:th,i=((Math.round(cur/(Math.PI/2))%4)+4)%4,k=t.getAttribute("data-turn");
+  if(k==="up")setView("top");
+  else if(k==="down")setView(ring[i]);
+  else setView(ring[(i+(k==="right"?1:3))%4]);
+});
+(function(){
+  var box=$("extras");
+  EXTRA.forEach(function(x){
+    var l=document.createElement("label");l.className="ex";
+    var c=document.createElement("input");c.type="checkbox";c.addEventListener("change",function(){EXSEL[x.k]=c.checked;update();});
+    var d=document.createElement("div"),b=document.createElement("b"),sm=document.createElement("small"),a=document.createElement("a");
+    b.textContent=x.name;sm.textContent=x.why+" ";a.href=x.url;a.target="_blank";a.rel="noopener";d.appendChild(b);d.appendChild(sm);
+    var pr=document.createElement("span");pr.className="pr";pr.textContent=money(Math.round(x.price));
+    l.appendChild(c);l.appendChild(d);l.appendChild(pr);box.appendChild(l);
+  });
+  var t=document.createElement("p");t.className="note";t.textContent="K tomu vrták 3 až 4 mm na predvŕtanie. Kombinovaný vrták so závitníkom M6 zvládne vŕtanie aj závit naraz.";box.appendChild(t);
+})();
+/* ---------- nápověda: záložky v liště na počítači, tlačítko na mobilu ---------- */
+var HELP={
+ start:["Ako začať",["Zadajte tvar zábradlia: v pôdoryse alebo v zozname úsekov pod ním.","Vyberte pochôdznu stranu, začiatok a koniec (voľný koniec alebo k stene).","Nastavte výšku, výplň, kotvenie a povrchovú úpravu.","Dole vidíte orientačnú cenu. Tlačidlom skopírujete dopyt so súpisom dielov."],"Model sa priebežne prekresľuje. Otáčate ho ťahaním, približujete kolieskom alebo dvoma prstami."],
+ plan:["Pôdorys a úseky",["Body v pôdoryse potiahnete, ťuknutím na úsek ho upravíte.","Tlačidlom Kresliť ťuknutím pridávate ďalšie body. Uhol sa prichytáva po 45° a dĺžka po 50 mm.","Pri každom lome vidíte uhol: zelený štvorček je pravý uhol, oranžová značí neštandardný uhol.","Úseky môžete pomenovať a pri každom zapnúť zábradlie aj na protiľahlej strane.","Ťuknutím na úsek priamo v modeli zmeníte dĺžku a počet stĺpikov."],"Číselné polia majú tlačidlá mínus a plus, krok je 10 mm."],
+ schody:["Schody",["Typ úseku prepnite na Schody nahor alebo Schody nadol.","Zadajte pôdorysnú dĺžku a prevýšenie, alebo schody po stupňoch: počet, výšku a hĺbku jedného stupňa.","Na schodoch sú stĺpiky s nastaviteľným držiakom madla a výplň kopíruje sklon.","V lome medzi schodmi a rovinou sa počíta kĺbová spojka madla aj tyčí."],"Šírka schodov a podesty sa zadáva zvlášť a platí pre celý model."],
+ rozmery:["Rozmery a výplň",["Výška zábradlia je od podlahy po vrch madla.","Tyčová výplň má 4, 5 alebo 6 radov. Prvý rad je 192, 160 alebo 137 mm od podlahy, horný 180 mm pod vrchom madla a zvyšok je rovnomerne.","Najväčší odporúčaný rozostup stĺpikov stráži konfigurátor sám a väčší rozostup označí upozornením.","Pri bočnom kotvení sa dá zvoliť výplň dnu alebo von."],"Upozornenia a odporúčania nájdete v karte Kontrola pravidiel."],
+ vykres:["Výkres a meranie",["Tlačidlo Výkres prepne model na čiarový výkres s kótami.","Kockou vpravo hore volíte pohľad: spredu, zozadu, zľava, sprava, zhora. Šípky otáčajú po 90°, guľôčky v rohoch dávajú izometriu.","Tlačidlo Rozostupy zapína kóty medzi stĺpikmi.","Tlačidlo Merať: ťuknite na dva body. Body sa prichytávajú na stĺpiky, konce úsekov, madlo a rady výplne.","Uložiť výkres vytvorí obrázok aktuálneho pohľadu."],null],
+ montaz:["Montáž madla na stĺpiky",["Ku každému stĺpiku počítajte najmenej 2 skrutky M6×16 s polguľatou hlavou.","Miesto diery označte jamkovačkou, aby vrták po nereze neušiel.","Predvŕtajte vrtákom 3 až 4 mm.","Závit M6 vyrežte závitníkom. Kombinovaný vrták so závitníkom zvládne vŕtanie aj závit naraz.","Pri vŕtaní aj rezaní závitu mažte. Nerez sa bez mazania zadiera a nástroj sa rýchlo otupí.","Po montáži začistite otrepy a stopy po náradí brúsnym rúnom a povrch vyčistite sprejom na nerez."],"Náradie, mazanie a brúsny materiál si môžete pridať k objednávke v karte Odporúčame k montáži.",null],
+ udrzba:["Údržba nerezového zábradlia",["Aj nerez potrebuje údržbu. Bez nej sa na povrchu môžu objaviť stopy korózie.","Pri montáži nepoužívajte náradie, ktoré prišlo do styku so železom. Prach z brúsenia ocele naruší ochrannú vrstvu nerezu.","Prvé čistenie urobte hneď po montáži čistiacim sprejom na nerez.","Čistite pravidelne: v bežnom prostredí raz za 6 až 12 mesiacov, v zaťaženom prostredí raz za 3 až 6 mesiacov.","Ak sa hrdza objaví, odstráňte ju mechanicky a povrch ošetrite prostriedkom na nerez.","Akosť AISI 304 nie je vhodná k bazénom, k moru ani k cestám s hustou premávkou a posypovou soľou."],"Ukážkový text. Vo vašom konfigurátore tu bude váš vlastný návod.",["Chcem takýto konfigurátor","https://adlify.eu/kontakt"]],
+ cena:["Súpis a cena",["Súpis obsahuje stĺpiky, madlo, výplň, spojky, ukončenia, kotvy a spojovací materiál.","Madlo a tyče sa počítajú z predajných dĺžok 3 m alebo 6 m vrátane rezného plánu a odpadu.","Položky s hviezdičkou sú orientačný odhad, ostatné ceny sú z cenníka.","Cena je orientačná a vrátane DPH. Záväznú ponuku dostanete po odoslaní dopytu."],null]
+};
+function openHelp(k){
+  var h=HELP[k]||HELP.start,b=$("helpBody");b.textContent="";
+  var t=document.createElement("h3");t.textContent=h[0];b.appendChild(t);
+  var ul=document.createElement("ul");h[1].forEach(function(x){var li=document.createElement("li");li.textContent=x;ul.appendChild(li);});b.appendChild(ul);
+  if(h[2]){var pp=document.createElement("p");pp.textContent=h[2];b.appendChild(pp);}
+  if(h[3]){var lp=document.createElement("p"),la=document.createElement("a");la.href=h[3][1];la.target="_blank";la.rel="noopener";la.textContent=h[3][0];lp.appendChild(la);b.appendChild(lp);}
+  document.querySelectorAll("[data-help]").forEach(function(x){x.setAttribute("aria-selected",String(x.getAttribute("data-help")===k));});
+  $("helpModal").hidden=false;$("helpBack").hidden=false;
+}
+function closeHelp(){$("helpModal").hidden=true;$("helpBack").hidden=true;document.querySelectorAll("#htabs [data-help]").forEach(function(x){x.setAttribute("aria-selected","false");});}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-help]");if(b)openHelp(b.getAttribute("data-help"));});
+$("helpBtn").addEventListener("click",function(){openHelp("start");});
+$("helpClose").addEventListener("click",closeHelp);$("helpBack").addEventListener("click",closeHelp);
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("helpModal").hidden)closeHelp();});
+$("renderClose").addEventListener("click",closeRender);$("renderBack").addEventListener("click",closeRender);
+update();
+if(ok)loop();
+window.addEventListener("resize",function(){renderUI(true);});
+})();
+</script>
+<script>document.querySelectorAll("#lgs a").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();location.href=a.getAttribute("href")+location.hash;});});</script>
+</body>
+</html>

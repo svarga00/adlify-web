@@ -1,4 +1,152 @@
-<!doctype html><html lang="sk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Ukážky v2 · skúška</title>
-<style>body{font:16px/1.5 system-ui,sans-serif;max-width:560px;margin:48px auto;padding:0 20px;color:#16181b}a{display:block;padding:14px 18px;margin:10px 0;border:1px solid #e3e0d9;border-radius:12px;color:inherit;text-decoration:none;font-weight:600}a:hover{background:#f6f4ef}p{color:#6c6e73}</style>
-<h1>Ukážky konfigurátorov, skúšobná verzia</h1><p>Reálne prostredie, celý dom, 2D návrh a animácie. Ostré ukážky sú zatiaľ bez zmeny.</p>
-<a href="okna/?lang=sk">Okná a balkónové dvere</a><a href="tien/?lang=sk">Tieniaca technika</a><a href="garaz/?lang=sk">Garážová brána</a><a href="zasklenie/?lang=sk">Zasklenie terasy</a><a href="terasa/?lang=sk">Terasa</a><a href="pergola/?lang=sk">Pergola</a></html>
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ukážky konfigurátorov · Adlify</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="stylesheet" href="kit.css">
+<style>
+html,body{height:auto;overflow:visible}
+body.gp{display:block;background:#fff;color:#0A0A0A;font-family:"Figtree",-apple-system,system-ui,sans-serif;font-size:16px;line-height:1.45;margin:0;overflow-x:hidden}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,3vw,40px)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(0,0,0,.09)}
+.nav .wrap{display:flex;align-items:center;gap:14px;min-height:68px}
+.nav img{height:30px;width:auto;display:block}
+.nav .here{font-size:13px;font-weight:500;color:#6B6B6B;background:#F5F4F1;border:1px solid rgba(0,0,0,.09);border-radius:999px;padding:3px 12px;white-space:nowrap}
+.nav .sp{flex:1}
+.lg{display:flex;gap:2px;border:1px solid rgba(0,0,0,.16);border-radius:999px;padding:3px}
+.lg button{background:none;border:0;font:inherit;font-size:13px;font-weight:600;color:#6B6B6B;padding:6px 10px;border-radius:999px;cursor:pointer;min-height:32px}
+.lg button[aria-pressed=true]{background:#0A0A0A;color:#fff}
+.b{display:inline-flex;align-items:center;gap:10px;border-radius:999px;font-weight:600;text-decoration:none;white-space:nowrap;border:0;cursor:pointer;font:inherit;font-weight:600}
+.b svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.b.k{background:#0A0A0A;color:#fff;padding:0 18px;min-height:40px;font-size:14.5px}
+.b.g{background:linear-gradient(100deg,#F16434,#F47F3F,#E85D9C);color:#fff;padding:0 24px;min-height:52px;font-size:16.5px}
+.b.u{color:inherit;border-radius:0;padding:0;min-height:44px}.b.u span{border-bottom:1.5px solid currentColor;padding-bottom:1px}
+.grad{background:linear-gradient(100deg,#F16434,#F47F3F 45%,#E85D9C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{background:#0A0A0A;color:#fff;position:relative;overflow:hidden;padding:clamp(40px,7vw,88px) 0 0}
+.hero::after{content:"";position:absolute;left:50%;bottom:-260px;width:1100px;height:520px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(241,100,52,.42),rgba(241,100,52,0));pointer-events:none}
+.hb{display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);border-radius:999px;padding:8px 20px 8px 8px;font-size:clamp(14px,1.4vw,16.5px);color:#d8d8d8;max-width:100%}
+.hb b{background:linear-gradient(100deg,#F16434,#E85D9C);color:#fff;border-radius:999px;padding:5px 14px;font-weight:600;font-size:14px;flex:0 0 auto}
+.hb strong{color:#fff;font-weight:600}
+.hero h1{font-size:clamp(44px,8.1vw,116px);line-height:.94;letter-spacing:-.05em;font-weight:600;margin:clamp(28px,4vw,52px) 0 clamp(22px,3vw,40px)}
+.hero h1 span{display:block}
+.hrow{display:flex;gap:24px 48px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.hero .lead{font-size:clamp(17px,1.6vw,21px);line-height:1.5;color:#c9c9c9;max-width:640px;margin:0}
+.hcta{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.live{position:relative;z-index:1;margin-top:clamp(36px,5vw,64px)}
+.pick{display:flex;gap:8px;overflow-x:auto;padding-bottom:14px;scrollbar-width:none}.pick::-webkit-scrollbar{display:none}
+.pick button{flex:0 0 auto;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#d8d8d8;border-radius:999px;padding:0 16px;min-height:40px;font:inherit;font-size:14.5px;font-weight:500;cursor:pointer}
+.pick button[aria-pressed=true]{background:#fff;color:#0A0A0A;border-color:#fff;font-weight:600}
+.frame{background:#F5F4F1;border-radius:20px 20px 0 0;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.fbar{display:flex;align-items:center;gap:14px;padding:12px 18px;color:#6B6B6B;font-size:14px;border-bottom:1px solid rgba(0,0,0,.09);background:#F5F4F1}
+.fbar i{display:flex;gap:6px}.fbar i::before,.fbar i::after,.fbar i em{content:"";width:9px;height:9px;border-radius:50%;background:#d3d0c9;display:block}
+.fbar a{margin-left:auto;color:#0A0A0A;font-weight:600;text-decoration:none;display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+.fbar a svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fbar .ft{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.view{position:relative;aspect-ratio:16/8.2;background:linear-gradient(180deg,#dde3ea 0%,#e9edf0 44%,#eef0ee 56%,#e6ecdf 100%)}
+.view iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.view .hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(10,10,10,.82);color:#fff;border-radius:999px;padding:7px 16px;font-size:13.5px;pointer-events:none;white-space:nowrap}
+.sec{padding:clamp(56px,8vw,112px) 0}
+.sec h2{font-size:clamp(32px,4.6vw,60px);line-height:1;letter-spacing:-.04em;font-weight:600;margin:0 0 clamp(14px,2vw,22px)}
+.sec .sub{font-size:clamp(16.5px,1.5vw,20px);color:#6B6B6B;max-width:720px;margin:0 0 clamp(28px,4vw,48px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
+.card{background:#F5F4F1;border-radius:28px;padding:14px 14px 24px;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.10)}
+.card .im{border-radius:18px;overflow:hidden;aspect-ratio:3/2;background:#e6ecdf;position:relative}
+.card .im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover .im img{transform:scale(1.05)}
+.card .im span{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.92);border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:600}
+.card h3{font-size:25px;letter-spacing:-.03em;font-weight:600;margin:20px 10px 6px;line-height:1.1}
+.card p{margin:0 10px 18px;color:#6B6B6B;font-size:15.5px;flex:1}
+.card .go{margin:0 10px;display:flex;align-items:center;justify-content:space-between;font-weight:600}
+.card .go i{width:40px;height:40px;border-radius:50%;background:#0A0A0A;color:#fff;display:grid;place-items:center;flex:0 0 auto}
+.card .go svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.soft{background:#F5F4F1}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.pt{background:#fff;border-radius:24px;padding:26px}
+.pt b{display:block;font-size:21px;letter-spacing:-.02em;font-weight:600;margin:14px 0 6px}
+.pt p{margin:0;color:#6B6B6B}
+.pt svg{width:28px;height:28px;stroke:#F16434;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.end{background:#0A0A0A;color:#fff;border-radius:32px;padding:clamp(28px,5vw,64px);display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;position:relative;overflow:hidden}
+.end::after{content:"";position:absolute;right:-180px;bottom:-240px;width:640px;height:440px;background:radial-gradient(closest-side,rgba(232,93,156,.4),rgba(232,93,156,0));pointer-events:none}
+.end h2{margin:0 0 12px;max-width:720px}.end p{margin:0;color:#c9c9c9;max-width:640px;font-size:17px}.end .b{position:relative;z-index:1}
+.fine{color:#A0A0A0;font-size:13.5px;padding:26px 0 40px;margin:0}
+@media(max-width:700px){.hb{border-radius:22px;align-items:flex-start;padding:8px 14px 10px 8px}.nav .here{display:none}.nav .b.k{display:none}.view{aspect-ratio:4/3.4}.frame{border-radius:16px 16px 0 0}.hcta{gap:18px}.b.g{width:100%;justify-content:center}.fbar a span{display:none}}
+</style>
+</head>
+<body class="gp">
+<div class="nav"><div class="wrap"><a href="https://adlify.eu" aria-label="Adlify"><img src="logo.webp" alt="Adlify" width="68" height="30"></a><span class="here" data-t="tag"></span><span class="sp"></span><div class="lg" id="langs"></div><a class="b k" href="https://adlify.eu/kontakt"><span data-t="cta2"></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+<section class="hero"><div class="wrap">
+  <div class="hb"><b>Demo</b><span><strong data-t="bdg1"></strong> <span data-t="bdg2"></span></span></div>
+  <h1><span data-t="h1a"></span><span class="grad" data-t="h1b"></span></h1>
+  <div class="hrow"><p class="lead" data-t="lead"></p><div class="hcta"><a class="b g" href="https://adlify.eu/kontakt"><span data-t="cta"></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="b u" href="#ukazky"><span data-t="see"></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+  <div class="live"><div class="pick" id="pick"></div>
+    <div class="frame"><div class="fbar"><i><em></em></i><span class="ft" id="ft"></span><a id="fo" href="#"><span data-t="open"></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="view"><iframe id="fr" title="3D" loading="lazy"></iframe><div class="hint" data-t="hint"></div></div></div></div>
+</div></section>
+<section class="sec" id="ukazky"><div class="wrap">
+  <h2><span data-t="h2a"></span> <span class="grad" data-t="h2b"></span></h2><p class="sub" data-t="sub"></p>
+  <div class="grid" id="grid"></div>
+</div></section>
+<section class="sec soft"><div class="wrap">
+  <h2><span data-t="h3a"></span> <span class="grad" data-t="h3b"></span></h2><p class="sub" data-t="sub3"></p>
+  <div class="three">
+   <div class="pt"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></svg><b data-t="p1"></b><p data-t="p1t"></p></div>
+   <div class="pt"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h10M4 19h6M17 15l3 3-3 3M20 18h-7"/></svg><b data-t="p2"></b><p data-t="p2t"></p></div>
+   <div class="pt"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.500 9.500c0-1.500 5-1.500 5 .5s-5 1.500-5 3.500 5 2 5 .5"/></svg><b data-t="p3"></b><p data-t="p3t"></p></div>
+   <div class="pt"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg><b data-t="p4"></b><p data-t="p4t"></p></div>
+  </div>
+</div></section>
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+  <div class="end"><div><h2 class="sec-h" style="font-size:clamp(30px,4vw,52px);line-height:1;letter-spacing:-.04em;font-weight:600"><span data-t="e1"></span> <span class="grad" data-t="e2"></span></h2><p data-t="foot"></p></div><a class="b g" href="https://adlify.eu/kontakt"><span data-t="cta2"></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <p class="fine" data-t="fine"></p>
+</div></section>
+<script>
+"use strict";
+const T={
+sk:{tag:"Ukážky konfigurátorov",cta:"Chcem takýto pre svoju firmu",cta2:"Nezáväzná konzultácia",see:"Pozrieť ukážky",open:"Otvoriť celý konfigurátor",try:"Vyskúšať",live:"3D model",bdg1:"Všetko robíme na mieru.",bdg2:"Podľa požiadaviek každého klienta.",h1a:"Konfigurátory,",h1b:"ktoré vieme postaviť.",
+ lead:"Deväť ukážok pre rôzne výrobky. Zákazník zadá rozmery, vyberie varianty a hneď vidí 3D model, súpis materiálu a cenu. Vám príde hotový dopyt.",hint:"Model je živý. Potiahnite a otočte si ho.",
+ h2a:"Vyberte si,",h2b:"čo chcete vyskúšať",sub:"Každá ukážka sa dá preklikať od začiatku po dopyt, na počítači aj na telefóne. Sú to príklady, nie hotové produkty.",
+ h3a:"Každý konfigurátor robíme",h3b:"na mieru",sub3:"Ukážky majú vymyslený sortiment aj ceny. Váš konfigurátor postavíme podľa toho, čo a ako naozaj predávate.",
+ p1:"Vaše výrobky",p1t:"Rozmery, materiály, varianty a doplnky presne podľa vášho sortimentu.",p2:"Vaše pravidlá",p2t:"Čo sa s čím dá kombinovať, kedy treba stĺpik navyše, čo sa vyrobiť nedá.",p3:"Vaše ceny",p3t:"Cenník, zľavy, montáž a doprava. Upravujete si ich sami v administrácii.",p4:"Váš vzhľad a jazyky",p4t:"Farby a logo vašej firmy, na vašom webe alebo e-shope, v jazykoch, v ktorých predávate.",
+ e1:"Chcete takýto",e2:"pre svoju firmu?",foot:"Napíšte nám, čo vyrábate. Pripravíme nezáväznú cenu a náš pohľad na to, ako by konfigurátor u vás fungoval.",fine:"Ukážky od Adlify. Sortiment, ceny a pravidlá v nich sú vymyslené a dopyt sa nikam neodosiela.",
+ zabradlie:"Zábradlie",zabradlieP:"Úseky a schody v pôdoryse aj v 3D, diely s kódmi a cenami, výkres s kótami a rezný plán.",pilot:"Pilot pre e-shop",plot:"Plot a brána",plotP:"Pôdorys s ťahaním, päť výplní, brány, rezný plán z tyčí a súpis materiálu.",pergola:"Pergola",pergolaP:"Voľne stojaca alebo pri dome, tri strechy, bočné steny a doplnky.",okna:"Okná a balkónové dvere",oknaP:"Viac okien naraz, krídla, profil, zasklenie, doplnky a montáž.",garaz:"Garážová brána",garazP:"Sekčná alebo rolovacia, dizajn, okienka, pohon. Brána sa dá otvoriť.",zasklenie:"Zasklenie terasy",zasklenieP:"Posuvné alebo zhrňovacie, jedna až tri strany, panely podľa dĺžky.",tien:"Tieniaca technika",tienP:"Žalúzie, rolety a screeny. Stiahnutie aj natočenie lamiel si vyskúšate.",terasa:"Terasa",terasaP:"Tvar, dosky, smer kladenia, rošt, terče a schody podľa výšky.",kurenie:"Podlahové kúrenie",kurenieP:"Rúrka, okruhy, rozdeľovač a výkon vypočítané podľa miestností."},
+cs:{tag:"Ukázky konfigurátorů",cta:"Chci takový pro svou firmu",cta2:"Nezávazná konzultace",see:"Prohlédnout ukázky",open:"Otevřít celý konfigurátor",try:"Vyzkoušet",live:"3D model",bdg1:"Všechno děláme na míru.",bdg2:"Podle požadavků každého klienta.",h1a:"Konfigurátory,",h1b:"které umíme postavit.",
+ lead:"Devět ukázek pro různé výrobky. Zákazník zadá rozměry, vybere varianty a hned vidí 3D model, soupis materiálu a cenu. Vám přijde hotová poptávka.",hint:"Model je živý. Táhněte a otočte si ho.",
+ h2a:"Vyberte si,",h2b:"co chcete vyzkoušet",sub:"Každou ukázku lze proklikat od začátku po poptávku, na počítači i na telefonu. Jsou to příklady, ne hotové produkty.",
+ h3a:"Každý konfigurátor děláme",h3b:"na míru",sub3:"Ukázky mají smyšlený sortiment i ceny. Váš konfigurátor postavíme podle toho, co a jak opravdu prodáváte.",
+ p1:"Vaše výrobky",p1t:"Rozměry, materiály, varianty a doplňky přesně podle vašeho sortimentu.",p2:"Vaše pravidla",p2t:"Co se s čím dá kombinovat, kdy je potřeba sloupek navíc, co vyrobit nejde.",p3:"Vaše ceny",p3t:"Ceník, slevy, montáž a doprava. Upravujete si je sami v administraci.",p4:"Váš vzhled a jazyky",p4t:"Barvy a logo vaší firmy, na vašem webu nebo e-shopu, v jazycích, ve kterých prodáváte.",
+ e1:"Chcete takový",e2:"pro svou firmu?",foot:"Napište nám, co vyrábíte. Připravíme nezávaznou cenu a náš pohled na to, jak by konfigurátor u vás fungoval.",fine:"Ukázky od Adlify. Sortiment, ceny a pravidla v nich jsou smyšlené a poptávka se nikam neodesílá.",
+ zabradlie:"Zábradlí",zabradlieP:"Úseky a schody v půdorysu i ve 3D, díly s kódy a cenami, výkres s kótami a řezný plán.",pilot:"Pilot pro e-shop",plot:"Plot a brána",plotP:"Půdorys s tažením, pět výplní, brány, řezný plán z tyčí a soupis materiálu.",pergola:"Pergola",pergolaP:"Volně stojící nebo u domu, tři střechy, boční stěny a doplňky.",okna:"Okna a balkonové dveře",oknaP:"Více oken najednou, křídla, profil, zasklení, doplňky a montáž.",garaz:"Garážová vrata",garazP:"Sekční nebo rolovací, design, okénka, pohon. Vrata lze otevřít.",zasklenie:"Zasklení terasy",zasklenieP:"Posuvné nebo shrnovací, jedna až tři strany, panely podle délky.",tien:"Stínicí technika",tienP:"Žaluzie, rolety a screeny. Stažení i naklopení lamel si vyzkoušíte.",terasa:"Terasa",terasaP:"Tvar, prkna, směr kladení, rošt, terče a schody podle výšky.",kurenie:"Podlahové topení",kurenieP:"Trubka, okruhy, rozdělovač a výkon vypočítané podle místností."},
+en:{tag:"Configurator demos",cta:"I want one for my company",cta2:"Free consultation",see:"See the demos",open:"Open the full configurator",try:"Try it",live:"3D model",bdg1:"Everything is made to measure.",bdg2:"Around each client's requirements.",h1a:"Configurators",h1b:"we can build.",
+ lead:"Nine demos for different products. The customer enters dimensions, picks options and sees a 3D model, bill of materials and price right away. You receive a complete enquiry.",hint:"The model is live. Drag to turn it.",
+ h2a:"Pick one",h2b:"to try",sub:"Every demo can be clicked through from start to enquiry, on desktop and phone. They are examples, not finished products.",
+ h3a:"Every configurator is built",h3b:"to measure",sub3:"The demos use made-up products and prices. Yours will be built around what you actually sell and how.",
+ p1:"Your products",p1t:"Dimensions, materials, options and extras exactly as in your range.",p2:"Your rules",p2t:"What goes with what, when an extra post is needed, what cannot be made.",p3:"Your prices",p3t:"Price list, discounts, fitting and delivery. You edit them yourself in the admin.",p4:"Your look and languages",p4t:"Your colours and logo, on your website or shop, in the languages you sell in.",
+ e1:"Want one like this",e2:"for your company?",foot:"Tell us what you make. We will prepare a no-obligation price and our view of how a configurator would work for you.",fine:"Demos by Adlify. The products, prices and rules are made up and the enquiry is not sent anywhere.",
+ zabradlie:"Railing",zabradlieP:"Sections and stairs in plan and in 3D, parts with codes and prices, dimensioned drawing and cutting plan.",pilot:"Pilot for a shop",plot:"Fence and gate",plotP:"Draggable floor plan, five infills, gates, cutting plan and bill of materials.",pergola:"Pergola",pergolaP:"Free-standing or attached, three roofs, side walls and extras.",okna:"Windows and balcony doors",oknaP:"Several windows at once, sashes, profile, glazing, extras and fitting.",garaz:"Garage door",garazP:"Sectional or roller, design, windows, drive. The door opens.",zasklenie:"Terrace glazing",zasklenieP:"Sliding or folding, one to three sides, panels split by length.",tien:"Shading",tienP:"Blinds, shutters and screens. Try lowering them and tilting the slats.",terasa:"Decking",terasaP:"Shape, boards, laying direction, substructure, pedestals and steps.",kurenie:"Underfloor heating",kurenieP:"Pipe, circuits, manifold and output calculated room by room."},
+de:{tag:"Konfigurator-Demos",cta:"So einen will ich für meine Firma",cta2:"Unverbindliche Beratung",see:"Demos ansehen",open:"Ganzen Konfigurator öffnen",try:"Ausprobieren",live:"3D-Modell",bdg1:"Alles wird nach Maß gebaut.",bdg2:"Nach den Anforderungen jedes Kunden.",h1a:"Konfiguratoren,",h1b:"die wir bauen können.",
+ lead:"Neun Demos für verschiedene Produkte. Der Kunde gibt Maße ein, wählt Varianten und sieht sofort 3D-Modell, Stückliste und Preis. Sie erhalten eine fertige Anfrage.",hint:"Das Modell ist live. Ziehen und drehen.",
+ h2a:"Wählen Sie,",h2b:"was Sie testen möchten",sub:"Jede Demo lässt sich vom Start bis zur Anfrage durchklicken, am Rechner und am Handy. Es sind Beispiele, keine fertigen Produkte.",
+ h3a:"Jeden Konfigurator bauen wir",h3b:"nach Maß",sub3:"Die Demos haben ein erfundenes Sortiment und erfundene Preise. Ihren Konfigurator bauen wir danach, was und wie Sie wirklich verkaufen.",
+ p1:"Ihre Produkte",p1t:"Maße, Materialien, Varianten und Zubehör genau nach Ihrem Sortiment.",p2:"Ihre Regeln",p2t:"Was sich kombinieren lässt, wann ein zusätzlicher Pfosten nötig ist, was nicht herstellbar ist.",p3:"Ihre Preise",p3t:"Preisliste, Rabatte, Montage und Lieferung. Sie pflegen sie selbst in der Verwaltung.",p4:"Ihr Design und Ihre Sprachen",p4t:"Farben und Logo Ihrer Firma, auf Ihrer Website oder im Shop, in den Sprachen, in denen Sie verkaufen.",
+ e1:"So einen",e2:"für Ihre Firma?",foot:"Schreiben Sie uns, was Sie herstellen. Wir bereiten einen unverbindlichen Preis und unsere Sicht vor, wie ein Konfigurator bei Ihnen funktionieren würde.",fine:"Demos von Adlify. Sortiment, Preise und Regeln sind erfunden, die Anfrage wird nirgendwohin gesendet.",
+ zabradlie:"Geländer",zabradlieP:"Abschnitte und Treppen im Grundriss und in 3D, Teile mit Codes und Preisen, bemaßte Zeichnung und Schnittplan.",pilot:"Pilot für einen Shop",plot:"Zaun und Tor",plotP:"Grundriss zum Ziehen, fünf Füllungen, Tore, Schnittplan und Stückliste.",pergola:"Pergola",pergolaP:"Freistehend oder am Haus, drei Dächer, Seitenwände und Extras.",okna:"Fenster und Balkontüren",oknaP:"Mehrere Fenster auf einmal, Flügel, Profil, Verglasung, Zubehör und Montage.",garaz:"Garagentor",garazP:"Sektional- oder Rolltor, Design, Fenster, Antrieb. Das Tor lässt sich öffnen.",zasklenie:"Terrassenverglasung",zasklenieP:"Schiebe- oder Faltanlage, eine bis drei Seiten, Elemente nach Länge.",tien:"Sonnenschutz",tienP:"Raffstore, Rollläden und Screens. Herunterfahren und Lamellen wenden.",terasa:"Terrasse",terasaP:"Form, Dielen, Verlegerichtung, Unterkonstruktion, Stelzlager und Stufen.",kurenie:"Fußbodenheizung",kurenieP:"Rohr, Heizkreise, Verteiler und Leistung Raum für Raum berechnet."}};
+const EXT={},ITEMS=["zabradlie","plot","pergola","okna","garaz","zasklenie","tien","terasa","kurenie"],LIVE=ITEMS.filter(k=>k!=="plot"&&k!=="zabradlie");
+let lang=(new URLSearchParams(location.search).get("lang")||(navigator.language||"sk").slice(0,2));if(!T[lang])lang="sk";
+let cur="pergola";const t=k=>T[lang][k]||k,AR='<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+function live(k){cur=k;const f=document.getElementById("fr"),u=k+"/?embed=1&lang="+lang;if(!f.src.endsWith(u))f.src=u;document.getElementById("ft").textContent=t(k)+" · "+t("live");document.getElementById("fo").href=k+"/?lang="+lang;
+  document.querySelectorAll("#pick button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k===k)))}
+function render(){document.documentElement.lang=lang;document.title=t("tag")+" · Adlify";
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
+  const lg=document.getElementById("langs");lg.innerHTML="";Object.keys(T).forEach(l=>{const b=document.createElement("button");b.type="button";b.textContent=l.toUpperCase();b.setAttribute("aria-pressed",String(l===lang));b.onclick=()=>{lang=l;history.replaceState(null,"","?lang="+l);render()};lg.appendChild(b)});
+  const pk=document.getElementById("pick");pk.innerHTML="";LIVE.forEach(k=>{const b=document.createElement("button");b.type="button";b.dataset.k=k;b.textContent=t(k);b.onclick=()=>live(k);pk.appendChild(b)});
+  document.getElementById("grid").innerHTML=ITEMS.map(k=>`<a class="card" ${EXT[k]?`href="${EXT[k]}" target="_blank" rel="noopener"`:`href="${k}/?lang=${lang}"`}><div class="im"><img src="thumbs/${k}.jpg" alt="${t(k)}" loading="lazy" width="960" height="640"><span>${t(EXT[k]?"pilot":"live")}</span></div><h3>${t(k)}</h3><p>${t(k+"P")}</p><div class="go"><span>${t("try")}</span><i>${AR}</i></div></a>`).join("");
+  live(cur)}
+render();
+</script>
+</body>
+</html>

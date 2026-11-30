@@ -35,24 +35,25 @@ function toggle(par,label,get,set,sub){const tg=mk("button","toggle");tg.type="b
 /* ---------- 3D stage ---------- */
 let G=null; // {renderer,scene,cam,grp,O,...}
 function init3d(canvas){
-  const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,preserveDrawingBuffer:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.setClearColor(0,0);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=0.92;
+  const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,preserveDrawingBuffer:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.setClearColor(0,0);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=0.9;
   const lin=c=>new THREE.Color(c).convertSRGBToLinear();
   const scene=new THREE.Scene();const cam=new THREE.PerspectiveCamera(36,1,0.1,400);
   /* real surroundings: a 360° photo projected on the ground and on a dome; the same photo lights the model */
   const BASE=(document.currentScript&&document.currentScript.src||"").replace(/[^/]*$/,"")||"../",TL=new THREE.TextureLoader(),MAXA=renderer.capabilities.getMaxAnisotropy();
-  const ENV_R=21,ENV_H=2.55,ENV_ROT=-0.572,SUN_AZ=1.2,SUN_EL=0.98;
-  const envT=TL.load(BASE+"env/"+(WIDE.matches?"garden.jpg":"garden-m.jpg"),()=>{mkEnv();place()});envT.generateMipmaps=false;envT.minFilter=envT.magFilter=THREE.LinearFilter;envT.wrapS=THREE.RepeatWrapping;
+  const ENV_R=30,ENV_H=2.1,ENV_ROT=-0.572,SUN_AZ=1.2,SUN_EL=0.5;
+  const envT=TL.load(BASE+"env/"+(WIDE.matches?"meadow.jpg":"meadow-m.jpg"),()=>{mkEnv();place()});envT.generateMipmaps=false;envT.minFilter=envT.magFilter=THREE.LinearFilter;envT.wrapS=THREE.RepeatWrapping;
   const domeMat=(h,linear)=>new THREE.ShaderMaterial({uniforms:{map:{value:envT},h:{value:h},rot:{value:ENV_ROT},lin:{value:linear?1:0}},side:THREE.BackSide,depthWrite:false,toneMapped:false,fog:false,
     vertexShader:"varying vec3 wp;void main(){vec4 w=modelMatrix*vec4(position,1.);wp=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}",
     fragmentShader:"uniform sampler2D map;uniform float h,rot,lin;varying vec3 wp;void main(){vec3 d=normalize(wp-vec3(0.,h,0.));float a=atan(d.z,d.x)+rot;vec2 uv=vec2(a/6.28318530718+.5,asin(clamp(d.y,-1.,1.))/3.14159265359+.5);vec3 c=sRGBToLinear(texture2D(map,uv)).rgb;if(lin>.5){c*=1.+7.*smoothstep(.86,1.,max(c.r,max(c.g,c.b)));}gl_FragColor=vec4(c,1.);\n#include <encodings_fragment>\n}"});
   const dg=new THREE.SphereGeometry(ENV_R,96,48),dp=dg.attributes.position;for(let i=0;i<dp.count;i++)if(dp.getY(i)<0)dp.setY(i,0);
   const domeMesh=new THREE.Mesh(dg,domeMat(ENV_H,false));domeMesh.renderOrder=-10;domeMesh.frustumCulled=false;scene.add(domeMesh);
   const mkEnv=()=>{try{const pm=new THREE.PMREMGenerator(renderer),es=new THREE.Scene();es.add(new THREE.Mesh(new THREE.SphereGeometry(20,48,24),domeMat(0,true)));const old=scene.environment;scene.environment=pm.fromScene(es,0.012).texture;pm.dispose();if(old)old.dispose()}catch(e){}};
-  scene.add(new THREE.HemisphereLight(0xe6efff,0x8fa070,0.85));const sun=new THREE.DirectionalLight(0xfff3e2,2.6);sun.castShadow=true;const SM=WIDE.matches?4096:2048;sun.shadow.mapSize.set(SM,SM);sun.shadow.bias=-0.0004;sun.shadow.normalBias=0.03;sun.shadow.radius=3;scene.add(sun);scene.add(sun.target);
+  scene.add(new THREE.HemisphereLight(0xe6efff,0x8fa070,0.85));const sun=new THREE.DirectionalLight(0xfff1dc,1.9);sun.castShadow=true;const SM=WIDE.matches?4096:2048;sun.shadow.mapSize.set(SM,SM);sun.shadow.bias=-0.0004;sun.shadow.normalBias=0.03;sun.shadow.radius=3;scene.add(sun);scene.add(sun.target);
   const SUNV=new THREE.Vector3(Math.cos(SUN_AZ)*Math.cos(SUN_EL),Math.sin(SUN_EL),Math.sin(SUN_AZ)*Math.cos(SUN_EL));
   const shd=new THREE.Mesh(new THREE.CircleGeometry(ENV_R,48),new THREE.ShadowMaterial({opacity:0.5}));shd.rotation.x=-Math.PI/2;shd.position.y=0.012;shd.receiveShadow=true;scene.add(shd);
+  if(C.scene.studio){domeMesh.visible=false;shd.material.opacity=0.3}
   const scenery=()=>{};
-  const RMAX=17.5;
+  const RMAX=25;
   const cam0=(C.scene.cam||{th:-0.5,ph:1.2});const O={th:cam0.th,ph:cam0.ph,r:14,tx:0,ty:1,tz:0,cx:0,cz:0,cy:1,bb:null,user:false};
   const LB=[];let grp=new THREE.Group();scene.add(grp);
   const labels=()=>{const w=canvas.clientWidth,h=canvas.clientHeight,v=new THREE.Vector3();LB.forEach(l=>{v.copy(l.v).project(cam);const ok=v.z<1&&Math.abs(v.x)<1.02&&Math.abs(v.y)<1.02;l.e.style.display=ok?"":"none";if(ok)l.e.style.transform=`translate(-50%,-50%) translate(${((v.x+1)/2*w).toFixed(1)}px,${((1-v.y)/2*h).toFixed(1)}px)`})};
@@ -100,7 +101,7 @@ function init3d(canvas){
       /* terrace and a side window so the other walls are not blank */
       if(o.terrace!==0)ctx.nofit(ctx.tbox(o.terraceW||w+1.4,0.06,o.terrace||2.6,ctx.paving(),0,0.03,(o.terrace||2.6)/2,g,true));
       return{g,T,w,d,h}},
-    L:(c,o)=>{const col=lin(c),hsl={h:0,s:0,l:0};new THREE.Color(c).getHSL(hsl);const dark=hsl.l<0.36&&hsl.s<0.35;return new THREE.MeshStandardMaterial(Object.assign({color:col,roughness:dark?0.52:hsl.l>0.82?0.9:0.74,metalness:dark?0.12:0.03,envMapIntensity:dark?1.1:0.55},o||{}))},
+    L:(c,o)=>{const col=lin(c),hsl={h:0,s:0,l:0};new THREE.Color(c).getHSL(hsl);const dark=hsl.l<0.36&&hsl.s<0.35;return new THREE.MeshStandardMaterial(Object.assign({color:col,roughness:dark?0.52:hsl.l>0.82?0.9:0.74,metalness:dark?0.12:0.03,envMapIntensity:dark?0.5:0.5},o||{}))},
     glass:(c,op)=>new THREE.MeshPhysicalMaterial({color:lin(c),transparent:true,opacity:Math.min(0.92,op*0.75+0.12),roughness:0.04,metalness:0,reflectivity:0.9,clearcoat:1,clearcoatRoughness:0.03,envMapIntensity:1.8,side:THREE.DoubleSide,depthWrite:false}),
     glow:c=>new THREE.MeshBasicMaterial({color:lin(c),toneMapped:false}),
     box(w,h,d,mat,x,y,z,par,noShadow){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x,y,z);m.castShadow=!noShadow;m.receiveShadow=true;(par||grp).add(m);return m},

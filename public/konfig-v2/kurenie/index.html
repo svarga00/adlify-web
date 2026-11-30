@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kalkulačka podlahového kúrenia · Adlify</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="../kit.css">
+</head>
+<body>
+<script src="../three.min.js"></script>
+<script src="../kit.js"></script>
+<script>
+"use strict";
+const {t,nf,eur,m1,mk}=Kit;
+const RT={living:150,kitchen:150,bed:150,bath:100,hall:200,other:150};
+const Q={100:95,150:80,200:62},MAXC={16:90,17:100,20:120},PM={16:0.85,17:0.95,20:1.25};
+const P={man:[95,22],cab:68,fit:3.2,ins:7.9,clip:12,edge:11,plast:29,board:21,plate:2.9,act:17,th:{wired:39,wireless:69,smart:99},unit:{wired:59,wireless:119,smart:149},mix:289};
+const HUE=["#F16434","#E85D9C","#F4A23F","#7C6CF0","#2F9E8F","#3B82F6"];
+const S={system:"wet",source:"hp",pipe:16,ctrl:"wired",mix:true,rooms:[{type:"living",w:5,l:4.2,sp:150,dist:4},{type:"kitchen",w:3.6,l:3,sp:150,dist:6},{type:"bath",w:2.4,l:2,sp:100,dist:8},{type:"bed",w:4,l:3.5,sp:150,dist:9}]};
+const T={
+sk:{title:"Kalkulačka podlahového kúrenia",s0:"Systém a zdroj tepla",s1:"Miestnosti",s2:"Regulácia",sysH:"Skladba podlahy",wet:"Mokrý systém",wetS:"Rúrka v cementovom potere",dry:"Suchý systém",dryS:"Systémové dosky bez poteru",srcH:"Zdroj tepla",hp:"Tepelné čerpadlo",hpS:"Nízka teplota vody",boiler:"Kotol",boilerS:"Vyššia teplota vody",pipeH:"Priemer rúrky",r_living:"Obývačka",r_kitchen:"Kuchyňa",r_bed:"Spálňa",r_bath:"Kúpeľňa",r_hall:"Chodba",r_other:"Iná miestnosť",rw:"Šírka",rl:"Dĺžka",sp:"Rozostup rúrky",dist:"K rozdeľovaču",addRoom:"+ Pridať miestnosť",ctrlH:"Termostaty",wired:"Drôtové",wiredS:"Termostat s káblom v každej miestnosti",wireless:"Bezdrôtové",wirelessS:"Bez sekania do stien",smart:"Smart s aplikáciou",smartS:"Ovládanie z telefónu, časové plány",mix:"Čerpadlová a zmiešavacia skupina",mixS:"Potrebná, ak zdroj dáva teplejšiu vodu",gPipe:"Rúrka a rozdeľovač",gFloor:"Podlaha",gCtrl:"Regulácia",kArea:"vykurovaná plocha",kPipe:"rúrky",kCirc:"okruhov",kPow:"orientačný výkon",thRoom:"Miestnosť",thArea:"Plocha",thPipe:"Rúrka",thCirc:"Okruhy",thPow:"Výkon",circ1:"okruh",circ2:"okruhy",circ5:"okruhov",iPipe:"Rúrka PE-RT ø{d} mm, kotúč 200 m",iMan:"Rozdeľovač s prietokomermi, {n} okruhov",iCab:"Skrinka rozdeľovača",iFit:"Svorné šróbenie na rúrku",iIns:"Systémová izolácia s fóliou, m²",iClip:"Príchytky rúrky, balenie 300 ks",iEdge:"Dilatačný pás, kotúč 25 m",iPlast:"Plastifikátor do poteru, 10 l",iBoard:"Systémová doska suchého systému, m²",iPlate:"Teplovodivý plech",iTh:"Termostat",iAct:"Termopohon na okruh",iUnit:"Riadiaca lišta",wMan:"Okruhov je {n}. Jeden rozdeľovač ich zvládne 12, preto rátame {m}.",wBath:"V kúpeľni odporúčame rozostup 100 mm, aby bola podlaha teplá aj pri krátkom kúrení.",leftover:"Z kotúčov ostane {m} m rúrky.",pack:"bal."},
+cs:{title:"Kalkulačka podlahového topení",s0:"Systém a zdroj tepla",s1:"Místnosti",s2:"Regulace",sysH:"Skladba podlahy",wet:"Mokrý systém",wetS:"Trubka v cementovém potěru",dry:"Suchý systém",dryS:"Systémové desky bez potěru",srcH:"Zdroj tepla",hp:"Tepelné čerpadlo",hpS:"Nízká teplota vody",boiler:"Kotel",boilerS:"Vyšší teplota vody",pipeH:"Průměr trubky",r_living:"Obývací pokoj",r_kitchen:"Kuchyně",r_bed:"Ložnice",r_bath:"Koupelna",r_hall:"Chodba",r_other:"Jiná místnost",rw:"Šířka",rl:"Délka",sp:"Rozteč trubky",dist:"K rozdělovači",addRoom:"+ Přidat místnost",ctrlH:"Termostaty",wired:"Drátové",wiredS:"Termostat s kabelem v každé místnosti",wireless:"Bezdrátové",wirelessS:"Bez sekání do zdí",smart:"Chytré s aplikací",smartS:"Ovládání z telefonu, časové plány",mix:"Čerpadlová a směšovací sada",mixS:"Potřebná, pokud zdroj dává teplejší vodu",gPipe:"Trubka a rozdělovač",gFloor:"Podlaha",gCtrl:"Regulace",kArea:"vytápěná plocha",kPipe:"trubky",kCirc:"okruhů",kPow:"orientační výkon",thRoom:"Místnost",thArea:"Plocha",thPipe:"Trubka",thCirc:"Okruhy",thPow:"Výkon",circ1:"okruh",circ2:"okruhy",circ5:"okruhů",iPipe:"Trubka PE-RT ø{d} mm, role 200 m",iMan:"Rozdělovač s průtokoměry, {n} okruhů",iCab:"Skříň rozdělovače",iFit:"Svěrné šroubení na trubku",iIns:"Systémová izolace s fólií, m²",iClip:"Příchytky trubky, balení 300 ks",iEdge:"Dilatační pás, role 25 m",iPlast:"Plastifikátor do potěru, 10 l",iBoard:"Systémová deska suchého systému, m²",iPlate:"Teplovodivý plech",iTh:"Termostat",iAct:"Termopohon na okruh",iUnit:"Řídicí lišta",wMan:"Okruhů je {n}. Jeden rozdělovač jich zvládne 12, proto počítáme {m}.",wBath:"V koupelně doporučujeme rozteč 100 mm, aby byla podlaha teplá i při krátkém topení.",leftover:"Z rolí zbude {m} m trubky.",pack:"bal."},
+en:{title:"Underfloor heating calculator",s0:"System and heat source",s1:"Rooms",s2:"Controls",sysH:"Floor build-up",wet:"Wet system",wetS:"Pipe in cement screed",dry:"Dry system",dryS:"System boards, no screed",srcH:"Heat source",hp:"Heat pump",hpS:"Low water temperature",boiler:"Boiler",boilerS:"Higher water temperature",pipeH:"Pipe diameter",r_living:"Living room",r_kitchen:"Kitchen",r_bed:"Bedroom",r_bath:"Bathroom",r_hall:"Hallway",r_other:"Other room",rw:"Width",rl:"Length",sp:"Pipe spacing",dist:"To the manifold",addRoom:"+ Add room",ctrlH:"Thermostats",wired:"Wired",wiredS:"A cabled thermostat in every room",wireless:"Wireless",wirelessS:"No chasing into walls",smart:"Smart with an app",smartS:"Control from your phone, schedules",mix:"Pump and mixing set",mixS:"Needed when the source supplies hotter water",gPipe:"Pipe and manifold",gFloor:"Floor",gCtrl:"Controls",kArea:"heated area",kPipe:"of pipe",kCirc:"circuits",kPow:"indicative output",thRoom:"Room",thArea:"Area",thPipe:"Pipe",thCirc:"Circuits",thPow:"Output",circ1:"circuit",circ2:"circuits",circ5:"circuits",iPipe:"PE-RT pipe ø{d} mm, 200 m coil",iMan:"Manifold with flow meters, {n} circuits",iCab:"Manifold cabinet",iFit:"Compression fitting for pipe",iIns:"System insulation with foil, m²",iClip:"Pipe clips, pack of 300",iEdge:"Edge strip, 25 m roll",iPlast:"Screed plasticiser, 10 l",iBoard:"Dry system board, m²",iPlate:"Heat diffuser plate",iTh:"Thermostat",iAct:"Actuator per circuit",iUnit:"Wiring centre",wMan:"There are {n} circuits. One manifold takes 12, so we count {m}.",wBath:"For bathrooms we recommend 100 mm spacing so the floor is warm even after short heating.",leftover:"{m} m of pipe will be left over from the coils.",pack:"pack"},
+de:{title:"Rechner für Fußbodenheizung",s0:"System und Wärmequelle",s1:"Räume",s2:"Regelung",sysH:"Bodenaufbau",wet:"Nasssystem",wetS:"Rohr im Zementestrich",dry:"Trockensystem",dryS:"Systemplatten ohne Estrich",srcH:"Wärmequelle",hp:"Wärmepumpe",hpS:"Niedrige Wassertemperatur",boiler:"Heizkessel",boilerS:"Höhere Wassertemperatur",pipeH:"Rohrdurchmesser",r_living:"Wohnzimmer",r_kitchen:"Küche",r_bed:"Schlafzimmer",r_bath:"Bad",r_hall:"Flur",r_other:"Anderer Raum",rw:"Breite",rl:"Länge",sp:"Verlegeabstand",dist:"Zum Verteiler",addRoom:"+ Raum hinzufügen",ctrlH:"Thermostate",wired:"Verkabelt",wiredS:"Thermostat mit Kabel in jedem Raum",wireless:"Funk",wirelessS:"Kein Stemmen in den Wänden",smart:"Smart mit App",smartS:"Steuerung per Handy, Zeitpläne",mix:"Pumpen- und Mischgruppe",mixS:"Nötig, wenn die Quelle wärmeres Wasser liefert",gPipe:"Rohr und Verteiler",gFloor:"Boden",gCtrl:"Regelung",kArea:"beheizte Fläche",kPipe:"Rohr",kCirc:"Heizkreise",kPow:"Richtleistung",thRoom:"Raum",thArea:"Fläche",thPipe:"Rohr",thCirc:"Kreise",thPow:"Leistung",circ1:"Kreis",circ2:"Kreise",circ5:"Kreise",iPipe:"PE-RT-Rohr ø{d} mm, 200-m-Rolle",iMan:"Verteiler mit Durchflussmessern, {n} Kreise",iCab:"Verteilerschrank",iFit:"Klemmverschraubung für Rohr",iIns:"Systemdämmung mit Folie, m²",iClip:"Rohrhalter, 300 Stück",iEdge:"Randdämmstreifen, 25-m-Rolle",iPlast:"Estrichzusatz, 10 l",iBoard:"Trockensystemplatte, m²",iPlate:"Wärmeleitblech",iTh:"Thermostat",iAct:"Stellantrieb je Kreis",iUnit:"Regelverteiler",wMan:"Es sind {n} Heizkreise. Ein Verteiler schafft 12, daher rechnen wir mit {m}.",wBath:"Im Bad empfehlen wir 100 mm Abstand, damit der Boden auch nach kurzem Heizen warm ist.",leftover:"Von den Rollen bleiben {m} m Rohr übrig.",pack:"Pkg."}
+};
+const circW=n=>n===1?t("circ1"):n<5?t("circ2"):t("circ5");
+function model(S){
+  const warns=[],k=S.source==="boiler"?1.15:1;let area=0,pipe=0,circ=0,pow=0,per=0;
+  const rooms=S.rooms.map((r,i)=>{const a=r.w*r.l,len=a*1000/r.sp+2*r.dist,c=Math.max(1,Math.ceil(len/MAXC[S.pipe])),p=a*Q[r.sp]*k;area+=a;pipe+=len;circ+=c;pow+=p;per+=2*(r.w+r.l);return{...r,i,a,len,c,p}});
+  const mans=Math.ceil(circ/12);if(mans>1)warns.push(t("wMan",{n:circ,m:mans}));if(rooms.some(r=>r.type==="bath"&&r.sp>100))warns.push(t("wBath"));
+  const rolls=Math.ceil(pipe/200);return{rooms,area,pipe,circ,pow,per,mans,rolls,left:rolls*200-pipe,warns};
+}
+function bom(M,S){
+  const r=[],add=(g,n,q,p,u)=>r.push({g,n,q,p,u}),per=Math.ceil(M.circ/M.mans);
+  add("gPipe",t("iPipe",{d:S.pipe}),M.rolls,200*PM[S.pipe]);add("gPipe",t("iMan",{n:per}),M.mans,P.man[0]+P.man[1]*per);add("gPipe",t("iCab"),M.mans,P.cab);add("gPipe",t("iFit"),M.circ*2,P.fit);
+  const a=Math.ceil(M.area*1.05);
+  if(S.system==="wet"){add("gFloor",t("iIns"),a,P.ins,"m²");add("gFloor",t("iClip"),Math.ceil(M.pipe*2.5/300),P.clip,t("pack"));add("gFloor",t("iPlast"),Math.ceil(M.area/120),P.plast)}
+  else{add("gFloor",t("iBoard"),a,P.board,"m²");add("gFloor",t("iPlate"),Math.ceil(M.area*5),P.plate)}
+  add("gFloor",t("iEdge"),Math.ceil(M.per/25),P.edge);
+  add("gCtrl",t("iTh")+" · "+t(S.ctrl).toLowerCase(),M.rooms.length,P.th[S.ctrl]);add("gCtrl",t("iAct"),M.circ,P.act);add("gCtrl",t("iUnit")+" · "+t(S.ctrl).toLowerCase(),M.mans,P.unit[S.ctrl]);if(S.mix)add("gCtrl",t("mix"),1,P.mix);
+  const extra=`<table class="mini"><tr><th>${t("thRoom")}</th><th class="num">${t("thArea")}</th><th class="num">${t("thPipe")}</th><th class="num">${t("thCirc")}</th><th class="num">${t("thPow")}</th></tr>${M.rooms.map(x=>`<tr><td>${x.i+1}. ${t("r_"+x.type)}</td><td class="num">${nf(x.a,1)} m²</td><td class="num">${nf(Math.round(x.len))} m</td><td class="num">${x.c}</td><td class="num">${nf(Math.round(x.p/10)*10)} W</td></tr>`).join("")}</table><p class="note" style="margin:-6px 0 14px">${t("leftover",{m:nf(Math.round(M.left))})}</p>`;
+  return{rows:r,extra,kpis:[[nf(M.area,1)+" m²",t("kArea")],[nf(Math.round(M.pipe))+" m",t("kPipe")],[M.circ,t("kCirc")],[nf(M.pow/1000,1)+" kW",t("kPow")]]};
+}
+function build(M,S,c){
+  const gap=0.25,tot=M.rooms.reduce((s,r)=>s+r.a,0),maxRow=Math.max(6.5,Math.sqrt(tot)*1.7);let x=0,z=0,rh=0,W=0;const pos=[];
+  M.rooms.forEach(r=>{if(x>0&&x+r.w>maxRow){x=0;z+=rh+gap;rh=0}pos.push({r,x,z});x+=r.w+gap;rh=Math.max(rh,r.l);W=Math.max(W,x-gap)});const D=z+rh;
+  const slab=c.L(S.system==="dry"?0xd9c9a8:0xc9c7c2),wall=c.L(0xf4f2ec),wt=0.1,wh=0.55,Y=0.1;
+  c.nofit(c.box(W+0.5,0.09,D+0.5,c.L(0x8f8b82),0,0.045,0,null,true));
+  pos.forEach(({r,x,z})=>{const g=c.group(-W/2+x+r.w/2,Y,-D/2+z+r.l/2,0);c.box(r.w,0.06,r.l,slab,0,0.03,0,g,true);
+    c.box(r.w+2*wt,wh,wt,wall,0,wh/2,-r.l/2-wt/2,g);c.box(wt,wh,r.l,wall,-r.w/2-wt/2,wh/2,0,g);c.box(wt,wh*0.45,r.l,wall,r.w/2+wt/2,wh*0.225,0,g);c.box(r.w+2*wt,wh*0.45,wt,wall,0,wh*0.225,r.l/2+wt/2,g);
+    const ins=0.14,iw=r.w-2*ins,il=r.l-2*ins,sv=Math.max(r.sp/1000,il/40),n=Math.max(2,Math.floor(il/sv)+1),st=il/(n-1),th=0.028;
+    for(let k=0;k<r.c;k++){const m=c.L(HUE[k%HUE.length]),a=Math.floor(k*n/r.c),b=Math.floor((k+1)*n/r.c);for(let i=a;i<b;i++){const zz=-il/2+i*st;c.box(iw,th,th,m,0,0.075,zz,g,true);if(i<b-1)c.box(th,th,st,m,(i%2===0?1:-1)*iw/2,0.075,zz+st/2,g,true)}}
+    c.label(g.position.x,Y+0.75,g.position.z,t("r_"+r.type)+" · "+nf(r.a,1)+" m²");});
+  c.box(0.5,0.6,0.12,c.L(0x383e42),-W/2+0.4,Y+0.75,-D/2-0.2);for(let i=0;i<Math.min(M.circ,8);i++)c.box(0.03,0.12,0.03,c.glow(HUE[i%HUE.length]),-W/2+0.2+i*0.055,Y+0.48,-D/2-0.13,null,true);
+}
+const IC={st0:'<path d="M3 8h13a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h13"/>',st1:'<path d="M3 3h18v18H3zM3 12h9M12 3v18"/>',st2:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  wet:'<path d="M6 30h42M6 24h42M6 12h42M12 18h.01M20 18h.01M28 18h.01M36 18h.01M44 18h.01" /><circle cx="12" cy="18" r="2.5"/><circle cx="24" cy="18" r="2.5"/><circle cx="36" cy="18" r="2.5"/>',dry:'<path d="M6 30h42M6 12h42M6 22h6v-5h6v5h6v-5h6v5h6v-5h6v5h6"/>',hp:'<rect x="8" y="8" width="38" height="20" rx="3"/><circle cx="20" cy="18" r="6"/><path d="M34 14h8M34 18h8M34 22h8"/>',boiler:'<rect x="16" y="5" width="22" height="26" rx="3"/><path d="M27 12c3 3 4 5 4 7a4 4 0 0 1-8 0c0-2 1-4 4-7z"/>',
+  wired:'<rect x="17" y="6" width="20" height="24" rx="4"/><path d="M27 30v4M23 14h8M27 18v6"/>',wireless:'<rect x="17" y="10" width="20" height="22" rx="4"/><path d="M21 6a9 9 0 0 1 12 0M24 9a5 5 0 0 1 6 0"/>',smart:'<rect x="19" y="4" width="16" height="28" rx="3"/><path d="M25 28h4M24 12h6M24 16h6"/>'};
+function roomItem(el,r,i){const it=mk("div","item"),top=mk("div","top",`<span class="badge">${i+1}</span>`);const sel=mk("select");Object.keys(RT).forEach(k=>{const o=mk("option",null,t("r_"+k));o.value=k;o.selected=r.type===k;sel.appendChild(o)});sel.setAttribute("aria-label",t("thRoom"));sel.onchange=()=>{r.type=sel.value;r.sp=RT[r.type];Kit.render()};sel.style.flex="1";top.appendChild(sel);
+  if(S.rooms.length>1){const d=mk("button","del","×");d.type="button";d.setAttribute("aria-label",t("r_"+r.type)+" ×");d.onclick=()=>{S.rooms.splice(i,1);Kit.render()};top.appendChild(d)}
+  const g=mk("div","grid2");g.append(Kit.field(t("rw"),Kit.stepper(mk("div"),{get:()=>r.w,set:v=>r.w=v,min:1,max:12,inc:0.5,label:t("rw")})),Kit.field(t("rl"),Kit.stepper(mk("div"),{get:()=>r.l,set:v=>r.l=v,min:1,max:12,inc:0.5,label:t("rl")})));
+  const sp=mk("select");[100,150,200].forEach(v=>{const o=mk("option",null,v+" mm");o.value=v;o.selected=r.sp===v;sp.appendChild(o)});sp.onchange=()=>{r.sp=+sp.value;Kit.render()};
+  g.append(Kit.field(t("sp"),sp),Kit.field(t("dist"),Kit.stepper(mk("div"),{get:()=>r.dist,set:v=>r.dist=v,min:0,max:30,inc:1,label:t("dist")})));it.append(top,g);el.appendChild(it)}
+Kit.init({T,state:S,groups:["gPipe","gFloor","gCtrl"],model,bom,
+  sub:(S)=>t(S.system)+" · "+t(S.source)+" · ø"+S.pipe+" mm",
+  scene:{type:"3d",studio:true,cam:{th:-0.55,ph:0.82},build},
+  steps:[
+   {t:"s0",icon:IC.st0,val:S=>t(S.system)+" · "+t(S.source),render(el){Kit.h3(el,t("sysH"));Kit.cards(el,["wet","dry"].map(v=>({v,l:t(v),s:t(v+"S"),icon:IC[v]})),()=>S.system,v=>S.system=v);
+     Kit.h3(el,t("srcH"));Kit.cards(el,["hp","boiler"].map(v=>({v,l:t(v),s:t(v+"S"),icon:IC[v]})),()=>S.source,v=>{S.source=v;if(v==="boiler")S.mix=true});
+     Kit.h3(el,t("pipeH"));Kit.chips(el,[16,17,20].map(v=>({v,l:"ø"+v+" mm"})),()=>S.pipe,v=>S.pipe=v)}},
+   {t:"s1",icon:IC.st1,val:(S,M)=>S.rooms.length+" · "+nf(M.area,1)+" m²",render(el){S.rooms.forEach((r,i)=>roomItem(el,r,i));if(S.rooms.length<10){const b=mk("button","ghost",t("addRoom"));b.type="button";b.id="addRoom";b.style.width="100%";b.onclick=()=>{S.rooms.push({type:"other",w:3,l:3,sp:150,dist:6});Kit.render()};el.appendChild(b)}}},
+   {t:"s2",icon:IC.st2,val:S=>t(S.ctrl),render(el){Kit.h3(el,t("ctrlH"));Kit.cards(el,["wired","wireless","smart"].map(v=>({v,l:t(v),s:t(v+"S"),icon:IC[v]})),()=>S.ctrl,v=>S.ctrl=v,"types");Kit.toggle(el,t("mix"),()=>S.mix,v=>S.mix=v,t("mixS"))}}],
+  lines:(M,B,S)=>[`${t("sysH")}: ${t(S.system)} · ${t("srcH")}: ${t(S.source)} · ø${S.pipe} mm`,...M.rooms.map(r=>`${r.i+1}. ${t("r_"+r.type)}: ${nf(r.w,1)} × ${nf(r.l,1)} m, ${r.sp} mm, ${nf(Math.round(r.len))} m, ${r.c} ${circW(r.c)}`),`${t("ctrlH")}: ${t(S.ctrl)}`]
+});
+</script>
+</body>
+</html>
