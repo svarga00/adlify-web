@@ -352,3 +352,28 @@
 .nx.hm .kt-c dd a { color: inherit; text-decoration: none; }
 .nx.hm .kt-c dd a:hover { text-decoration: underline; }
 .nx.hm .kt-c p { font-size: 15px; color: var(--sub); margin: 14px 0 16px; max-width: none; }
+
+/* Kontakt: formulár na stránke */
+.nx.hm .kt-fg { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 4vw, 72px); align-items: start; }
+.nx.hm .kt-form { scroll-margin-top: 80px; }
+.nx.hm .kt-fg > div > p { margin-top: 18px; max-width: 40ch; }
+.nx.hm .kt-pts { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 10px; }
+.nx.hm .kt-pts li { padding-left: 22px; position: relative; color: var(--sub); font-size: 16px; }
+.nx.hm .kt-pts li::before { content: ""; position: absolute; left: 0; top: .62em; width: 10px; height: 2px; background: linear-gradient(100deg, #F16434, #E85D9C); }
+.nx.hm .kt-f { background: #fff; border-radius: 22px; padding: clamp(22px, 2.6vw, 38px); box-shadow: 0 0 0 1px var(--line), 0 40px 80px -60px rgba(11,11,12,.4); display: grid; gap: 16px; }
+.nx.hm .kt-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.nx.hm .kt-f label { display: grid; gap: 7px; }
+.nx.hm .kt-f label span { font-size: 14px; font-weight: 600; color: var(--ink); }
+.nx.hm .kt-f label em { font-style: normal; font-weight: 400; color: var(--sub); margin-left: 4px; }
+.nx.hm .kt-f input, .nx.hm .kt-f textarea, .nx.hm .kt-f select { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: #FBFAF8; border: 1px solid var(--line); border-radius: 12px; padding: 13px 14px; outline: none; transition: border-color .15s, box-shadow .15s; }
+.nx.hm .kt-f textarea { resize: vertical; min-height: 120px; }
+.nx.hm .kt-f input:focus, .nx.hm .kt-f textarea:focus, .nx.hm .kt-f select:focus { border-color: #E8623B; box-shadow: 0 0 0 3px rgba(232,98,59,.16); background: #fff; }
+.nx.hm .kt-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.nx.hm .kt-end { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-top: 4px; }
+.nx.hm .kt-end small { flex: 1 1 220px; font-size: 13px; color: var(--sub); }
+.nx.hm .kt-end small a { color: inherit; }
+.nx.hm .kt-st { margin: 0; padding: 12px 14px; border-radius: 12px; font-size: 15px; font-weight: 600; max-width: none; }
+.nx.hm .kt-st.ok { background: #E8F6EC; color: #17663A; }
+.nx.hm .kt-st.err { background: #FDECEC; color: #A32020; }
+@media (max-width: 900px) { .nx.hm .kt-fg { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .nx.hm .kt-2 { grid-template-columns: minmax(0, 1fr); } }

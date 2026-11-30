@@ -26,11 +26,48 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
       <div class="w">
         <h1>Napíšte nám. <span>Prvá konzultácia je zadarmo.</span></h1>
         <p>Stačí pár viet o tom, čo robíte a čo potrebujete. Ozveme sa vám a dohodneme si krátky rozhovor.</p>
-        <div class="acts"><button type="button" class="btn2 a" data-open-contact data-plan-name="bezplatnú konzultáciu">Napísať správu <Fragment set:html={arrow} /></button></div>
+        <div class="acts"><a class="btn2 a" href="#formular">Napísať správu <Fragment set:html={arrow} /></a></div>
         <div class="pg-ways">
           <a href={`mailto:${email}`}><small>E-mail</small><b>{email}</b></a>
           <a href={`tel:${phone.replace(/\s/g, '')}`}><small>Telefón</small><b>{phoneShow}</b></a>
         </div>
+      </div>
+    </section>
+    <section class="kt-form" id="formular">
+      <div class="w kt-fg">
+        <div>
+          <h2>Napíšte nám <span class="gr">rovno odtiaľto</span></h2>
+          <p>Stačí pár viet. Odpovieme vám e-mailom alebo zavoláme, podľa toho, čo uvediete.</p>
+          <ul class="kt-pts">
+            <li>Prvá konzultácia je zadarmo a nezáväzná.</li>
+            <li>Návrh s cenou dostanete napísaný.</li>
+            <li>Údaje použijeme len na odpoveď.</li>
+          </ul>
+        </div>
+        <form class="kt-f" data-kt-form novalidate>
+          <div class="kt-2">
+            <label><span>Meno a priezvisko</span><input name="name" autocomplete="name" required /></label>
+            <label><span>Firma <em>nepovinné</em></span><input name="company" autocomplete="organization" /></label>
+          </div>
+          <div class="kt-2">
+            <label><span>E-mail</span><input name="email" type="email" autocomplete="email" required /></label>
+            <label><span>Telefón <em>nepovinné</em></span><input name="phone" type="tel" autocomplete="tel" /></label>
+          </div>
+          <label><span>S čím vám môžeme pomôcť</span>
+            <select name="topic">
+              <option value="">Vyberte tému</option>
+              <option>Reklama</option><option>Web alebo e-shop</option><option>Expanzia na nový trh</option><option>Konfigurátor produktov</option><option>Automatizácia a aplikácie</option><option>Niečo iné</option>
+            </select>
+          </label>
+          <label><span>Správa</span><textarea name="message" rows="5" required></textarea></label>
+          <input name="_gotcha" tabindex="-1" autocomplete="off" class="kt-hp" aria-hidden="true" />
+          <input type="hidden" name="source" value="kontakt-stranka" />
+          <div class="kt-end">
+            <button type="submit" class="btn2 a">Odoslať správu <Fragment set:html={arrow} /></button>
+            <small>Odoslaním súhlasíte so spracovaním údajov podľa <a href="/ochrana-udajov">zásad ochrany osobných údajov</a>.</small>
+          </div>
+          <p class="kt-st" data-kt-status role="status" hidden></p>
+        </form>
       </div>
     </section>
     <section class="kt-info">
@@ -72,3 +109,20 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
     </section>
   </div>
 </Layout>
+<script is:inline>
+(function () {
+  var f = document.querySelector('[data-kt-form]'); if (!f) return;
+  var st = f.querySelector('[data-kt-status]'), btn = f.querySelector('button[type=submit]'), lab = btn.innerHTML;
+  function say(t, ok) { st.hidden = false; st.textContent = t; st.className = 'kt-st ' + (ok ? 'ok' : 'err'); }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = {}; f.querySelectorAll('input,textarea,select').forEach(function (el) { if (el.name) d[el.name] = el.value.trim(); });
+    if (!d.name || !d.message || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) { say('Vyplňte, prosím, meno, platný e-mail a správu.', false); return; }
+    btn.disabled = true; btn.textContent = 'Odosielame…';
+    fetch('/.netlify/functions/web-contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function (r) { if (!r.ok) throw 0; say('Ďakujeme, správa je odoslaná. Ozveme sa vám čo najskôr.', true); f.reset(); if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'contact_page' }); })
+      .catch(function () { say('Správu sa nepodarilo odoslať. Skúste to znova alebo napíšte na info@adlify.eu.', false); })
+      .then(function () { btn.disabled = false; btn.innerHTML = lab; });
+  });
+})();
+</script>
