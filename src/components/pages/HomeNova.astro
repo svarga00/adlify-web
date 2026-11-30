@@ -277,7 +277,7 @@ const vyber = (slug, slugs) => P[slug].sluzby.filter((x) => slugs.includes(x.slu
                   <p>{x.d}</p>
                 </div>
                 <ul>{x.co.map((c) => <li>{c}</li>)}</ul>
-                {x.url && <a class="lnk" href={x.url} target="_blank" rel="noopener">Otvoriť {x.bar} <Fragment set:html={arrow} /></a>}
+                {x.url && x.url.startsWith('/') && <a class="lnk" href={x.url} target="_blank" rel="noopener">Otvoriť {x.bar} <Fragment set:html={arrow} /></a>}
               </div>
             </article>
           ))}

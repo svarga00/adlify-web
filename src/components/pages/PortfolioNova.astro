@@ -14,7 +14,7 @@ const praca = [
     d: 'Web pre službu, ktorá firmám vybavuje ubytovanie pre vyslaných pracovníkov v zahraničí.', co: ['Firemný web', 'Viac jazykov', 'Dopytový formulár'] },
   { nazov: 'Interný systém Danubra', bar: 'Interný systém', url: '', typ: 'Administrácia na mieru', mock: 'danubra',
     d: 'Rovnaký základ ako pri Partner und Service, prispôsobený značke a postupu Danubry. Na obrázku sú vymyslené údaje.', co: ['Zákazky', 'Ubytovanie', 'Fakturácia'] },
-  { nazov: 'Konfigurátor zábradlia', bar: 'Pripravujeme', barTop: 'Konfigurátor zábradlia', url: '', typ: '3D konfigurátor, pripravujeme', img: '/img/ukazky/konfig-okno-zabradlie.webp',
+  { nazov: 'Konfigurátor zábradlia', bar: 'ukážku', barTop: 'Konfigurátor zábradlia, ukážka', url: '/konfiguratory/zabradlie/?lang=sk', typ: '3D konfigurátor', img: '/img/ukazky/konfig-okno-zabradlie.webp',
     d: 'Úseky a schody, výplň, kotvenie, výkres s kótami a rezný plán, s cenami dielov z e-shopu.', co: ['3D model', 'Schody', 'Výkres s kótami'] },
   { nazov: 'Partner und Service', bar: 'punds.eu', url: 'https://punds.eu', typ: 'Firemný web', img: '/img/ukazky/punds-okno-uvod.webp',
     d: 'Web pre firmu, ktorá spája remeselníkov so stavbami v Nemecku.', co: ['Firemný web', 'Slovensky a nemecky', 'Dopytový formulár'] },
@@ -44,7 +44,7 @@ const praca = [
               <div class="hm-case-t">
                 <div><span class="typ">{x.typ}</span><h3>{x.nazov}</h3><p>{x.d}</p></div>
                 <ul>{x.co.map((c) => <li>{c}</li>)}</ul>
-                {x.url && <a class="lnk" href={x.url} target="_blank" rel="noopener">Otvoriť {x.bar} <Fragment set:html={arrow} /></a>}
+                {x.url && x.url.startsWith('/') && <a class="lnk" href={x.url} target="_blank" rel="noopener">Otvoriť {x.bar} <Fragment set:html={arrow} /></a>}
               </div>
             </article>
           ))}
