@@ -134,7 +134,7 @@ const faq = [
           industry: segment || null, priority: 'more_leads', note: parts.join(' | ') || null,
           source: new URLSearchParams(window.location.search).get('src') || 'landing-audit'
         };
-        fetch('https://adlify-app.netlify.app/.netlify/functions/audit-intake', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+        fetch('https://adlify-platform.netlify.app/.netlify/functions/audit-intake', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
           .then(function (res) { return res.json().then(function (data) { if (!res.ok || !data.ok) throw new Error(data.error || ('HTTP ' + res.status)); }); })
           .then(function () {
             if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'audit_request' });
