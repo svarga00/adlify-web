@@ -90,14 +90,14 @@ if (process.argv[2] === 'extract') {
   process.exit(0);
 }
 
-// Ceny v mene krajiny (cs → Kč, hu → Ft): kurz, zaokrúhlenie a ručné výnimky sú v src/i18n/ceny.json
+// Ceny v mene krajiny (cs → Kč, hu → Ft): kurz, zaokrúhlenie po pásmach [do sumy, na koľko] a ručné výnimky sú v src/i18n/ceny.json
 const CENY = JSON.parse(fs.readFileSync(path.join(I18N, 'ceny.json'), 'utf8'));
 const NUM = '(\\d{1,3}(?:[ \\u00a0]\\d{3})+|\\d+)(?:,(\\d+))?';
 const RE_RANGE = new RegExp(NUM + '(\\s*[–-]\\s*)' + NUM + '[ \\u00a0]?€', 'g'), RE_ONE = new RegExp(NUM + '[ \\u00a0]?€', 'g');
 function mena(text, lang) {
   if (!CENY.kurz[lang] || !text.includes('€')) return text;
-  const conv = (i, d) => { const eur = parseFloat(i.replace(/[  ]/g, '') + (d ? '.' + d : '')), r = CENY.rucne[lang]?.[String(eur)], z = CENY.zaokruhlenie[lang];
-    const v = r ?? Math.max(z, Math.round((eur * CENY.kurz[lang]) / z) * z); return String(v).replace(/\B(?=(\d{3})+$)/g, ' '); };
+  const conv = (i, d) => { const eur = parseFloat(i.replace(/[  ]/g, '') + (d ? '.' + d : '')), r = CENY.rucne[lang]?.[String(eur)], raw = eur * CENY.kurz[lang], z = CENY.zaokruhlenie[lang].find(([do_]) => do_ == null || raw < do_)[1];
+    const v = r ?? Math.max(z, Math.round(raw / z) * z); return String(v).replace(/\B(?=(\d{3})+$)/g, ' '); };
   return text.replace(RE_RANGE, (_, a, ad, sep, b, bd) => `${conv(a, ad)}${sep}${conv(b, bd)} ${CENY.mena[lang]}`).replace(RE_ONE, (_, a, ad) => `${conv(a, ad)} ${CENY.mena[lang]}`);
 }
 function menaDoc(node, lang) {
