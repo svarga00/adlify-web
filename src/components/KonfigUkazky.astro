@@ -2,7 +2,7 @@
 /** Deväť ukážok konfigurátorov + „všetko robíme na mieru“. Spoločné pre úvod a stránku služby (30. 11. 2026).
  *  Ukážky bežia na adlify-konfiguratory-demo.netlify.app; sortiment, ceny a pravidlá sú v nich vymyslené. */
 import { ikona } from '../data/ikony';
-const DEMO = 'https://adlify-konfiguratory-demo.netlify.app';
+const DEMO = '/konfiguratory';
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const ukazky = [
   ['plot', 'Plot a brána', 'Pôdorys pozemku, päť výplní, brány, rezný plán a súpis materiálu.'],
@@ -30,7 +30,7 @@ const { dalsi = true, kompakt = false } = Astro.props;
         <div><b>{t}</b><span>{d}</span><em>Vyskúšať <Fragment set:html={arrow} /></em></div>
       </a>
     ))}
-    <a class="kfu-c" href={`${DEMO}/zabradlie/`} target="_blank" rel="noopener">
+    <a class="kfu-c" href={`${DEMO}/zabradlie/?lang=sk`} target="_blank" rel="noopener">
       <img src="/img/ukazky/konfig-3d-zabradlie.webp" alt="Ukážka konfigurátora: Zábradlie" width="880" height="565" loading="lazy" />
       <div><b>Zábradlie</b><span>Úseky a schody, výplň, kotvenie, výkres s kótami a súpis s cenou.</span><em>Vyskúšať <Fragment set:html={arrow} /></em></div>
     </a>

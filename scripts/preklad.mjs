@@ -11,7 +11,7 @@ import { parse, parseFragment, serialize } from 'parse5';
 
 const DIST = 'dist', I18N = 'src/i18n';
 const LANGS = ['cs', 'hu', 'en', 'de'];
-const SKIP_DIRS = new Set(['cs', 'hu', 'en', 'de', 'konfig-v2', '_astro', '_assets', 'img', 'js', 'fonts']);
+const SKIP_DIRS = new Set(['cs', 'hu', 'en', 'de', 'konfig-v2', 'konfiguratory', '_astro', '_assets', 'img', 'js', 'fonts']);
 const SKIP_EL = new Set(['script', 'style', 'svg', 'noscript', 'template', 'iframe', 'head', 'code', 'pre']);
 const ATTRS = ['alt', 'title', 'placeholder', 'aria-label', 'data-plan-name', 'data-m-req', 'data-m-send', 'data-m-ok', 'data-m-err'];
 const SITE = 'https://adlify.eu';
@@ -71,6 +71,7 @@ const locPath = (p, lang) => {
   if (first === '') return `/${lang}/` + rest.replace(/^\//, '');
   if (/\.[a-z0-9]+$/i.test(first) && first !== '404.html') return p;
   if (['cs', 'hu', 'en', 'de', '_astro', '_assets', 'img', 'js', 'fonts', 'konfig-v2', '.netlify'].includes(first)) return p;
+  if (first === 'konfiguratory') return p.replace(/([?&]lang=)sk\b/, '$1' + lang);
   return `/${lang}/${SLUGS[first]?.[lang] ?? first}${rest}`;
 };
 

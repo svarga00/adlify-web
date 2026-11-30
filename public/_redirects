@@ -1,3 +1,7 @@
+# Ukážky konfigurátorov pod doménou webu (obsah beží na adlify-konfiguratory-demo.netlify.app)
+/konfiguratory              /konfiguratory/             301
+/konfiguratory/*            https://adlify-konfiguratory-demo.netlify.app/:splat  200
+
 # Netlify redirects
 # Format: /from /to status
 
