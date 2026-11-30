@@ -603,6 +603,14 @@ const siteSettings = await fetchSettings(lang);
       }
 
       // === Language dropdown ===
+      // Na preložených stránkach ukáž v prepínači aktuálny jazyk (stránky vznikajú zo slovenskej predlohy).
+      (function () {
+        var l = document.documentElement.lang || 'sk', dd = document.getElementById('lang-dd'), b = document.getElementById('lang-btn');
+        if (l === 'sk' || !dd || !b) return;
+        dd.querySelectorAll('a[data-lang]').forEach(function (a) { var on = a.getAttribute('data-lang') === l; a.style.background = on ? 'var(--bg-soft)' : 'transparent'; a.setAttribute('aria-selected', String(on));
+          if (on) { var f = a.querySelector('.vlajka'), bf = b.querySelector('.vlajka'), t = b.querySelector('span'); if (f && bf) bf.innerHTML = f.innerHTML; if (t) t.textContent = l.toUpperCase(); } });
+        document.querySelectorAll('.mobile-drawer-lang a[data-lang]').forEach(function (a) { a.classList.toggle('active', a.getAttribute('data-lang') === l); });
+      })();
       const langBtn = document.getElementById('lang-btn');
       const langDd  = document.getElementById('lang-dd');
       if (langBtn && langDd) {
