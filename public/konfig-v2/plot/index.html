@@ -427,6 +427,7 @@ header .cta::after{content:"";width:14px;height:14px;margin-left:4px;background:
 
 <script src="three.min.js"></script>
 <script src="../env.js"></script>
+<script src="../flags.js"></script>
 <script>
 "use strict";
 /* ================= texts ================= */
@@ -761,7 +762,7 @@ function buildUI(){
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=t(e.dataset.ph));
   $("#allL").textContent="‹ "+t("all");$("#allL").href="../?lang="+lang;
   {const h=document.querySelector(".tbar h1"),w=t("h1k").split(" ");h.innerHTML=(w.length>1?w.slice(0,-1).join(" ")+" ":"")+`<span class="grad">${w[w.length-1]}</span>`}
-  const lg=$("#langs");lg.innerHTML="";Object.keys(T).forEach(l=>{const b=mk("button",null,l.toUpperCase());b.type="button";b.setAttribute("aria-pressed",String(l===lang));b.onclick=()=>{lang=l;render()};lg.appendChild(b)});
+  AdlLang($("#langs"),Object.keys(T),lang,l=>{lang=l;render()});
   // steps
   document.querySelectorAll(".st").forEach(sec=>{const i=+sec.dataset.st,open=S.step===i,done=i<S.done&&!open;sec.classList.toggle("open",open);sec.classList.toggle("done",i<S.done);
     const h=sec.querySelector(".sth");h.setAttribute("aria-expanded",String(open));h.innerHTML=`<span class="si"><svg viewBox="0 0 24 24">${STI[i]}</svg></span><span class="stt">${t(STK[i])}</span>${done?`<span class="sv"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>${stepVal(i)}</span>`:""}<svg class="ch" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>`;h.onclick=()=>go(i)});

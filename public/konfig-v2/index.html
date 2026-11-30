@@ -104,6 +104,7 @@ body.gp{display:block;background:#fff;color:#0A0A0A;font-family:"Figtree",-apple
   <div class="end"><div><h2 class="sec-h" style="font-size:clamp(30px,4vw,52px);line-height:1;letter-spacing:-.04em;font-weight:600"><span data-t="e1"></span> <span class="grad" data-t="e2"></span></h2><p data-t="foot"></p></div><a class="b g" href="https://adlify.eu/kontakt"><span data-t="cta2"></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   <p class="fine" data-t="fine"></p>
 </div></section>
+<script src="flags.js"></script>
 <script>
 "use strict";
 const T={
@@ -143,7 +144,7 @@ function live(k){cur=k;const f=document.getElementById("fr"),u=k+"/?embed=1&lang
   document.querySelectorAll("#pick button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k===k)))}
 function render(){document.documentElement.lang=lang;document.title=t("tag")+" · Adlify";
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
-  const lg=document.getElementById("langs");lg.innerHTML="";Object.keys(T).forEach(l=>{const b=document.createElement("button");b.type="button";b.textContent=l.toUpperCase();b.setAttribute("aria-pressed",String(l===lang));b.onclick=()=>{lang=l;history.replaceState(null,"","?lang="+l);render()};lg.appendChild(b)});
+  AdlLang(document.getElementById("langs"),Object.keys(T),lang,l=>{lang=l;history.replaceState(null,"","?lang="+l);render()});
   const pk=document.getElementById("pick");pk.innerHTML="";LIVE.forEach(k=>{const b=document.createElement("button");b.type="button";b.dataset.k=k;b.textContent=t(k);b.onclick=()=>live(k);pk.appendChild(b)});
   document.getElementById("grid").innerHTML=ITEMS.map(k=>`<a class="card" ${EXT[k]?`href="${EXT[k]}" target="_blank" rel="noopener"`:`href="${k}/?lang=${lang}"`}><div class="im"><img src="thumbs/${k}.jpg" alt="${t(k)}" loading="lazy" width="960" height="640"><span>${t(EXT[k]?"pilot":"live")}</span></div><h3>${t(k)}</h3><p>${t(k+"P")}</p><div class="go"><span>${t("try")}</span><i>${AR}</i></div></a>`).join("");
   live(cur)}

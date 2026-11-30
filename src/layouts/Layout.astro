@@ -17,6 +17,7 @@
 
 import '../styles/global.css';
 import { LANGS, EXTRA_LANGS, buildUrl, type Lang } from '../lib/i18n';
+import { vlajka } from '../data/vlajky';
 import { t } from '../lib/translations';
 import { PILIERE } from '../data/sluzbyNove';
 import { ikona } from '../data/ikony';
@@ -393,12 +394,7 @@ const siteSettings = await fetchSettings(lang);
           {EXTRA_LANGS.length > 0 && (
           <div style="position: relative;" id="lang-wrap">
             <button class="lang-btn" id="lang-btn" aria-haspopup="listbox" aria-expanded="false">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="9"></circle>
-                <path d="M3 12h18"></path>
-                <path d="M12 3a14 14 0 0 1 0 18"></path>
-                <path d="M12 3a14 14 0 0 0 0 18"></path>
-              </svg>
+              <Fragment set:html={vlajka(lang)} />
               <span style="text-transform: uppercase;">{currentLangObj.short}</span>
               <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="m6 9 6 6 6-6"></path>
@@ -412,7 +408,7 @@ const siteSettings = await fetchSettings(lang);
                   role="option"
                   aria-selected={l.code === lang}
                 >
-                  <span>{l.label}</span>
+                  <span class="lang-nm"><Fragment set:html={vlajka(l.code)} />{l.label}</span>
                   <span class="code">{l.short}</span>
                 </a>
               ))}
@@ -477,7 +473,7 @@ const siteSettings = await fetchSettings(lang);
               href={altUrl(l.code)}
               class={l.code === lang ? 'active' : ''}
             >
-              {l.short}
+              <Fragment set:html={vlajka(l.code)} />{l.short}
             </a>
           ))}
         </div>

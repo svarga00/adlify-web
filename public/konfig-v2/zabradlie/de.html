@@ -2187,6 +2187,6 @@ if(ok)loop();
 window.addEventListener("resize",function(){renderUI(true);});
 })();
 </script>
-<script>document.querySelectorAll("#lgs a").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();location.href=a.getAttribute("href")+location.hash;});});</script>
+<script src="../flags.js"></script><script>AdlLang(document.getElementById("lgs"),["sk","cs","en","de"],"de",function(x){location.href=x+".html"+location.hash});</script>
 </body>
 </html>

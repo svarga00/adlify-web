@@ -172,7 +172,7 @@ function buildUI(){
   document.documentElement.lang=lang;document.title=t("title")+" · Adlify";const n=C.steps.length;
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=t(e.dataset.ph));
   $("#allL").textContent="‹ "+t("all");$("#allL").href="../?lang="+lang;{const w=t("title").split(" ");$("#h1").innerHTML=(w.length>1?w.slice(0,-1).join(" ")+" ":"")+`<span class="grad">${w[w.length-1]}</span>`}$("#tSub").textContent=C.sub?C.sub(S):"";
-  const lg=$("#langs");lg.innerHTML="";Object.keys(LOC).forEach(l=>{const b=mk("button",null,l.toUpperCase());b.type="button";b.setAttribute("aria-pressed",String(l===lang));b.onclick=()=>{lang=l;render()};lg.appendChild(b)});
+  AdlLang($("#langs"),Object.keys(LOC),lang,l=>{lang=l;render()});
   document.querySelectorAll(".st").forEach(sec=>{const i=+sec.dataset.st,open=ui.step===i,done=i<ui.done&&!open,st=C.steps[i];sec.classList.toggle("open",open);sec.classList.toggle("done",i<ui.done);
     const hd=sec.querySelector(".sth"),val=done?(st?st.val(S,M):eur(B.total)):"";hd.setAttribute("aria-expanded",String(open));
     hd.innerHTML=`<span class="si">${SV(st?st.icon:IC.list)}</span><span class="stt">${st?t(st.t):t("sumT")}</span>${done?`<span class="sv">${SV(IC.ok)}${val}</span>`:""}${SV(IC.chev).replace("<svg",'<svg class="ch"')}`;hd.onclick=()=>go(i);
