@@ -19,7 +19,9 @@ const { lang = 'sk' } = Astro.props;
 const meta = pageMeta.privacy[lang];
 const settings = await fetchSettings(lang);
 
-const ph = (val: string, label: string) => val || `[${label}]`;
+// Údaje prevádzkovateľa sú pevné (dodal Štefan 30. 11. 2026), aby sedeli s prekladmi; databáza ich neprepíše
+const FIRMA: Record<string, string> = {"názov firmy": "DANUBRA s. r. o.", "IČO": "57839875", "DIČ": "2123321761", "sídlo": "Ulica Jozefa Adamca 9983/24, 917 01 Trnava", "e-mail": "info@adlify.eu"};
+const ph = (_val: string, label: string) => FIRMA[label] || `[${label}]`;
 const company    = ph(settings.company_name,    'názov firmy');
 const ico        = ph(settings.company_ico,     'IČO');
 const address    = ph(settings.contact_address, 'sídlo');
