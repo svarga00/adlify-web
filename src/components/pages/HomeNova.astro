@@ -8,6 +8,7 @@ import Layout from '../../layouts/Layout.astro';
 import '../../styles/next.css';
 import '../../styles/home.css';
 import { PILIERE } from '../../data/sluzbyNove';
+import KonfigUkazky from '../KonfigUkazky.astro';
 import { ikona } from '../../data/ikony';
 import AdminMock from '../AdminMock.astro';
 
@@ -51,12 +52,6 @@ const portfolio = [
   { nazov: 'Danubra', bar: 'danubra.netlify.app', barTop: 'Danubra', url: 'https://danubra.netlify.app/', typ: 'Firemný web', img: '/img/ukazky/danubra-okno-uvod.webp',
     d: 'Web pre službu, ktorá firmám vybavuje ubytovanie pre vyslaných pracovníkov.', co: ['Firemný web', 'Viac jazykov', 'Dopytový formulár'] },
 ];
-const chystame = [
-  { t: 'Plot a brána', d: 'Tvar pozemku, typ plotu, brány, súpis materiálu a rezný plán.', stav: 'Dá sa vyskúšať' },
-  { t: 'Zábradlie', d: 'Úseky a schody, výplň, kotvenie, výkres s kótami.', stav: 'Pripravujeme' },
-  { t: 'Podlahové kúrenie', d: 'Miestnosti, okruhy a súpis materiálu.', stav: 'V pláne' },
-  { t: 'Pergola a terasa', d: 'Rozmery, materiál, doplnky a cena.', stav: 'V pláne' },
-];
 const odvetvia = [
   { i: 'kocka', t: 'Ploty, brány a zábradlia', co: ['Konfigurátor s cenou a súpisom materiálu', 'Dopyt rovno ako podklad pre výrobu', 'Cenová ponuka zo zadaných rozmerov'] },
   { i: 'kluc', t: 'Kúrenie, voda a elektro', co: ['Dopyt s fotkami a rozmermi', 'Plánovanie výjazdov a pripomienky', 'Žiadosť o hodnotenie po zákazke'] },
@@ -81,9 +76,9 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
     <section class="hero hm-hero">
       <div class="hm-bg"></div>
       <div class="w">
-<a class="hm-banner" href="/sluzby/konfigurator-produktov">
+<a class="hm-banner" href="#konfiguratory">
           <b>Nové</b>
-          <span><strong>3D konfigurátory na mieru.</strong> Zákazník si výrobok poskladá sám a vám príde hotový dopyt.</span>
+          <span><strong>3D konfigurátory na mieru.</strong> Osem ukážok si môžete vyskúšať hneď.</span>
           <Fragment set:html={arrow} />
         </a>
         <h1>Viac zákazníkov. <span>Menej ručnej práce.</span></h1>
@@ -143,30 +138,13 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
       </div>
     </section>
 
-    <section class="hm-cfg">
+    <section class="hm-cfg" id="konfiguratory">
       <div class="w">
         <div class="hm-head">
-          <h2>3D konfigurátory. <span class="gr">Zákazník si výrobok poskladá sám.</span></h2>
-          <p style="max-width: 40ch;">Vyberie rozmery, materiál a doplnky, hneď vidí model aj cenu a vám príde dopyt so súpisom materiálu.</p>
+          <h2>3D konfigurátory. <span class="gr">Osem ukážok, ktoré si vyskúšate hneď.</span></h2>
+          <p style="max-width: 42ch;">Zákazník zadá rozmery, vyberie varianty a hneď vidí 3D model, súpis materiálu a cenu. Vám príde hotový dopyt.</p>
         </div>
-        <div class="hm-cfg-g">
-          <a class="hm-cfg-win" href="https://adlify-konfiguratory-demo.netlify.app/plot/?lang=sk" target="_blank" rel="noopener">
-            <div class="shotf-bar"><i></i><i></i><i></i><span>Konfigurátor plotu a brány, ukážka</span></div>
-            <img src="/img/ukazky/konfig-okno-plot.webp" alt="Ukážka konfigurátora plotu a brány: 3D model, pôdorys a výber typu plotu" width="1552" height="744" loading="lazy" />
-          </a>
-          <div class="hm-cfg-t">
-            <h3>Na čom práve pracujeme</h3>
-            <ul>
-              {chystame.map((x) => (
-                <li><i set:html={ikona('kocka')} /><div><b>{x.t}</b><span>{x.d}</span></div><em class={x.stav === 'Dá sa vyskúšať' ? 'on' : ''}>{x.stav}</em></li>
-              ))}
-            </ul>
-            <div class="acts">
-              <a class="btn2 a" href="https://adlify-konfiguratory-demo.netlify.app/plot/?lang=sk" target="_blank" rel="noopener">Vyskúšať ukážku <Fragment set:html={arrow} /></a>
-              <a class="lnk" href="/sluzby/konfigurator-produktov">Ako to funguje <Fragment set:html={arrow} /></a>
-            </div>
-          </div>
-        </div>
+        <KonfigUkazky />
       </div>
     </section>
 

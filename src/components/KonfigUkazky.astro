@@ -1,0 +1,46 @@
+---
+/** Osem ukážok konfigurátorov + „všetko robíme na mieru“. Spoločné pre úvod a stránku služby (30. 11. 2026).
+ *  Ukážky bežia na adlify-konfiguratory-demo.netlify.app; sortiment, ceny a pravidlá sú v nich vymyslené. */
+import { ikona } from '../data/ikony';
+const DEMO = 'https://adlify-konfiguratory-demo.netlify.app';
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const ukazky = [
+  ['plot', 'Plot a brána', 'Pôdorys pozemku, päť výplní, brány, rezný plán a súpis materiálu.'],
+  ['pergola', 'Pergola', 'Voľne stojaca alebo pri dome, tri strechy, bočné steny a doplnky.'],
+  ['okna', 'Okná a balkónové dvere', 'Viac okien naraz, krídla, profil, zasklenie a montáž.'],
+  ['garaz', 'Garážová brána', 'Sekčná alebo rolovacia, dizajn, okienka a pohon.'],
+  ['zasklenie', 'Zasklenie terasy', 'Posuvné alebo zhrňovacie, jedna až tri strany.'],
+  ['tien', 'Tieniaca technika', 'Žalúzie, rolety a screeny podľa rozmeru okna.'],
+  ['terasa', 'Terasa', 'Tvar, dosky, smer kladenia, rošt a schody.'],
+  ['kurenie', 'Podlahové kúrenie', 'Miestnosti, okruhy, rozdeľovač a výkon.'],
+];
+const mieru = [
+  ['kocka', 'Vaše výrobky', 'Rozmery, varianty a doplnky presne podľa toho, čo vyrábate.'],
+  ['audit', 'Vaše pravidlá', 'Čo sa s čím dá kombinovať a čo sa vyrobiť nedá.'],
+  ['graf', 'Vaše ceny', 'Upravujete si ich sami v administrácii.'],
+  ['jazyk', 'Váš vzhľad a jazyky', 'Farby, logo a jazyky podľa vášho webu.'],
+];
+const { dalsi = true } = Astro.props;
+---
+<div class="kfu">
+  <div class="kfu-g">
+    {ukazky.map(([slug, t, d]) => (
+      <a class="kfu-c" href={`${DEMO}/${slug}/?lang=sk`} target="_blank" rel="noopener">
+        <img src={`/img/ukazky/konfig-3d-${slug}.webp`} alt={`Ukážka konfigurátora: ${t}`} width="872" height="560" loading="lazy" />
+        <div><b>{t}</b><span>{d}</span><em>Vyskúšať <Fragment set:html={arrow} /></em></div>
+      </a>
+    ))}
+  </div>
+  <p class="kfu-n">Sortiment, ceny a pravidlá sú v ukážkach vymyslené a dopyty sa z nich neodosielajú.</p>
+  <div class="kfu-m">
+    <h3>Každý konfigurátor robíme na mieru.</h3>
+    <ul>
+      {mieru.map(([i, t, d]) => (<li><i set:html={ikona(i)} /><b>{t}</b><span>{d}</span></li>))}
+    </ul>
+    <div class="acts">
+      <button type="button" class="btn2 a" data-open-contact data-plan-name="Konfigurátor produktov">Chcem takýto pre svoju firmu <Fragment set:html={arrow} /></button>
+      <a class="lnk" href={`${DEMO}/?lang=sk`} target="_blank" rel="noopener">Všetky ukážky na jednom mieste <Fragment set:html={arrow} /></a>
+      {dalsi && <a class="lnk" href="/sluzby/konfigurator-produktov">Ako to funguje a koľko to stojí <Fragment set:html={arrow} /></a>}
+    </div>
+  </div>
+</div>
