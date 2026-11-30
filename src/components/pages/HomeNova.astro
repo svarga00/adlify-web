@@ -139,12 +139,17 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
     </section>
 
     <section class="hm-cfg" id="konfiguratory">
-      <div class="w">
-        <div class="hm-head">
-          <h2>3D konfigurátory. <span class="gr">Osem ukážok na vyskúšanie, deviata na ceste.</span></h2>
-          <p style="max-width: 42ch;">Zákazník zadá rozmery, vyberie varianty a hneď vidí 3D model, súpis materiálu a cenu. Vám príde hotový dopyt.</p>
+      <div class="w hm-cfg-2">
+        <div class="hm-cfg-l">
+          <h2>3D konfigurátory. <span class="gr">Na mieru vašim výrobkom.</span></h2>
+          <p>Zákazník zadá rozmery, vyberie varianty a hneď vidí 3D model, súpis materiálu a cenu. Vám príde hotový dopyt.</p>
+          <p class="hm-cfg-m">Osem ukážok si môžete vyskúšať hneď. Váš postavíme podľa vašich výrobkov, pravidiel, cien a vzhľadu.</p>
+          <div class="acts">
+            <button type="button" class="btn2 a" data-open-contact data-plan-name="Konfigurátor produktov">Chcem takýto pre svoju firmu <Fragment set:html={arrow} /></button>
+            <a class="lnk" href="/sluzby/konfigurator-produktov">Ako to funguje a koľko to stojí <Fragment set:html={arrow} /></a>
+          </div>
         </div>
-        <KonfigUkazky />
+        <KonfigUkazky kompakt />
       </div>
     </section>
 

@@ -20,9 +20,9 @@ const mieru = [
   ['graf', 'Vaše ceny', 'Upravujete si ich sami v administrácii.'],
   ['jazyk', 'Váš vzhľad a jazyky', 'Farby, logo a jazyky podľa vášho webu.'],
 ];
-const { dalsi = true } = Astro.props;
+const { dalsi = true, kompakt = false } = Astro.props;
 ---
-<div class="kfu">
+<div class={kompakt ? 'kfu kfu-k' : 'kfu'}>
   <div class="kfu-g">
     {ukazky.map(([slug, t, d]) => (
       <a class="kfu-c" href={`${DEMO}/${slug}/?lang=sk`} target="_blank" rel="noopener">
@@ -35,6 +35,7 @@ const { dalsi = true } = Astro.props;
       <div><b>Zábradlie</b><span>Úseky a schody, výplň, kotvenie, výkres s kótami a súpis s cenou.</span><em>Pripravujeme</em></div>
     </div>
   </div>
+  {!kompakt && (<Fragment>
   <p class="kfu-n">Sortiment, ceny a pravidlá sú v ukážkach vymyslené a dopyty sa z nich neodosielajú.</p>
   <div class="kfu-m">
     <h3>Každý konfigurátor robíme na mieru.</h3>
@@ -47,4 +48,5 @@ const { dalsi = true } = Astro.props;
       {dalsi && <a class="lnk" href="/sluzby/konfigurator-produktov">Ako to funguje a koľko to stojí <Fragment set:html={arrow} /></a>}
     </div>
   </div>
+  </Fragment>)}
 </div>
