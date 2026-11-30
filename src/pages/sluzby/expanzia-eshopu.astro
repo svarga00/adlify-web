@@ -1,4 +1,5 @@
 ---
+import TrhyMock from '../../components/TrhyMock.astro';
 /** Stránka služby Expanzia e-shopu (27. 11. 2026). Ceny a časy sú pracovný návrh, nepotvrdené. */
 import SluzbaNova from '../../components/SluzbaNova.astro';
 
@@ -51,9 +52,9 @@ const d = {
     text: 'Každý trh má iné zvyky. Pri konzultácii vám povieme, ktorý je pre váš sortiment najbližší krok.',
     dt: ['Hodí sa, keď', 'Počítajte s tým, že'],
     riadky: [
-      { nazov: 'Česko', o: 'Zhruba dvojnásobný trh oproti Slovensku a jazyk, ktorému zákazníci rozumejú. Pre slovenský e-shop najčastejší prvý krok.', a: 'predávate na Slovensku a chcete väčší trh s malou jazykovou bariérou', b: 'platí sa v korunách a zákazníci nakupujú cez vlastné porovnávače a vyhľadávač' },
+      { nazov: 'Česko', skry: 'cs', o: 'Zhruba dvojnásobný trh oproti Slovensku a jazyk, ktorému zákazníci rozumejú. Pre slovenský e-shop najčastejší prvý krok.', a: 'predávate na Slovensku a chcete väčší trh s malou jazykovou bariérou', b: 'platí sa v korunách a zákazníci nakupujú cez vlastné porovnávače a vyhľadávač' },
       { nazov: 'Slovensko', o: 'Menší trh s eurom. Pre český e-shop prirodzené rozšírenie, pri ktorom sa veľká časť e-shopu dá prevziať.', a: 'predávate v Česku a chcete ďalší trh bez veľkého prerábania', b: 'texty treba preložiť do slovenčiny, čeština v e-shope zákazníkov odrádza' },
-      { nazov: 'Maďarsko', o: 'Trh, na ktorý sa slovenské a české e-shopy púšťajú menej, práve pre jazyk. Konkurencia z nášho regiónu je tam preto slabšia.', a: 'máte sortiment, ktorý sa dá poslať, a chcete trh, kde ešte nie je každý', b: 'bez dobrého prekladu a zákazníckej podpory v maďarčine to nejde' },
+      { nazov: 'Maďarsko', skry: 'hu', o: 'Trh, na ktorý sa slovenské a české e-shopy púšťajú menej, práve pre jazyk. Konkurencia z nášho regiónu je tam preto slabšia.', a: 'máte sortiment, ktorý sa dá poslať, a chcete trh, kde ešte nie je každý', b: 'bez dobrého prekladu a zákazníckej podpory v maďarčine to nejde' },
     ],
   },
   ceny: [
@@ -79,13 +80,10 @@ const d = {
   ],
   zaver: 'Pozrieme sa na váš sortiment a povieme vám, ktorý trh by sme skúsili prvý a čo by to obnášalo. Nezáväzne.',
 };
-const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]];
 ---
 <SluzbaNova d={d}>
   <div slot="hero" class="v-mk hv-mk">
-    {trhy.map(([k, n, c, ok]) => (
-      <div class={`v-card ${ok ? '' : 'new'}`}><i>{k}</i><div><b>{n}</b><span>{ok ? 'Predávate' : 'Nový trh'}</span></div><em>{c}</em></div>
-    ))}
+    <TrhyMock />
   </div>
   <figure slot="vis" class="shotf">
     <div class="shotf-bar"><i></i><i></i><i></i><span>kovoinox.cz</span></div>

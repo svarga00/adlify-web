@@ -1,4 +1,5 @@
 ---
+import TrhyMock from './TrhyMock.astro';
 /** Ukážky do stránok služieb. `typ` určuje obsah, `miesto` ('hero' | 'vis') veľkosť a podklad. Všetko vymyslené je označené „Ukážka“. */
 import { ikona } from '../data/ikony';
 const { typ, miesto = 'hero', riadky = [] } = Astro.props;
@@ -9,7 +10,6 @@ const okna = {
   'okno-produkt': ['kovoinox.cz', '/img/ukazky/kovoinox-okno-produkt.webp', 1700, 886],
   'portal': ['Klientsky portál Adlify', '/img/ukazky/portal-prehlad.webp', 1518, 695],
 };
-const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]];
 const h = miesto === 'hero';
 ---
 {okna[typ] && (
@@ -35,7 +35,7 @@ const h = miesto === 'hero';
 )}
 {typ === 'trhy' && (
   <div class={`v-mk ${h ? 'hv-mk' : ''}`}>
-    {trhy.map(([k, n, c, ok]) => (<div class={`v-card ${ok ? '' : 'new'}`}><i>{k}</i><div><b>{n}</b><span>{ok ? 'Predávate' : 'Nový trh'}</span></div><em>{c}</em></div>))}
+    <TrhyMock />
   </div>
 )}
 {typ === 'tok' && (

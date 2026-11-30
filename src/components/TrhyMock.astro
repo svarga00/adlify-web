@@ -1,0 +1,16 @@
+---
+/**
+ * Karty trhov v ukážke expanzie. Zostava sa líši podľa jazyka stránky:
+ * data-len hovorí, v ktorých jazykoch karta ostane (rieši scripts/preklad.mjs).
+ * Sumy majú data-no-mena, aby sa neprepočítali na menu jazyka.
+ */
+const zostavy: [string, [string, string, string, boolean][]][] = [
+  ['sk cs', [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]]],
+  ['hu', [['HU', 'Maďarsko', '99 900 Ft', true], ['SK', 'Slovensko', '249,00 €', false], ['CZ', 'Česko', '6 290 Kč', false]]],
+  ['de', [['DE', 'Nemecko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', false], ['HU', 'Maďarsko', '99 900 Ft', false]]],
+  ['en', [['EU', 'Domáci trh', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', false], ['HU', 'Maďarsko', '99 900 Ft', false]]],
+];
+---
+{zostavy.map(([len, trhy]) => trhy.map(([k, n, c, ok]) => (
+  <div class={`v-card ${ok ? '' : 'new'}`} data-len={len}><i>{k}</i><div><b>{n}</b><span>{ok ? 'Predávate' : 'Nový trh'}</span></div><em data-no-mena>{c}</em></div>
+)))}

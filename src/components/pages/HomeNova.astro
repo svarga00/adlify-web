@@ -1,4 +1,5 @@
 ---
+import TrhyMock from '../TrhyMock.astro';
 /**
  * Úvodná stránka v novom vzhľade (27. 11. 2026). Zatiaľ len slovensky; ostatné jazyky používajú Home.astro.
  * Kostra: jedna veta, čo robíme → dva vstupy → štyri oblasti → prečo jeden dodávateľ → ukážky → ako začíname → ďalší krok.
@@ -63,7 +64,6 @@ const odvetvia = [
 
 const P = Object.fromEntries(PILIERE.map((p) => [p.slug, p]));
 const vyber = (slug, slugs) => P[slug].sluzby.filter((x) => slugs.includes(x.slug));
-const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]];
 ---
 <Layout
   title="Adlify — reklama, weby, e-shopy a automatizácie"
@@ -128,9 +128,7 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
             </div>
             <div class="door-v">
               <div class="v-mk">
-                {trhy.map(([k, n, c, ok]) => (
-                  <div class={`v-card ${ok ? '' : 'new'}`}><i>{k}</i><div><b>{n}</b><span>{ok ? 'Predávate' : 'Nový trh'}</span></div><em>{c}</em></div>
-                ))}
+                <TrhyMock />
               </div>
             </div>
           </a>
@@ -211,9 +209,7 @@ const trhy = [['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 K
             </div>
             <div class="hm-tile-v" aria-hidden="true">
               <div class="v-mk">
-                {trhy.map(([k, n, c, ok]) => (
-                  <div class={`v-card ${ok ? '' : 'new'}`}><i>{k}</i><div><b>{n}</b><span>{ok ? 'Predávate' : 'Nový trh'}</span></div><em>{c}</em></div>
-                ))}
+                <TrhyMock />
               </div>
             </div>
           </article>

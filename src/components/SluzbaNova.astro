@@ -116,7 +116,7 @@ const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
           <p style="margin-top: 20px;">{d.porovnanie.text}</p>
           <div class="plat">
             {d.porovnanie.riadky.map((x) => (
-              <div>
+              <div data-skry={x.skry}>
                 <div class="pn"><strong>{x.nazov}</strong></div>
                 <div>
                   <p>{x.o}</p>

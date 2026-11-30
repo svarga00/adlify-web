@@ -1,4 +1,5 @@
 ---
+import TrhyMock from '../../components/TrhyMock.astro';
 /**
  * Prehľad služieb v novom vzhľade (27. 11. 2026). Zatiaľ len slovensky;
  * ostatné jazyky používajú pôvodnú stránku cez src/pages/[lang]/sluzby.
@@ -98,9 +99,7 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
               )}
               {p.slug === 'expanzia' && (
                 <div class="v-mk">
-                  {[['SK', 'Slovensko', '249,00 €', true], ['CZ', 'Česko', '6 290 Kč', true], ['HU', 'Maďarsko', '99 900 Ft', false]].map(([k, n, c, ok]) => (
-                    <div class={`v-card ${ok ? '' : 'new'}`}><i>{k}</i><div><b>{n}</b><span>{ok ? 'Predávate' : 'Nový trh'}</span></div><em>{c}</em></div>
-                  ))}
+                  <TrhyMock />
                 </div>
               )}
               {p.slug === 'automatizacie' && (

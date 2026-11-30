@@ -102,10 +102,18 @@ function mena(text, lang) {
 function menaDoc(node, lang) {
   for (const c of node.childNodes || []) {
     if (isText(c)) { c.value = mena(c.value, lang); continue; }
-    if (!c.tagName || ['script', 'style', 'svg', 'code', 'pre'].includes(c.tagName)) continue;
+    if (!c.tagName || ['script', 'style', 'svg', 'code', 'pre'].includes(c.tagName) || attr(c, 'data-no-mena')) continue;
     for (const a of c.attrs || []) if ([...ATTRS, 'content'].includes(a.name)) a.value = mena(a.value, lang);
     menaDoc(c.tagName === 'template' ? c.content : c, lang);
   }
+}
+
+// Obsah len pre niektoré jazyky: data-len="sk cs" ostane len v nich, data-skry="cs" sa v nich vynechá
+function lenPre(node, lang) {
+  node.childNodes = (node.childNodes || []).filter((c) => { if (!c.tagName) return true;
+    const l = attr(c, 'data-len'), s = attr(c, 'data-skry');
+    if ((l && !l.value.split(' ').includes(lang)) || (s && s.value.split(' ').includes(lang))) return false;
+    lenPre(c, lang); return true; });
 }
 
 const stav = [];
@@ -117,6 +125,7 @@ for (const lang of LANGS) {
   const tr = (k) => { if (!hasLetters(k)) return null; if (k in dict) { done++; return dict[k]; } miss++; missing.add(k); return null; };
   for (const f of files) {
     const doc = parse(fs.readFileSync(path.join(DIST, f), 'utf8'));
+    lenPre(doc, lang);
     const { html } = headParts(doc, (o, k) => { const t = tr(norm(o[k])); if (t != null) o[k] = t; });
     const la = attr(html, 'lang'); if (la) la.value = HTML_LANG[lang];
     visit(doc, (el) => { const u = unitOf(el), t = tr(u.key); if (t == null) return; const frag = parseFragment(el, t.replace(/\{\{s(\d+)\}\}/g, (_, i) => u.svgs[+i] ?? '')); el.childNodes = frag.childNodes; el.childNodes.forEach((c) => (c.parentNode = el)); },
@@ -140,6 +149,7 @@ for (const lang of LANGS) {
   stav.push([lang, done, miss, missing.size]);
   console.log(`[preklad] ${lang}: ${files.length} stránok, preložených jednotiek ${done}, chýba ${miss} (${missing.size} rôznych)`);
 }
+for (const f of files) { const fp = path.join(DIST, f), t = fs.readFileSync(fp, 'utf8'); if (!t.includes('data-len')) continue; const doc = parse(t); lenPre(doc, 'sk'); fs.writeFileSync(fp, serialize(doc)); }
 
 // Prehľad postupu prekladu (len pracovná stránka, nie je v menu ani vo vyhľadávačoch)
 {
