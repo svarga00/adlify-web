@@ -311,3 +311,21 @@
   .nx .svc .off { grid-template-columns: 28px minmax(0, 1fr); }
   .nx .svc .off em { grid-column: 2; justify-self: start; }
 }
+
+/* úvod: pás výstrižkov z našej práce namiesto monitora */
+.nx.hm .hm-hero { padding-bottom: clamp(48px, 6vw, 96px); overflow: hidden; }
+.nx.hm .hm-after { padding-top: clamp(72px, 10vw, 148px); }
+.nx.hm .hm-strip { --ch: clamp(200px, 23vw, 400px); margin-top: clamp(40px, 5vw, 84px); -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.nx.hm .hm-strip-t { display: flex; align-items: flex-end; gap: clamp(14px, 1.6vw, 28px); width: max-content; animation: hm-strip 70s linear infinite; padding-right: clamp(14px, 1.6vw, 28px); }
+.nx.hm .hm-strip:hover .hm-strip-t { animation-play-state: paused; }
+@keyframes hm-strip { to { transform: translateX(-50%); } }
+.nx.hm .hm-clip { flex: none; margin: 0; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(0,0,0,.75); }
+.nx.hm .hm-clip .shotf-bar { padding: 10px 14px; font-size: 12.5px; background: #F7F6F3; color: #5E5B56; }
+.nx.hm .hm-clip .shotf-bar i { width: 8px; height: 8px; }
+.nx.hm .hm-clip img { display: block; height: var(--ch); width: auto; }
+.nx.hm .hm-clip.is-s img { height: calc(var(--ch) * .72); }
+.nx.hm .hm-clip.is-mock { width: calc(var(--ch) * 1.7); }
+.nx.hm .hm-clip:nth-child(even) { margin-bottom: clamp(16px, 2.4vw, 44px); }
+@media (prefers-reduced-motion: reduce) { .nx.hm .hm-strip-t { animation: none; } }
+@media (max-width: 1100px) { .nx.hm .hm-after { padding-top: clamp(64px, 9vw, 120px); } }
+.nx.hm .hm-case-v .am { border-radius: 0 0 10px 10px; box-shadow: 0 0 0 1px var(--line), 0 30px 60px -30px rgba(11,11,12,.35); }

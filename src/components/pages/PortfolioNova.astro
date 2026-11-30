@@ -3,24 +3,25 @@
 import Layout from '../../layouts/Layout.astro';
 import '../../styles/next.css';
 import '../../styles/home.css';
-import { ikona } from '../../data/ikony';
+import AdminMock from '../AdminMock.astro';
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const praca = [
-  { nazov: 'Konfigurátor plotu a brány', bar: 'ukážku', barTop: 'Konfigurátor plotu a brány, ukážka', url: 'https://adlify-konfiguratory-demo.netlify.app/plot/?lang=sk', typ: '3D konfigurátor, ukážka', img: '/img/ukazky/konfig-okno-plot.webp',
+  { nazov: 'Konfigurátor plotu a brány', bar: 'ukážku', barTop: 'Konfigurátor plotu a brány, ukážka', url: 'https://adlify-konfiguratory-demo.netlify.app/plot/?lang=sk', typ: '3D konfigurátor', img: '/img/ukazky/konfig-okno-plot.webp',
     d: 'Zákazník si nakreslí pozemok, vyberie typ plotu a brány a dostane 3D model, súpis materiálu, rezný plán a orientačnú cenu. Sortiment a ceny v ukážke sú vymyslené.', co: ['3D model', 'Pôdorys', 'Súpis materiálu', 'Rezný plán'] },
+  { nazov: 'Interný systém Partner und Service', bar: 'Interný systém', url: '', typ: 'Administrácia na mieru', mock: 'punds',
+    d: 'Vedie firmu, ktorá posiela remeselníkov na stavby, od dopytu po faktúru: zákazky, ľudia, zmluvy, doklady, ubytovanie a hodiny. Na obrázku sú vymyslené údaje.', co: ['Zákazky a ponuky', 'Ľudia a doklady', 'Hodiny a fakturácia'] },
+  { nazov: 'Danubra', bar: 'danubra.netlify.app', barTop: 'Danubra', url: 'https://danubra.netlify.app/', typ: 'Firemný web', img: '/img/ukazky/danubra-okno-uvod.webp',
+    d: 'Web pre službu, ktorá firmám vybavuje ubytovanie pre vyslaných pracovníkov v zahraničí.', co: ['Firemný web', 'Viac jazykov', 'Dopytový formulár'] },
+  { nazov: 'Interný systém Danubra', bar: 'Interný systém', url: '', typ: 'Administrácia na mieru', mock: 'danubra',
+    d: 'Rovnaký základ ako pri Partner und Service, prispôsobený značke a postupu Danubry. Na obrázku sú vymyslené údaje.', co: ['Zákazky', 'Ubytovanie', 'Fakturácia'] },
+  { nazov: 'Konfigurátor zábradlia', bar: 'Pripravujeme', barTop: 'Konfigurátor zábradlia', url: '', typ: '3D konfigurátor, pripravujeme', img: '/img/ukazky/konfig-okno-zabradlie.webp',
+    d: 'Úseky a schody, výplň, kotvenie, výkres s kótami a rezný plán, s cenami dielov z e-shopu.', co: ['3D model', 'Schody', 'Výkres s kótami'] },
   { nazov: 'Partner und Service', bar: 'punds.eu', url: 'https://punds.eu', typ: 'Firemný web', img: '/img/ukazky/punds-okno-uvod.webp',
     d: 'Web pre firmu, ktorá spája remeselníkov so stavbami v Nemecku.', co: ['Firemný web', 'Slovensky a nemecky', 'Dopytový formulár'] },
   { nazov: 'KOVOINOX', bar: 'kovoinox.cz', url: 'https://www.kovoinox.cz', typ: 'E-shop', img: '/img/ukazky/kovoinox-okno-uvod.webp',
     d: 'E-shop na platforme Upgates s tisíckami položiek pre zámočníkov a výrobcov zábradlí.', co: ['E-shop', 'Platforma Upgates', 'Česko'] },
   { nazov: 'Klientsky portál Adlify', bar: 'Klientsky portál', url: '', typ: 'Aplikácia na mieru', img: '/img/ukazky/portal-prehlad.webp',
     d: 'Vlastná aplikácia, v ktorej klienti vidia výsledky, schvaľujú reklamy a majú faktúry.', co: ['Aplikácia na mieru', 'Reporty', 'Schvaľovanie'] },
-];
-// Projekty bez verejnej ukážky: interné systémy a to, čo je rozpracované. Popisy doplniť po potvrdení od Štefana.
-const dalsie = [
-  { i: 'aplikacia', t: 'Administrácia Partner und Service', d: 'Interný systém na mieru pre firmu Partner und Service.', stav: 'Interný systém' },
-  { i: 'budova', t: 'Danubra, webové stránky', d: 'Webová prezentácia.', stav: 'Web' },
-  { i: 'aplikacia', t: 'Danubra, administrácia', d: 'Interný systém na mieru.', stav: 'Interný systém' },
-  { i: 'kocka', t: 'Konfigurátor zábradlia', d: 'Úseky a schody, výplň, kotvenie, výkres s kótami a rezný plán.', stav: 'Pripravujeme' },
 ];
 ---
 <Layout title="Portfólio — Adlify" description="Weby, e-shopy a aplikácie, ktoré sme postavili a ktoré bežia naostro." lang="sk" pathname="/portfolio">
@@ -38,7 +39,7 @@ const dalsie = [
             <article class={`hm-case ${i === 0 ? 'big' : ''}`}>
               <figure class="hm-case-v">
                 <div class="shotf-bar"><i></i><i></i><i></i><span>{x.barTop || x.bar}</span></div>
-                <img src={x.img} alt={`${x.nazov}, ukážka`} loading={i === 0 ? 'eager' : 'lazy'} />
+                {x.mock ? <AdminMock znacka={x.mock} tmava={x.mock === 'punds'} /> : <img src={x.img} alt={`${x.nazov}, ukážka`} loading={i === 0 ? 'eager' : 'lazy'} />}
               </figure>
               <div class="hm-case-t">
                 <div><span class="typ">{x.typ}</span><h3>{x.nazov}</h3><p>{x.d}</p></div>
@@ -50,20 +51,6 @@ const dalsie = [
         </div>
       </div>
     </section>
-    <section class="pil">
-      <div class="w two">
-        <div class="st">
-          <h2>Interné systémy <span class="gr">a rozpracované veci</span></h2>
-          <p style="margin-top: 20px; font-size: 20px;">Administrácie pracujú so skutočnými údajmi firiem, preto ich verejne neukazujeme. Radi vám ich predvedieme pri konzultácii.</p>
-        </div>
-        <div class="svc">
-          {dalsie.map((x) => (
-            <div class="off"><i set:html={ikona(x.i)} /><div><b>{x.t}</b><span>{x.d}</span></div><em>{x.stav}</em></div>
-          ))}
-        </div>
-      </div>
-    </section>
-
     <section class="end">
       <div class="w">
         <h2>Chcete tu <span class="gr">byť ďalší?</span></h2>

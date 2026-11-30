@@ -1,0 +1,40 @@
+---
+/**
+ * Ukážka interného systému „od dopytu po faktúru“ (Partner und Service, Danubra).
+ * Je to kresba v HTML, nie snímka: rozloženie zodpovedá skutočnej administrácii, všetky údaje sú vymyslené.
+ * Veľkosť sa riadi šírkou rodiča (container query), takže sa dá použiť v karte aj v páse výstrižkov.
+ */
+const { znacka = 'punds', tmava = true } = Astro.props;
+const kroky = [
+  ['Dopyt a ponuka', '2 dopyty čakajú na odpoveď', 'r', 'Odpovedať'],
+  ['Ľudia na stavbu', '3 ľudia čakajú na telefonát', 'r', 'Ozvať sa'],
+  ['Zmluva s odberateľom', '1 stavba beží bez zmluvy', 'o', 'Doriešiť'],
+  ['Papiere ľudí', 'Všetko v poriadku', 'g', 'Pozrieť'],
+  ['Zmluvy a objednávky', '2 objednávky na doplnenie', 'o', 'Doplniť'],
+  ['Ubytovanie a doprava', 'Všetko v poriadku', 'g', 'Pozrieť'],
+  ['Hodiny a faktúra', '4 výkazy na schválenie', 'o', 'Schváliť'],
+];
+const menu = [['Dnes', ['Prehľad dňa', 'Úlohy', 'Kalendár']], ['Zákazky', ['Dopyty', 'Ponuky', 'Zmluvy', 'Hodiny', 'Ubytovania']], ['Ľudia', ['Živnostníci', 'Nábor', 'Kandidáti']]];
+---
+<div class={`am ${tmava ? 'am-t' : ''}`} aria-hidden="true">
+  <div class="am-in">
+    <aside>
+      <b class="am-brand">{znacka === 'danubra' ? 'DANUBRA' : 'punds'}</b>
+      {menu.map(([s, p], i) => (
+        <div class="am-grp">
+          <span>{s}</span>
+          {(p as string[]).map((x, j) => <i class={i === 0 && j === 0 ? 'on' : ''}>{x}{i === 0 && j === 1 && <em>12</em>}</i>)}
+        </div>
+      ))}
+    </aside>
+    <main>
+      <div class="am-top"><u>Hľadať mesto, meno, číslo objednávky…</u><s>Týždeň 49</s></div>
+      <strong>Prehľad dňa</strong>
+      <small>Ukážka s vymyslenými údajmi · 6 ľudí na stavbách</small>
+      <h4>Sedem krokov od dopytu po faktúru</h4>
+      <ol>
+        {kroky.map(([t, s, f, b], i) => (<li><em class={f}>{i + 1}</em><b>{t}</b><span class={f}>{s}</span><u>{b}</u></li>))}
+      </ol>
+    </main>
+  </div>
+</div>

@@ -395,7 +395,6 @@ export const STRANKY: Record<string, any> = {
     description: 'Zákazníci, dopyty, cenové ponuky, zákazky a faktúry na jednom mieste. Interný systém postavený podľa toho, ako pracuje vaša firma.',
     h1: ['Dopyty, ponuky a zákazky', 'na jednom mieste. Nie v piatich tabuľkách.'],
     lead: 'Interný systém pre vašu firmu: evidencia zákazníkov a dopytov, cenové ponuky poskladané z vášho cenníka, stav zákaziek a faktúry. Postavený podľa toho, ako pracujete vy.',
-    zaruka: { h: ['Ak spolu nenájdeme riešenie,', 'máte od nás správu reklám zadarmo.'], text: 'Prejdeme s vami, ako dnes evidujete zákazníkov a naceňujete. Ak vám nevieme navrhnúť riešenie, ktoré by vám dávalo zmysel, dostanete od nás správu reklám v hodnote 1 000 €. To je približne 22 hodín práce.', pozn: 'Presné podmienky dostanete pri úvodnej konzultácii.' },
     prinosyH: ['Štyri veci,', 'ktoré sa zmenia.'],
     prinosy: [
       { i: 'audit', t: 'Cenová ponuka za pár minút', d: 'Vyberiete položky z cenníka, systém spočíta sumu a vytvorí ponuku vo vašej úprave.', w: 'cenníku a šablónach nastavených podľa vás' },
@@ -418,9 +417,8 @@ export const STRANKY: Record<string, any> = {
     dalejH: ['Keď systém beží,', 'toto dáva zmysel ďalej'],
     dalej: [{ i: 'formular', t: 'Dopytový formulár na mieru', d: 'Dopyty z webu padajú rovno do systému.', href: R.formular }, { i: 'blesk', t: 'Automatizácia procesov', d: 'Pripomienky, upomienky a žiadosti o hodnotenie.', href: R.auto }, { i: 'prepojenie', t: 'Prepojenie systémov', d: 'Účtovníctvo, sklad, e-shop.', href: R.prepojenie }, { i: 'kocka', t: 'Konfigurátor produktov', d: 'Zákazník si ponuku poskladá sám.', href: R.konfig }],
     faq: [['Čím sa to líši od hotového CRM?', 'Hotový systém sa vám snaží vnútiť svoj postup. Tento postavíme podľa toho vášho a bude vedieť presne to, čo potrebujete, najmä naceňovanie.'],
-      ['Čo znamená záruka so správou reklám?', 'Ak vám po rozbore nevieme navrhnúť riešenie, ktoré by vám dávalo zmysel, dostanete od nás správu reklám v hodnote 1 000 € zadarmo. Presné podmienky dostanete pri konzultácii.'],
       ['Dajú sa preniesť údaje z tabuliek?', 'Áno. Zákazníkov, cenník aj staré ponuky vieme naimportovať.'],
       ['Komu systém a údaje patria?', 'Vám. Údaje si viete kedykoľvek vyexportovať.']],
-    zaver: 'Ukážte nám, ako dnes evidujete zákazníkov a robíte cenové ponuky. Navrhneme riešenie. A ak nie, správu reklám máte od nás zadarmo.',
+    zaver: 'Ukážte nám, ako dnes evidujete zákazníkov a robíte cenové ponuky. Navrhneme riešenie a povieme cenu. Nezáväzne.',
   },
 };
