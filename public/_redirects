@@ -84,3 +84,7 @@
 /sluzby/email        /sluzby      301
 /odvetvia            /sluzby      301
 /audit.html          /audit       301
+/audit-cs.html       /cs/audit    301
+/audit-hu.html       /hu/audit    301
+/audit-en.html       /en/audit    301
+/audit-de.html       /de/audit    301

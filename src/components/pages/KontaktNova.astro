@@ -44,7 +44,7 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
             <li>Údaje použijeme len na odpoveď.</li>
           </ul>
         </div>
-        <form class="kt-f" data-kt-form novalidate>
+        <form class="kt-f" data-kt-form novalidate data-m-req="Vyplňte, prosím, meno, platný e-mail a správu." data-m-send="Odosielame…" data-m-ok="Ďakujeme, správa je odoslaná. Ozveme sa vám čo najskôr." data-m-err="Správu sa nepodarilo odoslať. Skúste to znova alebo napíšte na info@adlify.eu.">
           <div class="kt-2">
             <label><span>Meno a priezvisko</span><input name="name" autocomplete="name" required /></label>
             <label><span>Firma <em>nepovinné</em></span><input name="company" autocomplete="organization" /></label>
@@ -117,11 +117,11 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     var d = {}; f.querySelectorAll('input,textarea,select').forEach(function (el) { if (el.name) d[el.name] = el.value.trim(); });
-    if (!d.name || !d.message || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) { say('Vyplňte, prosím, meno, platný e-mail a správu.', false); return; }
-    btn.disabled = true; btn.textContent = 'Odosielame…';
+    if (!d.name || !d.message || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) { say(f.dataset.mReq, false); return; }
+    btn.disabled = true; btn.textContent = f.dataset.mSend;
     fetch('/.netlify/functions/web-contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
-      .then(function (r) { if (!r.ok) throw 0; say('Ďakujeme, správa je odoslaná. Ozveme sa vám čo najskôr.', true); f.reset(); if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'contact_page' }); })
-      .catch(function () { say('Správu sa nepodarilo odoslať. Skúste to znova alebo napíšte na info@adlify.eu.', false); })
+      .then(function (r) { if (!r.ok) throw 0; say(f.dataset.mOk, true); f.reset(); if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'contact_page' }); })
+      .catch(function () { say(f.dataset.mErr, false); })
       .then(function () { btn.disabled = false; btn.innerHTML = lab; });
   });
 })();

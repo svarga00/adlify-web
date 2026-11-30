@@ -84,7 +84,7 @@ const NAV_ITEMS = lang === 'sk' ? NAV_SK : NAV_ALL;
 // Stránky, ktoré zatiaľ existujú len po slovensky: prepínač jazyka vedie na úvod daného jazyka a hreflang sa pre ne nevypisuje.
 const SK_LEN = ['/portfolio', '/404', ...['aplikacia-na-mieru', 'audit-trhu', 'automatizacia-procesov', 'crm-a-nacenovanie', 'dopytovy-formular', 'e-shopy', 'expanzia-eshopu', 'firemny-web', 'konfigurator-produktov', 'lokalizacia-eshopu', 'prepojenie-systemov', 'reklama-v-okoli', 'sprava-webu', 'tiktok-a-linkedin', 'upravy-a-vyvoj', 'web-pre-remeselnika'].map((x) => `/sluzby/${x}`)];
 const lenSk = lang === 'sk' && SK_LEN.includes(pathname.replace(/\/$/, ''));
-const altUrl = (code: string) => (lenSk && code !== 'sk' ? buildUrl(code as any, '/') : buildUrl(code as any, pathname));
+const altUrl = (code: string) => buildUrl(code as any, pathname);
 
 const currentLangObj = LANGS.find((l) => l.code === lang) ?? LANGS[0];
 
@@ -108,9 +108,10 @@ const siteSettings = await fetchSettings(lang);
 
     <!-- Canonical + hreflang -->
     <link rel="canonical" href={canonicalUrl} />
-    {LANGS.filter((l) => !lenSk || l.code === 'sk').map((l) => (
+    {LANGS.map((l) => (
       <link
         rel="alternate"
+        data-lang={l.code}
         hreflang={l.code}
         href={SITE + buildUrl(l.code, pathname)}
       />
@@ -404,6 +405,7 @@ const siteSettings = await fetchSettings(lang);
               {LANGS.map((l) => (
                 <a
                   href={altUrl(l.code)}
+                  data-lang={l.code}
                   style={l.code === lang ? 'background: var(--bg-soft);' : 'background: transparent;'}
                   role="option"
                   aria-selected={l.code === lang}
@@ -471,6 +473,7 @@ const siteSettings = await fetchSettings(lang);
           {LANGS.map((l) => (
             <a
               href={altUrl(l.code)}
+                  data-lang={l.code}
               class={l.code === lang ? 'active' : ''}
             >
               <Fragment set:html={vlajka(l.code)} />{l.short}
