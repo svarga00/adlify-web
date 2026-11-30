@@ -167,8 +167,8 @@
 .nx.hm .hm-case .typ { display: block; font-size: 15px; color: var(--sub); margin-bottom: 8px; }
 .nx.hm .hm-case h3 { font-size: clamp(26px, 2.6vw, 42px); letter-spacing: -0.035em; font-weight: 600; line-height: 1.02; }
 .nx.hm .hm-case p { font-size: 17.5px; margin-top: 12px; max-width: 44ch; }
-.nx.hm .hm-case ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
-.nx.hm .hm-case li { font-size: 14.5px; font-weight: 500; padding: 7px 13px; border-radius: 999px; background: var(--soft); color: var(--ink); }
+.nx.hm .hm-case-t ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.nx.hm .hm-case-t li { font-size: 14.5px; font-weight: 500; padding: 7px 13px; border-radius: 999px; background: var(--soft); color: var(--ink); }
 .nx.hm .hm-case .lnk { align-self: flex-start; min-height: 0; padding: 0 0 4px; }
 @media (max-width: 900px) { .nx.hm .hm-port { grid-template-columns: minmax(0, 1fr); } .nx.hm .hm-case.big { grid-template-columns: minmax(0, 1fr); } .nx.hm .hm-case.big .hm-case-v { margin: 12px 12px 0; } }
 
