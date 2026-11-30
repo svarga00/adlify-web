@@ -11,7 +11,8 @@ const phone = '+421903633670';
 const phoneShow = phone.replace(/^\+421(\d{3})(\d{3})(\d{3})$/, '+421 $1 $2 $3');
 // Firemné údaje: doplniť od Štefana. Prázdne riadky sa na stránke nezobrazia. Adresa kancelárie je z nastavení webu (máj 2026), čaká na potvrdenie.
 const firma = {
-  nazov: '', sidlo: '', ico: '', dic: '', icDph: '', register: '',
+  // Údaje dodal Štefan 30. 11. 2026. Zápis v obchodnom registri (súd, vložka) zatiaľ nedodaný.
+  nazov: 'DANUBRA s. r. o.', sidlo: 'Ulica Jozefa Adamca 9983/24, 917 01 Trnava', ico: '57839875', dic: '2123321761', icDph: 'SK2123321761 (registrácia podľa § 7a)', register: '',
   kancelaria: 'Podzámska 4/A, 940 01 Nové Zámky',
   hodiny: '',
 };
@@ -53,7 +54,7 @@ const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
           </div>)}
           {udaje.length > 0 && (
           <div class="kt-c">
-            <h3>Firemné údaje</h3>
+            <h3>Prevádzkovateľ</h3>
             <dl>{udaje.map(([k, v]) => (<Fragment><dt>{k}</dt><dd>{v}</dd></Fragment>))}</dl>
           </div>)}
         </div>
