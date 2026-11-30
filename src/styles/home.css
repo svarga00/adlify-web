@@ -325,7 +325,7 @@
 .nx.hm .hm-clip[data-p="1"]:hover, .nx.hm .hm-clip[data-p="-1"]:hover { opacity: .6; }
 .nx.hm .hm-clip .shotf-bar { padding: 11px 16px; font-size: 13px; background: #F7F6F3; color: #5E5B56; }
 .nx.hm .hm-clip .shotf-bar i { width: 9px; height: 9px; }
-.nx.hm .hm-clip img { display: block; width: 100%; height: calc(var(--cw) * 0.625 - 40px); object-fit: cover; object-position: left top; }
+.nx.hm .hm-clip img { display: block; width: 100%; height: calc(var(--cw) * 0.625 - 40px); object-fit: cover; object-position: center top; }
 .nx.hm .hm-clip.is-mock .am-in { aspect-ratio: auto; height: calc(var(--cw) * 0.625 - 40px); }
 .nx.hm .hm-deck-n { display: flex; justify-content: center; gap: 8px; margin-top: clamp(24px, 2.6vw, 40px); }
 .nx.hm .hm-deck-n button { width: 28px; height: 4px; border-radius: 4px; border: 0; padding: 0; background: rgba(255,255,255,.22); cursor: pointer; transition: background .3s ease, width .3s ease; }
