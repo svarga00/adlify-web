@@ -9,4 +9,5 @@ window.AdlifyEnv=(function(){const SRC=(document.currentScript&&document.current
   const dg=new THREE.SphereGeometry(ENV_R,96,48),dp=dg.attributes.position;for(let i=0;i<dp.count;i++)if(dp.getY(i)<0)dp.setY(i,0);
   const domeMesh=new THREE.Mesh(dg,domeMat(ENV_H,false));domeMesh.renderOrder=-10;domeMesh.frustumCulled=false;scene.add(domeMesh);
   const mkEnv=()=>{try{const pm=new THREE.PMREMGenerator(renderer),es=new THREE.Scene();es.add(new THREE.Mesh(new THREE.SphereGeometry(20,48,24),domeMat(0,true)));const old=scene.environment;scene.environment=pm.fromScene(es,0.012).texture;pm.dispose();if(old)old.dispose()}catch(e){}};
-  return{R:ENV_R,sun:new THREE.Vector3(Math.cos(SUN_AZ)*Math.cos(SUN_EL),Math.sin(SUN_EL),Math.sin(SUN_AZ)*Math.cos(SUN_EL))}}})();
+  let bgOn=true;try{bgOn=localStorage.getItem("adlBg")!=="0"}catch(e){}domeMesh.visible=bgOn;
+  return{get bg(){return domeMesh.visible},setBg(v){domeMesh.visible=!!v;try{localStorage.setItem("adlBg",v?"1":"0")}catch(e){}place()},R:ENV_R,sun:new THREE.Vector3(Math.cos(SUN_AZ)*Math.cos(SUN_EL),Math.sin(SUN_EL),Math.sin(SUN_AZ)*Math.cos(SUN_EL))}}})();
