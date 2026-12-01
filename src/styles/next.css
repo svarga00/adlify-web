@@ -586,6 +586,16 @@
 .nx .kfu-k .kfu-c b { font-size: 15px; letter-spacing: -0.01em; line-height: 1.25; }
 .nx .kfu-k .kfu-c span { display: none; }
 .nx .kfu-k .kfu-c em { margin: 0; padding: 0; font-size: 0; gap: 0; flex: none; }
+.nx .kfu-c img { transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.nx .kfu-c:hover img { transform: scale(1.04); }
+@media (min-width: 901px) {
+  .nx .kfu-k .kfu-c { position: relative; border-radius: 16px; }
+  .nx .kfu-k .kfu-c img { aspect-ratio: 4 / 3; }
+  .nx .kfu-k .kfu-c div { position: absolute; left: 10px; bottom: 10px; max-width: calc(100% - 20px); padding: 7px 12px; background: rgba(255,255,255,.94); border-radius: 999px; box-shadow: 0 6px 18px -10px rgba(11,11,12,.45); flex: none; }
+  .nx .kfu-k .kfu-c b { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .nx .kfu-k .kfu-c em { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .nx .kfu-c img { transition: none; } .nx .kfu-c:hover img { transform: none; } }
 .nx.hm .hm-cfg-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(28px, 4vw, 72px); align-items: center; }
 .nx.hm .hm-cfg-l p { margin-top: 20px; max-width: 46ch; }
 .nx.hm .hm-cfg-l .hm-cfg-m { font-size: 16px; color: var(--sub); }

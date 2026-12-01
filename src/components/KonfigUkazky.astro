@@ -26,12 +26,12 @@ const { dalsi = true, kompakt = false } = Astro.props;
   <div class="kfu-g">
     {ukazky.map(([slug, t, d]) => (
       <a class="kfu-c" href={`${DEMO}/${slug}/?lang=sk`} target="_blank" rel="noopener">
-        <img src={`/img/ukazky/konfig-3d-${slug}${slug === 'tien' || slug === 'terasa' ? '-b' : ''}.webp`} alt={`Ukážka konfigurátora: ${t}`} width="872" height="560" loading="lazy" />
+        <img src={`/img/ukazky/konfig-3d-${slug}${slug === 'tien' || slug === 'terasa' ? '-b' : ''}.webp`} alt={`Ukážka konfigurátora: ${t}`} width="880" height="660" loading="lazy" />
         <div><b>{t}</b><span>{d}</span><em>Vyskúšať <Fragment set:html={arrow} /></em></div>
       </a>
     ))}
     <a class="kfu-c" href={`${DEMO}/zabradlie/?lang=sk`} target="_blank" rel="noopener">
-      <img src="/img/ukazky/konfig-3d-zabradlie.webp" alt="Ukážka konfigurátora: Zábradlie" width="880" height="565" loading="lazy" />
+      <img src="/img/ukazky/konfig-3d-zabradlie.webp" alt="Ukážka konfigurátora: Zábradlie" width="880" height="660" loading="lazy" />
       <div><b>Zábradlie</b><span>Úseky a schody, výplň, kotvenie, výkres s kótami a súpis s cenou.</span><em>Vyskúšať <Fragment set:html={arrow} /></em></div>
     </a>
   </div>
