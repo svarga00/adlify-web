@@ -96,5 +96,15 @@
  "Konfigurátor od 590 €, presnú cenu dostanete napísanú.": "Konfigurátor 590 €-tól, a pontos árat írásban megkapja.",
  "Web alebo e-shop <em>nepovinné</em>": "Weboldal vagy webáruház <em>nem kötelező</em>",
  "Čo vyrábate a čo by si mal zákazník vedieť poskladať": "Mit gyárt, és mit tudjon a vevő összeállítani",
- "Odoslať dopyt {{s0}}": "Ajánlatkérés küldése {{s0}}"
+ "Odoslať dopyt {{s0}}": "Ajánlatkérés küldése {{s0}}",
+ "Vyberte si, <span class=\"gr\">čo je vám najbližšie</span>": "Válassza ki, <span class=\"gr\">mi áll Önhöz a legközelebb</span>",
+ "Vyrábam na zákazku": "Megrendelésre gyártok",
+ "Chcem, aby si zákazník výrobok poskladal sám, hneď videl cenu a mne prišlo hotové zadanie.": "Azt szeretném, hogy a vevő maga állítsa össze a terméket, azonnal lássa az árat, hozzám pedig kész ajánlatkérés érkezzen.",
+ "Mám firmu so službami": "Szolgáltató cégem van",
+ "Chcem viac dopytov z webu a reklamy a ponuku, ktorá zákazníkovi príde hneď.": "Több ajánlatkérést szeretnék a weboldalról és a hirdetésekből, és olyan ajánlatot, amelyet a vevő azonnal megkap.",
+ "Topíme sa v ručnej práci": "Elveszünk a kézi munkában",
+ "Dopyty, ponuky, faktúry a tabuľky prepisujeme ručne. Chcem, aby to išlo samo.": "Az ajánlatkéréseket, ajánlatokat, számlákat és táblázatokat kézzel írjuk át. Azt szeretném, hogy ez magától menjen.",
+ "Potrebujem vlastný systém": "Saját rendszerre van szükségem",
+ "Hotové programy nám nesedia. Chcem aplikáciu alebo administráciu postavenú podľa nás.": "A kész programok nem illenek ránk. Ránk szabott alkalmazást vagy adminisztrációt szeretnék.",
+ "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Nem találta meg magát? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Írja meg, mire van szüksége {{s0}}</button>"
 }

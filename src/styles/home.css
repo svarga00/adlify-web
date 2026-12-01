@@ -384,3 +384,20 @@ body.landing .topbar nav.main, body.landing .hamburger { display: none !importan
 .nx.hm.kl .kl-cena b { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -0.03em; color: #fff; white-space: nowrap; }
 .nx.hm.kl .kl-cena span { font-size: 15px; color: rgba(255,255,255,.66); max-width: 34ch; }
 .nx.hm.kl .kfu-sec .kfu { margin-top: clamp(28px, 4vw, 48px); }
+
+/* Úvod: rozcestník „komu pomáhame“ (šesť skupín namiesto dvoch veľkých kariet) */
+.nx.hm .hm-kto { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: clamp(28px, 3.6vw, 52px); }
+.nx.hm .hm-kto a { display: flex; flex-direction: column; background: #F3F1EC; border-radius: 20px; padding: clamp(22px, 2.4vw, 32px); color: inherit; text-decoration: none; transition: transform .25s ease, background .25s ease; }
+.nx.hm .hm-kto a:hover { transform: translateY(-3px); background: #EEEBE4; }
+.nx.hm .hm-kto a:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+.nx.hm .hm-kto i { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 13px; background: #fff; color: var(--brand); }
+.nx.hm .hm-kto i svg { width: 23px; height: 23px; }
+.nx.hm .hm-kto h3 { margin-top: 22px; font-size: clamp(21px, 1.9vw, 26px); letter-spacing: -0.03em; line-height: 1.12; }
+.nx.hm .hm-kto p { margin-top: 10px; font-size: 16.5px; line-height: 1.5; color: var(--ink-2, #55524c); }
+.nx.hm .hm-kto .go { display: inline-flex; gap: 8px; align-items: center; margin-top: auto; padding-top: 22px; font-weight: 600; font-size: 15.5px; }
+.nx.hm .hm-kto .go svg { width: 18px; height: 18px; color: var(--brand); transition: transform .2s ease; }
+.nx.hm .hm-kto a:hover .go svg { transform: translateX(4px); }
+.nx.hm .hm-kto-n { margin-top: 22px; font-size: 16.5px; color: var(--ink-2, #55524c); }
+.nx.hm .hm-kto-n .lnk { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; color: var(--ink, #0b0b0c); cursor: pointer; }
+@media (max-width: 1000px) { .nx.hm .hm-kto { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .nx.hm .hm-kto { grid-template-columns: minmax(0, 1fr); gap: 12px; } .nx.hm .hm-kto h3 { margin-top: 16px; } }

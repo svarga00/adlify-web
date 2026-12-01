@@ -64,6 +64,16 @@ const odvetvia = [
 
 const P = Object.fromEntries(PILIERE.map((p) => [p.slug, p]));
 const vyber = (slug, slugs) => P[slug].sluzby.filter((x) => slugs.includes(x.slug));
+// Komu pomáhame: úvodný rozcestník. Štefan 1. 12. 2026: nie sme zameraní len na remeselníkov a e-shopy.
+const kto = [
+  { i: 'miesto', t: 'Som remeselník alebo miestna firma', d: 'Potrebujem, aby ma ľudia v okolí našli a ozvali sa. Web, Google profil a reklama, ktorá nosí dopyty.', url: '/sluzby/web-pre-remeselnika' },
+  { i: 'kosik', t: 'Mám e-shop', d: 'Chcem viac objednávok, menej ručnej práce alebo predávať aj v ďalšej krajine.', url: '/sluzby/e-shopy' },
+  { i: 'kocka', t: 'Vyrábam na zákazku', d: 'Chcem, aby si zákazník výrobok poskladal sám, hneď videl cenu a mne prišlo hotové zadanie.', url: '/sluzby/konfigurator-produktov' },
+  { i: 'budova', t: 'Mám firmu so službami', d: 'Chcem viac dopytov z webu a reklamy a ponuku, ktorá zákazníkovi príde hneď.', url: '/sluzby/firemny-web' },
+  { i: 'blesk', t: 'Topíme sa v ručnej práci', d: 'Dopyty, ponuky, faktúry a tabuľky prepisujeme ručne. Chcem, aby to išlo samo.', url: '/sluzby/automatizacia-procesov' },
+  { i: 'aplikacia', t: 'Potrebujem vlastný systém', d: 'Hotové programy nám nesedia. Chcem aplikáciu alebo administráciu postavenú podľa nás.', url: '/sluzby/aplikacia-na-mieru' },
+];
+
 ---
 <Layout
   title="Adlify — reklama, weby, e-shopy a automatizácie"
@@ -107,32 +117,18 @@ const vyber = (slug, slugs) => P[slug].sluzby.filter((x) => slugs.includes(x.slu
 
     <section class="hm-after">
       <div class="w">
-        <h2>Vyberte si, <span class="gr">čo je vám bližšie</span></h2>
-        <div class="doors">
-          <a class="door door-l" href="/sluzby/web-pre-remeselnika">
-            <div class="door-t">
-              <h3>Som remeselník alebo miestna firma</h3>
-              <p>Potrebujem, aby ma ľudia v okolí našli a ozvali sa. Web, Google profil a reklama, ktorá nosí dopyty.</p>
+        <h2>Vyberte si, <span class="gr">čo je vám najbližšie</span></h2>
+        <div class="hm-kto">
+          {kto.map((k) => (
+            <a href={k.url}>
+              <i set:html={ikona(k.i)} />
+              <h3>{k.t}</h3>
+              <p>{k.d}</p>
               <span class="go">Ukázať, ako na to <Fragment set:html={arrow} /></span>
-            </div>
-            <div class="door-v">
-              <div class="v-card v-ad"><small>Sponzorované · ukážka</small><b>Kúrenár Nitra · Príchod do 24 hodín</b><span>Montáž a servis kotlov. Cenová ponuka zadarmo, zavolajte ešte dnes.</span><em>Zavolať</em></div>
-              <div class="v-card v-note"><i set:html={ikona('sprava')} /><div><b>Nový dopyt z webu</b><span>Výmena kotla, rodinný dom · pred 2 min</span></div></div>
-            </div>
-          </a>
-          <a class="door door-l" href="/sluzby/e-shopy">
-            <div class="door-t">
-              <h3>Mám e&#8209;shop</h3>
-              <p>Chcem viac objednávok, menej ručnej práce alebo predávať aj v ďalšej krajine.</p>
-              <span class="go">Ukázať, ako na to <Fragment set:html={arrow} /></span>
-            </div>
-            <div class="door-v">
-              <div class="v-mk">
-                <TrhyMock />
-              </div>
-            </div>
-          </a>
+            </a>
+          ))}
         </div>
+        <p class="hm-kto-n">Nenašli ste sa? <button type="button" class="lnk" data-open-contact>Napíšte nám, čo potrebujete <Fragment set:html={arrow} /></button></p>
       </div>
     </section>
 

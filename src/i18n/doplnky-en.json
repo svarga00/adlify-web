@@ -89,5 +89,15 @@
  "Konfigurátor od 590 €, presnú cenu dostanete napísanú.": "Configurator from €590, you get the exact price in writing.",
  "Web alebo e-shop <em>nepovinné</em>": "Website or online shop <em>optional</em>",
  "Čo vyrábate a čo by si mal zákazník vedieť poskladať": "What you make and what the customer should be able to put together",
- "Odoslať dopyt {{s0}}": "Send enquiry {{s0}}"
+ "Odoslať dopyt {{s0}}": "Send enquiry {{s0}}",
+ "Vyberte si, <span class=\"gr\">čo je vám najbližšie</span>": "Pick <span class=\"gr\">what fits you best</span>",
+ "Vyrábam na zákazku": "I manufacture to order",
+ "Chcem, aby si zákazník výrobok poskladal sám, hneď videl cenu a mne prišlo hotové zadanie.": "I want customers to put the product together themselves, see the price straight away, and send me a complete brief.",
+ "Mám firmu so službami": "I run a service business",
+ "Chcem viac dopytov z webu a reklamy a ponuku, ktorá zákazníkovi príde hneď.": "I want more enquiries from my website and advertising, and a quote the customer gets straight away.",
+ "Topíme sa v ručnej práci": "We are drowning in manual work",
+ "Dopyty, ponuky, faktúry a tabuľky prepisujeme ručne. Chcem, aby to išlo samo.": "We retype enquiries, quotes, invoices and spreadsheets by hand. I want that to run by itself.",
+ "Potrebujem vlastný systém": "I need my own system",
+ "Hotové programy nám nesedia. Chcem aplikáciu alebo administráciu postavenú podľa nás.": "Off-the-shelf software does not fit us. I want an app or admin system built around how we work.",
+ "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Not on the list? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Tell us what you need {{s0}}</button>"
 }

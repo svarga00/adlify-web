@@ -123,7 +123,12 @@ for (const lang of LANGS) {
   // doplnky-<jazyk>.json: preklady pridané po dávkach (majú prednosť)
   const xp = path.join(I18N, `doplnky-${lang}.json`);
   const dict = { ...JSON.parse(fs.readFileSync(fp, 'utf8')), ...(fs.existsSync(xp) ? JSON.parse(fs.readFileSync(xp, 'utf8')) : {}) }; let miss = 0, done = 0; const missing = new Set();
-  const tr = (k) => { if (!hasLetters(k)) return null; if (k in dict) { done++; return dict[k]; } miss++; missing.add(k); return null; };
+  // Dátum v texte (napr. „Posledná aktualizácia: 1. 12. 2026“) sa mení s každým zostavením: hľadáme aj podľa vzoru bez dátumu
+  const DATUM = /\d{1,2}\. ?\d{1,2}\. ?\d{4}/g;
+  const podlaVzoru = new Map(); for (const k of Object.keys(dict)) if (DATUM.test(k)) { DATUM.lastIndex = 0; podlaVzoru.set(k.replace(DATUM, '@D@'), k); }
+  const tr = (k) => { if (!hasLetters(k)) return null; if (k in dict) { done++; return dict[k]; }
+    const d = k.match(DATUM); if (d) { const zdroj = podlaVzoru.get(k.replace(DATUM, '@D@')); if (zdroj) { let i = 0; done++; return dict[zdroj].replace(DATUM, () => d[Math.min(i++, d.length - 1)]); } }
+    miss++; missing.add(k); return null; };
   for (const f of files) {
     const doc = parse(fs.readFileSync(path.join(DIST, f), 'utf8'));
     lenPre(doc, lang);
