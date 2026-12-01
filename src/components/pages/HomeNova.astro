@@ -215,13 +215,11 @@ const kto = [
               <p>{P.automatizacie.veta}</p>
               <ul class="all">{P['automatizacie'].sluzby.map((x) => <li><a href={x.href}><i set:html={ikona(x.ikona)} />{x.nazov}</a></li>)}</ul>
             </div>
-            <div class="hm-tile-v" aria-hidden="true">
-              <div class="v-card v-cfg">
-                <small>Ukážka konfigurátora</small><b>Zábradlie na mieru</b>
-                <svg class="hv-draw" viewBox="0 0 400 130" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 112h360" opacity=".25" /><path d="M36 112V30M148 112V30M260 112V30M372 112V30" /><path d="M28 30h352" stroke-width="5" /><path d="M46 46h92v54H46zM158 46h92v54h-92zM270 46h92v54h-92z" opacity=".35" /></svg>
-                <div class="v-row"><span>Dĺžka</span><div class="v-bar"><u style="width: 62%"></u></div><em>3,4 m</em></div>
-                <div class="v-sum"><span>Cena s montážou</span><b>1 284 €</b></div>
-              </div>
+            <div class="hm-tile-v shot" aria-hidden="true">
+              <figure class="shotf">
+                <div class="shotf-bar"><i></i><i></i><i></i><span>Konfigurátor zábradlia, ukážka</span></div>
+                <img src="/img/ukazky/konfig-okno-zabradlie.webp" alt="" width="1905" height="860" loading="lazy" />
+              </figure>
             </div>
           </article>
         </div>
