@@ -46,6 +46,22 @@ export default async (req) => {
     });
   }
 
+  // Diagnostika odosielania (bez citlivých údajov): je kľúč, z akej domény sa posiela a čo o nej hovorí Resend
+  if (body && body.diag === true) {
+    const k = process.env.RESEND_API_KEY || '';
+    const from = process.env.CONTACT_FROM || 'Adlify Web <noreply@adlify.eu>';
+    const out = { key: !!k, from_domain: (from.match(/@([^>\s]+)/) || [])[1] || null, to_domain: ((process.env.CONTACT_TO_EMAIL || 'info@adlify.eu').split('@')[1]) || null, resend: null, domains: null };
+    if (k) {
+      try {
+        const r = await fetch('https://api.resend.com/domains', { headers: { Authorization: `Bearer ${k}` } });
+        const j = await r.json().catch(() => ({}));
+        out.resend = r.status + (j && j.name ? ' ' + j.name : '');
+        if (Array.isArray(j && j.data)) out.domains = j.data.map((d) => ({ name: d.name, status: d.status }));
+      } catch (e) { out.resend = 'sieť'; }
+    }
+    return new Response(JSON.stringify(out), { status: 200, headers: { 'Content-Type': 'application/json', ...corsHeaders } });
+  }
+
   const { name = '', email = '', company = '', message = '', plan = '', period = '', topic = '', phone = '', source = '', _gotcha = '' } = body;
 
   // Honeypot: ak je vyplnený, predstierame úspech a vyhodíme
