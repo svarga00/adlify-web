@@ -192,63 +192,47 @@ Prijatá: ${new Date().toLocaleString('sk-SK', { timeZone: 'Europe/Bratislava' }
 
     // 2) Potvrdzovací e-mail KLIENTOVI (best-effort, nezlyhá hlavný flow)
     try {
+      // Texty potvrdenia podľa jazyka stránky, z ktorej dopyt prišiel
+      const L = {
+        sk: { subj: 'Ďakujeme za správu — Adlify', hi: 'Ďakujeme', p: 'Vašu správu sme prijali. Ozveme sa vám čo najskôr v pracovných dňoch.', yours: 'Vaša správa', bye: 'Pekný deň,', team: 'tím Adlify', auto: 'Toto je automatické potvrdenie prijatia vašej správy. Ak niečo súri, napíšte priamo na' },
+        cs: { subj: 'Děkujeme za zprávu — Adlify', hi: 'Děkujeme', p: 'Vaši zprávu jsme přijali. Ozveme se vám co nejdříve v pracovních dnech.', yours: 'Vaše zpráva', bye: 'Hezký den,', team: 'tým Adlify', auto: 'Toto je automatické potvrzení přijetí vaší zprávy. Pokud něco spěchá, napište přímo na' },
+        hu: { subj: 'Köszönjük az üzenetét — Adlify', hi: 'Köszönjük', p: 'Üzenetét megkaptuk. Munkanapokon a lehető leghamarabb jelentkezünk.', yours: 'Az Ön üzenete', bye: 'Szép napot,', team: 'az Adlify csapata', auto: 'Ez egy automatikus visszaigazolás az üzenete beérkezéséről. Ha sürgős, írjon közvetlenül ide:' },
+        en: { subj: 'Thank you for your message — Adlify', hi: 'Thank you', p: 'We have received your message and will get back to you as soon as possible on working days.', yours: 'Your message', bye: 'Have a nice day,', team: 'the Adlify team', auto: 'This is an automatic confirmation that we received your message. If it is urgent, write directly to' },
+        de: { subj: 'Danke für Ihre Nachricht — Adlify', hi: 'Vielen Dank', p: 'Wir haben Ihre Nachricht erhalten und melden uns an Werktagen so bald wie möglich.', yours: 'Ihre Nachricht', bye: 'Schönen Tag,', team: 'Ihr Adlify-Team', auto: 'Dies ist eine automatische Bestätigung, dass wir Ihre Nachricht erhalten haben. Wenn es eilt, schreiben Sie direkt an' },
+      };
+      const lg = L[String(body.lang || 'sk').slice(0, 2).toLowerCase()] || L.sk;
+      const first = safeText(String(name).trim().split(/\s+/)[0] || '');
+      const confirmSubject = lg.subj;
       const confirmHtml = `
         <!DOCTYPE html>
         <html>
         <body style="font-family: -apple-system, system-ui, sans-serif; background: #f5f4f1; padding: 32px; color: #0a0a0a;">
           <div style="max-width: 560px; margin: 0 auto; background: white; border-radius: 16px; padding: 40px; border: 1px solid rgba(0,0,0,0.08);">
-            <div style="font-family: ui-monospace, monospace; font-size: 11px; color: #6b6b6b; letter-spacing: 0.05em; margin-bottom: 12px;">[ ADLIFY ]</div>
-            <h1 style="font-size: 28px; font-weight: 700; letter-spacing: -0.025em; margin: 0 0 16px 0; line-height: 1.15;">Ďakujeme, ${safeText(name.split(' ')[0])}!</h1>
-            <p style="font-size: 16px; line-height: 1.6; color: #2a2a2a; margin: 0 0 24px 0;">
-              Vašu správu sme prijali a ozveme sa <strong>do ~4 hodín</strong> počas pracovných dní (Po–Pi 9–18).
-            </p>
-
+            <h1 style="font-size: 26px; font-weight: 700; letter-spacing: -0.025em; margin: 0 0 16px 0; line-height: 1.15;">${lg.hi}${first ? ', ' + first : ''}!</h1>
+            <p style="font-size: 16px; line-height: 1.6; color: #2a2a2a; margin: 0 0 24px 0;">${lg.p}</p>
             <div style="margin: 24px 0; padding: 20px; background: #f5f4f1; border-radius: 12px; border-left: 3px solid #F16434;">
-              <div style="font-family: ui-monospace, monospace; font-size: 10px; color: #6b6b6b; letter-spacing: 0.05em; margin-bottom: 8px;">VAŠA SPRÁVA</div>
+              <div style="font-size: 12px; color: #6b6b6b; margin-bottom: 8px;">${lg.yours}</div>
               <div style="white-space: pre-wrap; line-height: 1.55; font-size: 14px; color: #2a2a2a;">${safeText(message)}</div>
             </div>
-
-            <p style="font-size: 14px; line-height: 1.6; color: #6b6b6b; margin: 24px 0 0 0;">
-              Medzitým si môžete pozrieť:
-            </p>
-            <ul style="font-size: 14px; line-height: 1.7; color: #2a2a2a; padding-left: 20px; margin: 8px 0 0 0;">
-              <li><a href="https://adlify.eu/pripadove-studie" style="color: #F16434; text-decoration: none;">Prípadové štúdie</a> — reálne výsledky našich klientov</li>
-              <li><a href="https://adlify.eu/cennik" style="color: #F16434; text-decoration: none;">Cenník</a> — transparentné ceny bez prekvapení</li>
-              <li><a href="https://adlify.eu/blog" style="color: #F16434; text-decoration: none;">Blog</a> — praktické tipy pre Google a Meta Ads</li>
-            </ul>
-
             <hr style="border: none; border-top: 1px solid rgba(0,0,0,0.08); margin: 32px 0 20px 0;" />
-
-            <p style="font-size: 13px; line-height: 1.55; color: #6b6b6b; margin: 0;">
-              Pekný deň,<br />
-              <strong style="color: #2a2a2a;">tím Adlify</strong>
-            </p>
-            <p style="font-size: 12px; line-height: 1.5; color: #9a9a9a; margin: 16px 0 0 0;">
-              Tento e-mail je automatické potvrdenie prijatia vašej správy.
-              Ak by ste mali otázku okamžite, píšte priamo na <a href="mailto:info@adlify.eu" style="color: #F16434;">info@adlify.eu</a>.
-            </p>
+            <p style="font-size: 13px; line-height: 1.55; color: #6b6b6b; margin: 0;">${lg.bye}<br /><strong style="color: #2a2a2a;">${lg.team}</strong></p>
+            <p style="font-size: 12px; line-height: 1.5; color: #9a9a9a; margin: 16px 0 0 0;">${lg.auto} <a href="mailto:info@adlify.eu" style="color: #F16434;">info@adlify.eu</a>.</p>
           </div>
         </body>
         </html>
       `;
-      const confirmText = `Ďakujeme, ${name.split(' ')[0]}!
+      const confirmText = `${lg.hi}${first ? ', ' + String(name).trim().split(/\s+/)[0] : ''}!
 
-Vašu správu sme prijali a ozveme sa do ~4 hodín počas pracovných dní (Po–Pi 9–18).
+${lg.p}
 
-Vaša správa:
+${lg.yours}:
 ${message}
 
-Medzitým si môžete pozrieť:
-- Prípadové štúdie: https://adlify.eu/pripadove-studie
-- Cenník: https://adlify.eu/cennik
-- Blog: https://adlify.eu/blog
-
-Pekný deň,
-tím Adlify
+${lg.bye}
+${lg.team}
 
 ---
-Tento e-mail je automatické potvrdenie prijatia vašej správy.
-Ak by ste mali otázku okamžite, píšte priamo na info@adlify.eu.`;
+${lg.auto} info@adlify.eu.`;
 
       await resendFetch({
         method: 'POST',
@@ -259,7 +243,8 @@ Ak by ste mali otázku okamžite, píšte priamo na info@adlify.eu.`;
         body: JSON.stringify({
           from: FROM,
           to: [email],
-          subject: 'Ďakujeme — Adlify',
+          subject: confirmSubject,
+          reply_to: 'info@adlify.eu',
           html: confirmHtml,
           text: confirmText,
         }),
