@@ -3,9 +3,13 @@
  * Používa verejný kľúč a pravidlo databázy „web_insert“ (anon smie len vkladať, nič nečíta ani nemení).
  * Zápis je doplnok k e-mailu: keď zlyhá, formulár pokračuje ďalej.
  */
-const URL_ = process.env.SUPABASE_URL || 'https://eidkljfaeqvvegiponwl.supabase.co';
+// Adresa a verejný kľúč projektu Adlify sú tu napevno: premenné prostredia webu môžu ukazovať inam alebo byť staré.
+const URL_ = 'https://eidkljfaeqvvegiponwl.supabase.co';
+let last = '';
+/** Krátky dôvod posledného neúspešného zápisu (bez citlivých údajov). */
+export const lastLeadError = () => last;
 // Verejný (publishable) kľúč, rovnaký ako v prehliadačovej časti aplikácie
-const KEY = process.env.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVpZGtsamZhZXF2dmVnaXBvbndsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjY4NTgzNjgsImV4cCI6MjA4MjQzNDM2OH0.jFJe_IddYNiO-TOAdxhPSYtSQJlx4i6CFflB0CN4AIQ';
+const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVpZGtsamZhZXF2dmVnaXBvbndsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjY4NTgzNjgsImV4cCI6MjA4MjQzNDM2OH0.jFJe_IddYNiO-TOAdxhPSYtSQJlx4i6CFflB0CN4AIQ';
 const FREEMAIL = /^(gmail|googlemail|yahoo|outlook|hotmail|live|icloud|me|proton|protonmail|azet|centrum|zoznam|post|pobox|atlas|seznam|email|volny|freemail|citromail|gmx|web|t-online)\.[a-z.]+$/i;
 const clean = (v, n) => String(v ?? '').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, n);
 const domainOf = (web, email) => {
@@ -42,7 +46,8 @@ export async function saveLead(d) {
     let resp = await post(row);
     // Firma s touto doménou už v Leadoch je (doména je jedinečná): zapíšeme dopyt bez domény, doménu necháme v poznámke
     if (resp.status === 409 && row.domain) { const dom = row.domain; resp = await post({ ...row, domain: null, notes: `${row.notes}\n\nWeb: ${dom} (firma s touto doménou už v Leadoch je)` }); }
-    if (!resp.ok) { console.error('[lead] zápis zlyhal:', resp.status, (await resp.text()).slice(0, 300)); return false; }
+    if (!resp.ok) { last = `zápis ${resp.status}`; console.error('[lead] zápis zlyhal:', resp.status, (await resp.text()).slice(0, 300)); return false; }
+    last = '';
     return true;
-  } catch (e) { console.error('[lead] chyba zápisu:', e); return false; }
+  } catch (e) { last = 'zápis: sieť'; console.error('[lead] chyba zápisu:', e); return false; }
 }

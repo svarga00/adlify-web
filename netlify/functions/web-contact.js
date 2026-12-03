@@ -14,7 +14,7 @@
  * Anti-spam: jednoduchý honeypot field "_gotcha" — keď je vyplnený, ticho ignorujeme.
  */
 
-import { saveLead } from '../lib/lead.mjs';
+import { saveLead, lastLeadError } from '../lib/lead.mjs';
 
 export default async (req) => {
   // CORS pre prípadné fetch z iných domén (default: same-origin)
@@ -160,7 +160,7 @@ Prijatá: ${new Date().toLocaleString('sk-SK', { timeZone: 'Europe/Bratislava' }
       const errText = await resp.text();
       console.error('[web-contact] Resend API error (notification):', resp.status, errText);
       if (leadSaved) return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { 'Content-Type': 'application/json', ...corsHeaders } });
-      return new Response(JSON.stringify({ error: 'Nepodarilo sa odoslať e-mail.' }), {
+      return new Response(JSON.stringify({ error: 'Nepodarilo sa odoslať e-mail.', detail: `e-mail ${resp.status}; ${lastLeadError() || 'zápis neznámy'}` }), {
         status: 502,
         headers: { 'Content-Type': 'application/json', ...corsHeaders },
       });
