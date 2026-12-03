@@ -56,7 +56,15 @@ export default async (req) => {
         const r = await fetch('https://api.resend.com/domains', { headers: { Authorization: `Bearer ${k}` } });
         const j = await r.json().catch(() => ({}));
         out.resend = r.status + (j && j.name ? ' ' + j.name : '');
-        if (Array.isArray(j && j.data)) out.domains = j.data.map((d) => ({ name: d.name, status: d.status }));
+        if (Array.isArray(j && j.data)) {
+          out.domains = j.data.map((d) => ({ name: d.name, status: d.status, region: d.region }));
+          // Pri neoverenej doméne: aké záznamy DNS Resend čaká (verejné hodnoty) a na želanie nové overenie
+          for (const d of j.data.filter((x) => x.status !== 'verified')) {
+            if (body.verify === true) { const v = await fetch(`https://api.resend.com/domains/${d.id}/verify`, { method: 'POST', headers: { Authorization: `Bearer ${k}` } }); out.verify = v.status; }
+            const one = await fetch(`https://api.resend.com/domains/${d.id}`, { headers: { Authorization: `Bearer ${k}` } }).then((x) => x.json()).catch(() => null);
+            if (one && Array.isArray(one.records)) out.records = one.records.map((x) => ({ record: x.record, type: x.type, name: x.name, value: x.value, status: x.status, priority: x.priority }));
+          }
+        }
       } catch (e) { out.resend = 'sieť'; }
     }
     return new Response(JSON.stringify(out), { status: 200, headers: { 'Content-Type': 'application/json', ...corsHeaders } });
