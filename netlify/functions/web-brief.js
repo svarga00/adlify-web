@@ -17,7 +17,7 @@
  * Anti-spam: honeypot field "_gotcha".
  */
 
-import { saveLead } from '../lib/lead.mjs';
+import { saveLead, resendFetch } from '../lib/lead.mjs';
 
 export default async (req) => {
   const corsHeaders = {
@@ -316,7 +316,7 @@ export default async (req) => {
 
   // ── Odoslanie ───────────────────────────────────────────────────────
   try {
-    const resp = await fetch('https://api.resend.com/emails', {
+    const resp = await resendFetch({
       method: 'POST',
       headers: {
         'Authorization': `Bearer ${RESEND_API_KEY}`,
@@ -358,7 +358,7 @@ export default async (req) => {
           <p style="font-size:13px;line-height:1.55;color:#6B6B6B;margin:0;">Pekný deň,<br /><strong style="color:#2A2A2A;">tím Adlify</strong></p>
         </div>
       </body></html>`;
-      await fetch('https://api.resend.com/emails', {
+      await resendFetch({
         method: 'POST',
         headers: { 'Authorization': `Bearer ${RESEND_API_KEY}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({

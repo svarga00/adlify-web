@@ -51,3 +51,20 @@ export async function saveLead(d) {
     return true;
   } catch (e) { last = 'zápis: sieť'; console.error('[lead] chyba zápisu:', e); return false; }
 }
+
+/**
+ * Odoslanie e-mailu cez Resend. Keď doména odosielateľa nie je v Resende overená (adlify.eu),
+ * pošle sa to isté z overenej domény, aby dopyt nezapadol; odpoveď ide stále na pôvodnú adresu.
+ */
+const FALLBACK_FROM = 'Adlify <web@adlify-agency.online>';
+export async function resendFetch(init) {
+  const url = 'https://api.resend.com/emails';
+  const first = await fetch(url, init);
+  if (first.ok) return first;
+  let payload;
+  try { payload = JSON.parse(init.body); } catch (e) { return first; }
+  if (!payload || /adlify-agency\.online/.test(String(payload.from || ''))) return first;
+  console.error('[mail] prvý pokus zlyhal:', first.status, '– skúšam z overenej domény');
+  const retry = { ...payload, from: FALLBACK_FROM, reply_to: payload.reply_to || 'info@adlify.eu' };
+  return fetch(url, { ...init, body: JSON.stringify(retry) });
+}

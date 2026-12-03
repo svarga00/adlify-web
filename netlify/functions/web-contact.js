@@ -14,7 +14,7 @@
  * Anti-spam: jednoduchý honeypot field "_gotcha" — keď je vyplnený, ticho ignorujeme.
  */
 
-import { saveLead, lastLeadError } from '../lib/lead.mjs';
+import { saveLead, lastLeadError, resendFetch } from '../lib/lead.mjs';
 
 export default async (req) => {
   // CORS pre prípadné fetch z iných domén (default: same-origin)
@@ -156,7 +156,7 @@ Prijatá: ${new Date().toLocaleString('sk-SK', { timeZone: 'Europe/Bratislava' }
   // Posielame e-mail cez Resend
   try {
     // 1) E-mail TEBE (notifikácia o novom kontakte)
-    const resp = await fetch('https://api.resend.com/emails', {
+    const resp = await resendFetch({
       method: 'POST',
       headers: {
         'Authorization': `Bearer ${RESEND_API_KEY}`,
@@ -242,7 +242,7 @@ tím Adlify
 Tento e-mail je automatické potvrdenie prijatia vašej správy.
 Ak by ste mali otázku okamžite, píšte priamo na info@adlify.eu.`;
 
-      await fetch('https://api.resend.com/emails', {
+      await resendFetch({
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${RESEND_API_KEY}`,
