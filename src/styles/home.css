@@ -379,7 +379,7 @@
 @media (max-width: 560px) { .nx.hm .kt-2 { grid-template-columns: minmax(0, 1fr); } }
 
 /* Vstupná stránka z oslovenia (Layout landing): bez hlavného menu */
-body.landing .topbar nav.main, body.landing .hamburger { display: none !important; }
+/* 13. 12. 2026: hlavné menu je späť aj na vstupnej stránke (Štefan) */
 .nx.hm.kl .kl-cena { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; margin-top: 28px; }
 .nx.hm.kl .kl-cena b { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -0.03em; color: #fff; white-space: nowrap; }
 .nx.hm.kl .kl-cena span { font-size: 15px; color: rgba(255,255,255,.66); max-width: 34ch; }
