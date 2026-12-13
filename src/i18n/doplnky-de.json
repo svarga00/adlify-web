@@ -99,5 +99,6 @@
  "Dopyty, ponuky, faktúry a tabuľky prepisujeme ručne. Chcem, aby to išlo samo.": "Anfragen, Angebote, Rechnungen und Tabellen tippen wir von Hand ab. Ich möchte, dass das von allein läuft.",
  "Potrebujem vlastný systém": "Ich brauche ein eigenes System",
  "Hotové programy nám nesedia. Chcem aplikáciu alebo administráciu postavenú podľa nás.": "Fertige Programme passen nicht zu uns. Ich möchte eine Anwendung oder Verwaltung, die nach uns gebaut ist.",
- "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Nicht dabei? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Schreiben Sie uns, was Sie brauchen {{s0}}</button>"
+ "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Nicht dabei? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Schreiben Sie uns, was Sie brauchen {{s0}}</button>",
+ "Obrázky sú vizualizácie. Skutočný konfigurátor si vyskúšate po kliknutí na ukážku.": "Die Bilder sind Visualisierungen. Den echten Konfigurator probieren Sie nach einem Klick auf die Demo aus."
 }

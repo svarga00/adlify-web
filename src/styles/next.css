@@ -561,6 +561,7 @@
 .nx .kfu-c em svg { width: 16px; height: 16px; color: #E85D9C; transition: transform .2s ease; }
 .nx .kfu-c:hover em svg { transform: translateX(3px); }
 .nx .kfu-n { margin-top: 16px; font-size: 14px; color: var(--sub); max-width: none; }
+.nx .kfu-v { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: var(--sub); }
 .nx .kfu-m { margin-top: clamp(36px, 4vw, 64px); padding-top: clamp(28px, 3vw, 44px); border-top: 1px solid var(--line); }
 .nx .kfu-m h3 { font-size: clamp(24px, 2.2vw, 34px); font-weight: 600; letter-spacing: -0.03em; }
 .nx .kfu-m ul { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(18px, 2vw, 36px); margin: 26px 0 0; padding: 0; }

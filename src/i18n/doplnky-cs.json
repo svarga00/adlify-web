@@ -99,5 +99,6 @@
  "Dopyty, ponuky, faktúry a tabuľky prepisujeme ručne. Chcem, aby to išlo samo.": "Poptávky, nabídky, faktury a tabulky přepisujeme ručně. Chci, aby to šlo samo.",
  "Potrebujem vlastný systém": "Potřebuji vlastní systém",
  "Hotové programy nám nesedia. Chcem aplikáciu alebo administráciu postavenú podľa nás.": "Hotové programy nám nesedí. Chci aplikaci nebo administraci postavenou podle nás.",
- "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Nenašli jste se? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napište nám, co potřebujete {{s0}}</button>"
+ "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Nenašli jste se? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napište nám, co potřebujete {{s0}}</button>",
+ "Obrázky sú vizualizácie. Skutočný konfigurátor si vyskúšate po kliknutí na ukážku.": "Obrázky jsou vizualizace. Skutečný konfigurátor si vyzkoušíte po kliknutí na ukázku."
 }

@@ -106,5 +106,6 @@
  "Dopyty, ponuky, faktúry a tabuľky prepisujeme ručne. Chcem, aby to išlo samo.": "Az ajánlatkéréseket, ajánlatokat, számlákat és táblázatokat kézzel írjuk át. Azt szeretném, hogy ez magától menjen.",
  "Potrebujem vlastný systém": "Saját rendszerre van szükségem",
  "Hotové programy nám nesedia. Chcem aplikáciu alebo administráciu postavenú podľa nás.": "A kész programok nem illenek ránk. Ránk szabott alkalmazást vagy adminisztrációt szeretnék.",
- "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Nem találta meg magát? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Írja meg, mire van szüksége {{s0}}</button>"
+ "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Nem találta meg magát? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Írja meg, mire van szüksége {{s0}}</button>",
+ "Obrázky sú vizualizácie. Skutočný konfigurátor si vyskúšate po kliknutí na ukážku.": "A képek látványtervek. A valódi konfigurátort a bemutatóra kattintva próbálhatja ki."
 }

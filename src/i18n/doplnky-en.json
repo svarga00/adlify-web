@@ -99,5 +99,6 @@
  "Dopyty, ponuky, faktúry a tabuľky prepisujeme ručne. Chcem, aby to išlo samo.": "We retype enquiries, quotes, invoices and spreadsheets by hand. I want that to run by itself.",
  "Potrebujem vlastný systém": "I need my own system",
  "Hotové programy nám nesedia. Chcem aplikáciu alebo administráciu postavenú podľa nás.": "Off-the-shelf software does not fit us. I want an app or admin system built around how we work.",
- "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Not on the list? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Tell us what you need {{s0}}</button>"
+ "Nenašli ste sa? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Napíšte nám, čo potrebujete {{s0}}</button>": "Not on the list? <button type=\"button\" class=\"lnk\" data-open-contact=\"\">Tell us what you need {{s0}}</button>",
+ "Obrázky sú vizualizácie. Skutočný konfigurátor si vyskúšate po kliknutí na ukážku.": "The images are visualisations. Click a demo to try the real configurator."
 }
