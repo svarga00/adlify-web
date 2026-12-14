@@ -236,8 +236,11 @@
 .nx.hm .aud-card form { display: grid; gap: 16px; }
 .nx.hm .aud-card label { display: grid; gap: 8px; font-size: 14.5px; font-weight: 600; color: var(--ink); }
 .nx.hm .aud-card label small { font-weight: 400; color: var(--sub); }
-.nx.hm .aud-card input, .nx.hm .aud-card select { width: 100%; font: inherit; font-weight: 400; font-size: 16.5px; padding: 14px 16px; border-radius: 12px; background: var(--soft); border: 1px solid transparent; color: var(--ink); transition: border-color .15s ease, background .15s ease; }
-.nx.hm .aud-card input:focus, .nx.hm .aud-card select:focus { outline: none; background: #fff; border-color: #F16434; box-shadow: 0 0 0 3px rgba(241,100,52,.16); }
+.nx.hm .aud-card input, .nx.hm .aud-card select, .nx.hm .aud-card textarea { width: 100%; font: inherit; font-weight: 400; font-size: 16.5px; padding: 14px 16px; border-radius: 12px; background: var(--soft); border: 1px solid transparent; color: var(--ink); transition: border-color .15s ease, background .15s ease; }
+.nx.hm .aud-card input:focus, .nx.hm .aud-card select:focus, .nx.hm .aud-card textarea:focus { outline: none; background: #fff; border-color: #F16434; box-shadow: 0 0 0 3px rgba(241,100,52,.16); }
+/* Stránka Návrh zadarmo: zoznam s fajkami a pole na poznámku */
+.nx.hm .aud-card textarea { resize: vertical; min-height: 84px; line-height: 1.45; }
+.nx.hm .aud-foot a { color: inherit; text-decoration: underline; }
 .nx.hm .aud-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .nx.hm .aud-card .btn2 { width: 100%; justify-content: center; margin-top: 6px; }
 .nx.hm .aud-msg { padding: 14px 16px; border-radius: 12px; font-size: 15.5px; font-weight: 500; }

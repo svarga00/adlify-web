@@ -1,0 +1,155 @@
+---
+/**
+ * Vstupná stránka pre všeobecné oslovenie (14. 12. 2026): pozrieme sa na firmu a pošleme návrh, s čím vieme pomôcť.
+ * Texty po slovensky, jazykové verzie robí scripts/preklad.mjs. Formulár ide na web-contact so zdrojom „navrh-landing“,
+ * takže dopyt príde do Leadov v aplikácii. Parameter ?src= sa pripíše do zdroja.
+ * Zámerne bez sľubu termínu, bez čísel o výsledkoch a bez vymyslených ukážok.
+ */
+import Layout from '../layouts/Layout.astro';
+import '../styles/next.css';
+import '../styles/home.css';
+import { ikona } from '../data/ikony';
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const check = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+const najdete = ['Čo na vašom webe a v reklame funguje a čo nie', 'Kroky zoradené podľa toho, čo vám prinesie najviac', 'Orientačnú cenu ku každému kroku', 'Čo si viete spraviť sami, bez nás'];
+const pozrieme = [
+  { i: 'monitor', t: 'Váš web alebo e-shop', d: 'Či sa načíta rýchlo, či sa dá pohodlne používať na mobile, či je hneď jasné, čo ponúkate, a ako ľahko vám zákazník napíše alebo objedná.', w: 'kde na webe strácate dopyty' },
+  { i: 'hladat', t: 'Ako vás zákazníci hľadajú', d: 'Čo ľudia vo vašom odbore a okolí zadávajú do Googlu a či vás pri tom nájdu skôr než konkurenciu.', w: 'kde vás zákazník dnes nenájde' },
+  { i: 'megafon', t: 'Reklama', d: 'Ak reklamu robíte, pozrieme sa, ako pôsobí navonok. Ak nie, napíšeme, či a kde by mala zmysel a s akým rozpočtom sa oplatí začať.', w: 'kam dať peniaze a kam nie' },
+  { i: 'prepojenie', t: 'Ručná práca okolo zákaziek', d: 'Cenové ponuky, dopyty z e-mailu, prepisovanie do tabuliek. Napíšte nám, čo vás zdržuje, a navrhneme, čo sa dá zjednodušiť.', w: 'čo sa dá robiť bez prepisovania' },
+];
+const pomoc = [
+  ['Weby a e-shopy', 'nový web, úpravy toho, čo máte, alebo pravidelná správa'],
+  ['Reklama na Googli a sociálnych sieťach', 'kampane, ktoré vedú k dopytu alebo objednávke, a ich meranie'],
+  ['Predaj na ďalšom trhu', 'preklad a prispôsobenie e-shopu pre novú krajinu'],
+  ['Konfigurátory a kalkulačky', 'zákazník si výrobok poskladá sám a hneď vidí cenu'],
+  ['Automatizácie a aplikácie na mieru', 'ponuky, dopyty a zákazky bez ručného prepisovania'],
+];
+const kroky = [
+  ['Napíšete nám pár viet', 'Kto ste, čo ponúkate a čo by ste chceli zlepšiť.', 'asi dve minúty'],
+  ['Pozrieme sa na vašu firmu', 'Web, hľadanie na Googli, reklamu a konkurenciu.', 'ručne'],
+  ['Pošleme vám návrh', 'Kroky v poradí, v akom dávajú zmysel, s orientačnou cenou.', 'e-mailom'],
+  ['Rozhodnete sa vy', 'Návrh je váš, aj keď sa už neozvete.', 'bez záväzku'],
+];
+const faq = [
+  ['Je návrh naozaj zadarmo?', 'Áno. Pre nás je to spôsob, ako ukázať, čo vieme, a pre vás spôsob, ako si nás vyskúšať bez rizika. Keď si návrh necháte a neozvete sa, je to v poriadku.'],
+  ['Čo od nás budete potrebovať?', 'Stačí adresa webu a pár viet o tom, čo robíte. Prístupy do účtov na návrh nepotrebujeme.'],
+  ['Nemám web. Má to zmysel?', 'Áno. Pozrieme sa, ako vás zákazníci hľadajú a čo má konkurencia, a napíšeme, s čím sa oplatí začať.'],
+  ['Budete mi volať?', 'Len ak o to požiadate. Návrh posielame e-mailom.'],
+];
+---
+<Layout title="Návrh zadarmo: s čím vám vieme pomôcť — Adlify" description="Pozrieme sa na váš web a na to, ako vás zákazníci hľadajú, a pošleme vám návrh: čo zlepšiť, v akom poradí a za koľko. Zadarmo a nezáväzne." lang="sk" pathname="/navrh-zadarmo" landing>
+  <div class="nx hm">
+    <section class="hero hero-glow pg-hero aud-hero">
+      <div class="w aud-g">
+        <div>
+          <h1>Pozrieme sa na vašu firmu. <span>A pošleme vám návrh.</span></h1>
+          <p>Prejdeme váš web, to, ako vás zákazníci na internete hľadajú, a čo robí konkurencia. Potom vám napíšeme, s čím vám vieme pomôcť, v akom poradí a koľko by to stálo.</p>
+          <ul class="aud-no nv-ano">
+            <li><b>V návrhu nájdete</b></li>
+            {najdete.map((x) => <li><Fragment set:html={check} />{x}</li>)}
+          </ul>
+        </div>
+        <div class="aud-card" id="dopyt">
+          <h2>Požiadajte o návrh</h2>
+          <p>Vyplnenie zaberie asi dve minúty. Návrh pošleme e-mailom.</p>
+          <form data-nv-form novalidate data-m-req="Vyplňte, prosím, meno a platný e-mail." data-m-send="Odosielame…" data-m-ok="Ďakujeme, žiadosť sme prijali. Návrh vám pošleme e-mailom." data-m-err="Odoslanie sa nepodarilo. Skúste to znova alebo napíšte na info@adlify.eu.">
+            <div class="aud-row">
+              <label><span>Meno a priezvisko</span><input type="text" name="name" required autocomplete="name" /></label>
+              <label><span>Firma</span><input type="text" name="company" autocomplete="organization" /></label>
+            </div>
+            <div class="aud-row">
+              <label><span>E-mail</span><input type="email" name="email" required autocomplete="email" /></label>
+              <label><span>Telefón <small>(nepovinné)</small></span><input type="tel" name="phone" autocomplete="tel" /></label>
+            </div>
+            <label><span>Web alebo e-shop <small>(ak máte)</small></span><input type="text" name="website" placeholder="www.firma.sk" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" /></label>
+            <label><span>S čím chcete pomôcť</span><select name="topic"><option value="">Neviem, poraďte</option><option>Viac zákazníkov a dopytov</option><option>Nový web alebo e-shop</option><option>Reklama na Googli a sociálnych sieťach</option><option>Predaj do zahraničia</option><option>Menej ručnej práce s ponukami a dopytmi</option></select>
+            </label>
+            <label><span>Čo by sme mali vedieť <small>(nepovinné)</small></span><textarea name="message" rows="3"></textarea></label>
+            <input name="_gotcha" tabindex="-1" autocomplete="off" class="kt-hp" aria-hidden="true" />
+            <input type="hidden" name="source" value="navrh-landing" />
+            <button type="submit" class="btn2 a">Chcem návrh zadarmo</button>
+            <div class="aud-msg" data-nv-status role="status" hidden></div>
+          </form>
+          <small class="aud-foot">Zadarmo a bez záväzku. Odoslaním súhlasíte so spracovaním údajov podľa <a href="/ochrana-udajov">zásad ochrany osobných údajov</a>.</small>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <h2>Na čo sa <span class="gr">pozrieme</span></h2>
+        <div class="rows">
+          {pozrieme.map((b) => (
+            <div class="row"><i class="ri" set:html={ikona(b.i)} /><h3>{b.t}</h3><div><p>{b.d}</p><span class="on">{b.w}</span></div></div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2>Navrhneme len to, <span class="gr">čo vám dáva zmysel.</span></h2>
+          <p style="margin-top: 20px;">Nepredávame jeden balík všetkým. Niekomu stačí upraviť web, inému sa oplatí reklama alebo konfigurátor. Čo z toho je váš prípad, napíšeme v návrhu.</p>
+        </div>
+        <ul class="chk">
+          {pomoc.map(([t, p]) => <li><Fragment set:html={check} /><div><b>{t}</b><span>{p}</span></div></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st">
+          <h2>Ako to <span class="gr">prebehne</span></h2>
+          <p style="margin-top: 20px; font-size: 20px;">Vy napíšete pár viet. Zvyšok je na nás.</p>
+        </div>
+        <ol class="hm-steps">
+          {kroky.map(([t, d, c]) => (<li><div><b>{t}</b><span>{d}</span></div><em>{c}</em></li>))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="pil">
+      <div class="w two">
+        <div class="st"><h2>Na čo sa pýtate <span class="gr">najčastejšie</span></h2></div>
+        <div class="faq">{faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}</div>
+      </div>
+    </section>
+
+    <section class="end">
+      <div class="w">
+        <h2>Zistite, <span class="gr">čo sa dá zlepšiť.</span></h2>
+        <p>Formulár zaberie dve minúty a k ničomu vás nezaväzuje.</p>
+        <div class="acts"><a class="btn2 c" href="#dopyt">Chcem návrh zadarmo <Fragment set:html={arrow} /></a></div>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var f = document.querySelector('[data-nv-form]'); if (!f) return;
+      var st = f.querySelector('[data-nv-status]'), btn = f.querySelector('button[type=submit]'), lab = btn.textContent;
+      var q = new URLSearchParams(location.search), src = q.get('src') || q.get('utm_campaign');
+      if (src) f.querySelector('[name=source]').value = 'navrh-landing:' + src.slice(0, 60);
+      function say(t, ok) { st.hidden = false; st.textContent = t; st.className = 'aud-msg ' + (ok ? 'ok' : 'err'); }
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var d = {}; f.querySelectorAll('input,textarea,select').forEach(function (el) { if (el.name) d[el.name] = el.value.trim(); });
+        if (!d.name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) { say(f.dataset.mReq, false); return; }
+        var sel = f.querySelector('[name=topic]');
+        d.topic = 'Návrh zadarmo' + (d.topic ? ': ' + d.topic : '');
+        // Funkcia vyžaduje správu; keď ju človek nenapíše, pošle sa aspoň to, čo vybral.
+        if (!d.message) d.message = 'Žiadosť o návrh zadarmo. ' + (sel.value ? 'Chce pomôcť s: ' + sel.value + '.' : 'Tému nevybral.');
+        if (d.website) d.message = d.message + '\n\nWeb: ' + d.website;
+        d.lang = document.documentElement.lang || 'sk'; d.page = location.pathname;
+        btn.disabled = true; btn.textContent = f.dataset.mSend; st.hidden = true;
+        fetch('/.netlify/functions/web-contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+          .then(function (r) { if (!r.ok) throw 0; say(f.dataset.mOk, true); f.reset(); if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'navrh_landing' }); })
+          .catch(function () { say(f.dataset.mErr, false); })
+          .then(function () { btn.disabled = false; btn.textContent = lab; });
+      });
+    })();
+  </script>
+</Layout>
